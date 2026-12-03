@@ -81,7 +81,9 @@ terms:
   definition: Visual processing of places and scenes, including their spatial layout and navigational affordances, as distinct
     from the recognition of discrete objects.
   parent: CN.perception
-  notes: No Cognitive Atlas concept found under 'scene perception', 'scene recognition', 'place recognition' or 'scene'.
+  cognitive_atlas_note: No Cognitive Atlas concept found under 'scene perception', 'scene recognition', 'place recognition'
+    or 'scene'.
+  notes: 中文释义（图谱）：对地点与场景的视觉加工，包括场景的空间布局和可以往哪里走，而不是识别单个物体
 - id: CN.auditory_change
   en: Auditory change detection
   zh: 听觉变化检测
@@ -129,6 +131,7 @@ terms:
   definition: Revision of the internal representation of the environment when task-relevant information changes.
   parent: CN.memory
   cognitive_atlas: trm_55b6b9a666604 (working memory updating)
+  notes: 中文释义（图谱）：当与任务有关的新信息出现时，修正头脑中对当前环境的表征
 - id: CN.working_memory
   en: Working memory
   zh: 工作记忆
@@ -157,7 +160,9 @@ terms:
     events combine into sequences, including detection of their violation.
   parent: CN.perception
   cognitive_atlas: trm_hsrxov4azQ6nM (music syntax)
-  notes: Cognitive Atlas definition is broader (low- to high-level musical features); mapped as the closest concept.
+  cognitive_atlas_note: Cognitive Atlas definition is broader (low- to high-level musical features); mapped as the closest
+    concept.
+  notes: 中文释义（图谱）：加工乐音组合成序列时遵循的结构规律（如和弦之间的和声关系），包括察觉这些规律被打破
 - id: CN.inner_speech
   en: Inner speech
   zh: 内部言语
@@ -204,6 +209,7 @@ terms:
   zh: 运动想象
   definition: Mental rehearsal of a movement without overt execution.
   parent: CN.motor
+  notes: 中文释义（图谱）：在头脑中预演一个动作而不实际做出来
 - id: CN.reward_prediction_error
   en: Reward prediction error
   zh: 奖赏预测误差
@@ -258,102 +264,119 @@ terms:
   definition: Initial cortical processing of acoustic features such as onset, pitch and intensity.
   parent: CN.perception
   cognitive_atlas: trm_4a3fd79d09ab2 (auditory perception)
+  notes: 中文释义（图谱）：大脑皮层对声音的起始、音高、强度等基本特征的最初加工
 - id: CN.somatosensation
   en: Somatosensation and nociception
   zh: 体感与痛觉
   definition: Processing of touch, proprioception, temperature and pain from the body.
   parent: CN.perception
   cognitive_atlas: trm_4a3fd79d0b160 (somatosensation)
+  notes: 中文释义（图谱）：对来自身体的触觉、肢体位置感、温度和疼痛的加工
 - id: CN.vestibular_perception
   en: Vestibular perception
   zh: 前庭知觉
   definition: Processing of head motion, orientation and gravity signalled by the vestibular organs, including vestibular
     contributions to self-motion perception.
   parent: CN.perception
-  notes: No Cognitive Atlas concept found under 'vestibular perception', 'vestibular sense', 'vestibular processing' or 'vestibular
-    function'.
+  cognitive_atlas_note: No Cognitive Atlas concept found under 'vestibular perception', 'vestibular sense', 'vestibular processing'
+    or 'vestibular function'.
+  notes: 中文释义（图谱）：加工内耳平衡器官传来的头部运动、朝向和重力信号，包括这些信号对自身运动感的贡献
 - id: CN.chemosensation
   en: Chemosensation
   zh: 嗅觉与味觉
   definition: Perception of chemical stimuli through smell and taste.
   parent: CN.perception
   cognitive_atlas: trm_4a3fd79d0aabc (olfaction)
+  notes: 中文释义（图谱）：通过嗅觉和味觉感知化学物质
 - id: CN.sensory_gating
   en: Sensory gating
   zh: 感觉门控
   definition: Reduction of neural responses to repeated or irrelevant sensory input.
   parent: CN.perception
+  notes: 中文释义（图谱）：对重复出现或与当前无关的感觉输入，大脑的反应自动减弱
 - id: CN.interoception
   en: Interoception
   zh: 内感受
   definition: Sensing and representation of signals about the internal physiological state of the body.
   parent: CN.perception
   cognitive_atlas: trm_4fe39e4388409 (interoception)
+  notes: 中文释义（图谱）：感受并表征来自身体内部生理状态的信号，如心跳和呼吸
 - id: CN.multisensory_integration
   en: Multisensory integration
   zh: 多感觉整合
   definition: Combination of information from different sensory modalities into a unified percept.
   parent: CN.perception
   cognitive_atlas: trm_4e31ced566649 (multisensory integration)
+  notes: 中文释义（图谱）：把来自不同感觉通道的信息合成为一个统一的知觉
 - id: CN.perceptual_awareness
   en: Perceptual awareness
   zh: 知觉觉知
   definition: Conscious experience of a stimulus, as distinct from its unconscious processing.
   parent: CN.perception
   cognitive_atlas: trm_4ff36d79c26c6 (visual awareness)
+  notes: 中文释义（图谱）：对刺激的有意识体验，有别于未被意识到的加工
 - id: CN.perceptual_organization
   en: Perceptual organization
   zh: 知觉组织
   definition: Grouping and segregation of sensory elements into coherent objects, figures and streams.
   parent: CN.perception
+  notes: 中文释义（图谱）：把零散的感觉元素组合或分开，形成连贯的物体、图形和声音流
 - id: CN.prediction_violation
   en: Sensory prediction error
   zh: 感觉预测与预测误差
   definition: Neural signalling of a mismatch between sensory input and an internal prediction.
   parent: CN.perception
   cognitive_atlas: trm_4a3fd79d0b306 (surprise)
+  notes: 中文释义（图谱）：感觉输入与大脑内部预测不符时产生的神经信号
 - id: CN.attention_allocation
   en: Attention allocation
   zh: 注意资源分配
   definition: Distribution of limited attentional resources across stimuli or tasks.
   parent: CN.attention
   cognitive_atlas: trm_4a3fd79d09925 (attentional resources)
+  notes: 中文释义（图谱）：在多个刺激或任务之间分配有限的注意资源
 - id: CN.distractor_suppression
   en: Distractor suppression
   zh: 干扰抑制
   definition: Active suppression of task-irrelevant stimuli that compete for attention.
   parent: CN.attention
   cognitive_atlas: trm_4c3e04d656f06 (interference resolution)
+  notes: 中文释义（图谱）：主动压制那些争夺注意但与任务无关的刺激
 - id: CN.episodic_encoding
   en: Episodic memory encoding
   zh: 情景记忆编码
   definition: Formation of a memory trace for a specific event in its spatial and temporal context.
   parent: CN.memory
   cognitive_atlas: trm_4a3fd79d0b8e5 (encoding)
+  notes: 中文释义（图谱）：为一次具体经历连同其发生的地点和时间形成记忆痕迹
 - id: CN.recognition_memory
   en: Recognition memory
   zh: 再认记忆（熟悉感与回想）
   definition: Judgement that a stimulus has been encountered before, based on familiarity or recollection.
   parent: CN.memory
   cognitive_atlas: trm_4a3fd79d0b967 (recognition)
+  notes: 中文释义（图谱）：凭熟悉感或对细节的回想，判断一个刺激以前是否见过
 - id: CN.prospective_memory
   en: Prospective memory
   zh: 前瞻记忆
   definition: Remembering to carry out an intended action at a future time or event.
   parent: CN.memory
   cognitive_atlas: trm_4a3fd79d0ae70 (prospective memory)
+  notes: 中文释义（图谱）：记得在将来某个时间或某件事发生时去做原先打算做的事
 - id: CN.spatial_navigation
   en: Spatial navigation
   zh: 空间导航与关系记忆
   definition: Representation of spatial relations and their use to find one's way through an environment.
   parent: CN.memory
   cognitive_atlas: trm_4a3fd79d0aa00 (navigation)
+  notes: 中文释义（图谱）：在头脑中表示各个位置之间的空间关系，并用它在环境中找路
 - id: CN.memory_consolidation
   en: Memory consolidation
   zh: 记忆巩固（睡眠）
   definition: Stabilisation of newly encoded memories over time, notably during sleep.
   parent: CN.memory
   cognitive_atlas: trm_4a3fd79d0b920 (memory consolidation)
+  notes: 中文释义（图谱）：新形成的记忆随时间推移变得稳固，睡眠中尤为明显
 - id: CN.speech_tracking
   en: Speech and linguistic structure tracking
   zh: 言语与语言结构跟踪
@@ -361,220 +384,259 @@ terms:
     units.
   parent: CN.language
   cognitive_atlas: trm_4a3fd79d0b1f7 (speech perception)
+  notes: 中文释义（图谱）：大脑跟随连续言语在时间上和层级上的结构，从声音强弱的起伏一直到词、短语等语言单位
 - id: CN.phonological_processing
   en: Phonological processing
   zh: 语音加工
   definition: Processing of the sound structure of language, such as phonemes and syllables.
   parent: CN.language
   cognitive_atlas: trm_52b5f1ef4f9cc (phonological processing)
+  notes: 中文释义（图谱）：加工语言的声音结构，如音素和音节
 - id: CN.prosody
   en: Prosodic processing
   zh: 韵律加工
   definition: Processing of the rhythm, stress and intonation of speech.
   parent: CN.language
   cognitive_atlas: trm_4a3fd79d0ae64 (prosody)
+  notes: 中文释义（图谱）：加工言语的节奏、重音和语调
 - id: CN.speech_production
   en: Speech production
   zh: 言语产生
   definition: Planning and articulation of spoken language.
   parent: CN.language
   cognitive_atlas: trm_4a3fd79d0b247 (speech production)
+  notes: 中文释义（图谱）：计划并说出口语
 - id: CN.task_switching
   en: Task switching
   zh: 任务切换
   definition: Reconfiguration of task set when shifting between different tasks.
   parent: CN.cognitive_control
   cognitive_atlas: trm_4a3fd79d0b613 (task switching)
+  notes: 中文释义（图谱）：从一个任务换到另一个任务时，重新设定做事的规则
 - id: CN.evidence_accumulation
   en: Evidence accumulation
   zh: 证据累积（知觉决策）
   definition: Gradual integration of sensory evidence toward a decision threshold.
   parent: CN.cognitive_control
+  notes: 中文释义（图谱）：把感觉证据逐步累加，直到足以作出判断
 - id: CN.metacognition
   en: Metacognition
   zh: 元认知与决策信心
   definition: Monitoring and evaluation of one's own cognitive processes, such as confidence in a decision.
   parent: CN.cognitive_control
   cognitive_atlas: trm_4a3fd79d0a920 (metacognition)
+  notes: 中文释义（图谱）：监控和评价自己的认知过程，例如对自己的判断有多大把握
 - id: CN.motor_execution
   en: Motor execution
   zh: 运动执行
   definition: Preparation and performance of an overt voluntary movement.
   parent: CN.motor
   cognitive_atlas: trm_557b4a7315f1b (response execution)
+  notes: 中文释义（图谱）：准备并实际做出一个自主动作
 - id: CN.movement_kinematics
   en: Movement kinematics
   zh: 运动学与连续运动控制
   definition: Control and representation of the trajectory, velocity and force of continuous movements.
   parent: CN.motor
   cognitive_atlas: trm_4a3fd79d0a972 (motor control)
+  notes: 中文释义（图谱）：对连续动作的轨迹、速度和力量的控制与表征
 - id: CN.sensorimotor_integration
   en: Sensorimotor integration
   zh: 感觉运动整合
   definition: Use of sensory feedback to guide and adjust motor output.
   parent: CN.motor
+  notes: 中文释义（图谱）：利用感觉反馈来引导和调整动作
 - id: CN.value_decision
   en: Value-based decision
   zh: 价值与风险决策
   definition: Choice among options based on their subjective value, risk or uncertainty.
   parent: CN.affect
   cognitive_atlas: trm_4a3fd79d0a038 (decision making)
+  notes: 中文释义（图谱）：根据各选项对自己的主观价值、风险或不确定性作出选择
 - id: CN.threat_fear
   en: Threat and fear
   zh: 威胁与恐惧
   definition: Detection of and response to threatening stimuli, including fear learning.
   parent: CN.affect
   cognitive_atlas: trm_4a3fd79d0b689 (fear)
+  notes: 中文释义（图谱）：发现有威胁的刺激并作出反应，包括学会害怕某些刺激
 - id: CN.emotional_state
   en: Emotional state and valence
   zh: 情绪状态与效价
   definition: Ongoing affective state characterised by its valence and arousal.
   parent: CN.affect
   cognitive_atlas: trm_4a3fd79d0a17f (emotion)
+  notes: 中文释义（图谱）：当下持续的情绪状态，可用愉快程度和激动程度来描述
 - id: CN.auditory_imagery
   en: Auditory imagery
   zh: 听觉意象
   definition: Generation of an auditory representation, such as a tune or voice, in the absence of sound.
   parent: CN.mental_imagery
   cognitive_atlas: trm_4a3fd79d09a6c (auditory imagery)
+  notes: 中文释义（图谱）：在没有声音时在头脑中生成声音的表征，如一段旋律或一个人的嗓音
 - id: CN.olfactory_imagery
   en: Olfactory imagery
   zh: 嗅觉意象
   definition: Generation of an odour representation in the absence of an odour stimulus.
   parent: CN.mental_imagery
-  notes: No Cognitive Atlas concept found under 'olfactory imagery', 'odor imagery' or 'olfactory memory'.
+  cognitive_atlas_note: No Cognitive Atlas concept found under 'olfactory imagery', 'odor imagery' or 'olfactory memory'.
+  notes: 中文释义（图谱）：在没有气味时在头脑中生成气味的表征
 - id: CN.mental_arithmetic
   en: Mental arithmetic
   zh: 心算与心理操作
   definition: Mental calculation and other internal manipulation of symbolic or spatial content.
   parent: CN.mental_imagery
   cognitive_atlas: trm_4a3fd79d0a8ed (mental arithmetic)
+  notes: 中文释义（图谱）：在头脑中计算，或对符号、空间内容进行其他内部操作
 - id: CN.social
   en: Social cognition
   zh: 社会认知
   definition: Processing of information about other agents and oneself in a social context.
+  notes: 中文释义（图谱）：在社会情境中加工关于他人和自己的信息
 - id: CN.mentalizing
   en: Mentalizing
   zh: 心智化（心理理论）
   definition: Attribution of mental states such as beliefs, desires and intentions to others.
   parent: CN.social
   cognitive_atlas: trm_4a3fd79d0b392 (theory of mind)
+  notes: 中文释义（图谱）：推断他人的信念、愿望和意图等心理状态
 - id: CN.self_processing
   en: Self-related processing
   zh: 自我相关加工
   definition: Processing of information related to oneself, such as one's own name, face or traits.
   parent: CN.social
+  notes: 中文释义（图谱）：加工与自己有关的信息，如自己的名字、面孔或性格特点
 - id: CN.social_interaction
   en: Social interaction
   zh: 人际协调与互动
   definition: Coordination of behaviour and attention with other people during real-time interaction.
   parent: CN.social
+  notes: 中文释义（图谱）：在实时互动中与他人协调行为和注意
 - id: CN.social_perception
   en: Social perception
   zh: 社会知觉（目光、生物运动）
   definition: Perception of socially relevant cues such as gaze direction and biological motion.
   parent: CN.social
   cognitive_atlas: trm_kYtw4QBOKCbsM (biological motion)
+  notes: 中文释义（图谱）：感知有社会意义的线索，如别人的目光朝向和人体的动作
 - id: CN.vigilance
   en: Vigilance
   zh: 警觉度与困倦
   definition: Level of tonic alertness, ranging from full wakefulness to drowsiness.
   parent: CN.brain_state
+  notes: 中文释义（图谱）：持续的清醒警觉程度，从完全清醒到昏昏欲睡
 - id: CN.sleep
   en: Sleep
   zh: 睡眠
   definition: Recurring state of reduced responsiveness organised into distinct stages.
   parent: CN.brain_state
   cognitive_atlas: trm_5159c70d0e98e (sleep)
+  notes: 中文释义（图谱）：周期性出现、对外界反应降低的状态，可分为几个不同阶段
 - id: CN.consciousness_level
   en: Level of consciousness
   zh: 意识水平
   definition: Overall level of wakefulness and responsiveness, as altered in anaesthesia or disorders of consciousness.
   parent: CN.brain_state
   cognitive_atlas: trm_4a3fd79d09e35 (consciousness)
+  notes: 中文释义（图谱）：整体的清醒和反应程度，在麻醉或意识障碍时会改变
 - id: CN.spontaneous_thought
   en: Spontaneous thought
   zh: 自发思维与默认网络
   definition: Thought that arises without an external task, such as mind wandering.
   parent: CN.brain_state
+  notes: 中文释义（图谱）：没有外部任务时自然冒出的念头，如走神
 - id: CN.cortical_excitability
   en: Cortical excitability
   zh: 皮层兴奋性与刺激响应
   definition: Responsiveness of cortical tissue to direct stimulation such as transcranial magnetic stimulation.
   parent: CN.brain_state
+  notes: 中文释义（图谱）：大脑皮层对直接刺激（如经颅磁刺激）的反应程度
 - id: CN.self_regulation
   en: Neurofeedback self-regulation
   zh: 脑活动自我调节（神经反馈）
   definition: Voluntary modulation of one's own brain activity guided by real-time feedback.
   parent: CN.brain_state
+  notes: 中文释义（图谱）：借助实时反馈，有意调节自己的脑活动
 - id: CN.novelty_orienting
   en: Novelty orienting
   zh: 新异性定向
   definition: Involuntary orienting of attention toward unexpected or novel stimuli.
   parent: CN.orienting
   cognitive_atlas: trm_4a3fd79d0aa47 (novelty detection)
+  notes: 中文释义（图谱）：注意不由自主地转向意外或新奇的刺激
 - id: CN.sustained_visual_attention
   en: Sustained visual attention
   zh: 持续视觉注意
   definition: Maintenance of attention on a visual stimulus or location over time.
   parent: CN.sustained_attention
   cognitive_atlas: trm_4a3fd79d0b311 (sustained attention)
+  notes: 中文释义（图谱）：长时间把注意保持在某个视觉刺激或位置上
 - id: CN.perceptual_learning
   en: Perceptual learning
   zh: 知觉学习
   definition: Long-term improvement in perceptual discrimination or detection produced by practice.
   parent: CN.perception
   cognitive_atlas: trm_4a3fd79d0abb6 (perceptual learning)
+  notes: 中文释义（图谱）：经过练习，分辨或察觉刺激的能力得到长期提高
 - id: CN.statistical_learning
   en: Statistical learning
   zh: 统计学习
   definition: Extraction of regularities, such as transitional probabilities between successive elements, from exposure to
     structured input, typically without instruction or awareness.
   parent: CN.memory
+  notes: 中文释义（图谱）：仅凭接触有结构的输入（如前后元素相继出现的概率）就提取出其中的规律，通常无需指导，本人也不自觉
 - id: CN.perceptual_discrimination
   en: Perceptual discrimination
   zh: 知觉辨别
   definition: Judging whether two or more stimuli differ along a sensory dimension, as opposed to detecting their presence.
   parent: CN.perception
   cognitive_atlas: trm_5519b7525d7a2 (discrimination)
+  notes: 中文释义（图谱）：判断两个或多个刺激在某一感觉维度上是否不同，而不只是判断有没有刺激
 - id: CN.auditory_selective_attention
   en: Auditory selective attention
   zh: 听觉选择性注意
   definition: Selecting one auditory channel, ear or stream for processing while ignoring others.
   parent: CN.attention
   cognitive_atlas: trm_4a3fd79d09a10 (auditory attention)
+  notes: 中文释义（图谱）：选择一个声音通道、一只耳朵或一路声音来加工，同时忽略其他声音
 - id: CN.emotion_regulation
   en: Emotion regulation
   zh: 情绪调节
   definition: Processes that change the intensity, duration or kind of an emotional response, such as reappraisal or suppression.
   parent: CN.affect
   cognitive_atlas: trm_51a690a7492eb (emotion regulation)
+  notes: 中文释义（图谱）：改变情绪反应的强度、持续时间或种类的过程，如换个角度看待或压住情绪
 - id: CN.approach_motivation
   en: Approach-withdrawal motivation
   zh: 趋近-回避动机
   definition: Motivational tendency to move toward or away from a stimulus, distinct from emotional valence.
   parent: CN.affect
+  notes: 中文释义（图谱）：想靠近或远离某个刺激的动机倾向，与情绪的好坏不是一回事
 - id: CN.reward_anticipation
   en: Reward anticipation
   zh: 奖赏预期
   definition: Motivational state while expecting a possible reward, before the outcome is known.
   parent: CN.affect
   cognitive_atlas: trm_557b4a81a4a17 (reward anticipation)
+  notes: 中文释义（图谱）：结果揭晓之前、期待可能得到奖励时的动机状态
 - id: CN.empathy
   en: Empathy
   zh: 共情
   definition: Sharing and representing another person's affective state, such as their pain.
   parent: CN.social
   cognitive_atlas: trm_4a3fd79d0b67d (empathy)
+  notes: 中文释义（图谱）：体会并在心中再现他人的感受，如他人的疼痛
 - id: CN.social_decision
   en: Social decision-making
   zh: 社会决策（公平、亲社会、社会排斥）
   definition: Choices whose value depends on other people, such as fairness judgements, prosocial giving and responses to
     social exclusion.
   parent: CN.social
+  notes: 中文释义（图谱）：价值取决于他人的选择，如判断是否公平、帮助他人以及对被排斥的反应
 - id: CN.voice_perception
   en: Voice perception
   zh: 嗓音知觉
   definition: Processing of the human voice as a social signal, including speaker identity and vocal affect.
   parent: CN.social_perception
   cognitive_atlas: trm_586fda1743344 (voice perception)
+  notes: 中文释义（图谱）：把人的嗓音当作社会信号来加工，包括辨认说话人和听出语气中的情绪
