@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: MEM-FR-003
+class: MEM-FR
+name:
+  en: Brown-Peterson distractor-filled retention
+  zh: Brown–Peterson 干扰填充保持
+aliases:
+- Brown-Peterson task
+- distractor task retention
+family: memory
+bci_category:
+- none
+recording_modality:
+- EEG
+- fMRI
+stimulus_modality:
+- visual
+- auditory
+markers:
+- MK.frontal_midline_theta
+- MK.BOLD_dlPFC
+description:
+  en: >-
+    A short item (e.g. a consonant trigram) is presented, a retention interval of a few seconds is filled with a distractor
+    task such as counting backwards, and the item is then recalled. Recall falls steeply with the length of the filled interval.
+  zh: >-
+    呈现一个短项目（如辅音三联体），几秒的保持间隔中填充倒数等干扰任务，然后回忆项目。回忆随填充间隔的延长急剧下降。
+protocol:
+  classes:
+  - retention intervals (e.g. 3, 6, 9, 18 s)
+  cue: trigram, then backward counting from a spoken number, then recall signal
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 3: single items with a distractor-filled retention interval of variable length, instead of whole-list study
+    followed by free recall (MEM-FR-001, -002) (Peterson & Peterson 1959, behavioural origin, D-031).
+first_source:
+  citation: >-
+    Peterson LR, Peterson MJ. Short-term retention of individual verbal items. Journal of Experimental Psychology. 1959;58(3):193-198.
+  doi: 10.1037/h0049234
+  year: 1959
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

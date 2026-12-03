@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: STA-ALC-001
+class: STA-ALC
+name:
+  en: Intravenous alcohol clamp with fMRI
+  zh: 静脉酒精钳夹与功能磁共振
+aliases:
+- alcohol clamp fMRI
+family: state
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- pharmacological
+- visual
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_amygdala
+description:
+  en: >-
+    Alcohol is infused intravenously to a fixed breath-alcohol level, or placebo is infused, while emotional faces are viewed.
+    Alcohol activates striatal reward regions and reduces the amygdala and insula response to fearful faces.
+  zh: >-
+    静脉输注酒精至固定呼气酒精浓度或输注安慰剂，同时观看情绪面孔。酒精激活纹状体奖赏区，并降低杏仁核与岛叶对恐惧面孔的反应。
+protocol:
+  n_classes: 2
+  classes:
+  - alcohol
+  - placebo
+  cue: intravenous infusion during scanning; emotional face viewing
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): intravenous alcohol clamp versus placebo with an emotional-face
+    fMRI read-out (Gilman et al. 2008). No sibling protocol yet.
+first_source:
+  citation: >-
+    Gilman JM, Ramchandani VA, Davis MB, Bjork JM, Hommer DW. Why we like to drink: a functional magnetic resonance imaging
+    study of the rewarding and anxiolytic effects of alcohol in humans. Journal of Neuroscience. 2008;28(18):4583-4591.
+  doi: 10.1523/JNEUROSCI.0086-08.2008
+  year: 2008
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

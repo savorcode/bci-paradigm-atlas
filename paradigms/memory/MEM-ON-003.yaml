@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: MEM-ON-003
+class: MEM-ON
+name:
+  en: Continuous recognition
+  zh: 连续再认
+aliases:
+- continuous recognition memory task
+family: memory
+bci_category:
+- none
+recording_modality:
+- EEG
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.FN400
+- MK.parietal_old_new
+description:
+  en: >-
+    Items are presented in a single continuous stream in which each item recurs after a variable lag, and the participant
+    judges every item as old or new. Study and test are interleaved, so lag can be varied within the stream.
+  zh: >-
+    项目在单一连续流中呈现，每个项目在可变间隔后重复，被试对每个项目作新旧判断。学习与测试交错，间隔可在流内变化。
+protocol:
+  n_classes: 2
+  classes:
+  - old (repeated)
+  - new (first presentation)
+  cue: continuous stream of items with repetitions at variable lags; old/new response to every item
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Criterion 3: study and test are interleaved in one continuous stream with lag as a within-stream variable, instead of
+    separate study and test phases (MEM-ON-001, -002) (Shepard & Teghtsoonian 1961, behavioural origin, D-031).
+first_source:
+  citation: >-
+    Shepard RN, Teghtsoonian M. Retention of information under conditions approaching a steady state. Journal of Experimental
+    Psychology. 1961;62(3):302-309.
+  doi: 10.1037/h0048606
+  year: 1961
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography corrected (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

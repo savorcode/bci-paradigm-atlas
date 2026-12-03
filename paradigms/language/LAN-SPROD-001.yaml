@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: LAN-SPROD-001
+class: LAN-SPROD
+name:
+  en: Sentence, word-list and single-word scene description (PET)
+  zh: 句子、词表与单词的场景描述（正电子发射断层）
+aliases:
+- syntactic encoding PET
+family: language
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_left_IFG
+- MK.BOLD_language_network
+description:
+  en: >-
+    Animated scenes are described aloud in full sentences, as sequences of noun phrases, or as single words, in separate scans.
+    Activity in the left inferior frontal gyrus increases with the amount of syntactic encoding required.
+  zh: >-
+    在不同扫描中用完整句子、名词短语序列或单个词出声描述动画场景。左额下回活动随所需句法编码的多少而增强。
+protocol:
+  n_classes: 3
+  classes:
+  - full sentences
+  - noun-phrase lists
+  - single words
+  cue: short animated scenes; spoken description
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): spoken scene descriptions at three levels of syntactic
+    encoding (Indefrey et al. 2001). No sibling protocol yet.
+first_source:
+  citation: >-
+    Indefrey P, Brown CM, Hellwig F, Amunts K, Herzog H, Seitz RJ, Hagoort P. A neural correlate of syntactic encoding during
+    speech production. Proceedings of the National Academy of Sciences. 2001;98(10):5933-5936.
+  doi: 10.1073/pnas.101118098
+  year: 2001
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

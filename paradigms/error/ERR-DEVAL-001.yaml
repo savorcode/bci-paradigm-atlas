@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: ERR-DEVAL-001
+class: ERR-DEVAL
+name:
+  en: Selective satiety devaluation after instrumental training (fMRI)
+  zh: 工具性训练后的选择性饱足贬值（功能磁共振）
+aliases:
+- goal-directed devaluation fMRI
+family: error
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+- gustatory
+markers:
+- MK.BOLD_vmPFC_value
+description:
+  en: >-
+    Two actions are trained to deliver two liquid food outcomes, one outcome is devalued by feeding to satiety, and the actions
+    are then tested in extinction. Responding for the devalued outcome drops and the ventromedial prefrontal response to choosing
+    that action decreases.
+  zh: >-
+    训练两个动作分别获得两种液态食物，通过进食至饱使其中一种贬值，再在消退中测试动作。对贬值结果的反应减少，选择该动作时腹内侧前额叶的反应下降。
+protocol:
+  n_classes: 2
+  classes:
+  - action for valued outcome
+  - action for devalued outcome
+  cue: two response options; liquid food outcomes during training; extinction test after satiety
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): two-action training with liquid outcomes, selective satiety
+    and an extinction test (Valentin, Dickinson & O'Doherty 2007). Sibling ERR-DEVAL-002 extends training to produce habitual
+    responding (criterion 3: training length and session structure).
+first_source:
+  citation: >-
+    Valentin VV, Dickinson A, O'Doherty JP. Determining the neural substrates of goal-directed learning in the human brain.
+    Journal of Neuroscience. 2007;27(15):4019-4026.
+  doi: 10.1523/JNEUROSCI.0564-07.2007
+  year: 2007
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

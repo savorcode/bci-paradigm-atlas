@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: CTL-HRULE-001
+class: CTL-HRULE
+name:
+  en: Hierarchical versus flat rule learning (fMRI)
+  zh: 层级与平面规则学习（功能磁共振）
+aliases:
+- abstract rule discovery
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_dlPFC
+- MK.BOLD_frontopolar
+description:
+  en: >-
+    Participants learn stimulus-response mappings from feedback in two sets: in the hierarchical set the shape of a stimulus
+    determines whether colour or orientation maps to the response, in the flat set every combination has its own response.
+    Learners who discover the hierarchical rule show rostral lateral prefrontal activity during learning.
+  zh: >-
+    被试凭反馈学习两组刺激–反应映射：层级组中刺激形状决定由颜色还是方向映射到反应，平面组中每个组合各有反应。发现层级规则的学习者在学习中显示喙侧外侧前额叶活动。
+protocol:
+  n_classes: 2
+  classes:
+  - hierarchical rule set
+  - flat rule set
+  cue: coloured oriented shapes; key-press response with correct/incorrect feedback
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): a hierarchical stimulus-response set in which one feature
+    selects the mapping, learned by feedback and contrasted with a flat set (Badre, Kayser & D'Esposito 2010). No sibling
+    protocol yet.
+first_source:
+  citation: >-
+    Badre D, Kayser AS, D'Esposito M. Frontal cortex and the discovery of abstract action rules. Neuron. 2010;66(2):315-326.
+  doi: 10.1016/j.neuron.2010.03.025
+  year: 2010
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-FACE-002
+class: PER-FACE
+name:
+  en: Fusiform face area localiser (faces vs objects, block design)
+  zh: 梭状回面孔区定位（面孔与物体，组块设计）
+aliases:
+- FFA localizer
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Blocks of face photographs alternate with blocks of assorted objects, scrambled faces, houses or hands while the participant
+    passively views or performs a one-back task. The fusiform face area is defined in each participant by the faces-versus-objects
+    contrast.
+  zh: >-
+    面孔照片组块与各类物体、打乱面孔、房屋或手的组块交替，被试被动观看或做一后任务。用面孔对物体的对比在每位被试中定义梭状回面孔区。
+protocol:
+  n_classes: 2
+  classes:
+  - faces
+  - non-face objects
+  cue: photographs in category blocks; passive viewing or one-back task
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 3: blocked presentation of face and object categories as an fMRI localiser, instead of the event-related ERP
+    design of PER-FACE-001 (Kanwisher, McDermott & Chun 1997).
+first_source:
+  citation: >-
+    Kanwisher N, McDermott J, Chun MM. The fusiform face area: a module in human extrastriate cortex specialized for face
+    perception. Journal of Neuroscience. 1997;17(11):4302-4311.
+  doi: 10.1523/JNEUROSCI.17-11-04302.1997
+  year: 1997
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

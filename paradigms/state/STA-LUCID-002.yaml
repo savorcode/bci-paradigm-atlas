@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: STA-LUCID-002
+class: STA-LUCID
+name:
+  en: Two-way communication with lucid dreamers
+  zh: 与清醒梦者的双向沟通
+aliases:
+- interactive dreaming
+family: state
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+- visual
+- somatosensory
+markers:
+- MK.gamma_power
+description:
+  en: >-
+    During signalled lucid REM sleep the experimenter presents spoken questions, light flashes or tactile stimuli, and the
+    dreamer answers from within the dream with eye movements or facial muscle contractions. The exchange demonstrates perception
+    of external stimuli and volitional responding during REM sleep.
+  zh: >-
+    在有信号的清醒 REM 睡眠中，实验者给出口头问题、光闪或触觉刺激，做梦者在梦中用眼动或面部肌肉收缩作答。这一交流证明 REM 睡眠中可感知外部刺激并作出自主反应。
+protocol:
+  n_classes: 2
+  classes:
+  - correct answer
+  - no or incorrect answer
+  cue: spoken questions, light or tactile stimuli delivered during lucid REM
+  paradigm_timing: asynchronous
+  feedback: discrete
+  distinguishing: >-
+    Criteria 2, 4: external stimuli (questions) are delivered during the lucid episode and answered from within the dream,
+    forming a closed loop, whereas STA-LUCID-001 only signals lucidity (Konkoly et al. 2021).
+first_source:
+  citation: >-
+    Konkoly KR, Appel K, Chabani E, Mangiaruga A, Gott J, Mallett R, Caughran B, Witkowski S, Whitmore NW, Mazurek CY, Berent
+    JB, Weber FD, Türker B, Leu-Semenescu S, Maranci JB, Pipa G, Arnulf I, Oudiette D, Dresler M, Paller KA. Real-time dialogue
+    between experimenters and dreamers during REM sleep. Current Biology. 2021;31(7):1417-1427.
+  doi: 10.1016/j.cub.2021.01.026
+  year: 2021
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

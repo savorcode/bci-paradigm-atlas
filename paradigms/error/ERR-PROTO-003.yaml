@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: ERR-PROTO-003
+class: ERR-PROTO
+name:
+  en: Rule-based versus information-integration category learning
+  zh: 基于规则与信息整合的类别学习
+aliases:
+- COVIS category learning
+family: error
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_dlPFC
+description:
+  en: >-
+    Gabor patches are classified into two categories by trial-and-error feedback, where the category boundary is either a
+    verbalisable rule on one dimension or an integration of two dimensions that cannot be verbalised. Rule-based learning
+    engages medial temporal and prefrontal regions, information-integration learning the body of the caudate.
+  zh: >-
+    通过试错反馈把 Gabor 图案分为两类，类别边界要么是单一维度上可言语化的规则，要么是不可言语化的两维整合。规则学习激活内侧颞叶与前额叶，信息整合学习激活尾状核体部。
+protocol:
+  n_classes: 2
+  classes:
+  - rule-based category structure
+  - information-integration category structure
+  cue: single Gabor patch; two-category response with feedback
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Criterion 1: two category structures (verbalisable rule versus information integration) on continuous Gabor dimensions,
+    instead of prototype-distortion dot patterns (ERR-PROTO-001, -002) (Nomura et al. 2007).
+first_source:
+  citation: >-
+    Nomura EM, Maddox WT, Filoteo JV, Ing AD, Gitelman DR, Parrish TB, Mesulam MM, Reber PJ. Neural correlates of rule-based
+    and information-integration visual category learning. Cerebral Cortex. 2007;17(1):37-43.
+  doi: 10.1093/cercor/bhj122
+  year: 2007
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

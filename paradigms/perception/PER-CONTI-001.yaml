@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-CONTI-001
+class: PER-CONTI
+name:
+  en: Gabor contour detection (fMRI)
+  zh: Gabor 轮廓检测（功能磁共振）
+aliases:
+- contour integration fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Displays of Gabor elements either contain a global shape formed by collinear elements or are random, and the participant
+    detects the shape. Lateral occipital and early retinotopic areas respond more to the integrated contours than to random
+    arrays.
+  zh: >-
+    Gabor 元素阵列或含由共线元素构成的整体形状，或为随机排列，被试检测形状。外侧枕叶与早期视网膜拓扑区对整合轮廓的反应强于随机阵列。
+protocol:
+  n_classes: 2
+  classes:
+  - collinear contour present
+  - random elements
+  cue: Gabor arrays in blocks; shape detection response
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): collinear Gabor contours versus random arrays with an
+    fMRI read-out (Altmann, Bülthoff & Kourtzi 2003). No sibling protocol yet.
+first_source:
+  citation: >-
+    Altmann CF, Bülthoff HH, Kourtzi Z. Perceptual organization of local elements into global shapes in the human visual cortex.
+    Current Biology. 2003;13(4):342-349.
+  doi: 10.1016/S0960-9822(03)00052-6
+  year: 2003
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

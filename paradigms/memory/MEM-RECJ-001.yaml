@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: MEM-RECJ-001
+class: MEM-RECJ
+name:
+  en: Recency versus recognition judgement (fMRI)
+  zh: 新近性与再认判断（功能磁共振）
+aliases:
+- recency judgement fMRI
+family: memory
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_dlPFC
+description:
+  en: >-
+    Pictures are shown in a sequence; in recency trials two previously shown pictures are presented and the more recent one
+    is chosen, in recognition trials one old and one new picture are presented and the old one is chosen. Recency judgements
+    activate dorsolateral prefrontal cortex more than recognition.
+  zh: >-
+    按序列呈现图片；新近性试次呈现两张见过的图片并选择更晚出现的，再认试次呈现一张旧图和一张新图并选择旧图。新近性判断比再认更强地激活背外侧前额叶。
+protocol:
+  n_classes: 2
+  classes:
+  - recency judgement
+  - recognition judgement
+  cue: sequence of pictures followed by two-alternative probes
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): two-alternative recency judgements contrasted with recognition
+    judgements on the same picture sequences (Konishi et al. 2002). No sibling protocol yet.
+first_source:
+  citation: >-
+    Konishi S, Uchida I, Okuaki T, Machida T, Shirouzu I, Miyashita Y. Neural correlates of recency judgment. Journal of Neuroscience.
+    2002;22(21):9549-9555.
+  doi: 10.1523/JNEUROSCI.22-21-09549.2002
+  year: 2002
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

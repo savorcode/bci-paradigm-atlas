@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: STM-LIGHT-001
+class: STM-LIGHT
+name:
+  en: Daytime bright light exposure during a working-memory task (fMRI)
+  zh: 工作记忆任务中的白天强光暴露（功能磁共振）
+aliases:
+- light exposure fMRI
+family: stimulation
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+- cognitive_task
+markers:
+- MK.BOLD_dlPFC
+- MK.BOLD_frontoparietal
+description:
+  en: >-
+    Bright white light is switched on for periods of about 20 minutes while an auditory working-memory task is performed in
+    the scanner, alternating with darkness. Light increases task-related responses in thalamus and prefrontal and parietal
+    regions, with a time course that decays after light offset.
+  zh: >-
+    在扫描仪中执行听觉工作记忆任务时开启约 20 分钟的白色强光，与黑暗交替。光增强丘脑及前额叶、顶叶的任务相关反应，其时程在光关闭后衰减。
+protocol:
+  n_classes: 2
+  classes:
+  - light on
+  - darkness
+  cue: bright light periods during an auditory n-back-type task
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): alternating bright light and darkness during a working-memory
+    task with an fMRI read-out (Vandewalle et al. 2006). No sibling protocol yet.
+first_source:
+  citation: >-
+    Vandewalle G, Balteau E, Phillips C, Degueldre C, Moreau V, Sterpenich V, Albouy G, Darsaud A, Desseilles M, Dang-Vu TT,
+    Peigneux P, Luxen A, Dijk DJ, Maquet P. Daytime light exposure dynamically enhances brain responses. Current Biology.
+    2006;16(16):1616-1621.
+  doi: 10.1016/j.cub.2006.06.031
+  year: 2006
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography corrected (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

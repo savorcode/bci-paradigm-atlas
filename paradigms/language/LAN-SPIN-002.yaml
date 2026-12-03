@@ -1,0 +1,45 @@
+schema_version: '0.2'
+id: LAN-SPIN-002
+class: LAN-SPIN
+name:
+  en: Continuous speech in noise with envelope tracking (MEG/EEG)
+  zh: 噪声中的连续言语与包络跟踪（脑磁/脑电）
+aliases:
+- speech-in-noise envelope tracking
+family: language
+bci_category:
+- none
+recording_modality:
+- MEG
+- EEG
+stimulus_modality:
+- auditory
+markers:
+- MK.speech_envelope_tracking
+description:
+  en: >-
+    A continuous narrative is presented at several levels of stationary noise and the listener attends to it. Cortical tracking
+    of the speech envelope remains robust until the noise exceeds the speech, and the tracking strength predicts intelligibility.
+  zh: >-
+    在多个水平的平稳噪声下呈现连续叙事，听者注意聆听。皮层对言语包络的跟踪在噪声超过言语之前保持稳健，跟踪强度预测可懂度。
+protocol:
+  classes:
+  - noise levels (quiet to speech-dominated)
+  cue: continuous speech passages mixed with noise; comprehension questions
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Criteria 2, 3: continuous narrative speech instead of single words (LAN-SPIN-001), analysed as continuous envelope tracking
+    rather than trial-wise identification (Ding & Simon 2013).
+first_source:
+  citation: >-
+    Ding N, Simon JZ. Adaptive temporal encoding leads to a background-insensitive cortical representation of speech. Journal
+    of Neuroscience. 2013;33(13):5728-5735.
+  doi: 10.1523/JNEUROSCI.5297-12.2013
+  year: 2013
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

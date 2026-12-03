@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: PER-CLOS-001
+class: PER-CLOS
+name:
+  en: Fragmented-picture closure (ascending completeness)
+  zh: 碎片图片闭合（完整度递增）
+aliases:
+- ascending method of limits closure
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.N2_posterior
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Fragmented line drawings are shown in a sequence of increasing completeness and the participant indicates the frame at
+    which the object is recognised. The closure negativity over occipitotemporal scalp emerges at the recognition frame, with
+    lateral occipital sources.
+  zh: >-
+    碎片化线条图按完整度递增的序列呈现，被试报告识别出物体的那一帧。枕颞头皮的闭合负波在识别帧出现，源于外侧枕叶。
+protocol:
+  n_classes: 2
+  classes:
+  - recognised frame
+  - pre-recognition frames
+  cue: sequence of eight fragmentation levels per object; response when recognised
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): ascending fragmentation sequence with a closure-negativity
+    read-out at the recognition frame (Doniger et al. 2000). No sibling protocol yet.
+first_source:
+  citation: >-
+    Doniger GM, Foxe JJ, Murray MM, Higgins BA, Snodgrass JG, Schroeder CE, Javitt DC. Activation timecourse of ventral visual
+    stream object-recognition areas: high density electrical mapping of perceptual closure processes. Journal of Cognitive
+    Neuroscience. 2000;12(4):615-621.
+  doi: 10.1162/089892900562372
+  year: 2000
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

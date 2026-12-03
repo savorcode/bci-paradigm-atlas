@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: CTL-PDM-003
+class: CTL-PDM
+name:
+  en: Face versus house discrimination in noise (fMRI)
+  zh: 噪声中的面孔与房屋辨别（功能磁共振）
+aliases:
+- face-house decision
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_dlPFC
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Degraded pictures of faces or houses are shown at high or low noise and the participant decides which category is present.
+    Left dorsolateral prefrontal activity scales with the difference between face- and house-selective sensory signals, consistent
+    with a comparison of evidence.
+  zh: >-
+    以高或低噪声呈现退化的面孔或房屋图片，被试判断属于哪一类。左背外侧前额叶活动随面孔与房屋选择性感觉信号的差异变化，与证据比较一致。
+protocol:
+  n_classes: 2
+  classes:
+  - face
+  - house
+  cue: noisy face or house image; two-choice category decision
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the evidence is a degraded face or house image rather than random-dot motion (CTL-PDM-001), with an fMRI
+    read-out of the comparison of category-selective signals (Heekeren et al. 2004).
+first_source:
+  citation: >-
+    Heekeren HR, Marrett S, Bandettini PA, Ungerleider LG. A general mechanism for perceptual decision-making in the human
+    brain. Nature. 2004;431(7010):859-862.
+  doi: 10.1038/nature02966
+  year: 2004
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

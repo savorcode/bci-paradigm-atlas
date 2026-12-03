@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: MEM-DMS-002
+class: MEM-DMS
+name:
+  en: Delayed match versus non-match to sample (fMRI)
+  zh: 延迟匹配与非匹配样本（功能磁共振）
+aliases:
+- DMS/DNMS fMRI
+family: memory
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_dlPFC
+- MK.BOLD_frontoparietal
+description:
+  en: >-
+    Abstract patterns are held across a short or long delay and the participant selects either the pattern that matches the
+    sample or the one that does not, in alternating blocks. Non-matching rules and longer delays increase dorsolateral prefrontal
+    activity.
+  zh: >-
+    抽象图案在短或长延迟后保持，被试按组块交替选择与样本匹配或不匹配的图案。非匹配规则和更长的延迟增强背外侧前额叶活动。
+protocol:
+  n_classes: 4
+  classes:
+  - match, short delay
+  - match, long delay
+  - non-match, short delay
+  - non-match, long delay
+  cue: sample pattern, delay, two-alternative probe; rule by block
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 1: a non-match rule is added to the match rule of MEM-DMS-001 as a blocked factor, crossed with delay length
+    (Elliott & Dolan 1999).
+first_source:
+  citation: >-
+    Elliott R, Dolan RJ. Differential neural responses during performance of matching and nonmatching to sample tasks at two
+    delay intervals. Journal of Neuroscience. 1999;19(12):5066-5073.
+  doi: 10.1523/JNEUROSCI.19-12-05066.1999
+  year: 1999
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

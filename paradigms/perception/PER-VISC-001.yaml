@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: PER-VISC-001
+class: PER-VISC
+name:
+  en: Rectal balloon distension (PET)
+  zh: 直肠气囊扩张（正电子发射断层）
+aliases:
+- rectal distension PET
+family: perception
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_dACC
+- MK.BOLD_anterior_insula
+description:
+  en: >-
+    A rectal balloon is inflated to non-painful and painful pressures, and to an anticipated but not delivered painful pressure,
+    in separate scans with ratings. Anterior cingulate activity accompanies actual and anticipated painful distension in healthy
+    participants, and differs in patients with irritable bowel syndrome.
+  zh: >-
+    直肠气囊在不同扫描中充至无痛压力、疼痛压力以及预期但未给予的疼痛压力，并评定感觉。健康被试中实际和预期的疼痛扩张均伴前扣带活动，肠易激综合征患者有所不同。
+protocol:
+  n_classes: 3
+  classes:
+  - non-painful distension
+  - painful distension
+  - anticipated painful distension
+  cue: balloon inflation to a fixed pressure during the scan
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): non-painful, painful and anticipated rectal distension
+    in separate PET scans (Silverman et al. 1997). No sibling protocol yet.
+first_source:
+  citation: >-
+    Silverman DH, Munakata JA, Ennes H, Mandelkern MA, Hoh CK, Mayer EA. Regional cerebral activity in normal and pathological
+    perception of visceral pain. Gastroenterology. 1997;112(1):64-72.
+  doi: 10.1016/S0016-5085(97)70220-8
+  year: 1997
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

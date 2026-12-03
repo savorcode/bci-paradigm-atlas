@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: LAN-SING-001
+class: LAN-SING
+name:
+  en: Speaking, singing, humming and intoned speech (fMRI)
+  zh: 说、唱、哼唱与吟诵（功能磁共振）
+aliases:
+- singing fMRI
+family: language
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_auditory_cortex
+- MK.BOLD_motor_network
+description:
+  en: >-
+    Bisyllabic words are spoken, sung, hummed or intoned aloud after hearing them, with listening-only as control, using a
+    sparse-sampling fMRI design. Singing engages right superior temporal, premotor and inferior frontal regions in addition
+    to the bilateral speech network.
+  zh: >-
+    听到双音节词后出声说、唱、哼唱或吟诵，以仅聆听为对照，采用稀疏采样 fMRI 设计。歌唱在双侧言语网络之外激活右颞上回、运动前区与额下回。
+protocol:
+  n_classes: 5
+  classes:
+  - speaking
+  - singing
+  - humming
+  - intoned speaking
+  - listening
+  cue: heard word, then vocal production in the gap between scans
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): speaking, singing, humming and intoned speaking of heard
+    words with sparse-sampling fMRI (Özdemir, Norton & Schlaug 2006). No sibling protocol yet.
+first_source:
+  citation: >-
+    Özdemir E, Norton A, Schlaug G. Shared and distinct neural correlates of singing and speaking. NeuroImage. 2006;33(2):628-635.
+  doi: 10.1016/j.neuroimage.2006.07.013
+  year: 2006
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

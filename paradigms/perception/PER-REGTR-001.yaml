@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: PER-REGTR-001
+class: PER-REGTR
+name:
+  en: Random-to-regular tone sequence transitions
+  zh: 音调序列由随机到规则的转变
+aliases:
+- REG-RAND transition
+- regularity emergence
+family: perception
+bci_category:
+- none
+recording_modality:
+- MEG
+- EEG
+stimulus_modality:
+- auditory
+markers:
+- MK.MMN
+description:
+  en: >-
+    Sequences of 50-ms tone pips change at a random point from random frequencies to a repeating cycle of frequencies, or
+    from regular to random, while the participant watches a silent film. A sustained MEG/EEG response increases within a few
+    tones after the onset of regularity and the latency scales with cycle length.
+  zh: >-
+    50 ms 音调序列在随机时刻由随机频率转为循环重复的频率序列，或由规则转为随机，被试观看无声影片。规则出现后几个音内 MEG/EEG 持续响应上升，潜伏期随循环长度变化。
+protocol:
+  n_classes: 2
+  classes:
+  - random to regular
+  - regular to random
+  cue: continuous tone-pip sequences with an unsignalled transition; no task
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): fast tone-pip sequences with random-to-regular and regular-to-random
+    transitions and a sustained-response read-out (Barascud et al. 2016). No sibling protocol yet.
+first_source:
+  citation: >-
+    Barascud N, Pearce MT, Griffiths TD, Friston KJ, Chait M. Brain responses in humans reveal ideal observer-like sensitivity
+    to complex acoustic patterns. Proceedings of the National Academy of Sciences. 2016;113(5):E616-E625.
+  doi: 10.1073/pnas.1508523113
+  year: 2016
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] The sustained regularity response has no registry marker; MK.MMN is used as the closest
+  marker and a marker request is filed (marker_requests.csv). bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

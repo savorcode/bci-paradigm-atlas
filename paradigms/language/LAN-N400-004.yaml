@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: LAN-N400-004
+class: LAN-N400
+name:
+  en: Picture-ending sentence N400
+  zh: 图片结尾句子的 N400
+aliases:
+- sentence-picture N400
+- cross-modal N400
+family: language
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.N400
+description:
+  en: >-
+    Sentences are read word by word and end either with a written word or with a line drawing that is congruent or incongruent
+    with the sentence. Incongruent pictures elicit an N400 with a more frontal distribution than incongruent words.
+  zh: >-
+    逐词阅读句子，结尾是书面词或线条图，与句子一致或不一致。不一致的图片诱发分布更偏额部的 N400。
+protocol:
+  n_classes: 4
+  classes:
+  - congruent word
+  - incongruent word
+  - congruent picture
+  - incongruent picture
+  cue: word-by-word sentence with a word or picture ending
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the sentence-final item is a line drawing instead of a written word (LAN-N400-001), crossed with congruity
+    (Ganis, Kutas & Sereno 1996).
+first_source:
+  citation: >-
+    Ganis G, Kutas M, Sereno MI. The search for "common sense": an electrophysiological study of the comprehension of words
+    and pictures in reading. Journal of Cognitive Neuroscience. 1996;8(2):89-106.
+  doi: 10.1162/jocn.1996.8.2.89
+  year: 1996
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,52 @@
+schema_version: '0.2'
+id: ERR-ADAPT-003
+class: ERR-ADAPT
+name:
+  en: Force-field reaching adaptation
+  zh: 力场伸够适应
+aliases:
+- force-field adaptation
+- velocity-dependent force field
+family: error
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+- EEG
+stimulus_modality:
+- somatosensory
+- visual
+markers:
+- MK.BOLD_motor_network
+description:
+  en: >-
+    Reaching movements with a robotic manipulandum are perturbed by a velocity-dependent force field that the participant
+    gradually learns to compensate, with aftereffects when the field is removed. Learning and its consolidation engage cerebellum,
+    motor and premotor cortex.
+  zh: >-
+    用机器人操纵杆伸够时施加与速度相关的力场，被试逐渐学会补偿，撤去力场时出现后效。学习及其巩固激活小脑、运动与运动前皮层。
+protocol:
+  n_classes: 2
+  classes:
+  - null field
+  - force field
+  cue: reach targets with a robotic manipulandum; continuous visual and haptic feedback
+  paradigm_timing: synchronous
+  feedback: continuous
+  distinguishing: >-
+    Criterion 2: the perturbation is a velocity-dependent force applied to the hand instead of a visual rotation of the cursor
+    (ERR-ADAPT-001), so the error is proprioceptive as well as visual (Shadmehr & Mussa-Ivaldi 1994, behavioural origin; neural
+    read-out Shadmehr & Holcomb 1997).
+first_source:
+  citation: >-
+    Shadmehr R, Mussa-Ivaldi FA. Adaptive representation of dynamics during learning of a motor task. Journal of Neuroscience.
+    1994;14(5):3208-3224.
+  doi: 10.1523/JNEUROSCI.14-05-03208.1994
+  year: 1994
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

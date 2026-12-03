@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: SOC-ADVICE-001
+class: SOC-ADVICE
+name:
+  en: Two-option choice with confederate advice of varying reliability (fMRI)
+  zh: 带可靠性变化的同谋者建议的二选一（功能磁共振）
+aliases:
+- advice taking fMRI
+family: social
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_dACC
+- MK.BOLD_mPFC
+description:
+  en: >-
+    On each trial the participant chooses between a blue and a green option whose reward probabilities drift over time, while
+    a confederate's suggestion is displayed; the confederate's accuracy also drifts. Reward prediction errors are carried
+    by ventral striatum and advice-reliability prediction errors by the anterior cingulate gyrus.
+  zh: >-
+    每个试次被试在奖赏概率随时间漂移的蓝、绿两个选项间选择，同时显示同谋者的建议，其准确率也在漂移。奖赏预测误差由腹侧纹状体承载，建议可靠性的预测误差由前扣带回承载。
+protocol:
+  n_classes: 2
+  classes:
+  - advice confirmed
+  - advice disconfirmed
+  cue: two coloured options with an advisor's suggestion; monetary outcome
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): drifting reward probabilities with drifting advisor reliability
+    and separate reward and social learning signals (Behrens et al. 2008). No sibling protocol yet.
+first_source:
+  citation: >-
+    Behrens TE, Hunt LT, Woolrich MW, Rushworth MF. Associative learning of social value. Nature. 2008;456(7219):245-249.
+  doi: 10.1038/nature07538
+  year: 2008
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

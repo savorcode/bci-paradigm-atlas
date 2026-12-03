@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: MEM-PA-003
+class: MEM-PA
+name:
+  en: Face-name associative encoding (fMRI)
+  zh: 面孔–姓名联想编码（功能磁共振）
+aliases:
+- face-name pairs
+- face-name association
+family: memory
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_hippocampus
+description:
+  en: >-
+    Unfamiliar faces paired with names are encoded, with repeated pairs and fixation as controls, and memory for the names
+    is tested afterwards. Novel face-name pairs activate hippocampus and fusiform regions more than repeated pairs.
+  zh: >-
+    编码与姓名配对的陌生面孔，以重复配对和注视为对照，随后测试对姓名的记忆。新的面孔–姓名配对比重复配对更强地激活海马与梭状回。
+protocol:
+  n_classes: 3
+  classes:
+  - novel face-name pairs
+  - repeated face-name pairs
+  - fixation
+  cue: face with a name below it; encoding instruction
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the associates are faces and names (cross-domain pairs) instead of word-word (MEM-PA-001) or object-location
+    pairs (MEM-PA-002), with novel versus repeated pairs as the contrast (Sperling et al. 2001).
+first_source:
+  citation: >-
+    Sperling RA, Bates JF, Cocchiarella AJ, Schacter DL, Rosen BR, Albert MS. Encoding novel face-name associations: a functional
+    MRI study. Human Brain Mapping. 2001;14(3):129-139.
+  doi: 10.1002/hbm.1047
+  year: 2001
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

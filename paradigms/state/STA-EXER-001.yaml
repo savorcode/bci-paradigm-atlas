@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: STA-EXER-001
+class: STA-EXER
+name:
+  en: Acute moderate cycling with pre/post Stroop and fNIRS
+  zh: 急性中等强度骑行与前后 Stroop 及近红外
+aliases:
+- exercise Stroop fNIRS
+family: state
+bci_category:
+- passive
+- none
+recording_modality:
+- fNIRS
+stimulus_modality:
+- cognitive_task
+- motor_execution
+markers:
+- MK.HbO_prefrontal
+description:
+  en: >-
+    A Stroop task is performed before and after 10 minutes of moderate cycling or of rest, with prefrontal oxygenation measured
+    by fNIRS during the task. Exercise shortens Stroop interference time and increases left dorsolateral prefrontal oxygenation
+    during the task.
+  zh: >-
+    在 10 分钟中等强度骑行或静息前后完成 Stroop 任务，任务中用近红外测量前额叶氧合。运动缩短 Stroop 干扰时间并增强任务中左背外侧前额叶氧合。
+protocol:
+  n_classes: 2
+  classes:
+  - after exercise
+  - after rest
+  cue: Stroop task blocks before and after cycling or seated rest
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): acute moderate cycling versus rest with a pre/post cognitive
+    task and fNIRS read-out (Yanagisawa et al. 2010). No sibling protocol yet.
+first_source:
+  citation: >-
+    Yanagisawa H, Dan I, Tsuzuki D, Kato M, Okamoto M, Kyutoku Y, Soya H. Acute moderate exercise elicits increased dorsolateral
+    prefrontal activation and improves cognitive performance with Stroop test. NeuroImage. 2010;50(4):1702-1710.
+  doi: 10.1016/j.neuroimage.2009.12.023
+  year: 2010
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

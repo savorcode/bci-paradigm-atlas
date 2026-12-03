@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: ERR-AVOID-001
+class: ERR-AVOID
+name:
+  en: Instrumental avoidance and reward learning (fMRI)
+  zh: 工具性回避与奖赏学习（功能磁共振）
+aliases:
+- avoidance learning fMRI
+family: error
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_vmPFC_value
+- MK.BOLD_striatum_reward
+description:
+  en: >-
+    On each trial two fractal stimuli are shown; in reward trials one choice tends to win money, in avoidance trials one choice
+    tends to prevent a loss, and probabilities are learned from feedback. Avoiding the loss produces a medial orbitofrontal
+    signal similar to obtaining the reward.
+  zh: >-
+    每个试次呈现两个分形图案；奖赏试次中某一选择倾向于赢钱，回避试次中某一选择倾向于避免损失，概率由反馈习得。避免损失产生与获得奖赏相似的内侧眶额信号。
+protocol:
+  n_classes: 2
+  classes:
+  - reward trials (gain vs nothing)
+  - avoidance trials (nothing vs loss)
+  cue: pairs of fractal images; choice followed by monetary outcome
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): interleaved reward and avoidance choice trials learned
+    from probabilistic monetary feedback (Kim, Shimojo & O'Doherty 2006). No sibling protocol yet.
+first_source:
+  citation: >-
+    Kim H, Shimojo S, O'Doherty JP. Is avoiding an aversive outcome rewarding? Neural substrates of avoidance learning in
+    the human brain. PLoS Biology. 2006;4(8):e233.
+  doi: 10.1371/journal.pbio.0040233
+  year: 2006
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: PER-MMN-004
+class: PER-MMN
+name:
+  en: Roving-standard MMN
+  zh: 漫游标准刺激的失匹配负波
+aliases:
+- roving standard paradigm
+- roving oddball
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+- MEG
+stimulus_modality:
+- auditory
+markers:
+- MK.MMN
+description:
+  en: >-
+    Tones are presented in trains in which the frequency stays constant for a variable number of repetitions and then changes,
+    so that every change is a deviant that becomes the new standard. The MMN grows with the number of preceding standards,
+    indexing memory-trace formation.
+  zh: >-
+    纯音按串呈现，频率在可变次数的重复后改变，每次改变都是偏差刺激并成为新的标准刺激。MMN 随之前标准刺激的次数增大，反映记忆痕迹的形成。
+protocol:
+  n_classes: 2
+  classes:
+  - first tone of a train (deviant)
+  - later tones (standards)
+  cue: tone trains of variable length with frequency changes between trains; no task
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 3: standards and deviants are defined by position within trains of variable length rather than by fixed probabilities
+    (PER-MMN-001), making repetition count a within-sequence variable (Cowan et al. 1993).
+first_source:
+  citation: >-
+    Cowan N, Winkler I, Teder W, Näätänen R. Memory prerequisites of mismatch negativity in the auditory event-related potential
+    (ERP). Journal of Experimental Psychology: Learning, Memory, and Cognition. 1993;19(4):909-921.
+  doi: 10.1037/0278-7393.19.4.909
+  year: 1993
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

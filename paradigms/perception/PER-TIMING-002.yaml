@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-TIMING-002
+class: PER-TIMING
+name:
+  en: Temporal bisection
+  zh: 时距二分
+aliases:
+- duration bisection
+- short/long classification
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+markers:
+- MK.CNV
+description:
+  en: >-
+    Participants learn two anchor durations and then classify intermediate probe durations as closer to the short or the long
+    anchor. The CNV amplitude at the point where the short anchor has elapsed and its subsequent resolution track the accumulation
+    and decision processes of timing.
+  zh: >-
+    被试先学习长短两个锚定时距，再把中间的探测时距归为更接近短锚还是长锚。短锚时长到达点的 CNV 幅度及其随后的消退反映计时的累积与决策过程。
+protocol:
+  n_classes: 2
+  classes:
+  - judged short
+  - judged long
+  cue: probe tone of variable duration after training on short and long anchors
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 1: the response classes are a short/long categorisation of probe durations against learned anchors instead of
+    the reproduction of PER-TIMING-001 (Ng, Tobin & Penney 2011).
+first_source:
+  citation: >-
+    Ng KK, Tobin S, Penney TB. Temporal accumulation and decision processes in the duration bisection task revealed by contingent
+    negative variation. Frontiers in Integrative Neuroscience. 2011;5:77.
+  doi: 10.3389/fnint.2011.00077
+  year: 2011
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

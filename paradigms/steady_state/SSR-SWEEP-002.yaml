@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: SSR-SWEEP-002
+class: SSR-SWEEP
+name:
+  en: Contrast sweep VEP
+  zh: 对比度扫描视觉诱发电位
+aliases:
+- swept contrast VEP
+family: steady_state
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.SSVEP
+description:
+  en: >-
+    A pattern reversing at a fixed rate sweeps through a range of contrasts within a single trial, and the steady-state response
+    amplitude is extrapolated to zero to estimate contrast threshold. The method measures contrast sensitivity objectively
+    within seconds.
+  zh: >-
+    固定翻转率的图形在单个试次内扫过一系列对比度，把稳态响应幅度外推到零以估计对比度阈值。该方法在数秒内客观测量对比敏感度。
+protocol:
+  n_classes: 1
+  classes:
+  - contrast sweep
+  cue: pattern reversing at a fixed rate with contrast increasing across the trial
+  stimulus_coding: contrast swept within a trial
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: contrast is swept instead of spatial frequency (SSR-SWEEP-001), with threshold estimated by extrapolation
+    of the response amplitude (Norcia, Tyler, Hamer & Wesemann 1989).
+first_source:
+  citation: >-
+    Norcia AM, Tyler CW, Hamer RD, Wesemann W. Measurement of spatial contrast sensitivity with the swept contrast VEP. Vision
+    Research. 1989;29(5):627-637.
+  doi: 10.1016/0042-6989(89)90048-5
+  year: 1989
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

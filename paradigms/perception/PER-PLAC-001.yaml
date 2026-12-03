@@ -1,0 +1,51 @@
+schema_version: '0.2'
+id: PER-PLAC-001
+class: PER-PLAC
+name:
+  en: Placebo analgesia with conditioning (fMRI)
+  zh: 条件化安慰剂镇痛（功能磁共振）
+aliases:
+- placebo cream paradigm
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_dACC
+- MK.BOLD_anterior_insula
+- MK.BOLD_dlPFC
+description:
+  en: >-
+    An inert cream is applied to one skin site as a purported analgesic and another site serves as control; during a manipulation
+    phase the heat or shock intensity at the placebo site is covertly lowered, then equal stimuli are delivered to both sites
+    in the test phase. Placebo reduces pain ratings and pain-related activity in thalamus, insula and anterior cingulate,
+    with increased prefrontal activity during anticipation.
+  zh: >-
+    在一处皮肤涂抹声称有镇痛作用的惰性药膏，另一处为对照；操纵阶段暗中降低安慰剂部位的热或电击强度，测试阶段两处给予相同刺激。安慰剂降低疼痛评分和丘脑、岛叶、前扣带的疼痛相关活动，预期阶段前额叶活动增强。
+protocol:
+  n_classes: 2
+  classes:
+  - placebo site
+  - control site
+  cue: cue indicating the upcoming stimulus site, then thermal or electric pain stimulus
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): placebo versus control skin site with a covert conditioning
+    phase and fMRI read-out of pain-related regions (Wager et al. 2004). Sibling PER-PLAC-002 reads out the laser-evoked potential
+    in EEG with the same logic (criterion 2: laser stimulation).
+first_source:
+  citation: >-
+    Wager TD, Rilling JK, Smith EE, Sokolik A, Casey KL, Davidson RJ, Kosslyn SM, Rose RM, Cohen JD. Placebo-induced changes
+    in fMRI in the anticipation and experience of pain. Science. 2004;303(5661):1162-1167.
+  doi: 10.1126/science.1093065
+  year: 2004
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: EMO-BABY-001
+class: EMO-BABY
+name:
+  en: Manipulated baby-schema infant faces (fMRI)
+  zh: 处理过婴儿图式的婴儿面孔（功能磁共振）
+aliases:
+- baby schema fMRI
+family: emotion
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Infant faces are digitally altered to have high, unaltered or low baby-schema features and are rated for cuteness in the
+    scanner. Nucleus accumbens activity increases with baby-schema level in nulliparous women.
+  zh: >-
+    婴儿面孔经数字处理成高、原始或低婴儿图式特征，在扫描仪中评定可爱度。未生育女性的伏隔核活动随婴儿图式程度增强。
+protocol:
+  n_classes: 3
+  classes:
+  - high baby schema
+  - unmanipulated
+  - low baby schema
+  cue: infant face photographs; cuteness rating
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): infant faces at three baby-schema levels with cuteness
+    ratings (Glocker et al. 2009). No sibling protocol yet.
+first_source:
+  citation: >-
+    Glocker ML, Langleben DD, Ruparel K, Loughead JW, Valdez JN, Griffin MD, Sachser N, Gur RC. Baby schema modulates the
+    brain reward system in nulliparous women. Proceedings of the National Academy of Sciences. 2009;106(22):9115-9119.
+  doi: 10.1073/pnas.0811620106
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

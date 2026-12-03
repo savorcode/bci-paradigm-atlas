@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: EMO-FACE-003
+class: EMO-FACE
+name:
+  en: Backward-masked fearful faces (fMRI)
+  zh: 后向掩蔽的恐惧面孔（功能磁共振）
+aliases:
+- masked fear faces
+family: emotion
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_amygdala
+description:
+  en: >-
+    Fearful or happy faces are shown for about 30 ms and immediately masked by a neutral face, so that participants report
+    seeing only neutral faces. The amygdala responds more to masked fearful than to masked happy faces despite the absence
+    of awareness.
+  zh: >-
+    恐惧或高兴面孔呈现约 30 ms 后立即被中性面孔掩蔽，被试报告只看到中性面孔。尽管无觉知，杏仁核对掩蔽的恐惧面孔反应强于掩蔽的高兴面孔。
+protocol:
+  n_classes: 2
+  classes:
+  - masked fearful faces
+  - masked happy faces
+  cue: brief emotional face followed by a neutral face mask; passive viewing
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 2: emotional faces are backward-masked below awareness instead of shown supraliminally (EMO-FACE-001, EMO-FACE-002)
+    (Whalen et al. 1998).
+first_source:
+  citation: >-
+    Whalen PJ, Rauch SL, Etcoff NL, McInerney SC, Lee MB, Jenike MA. Masked presentations of emotional facial expressions
+    modulate amygdala activity without explicit knowledge. Journal of Neuroscience. 1998;18(1):411-418.
+  doi: 10.1523/JNEUROSCI.18-01-00411.1998
+  year: 1998
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

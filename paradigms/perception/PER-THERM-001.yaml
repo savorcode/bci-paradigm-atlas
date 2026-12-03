@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-THERM-001
+class: PER-THERM
+name:
+  en: Graded innocuous cooling of the hand
+  zh: 手部分级无害降温
+aliases:
+- thermosensory cooling
+family: perception
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_posterior_insula
+description:
+  en: >-
+    A thermode on the hand is held at several innocuous cool temperatures in separate scans and the participant rates the
+    sensation. Activity in the dorsal posterior insula increases linearly with the degree of cooling.
+  zh: >-
+    手部热电极在多个无害的凉温度上保持，分次扫描，被试评定感觉。背侧后岛叶活动随降温程度线性增强。
+protocol:
+  n_classes: 4
+  classes:
+  - neutral
+  - mild cool
+  - moderate cool
+  - cold (non-painful)
+  cue: thermode held at a fixed temperature during each scan
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): graded innocuous cooling with a parametric insular read-out
+    (Craig et al. 2000). No sibling protocol yet.
+first_source:
+  citation: >-
+    Craig AD, Chen K, Bandy D, Reiman EM. Thermosensory activation of insular cortex. Nature Neuroscience. 2000;3(2):184-190.
+  doi: 10.1038/72131
+  year: 2000
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

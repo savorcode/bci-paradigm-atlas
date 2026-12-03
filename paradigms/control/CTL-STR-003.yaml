@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: CTL-STR-003
+class: CTL-STR
+name:
+  en: Counting Stroop
+  zh: 计数 Stroop
+aliases:
+- counting Stroop task
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_dACC
+- MK.N450
+description:
+  en: >-
+    Sets of one to four identical words are shown and the participant reports how many words are present; in interference
+    trials the words are number words that conflict with the count, in neutral trials they are animal names. The task needs
+    only a button press and was designed for fMRI, where interference activates the anterior cingulate.
+  zh: >-
+    呈现 1–4 个相同的词，被试报告词的个数；干扰试次中词是与计数冲突的数字词，中性试次中是动物名。该任务只需按键，为 fMRI 设计，干扰激活前扣带。
+protocol:
+  n_classes: 2
+  classes:
+  - interference (number words)
+  - neutral (animal words)
+  cue: one to four repeated words; count by button press
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 1 (and 2): the condition set is the count of number words versus neutral words with a manual counting response,
+    instead of ink-colour naming of colour words (CTL-STR-001, CTL-STR-002) (Bush et al. 1998).
+first_source:
+  citation: >-
+    Bush G, Whalen PJ, Rosen BR, Jenike MA, McInerney SC, Rauch SL. The counting Stroop: an interference task specialized
+    for functional neuroimaging - validation study with functional MRI. Human Brain Mapping. 1998;6(4):270-282.
+  doi: 10.1002/(SICI)1097-0193(1998)6:4<270::AID-HBM6>3.0.CO;2-0
+  year: 1998
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

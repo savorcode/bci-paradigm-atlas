@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: MEM-SWM-003
+class: MEM-SWM
+name:
+  en: Self-ordered spatial search
+  zh: 自定序空间搜索
+aliases:
+- spatial working memory (CANTAB)
+- self-ordered search task
+family: memory
+bci_category:
+- none
+recording_modality:
+- fMRI
+- fNIRS
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_dlPFC
+- MK.BOLD_frontoparietal
+description:
+  en: >-
+    Boxes are shown on the screen and the participant opens them one at a time to find hidden tokens, never returning to a
+    box in which a token has already been found. Errors of returning to searched boxes and the strategy of search order index
+    spatial working memory and its prefrontal control.
+  zh: >-
+    屏幕上显示若干方格，被试逐个打开寻找隐藏的代币，不得回到已找到代币的方格。回到已搜索方格的错误和搜索顺序策略反映空间工作记忆及其前额叶控制。
+protocol:
+  classes:
+  - search set sizes (e.g. 4, 6, 8 boxes)
+  cue: array of boxes; self-ordered touch responses
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Criteria 1, 2: self-ordered search through an array for hidden tokens with set size as the condition, instead of experimenter-given
+    sequences (MEM-SWM-001) (Owen et al. 1990, behavioural origin, D-031).
+first_source:
+  citation: >-
+    Owen AM, Downes JJ, Sahakian BJ, Polkey CE, Robbins TW. Planning and spatial working memory following frontal lobe lesions
+    in man. Neuropsychologia. 1990;28(10):1021-1034.
+  doi: 10.1016/0028-3932(90)90137-D
+  year: 1990
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

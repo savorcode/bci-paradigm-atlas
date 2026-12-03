@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-ECHO-001
+class: PER-ECHO
+name:
+  en: Echo versus no-echo click recordings in echolocators
+  zh: 回声定位者的含回声与无回声咔嗒声回放
+aliases:
+- echolocation fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_visual_cortex
+- MK.BOLD_auditory_cortex
+description:
+  en: >-
+    Binaural recordings of the participant's own clicks with echoes from objects, and the same clicks with the echoes removed,
+    are played in the scanner and compared. In blind expert echolocators the echo-containing recordings activate calcarine
+    cortex, whereas auditory cortex responds equally to both.
+  zh: >-
+    在扫描仪中回放被试自己的咔嗒声及其物体回声的双耳录音，以及去除回声的同一录音并比较。盲人回声定位专家中含回声的录音激活距状皮层，而听觉皮层对两者反应相同。
+protocol:
+  n_classes: 2
+  classes:
+  - clicks with echoes
+  - clicks without echoes
+  cue: binaural recordings; object identification task
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): echo-containing versus echo-removed click recordings in
+    blind echolocators and controls (Thaler, Arnott & Goodale 2011). No sibling protocol yet.
+first_source:
+  citation: >-
+    Thaler L, Arnott SR, Goodale MA. Neural correlates of natural human echolocation in early and late blind echolocation
+    experts. PLoS ONE. 2011;6(5):e20162.
+  doi: 10.1371/journal.pone.0020162
+  year: 2011
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

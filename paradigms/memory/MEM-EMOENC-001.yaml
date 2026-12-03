@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: MEM-EMOENC-001
+class: MEM-EMOENC
+name:
+  en: Emotional versus neutral film encoding with delayed recall (PET)
+  zh: 情绪与中性影片编码及延迟回忆（正电子发射断层）
+aliases:
+- amygdala encoding PET
+family: memory
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_amygdala
+description:
+  en: >-
+    Emotionally arousing and neutral film clips are viewed in separate scans and recalled three weeks later. Glucose metabolism
+    in the right amygdala during the emotional films correlates with the number of clips later recalled.
+  zh: >-
+    在不同扫描中观看情绪唤醒和中性影片片段，三周后回忆。观看情绪影片时右侧杏仁核的葡萄糖代谢与后来回忆的片段数相关。
+protocol:
+  n_classes: 2
+  classes:
+  - emotional films
+  - neutral films
+  cue: series of short film clips; free recall after three weeks
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): emotional versus neutral film sessions with amygdala activity
+    related to delayed recall (Cahill et al. 1996). No sibling protocol yet.
+first_source:
+  citation: >-
+    Cahill L, Haier RJ, Fallon J, Alkire MT, Tang C, Keator D, Wu J, McGaugh JL. Amygdala activity at encoding correlated
+    with long-term, free recall of emotional information. Proceedings of the National Academy of Sciences. 1996;93(15):8016-8021.
+  doi: 10.1073/pnas.93.15.8016
+  year: 1996
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

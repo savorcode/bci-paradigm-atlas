@@ -1,0 +1,2492 @@
+# Sprint 8: new paradigm classes merged into paradigms/_classes.yaml (D-086).
+- id: PER-INTMOD
+  name:
+    en: Intermodal selective attention
+    zh: 跨感觉通道选择性注意
+  family: perception
+  description:
+    en: >-
+      Auditory and visual stimuli are presented in interleaved or concurrent streams and the participant attends to one modality
+      while ignoring the other, so that the attended modality can be read out from modality-specific evoked responses and
+      from posterior alpha, which increases when audition rather than vision is attended.
+    zh: >-
+      听觉与视觉刺激交错或同时呈现，被试注意其中一种通道并忽略另一种。被注意通道可从通道特异的诱发响应中读出，注意听觉而非视觉时后部 α 增强。
+  markers:
+  - MK.N1_auditory
+  - MK.N1_visual
+  - MK.alpha_posterior
+  first_source:
+    citation: >-
+      Woods DL, Alho K, Algazi A. Intermodal selective attention. I. Effects on event-related potentials to lateralized auditory
+      and visual stimuli. Electroencephalography and Clinical Neurophysiology. 1992;82(5):341-355.
+    doi: 10.1016/0013-4694(92)90004-2
+    year: 1992
+    verified: false
+  aliases:
+  - intermodal attention
+  - attend-auditory vs attend-visual
+  - crossmodal attention
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-INTMOD-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-TIMING
+  name:
+    en: Interval timing (duration reproduction and bisection)
+    zh: 时距加工（时距复现与二分）
+  family: perception
+  description:
+    en: >-
+      Participants judge or reproduce the duration of an interval in the hundreds-of-milliseconds to seconds range. The contingent
+      negative variation over supplementary motor and frontocentral sites grows with the elapsing interval and its amplitude
+      at the comparison point scales with the duration judgement.
+    zh: >-
+      被试判断或复现数百毫秒到数秒量级的时距。辅助运动区与额中央区的关联性负变随时距推移而增大，其在比较点的幅度与时距判断相关。
+  markers:
+  - MK.CNV
+  first_source:
+    citation: >-
+      Macar F, Vidal F, Casini L. The supplementary motor area in motor and sensory timing: evidence from slow brain potential
+      changes. Experimental Brain Research. 1999;125(3):271-280.
+    doi: 10.1007/s002210050683
+    year: 1999
+    verified: false
+  aliases:
+  - interval timing
+  - duration reproduction
+  - temporal bisection
+  - time estimation of intervals
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-TIMING-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-SCENE
+  name:
+    en: Scene perception (scene-selective localiser)
+    zh: 场景知觉（场景选择性定位）
+  family: perception
+  description:
+    en: >-
+      Photographs of places and scenes are contrasted with objects, faces or scrambled images, usually in blocks. Scene-selective
+      regions (parahippocampal place area, occipital place area, retrosplenial complex) respond more to scenes than to any
+      other category, giving a localiser for scene processing.
+    zh: >-
+      地点与场景照片与物体、面孔或打乱图像对比，多为组块设计。场景选择区（海马旁回场所区、枕叶场所区、压后复合体）对场景的反应强于其他类别，用于定位场景加工。
+  markers:
+  - MK.BOLD_category_selective
+  first_source:
+    citation: >-
+      Epstein R, Kanwisher N. A cortical representation of the local visual environment. Nature. 1998;392(6676):598-601.
+    doi: 10.1038/33402
+    year: 1998
+    verified: false
+  aliases:
+  - PPA localizer
+  - scene localizer
+  - places vs objects
+  - parahippocampal place area paradigm
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-SCENE-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-PLAC
+  name:
+    en: Placebo analgesia and expectancy modulation of pain
+    zh: 安慰剂镇痛与期望对疼痛的调节
+  family: perception
+  description:
+    en: >-
+      A painful stimulus is delivered under an inert treatment that the participant believes to be analgesic, often after
+      a conditioning phase in which stimulus intensity is covertly lowered, and compared with a control condition. Expectation
+      reduces pain-related activity in anterior cingulate, insula and thalamus and the laser-evoked potential, while prefrontal
+      activity increases during anticipation.
+    zh: >-
+      在被试相信有镇痛作用的惰性处理下给予疼痛刺激，常先经过暗中降低刺激强度的条件化阶段，再与对照条件比较。期望降低前扣带、岛叶与丘脑的疼痛相关活动和激光诱发电位，而预期阶段前额叶活动增强。
+  markers:
+  - MK.BOLD_dACC
+  - MK.BOLD_anterior_insula
+  - MK.BOLD_dlPFC
+  - MK.LEP
+  first_source:
+    citation: >-
+      Wager TD, Rilling JK, Smith EE, Sokolik A, Casey KL, Davidson RJ, Kosslyn SM, Rose RM, Cohen JD. Placebo-induced changes
+      in fMRI in the anticipation and experience of pain. Science. 2004;303(5661):1162-1167.
+    doi: 10.1126/science.1093065
+    year: 2004
+    verified: false
+  aliases:
+  - placebo analgesia
+  - expectancy manipulation of pain
+  - placebo conditioning
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-PLAC-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-REGTR
+  name:
+    en: Emergence of auditory regularity
+    zh: 听觉规律性的出现
+  family: perception
+  description:
+    en: >-
+      Rapid tone-pip sequences change from random to regularly repeating (or the reverse) at an unpredictable point while
+      the participant performs an unrelated task. A sustained response rises shortly after the transition to regularity, tracking
+      the predictability of the sequence rather than any single deviant.
+    zh: >-
+      快速音调序列在不可预测的时刻由随机变为规则重复（或相反），被试做无关任务。向规则转变后不久出现持续性响应的上升，反映序列可预测性而非单个偏差刺激。
+  markers:
+  - MK.MMN
+  first_source:
+    citation: >-
+      Barascud N, Pearce MT, Griffiths TD, Friston KJ, Chait M. Brain responses in humans reveal ideal observer-like sensitivity
+      to complex acoustic patterns. Proceedings of the National Academy of Sciences. 2016;113(5):E616-E625.
+    doi: 10.1073/pnas.1508523113
+    year: 2016
+    verified: false
+  aliases:
+  - regularity detection
+  - random-to-regular transition
+  - auditory pattern emergence
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-REGTR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-FIGGR
+  name:
+    en: Figure-ground and texture segregation
+    zh: 图形–背景与纹理分割
+  family: perception
+  description:
+    en: >-
+      A figure defined only by a difference in texture (line orientation or motion) from its surround is contrasted with a
+      homogeneous texture. The segregation-specific negativity in the VEP from about 150 ms and the figure-related enhancement
+      in early visual areas index the grouping of local elements into a figure.
+    zh: >-
+      仅由纹理（线条方向或运动）与周围不同而定义的图形，与均匀纹理对比。约 150 ms 起的分割特异负波和早期视觉区的图形相关增强反映局部元素被组合成图形。
+  markers:
+  - MK.N2_posterior
+  first_source:
+    citation: >-
+      Bach M, Meigen T. Electrophysiological correlates of texture segregation in the human visual evoked potential. Vision
+      Research. 1992;32(3):417-424.
+    doi: 10.1016/0042-6989(92)90233-9
+    year: 1992
+    verified: false
+  aliases:
+  - texture segregation VEP
+  - figure-ground segregation
+  - orientation-defined figure
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-FIGGR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-CLOS
+  name:
+    en: Perceptual closure (fragmented images)
+    zh: 知觉闭合（碎片图像）
+  family: perception
+  description:
+    en: >-
+      Fragmented line drawings or two-tone images are presented at increasing levels of completeness until the object is recognised.
+      Recognition is accompanied by a closure negativity over occipitotemporal sites at about 290 ms and by lateral occipital
+      activation.
+    zh: >-
+      碎片化线条图或二值图像按完整度逐级呈现，直到物体被识别。识别伴随约 290 ms 的枕颞闭合负波和外侧枕叶激活。
+  markers:
+  - MK.N2_posterior
+  - MK.BOLD_category_selective
+  first_source:
+    citation: >-
+      Doniger GM, Foxe JJ, Murray MM, Higgins BA, Snodgrass JG, Schroeder CE, Javitt DC. Activation timecourse of ventral
+      visual stream object-recognition areas: high density electrical mapping of perceptual closure processes. Journal of
+      Cognitive Neuroscience. 2000;12(4):615-621.
+    doi: 10.1162/089892900562372
+    year: 2000
+    verified: false
+  aliases:
+  - fragmented picture identification
+  - closure negativity
+  - two-tone image recognition
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-CLOS-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-LINEB
+  name:
+    en: Line bisection and landmark judgement
+    zh: 线段二分与地标判断
+  family: perception
+  description:
+    en: >-
+      Participants judge whether a transection mark is left or right of the centre of a horizontal line (landmark task) or
+      bisect lines themselves, compared with a non-spatial control judgement. Right posterior parietal cortex is engaged,
+      which links the task to the hemispatial neglect it is used to assess.
+    zh: >-
+      被试判断横线上的刻痕偏左还是偏右（地标任务）或自行二分线段，与非空间的对照判断比较。右侧后顶叶参与，与该任务用于评估的偏侧忽视相对应。
+  markers:
+  - MK.BOLD_frontoparietal
+  first_source:
+    citation: >-
+      Fink GR, Marshall JC, Shah NJ, Weiss PH, Halligan PW, Grosse-Ruyken M, Ziemons K, Zilles K, Freund HJ. Line bisection
+      judgments implicate right parietal cortex and cerebellum as assessed by fMRI. Neurology. 2000;54(6):1324-1331.
+    doi: 10.1212/WNL.54.6.1324
+    year: 2000
+    verified: false
+  aliases:
+  - landmark task
+  - line bisection judgement
+  - visuospatial bisection
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-LINEB-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-GAPD
+  name:
+    en: Gap detection (auditory temporal resolution)
+    zh: 间隙检测（听觉时间分辨率）
+  family: perception
+  description:
+    en: >-
+      A brief silent gap is inserted into a continuous noise or tone and the participant detects it; gap duration is varied
+      around threshold. The gap evokes an N1-P2 complex whose presence and latency index cortical temporal resolution.
+    zh: >-
+      在连续噪声或纯音中插入短暂静音间隙，被试检测间隙，间隙时长在阈限附近变化。间隙诱发 N1–P2 复合波，其有无与潜伏期反映皮层时间分辨率。
+  markers:
+  - MK.N1_auditory
+  - MK.P2_auditory
+  first_source:
+    citation: >-
+      Michalewski HJ, Starr A, Nguyen TT, Kong YY, Zeng FG. Auditory temporal processes in normal-hearing individuals and
+      in patients with auditory neuropathy. Clinical Neurophysiology. 2005;116(3):669-680.
+    doi: 10.1016/j.clinph.2004.09.027
+    year: 2005
+    verified: false
+  aliases:
+  - gap detection
+  - gap-evoked potential
+  - temporal resolution test
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-GAPD-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-PITCH
+  name:
+    en: Pitch perception (missing fundamental and iterated rippled noise)
+    zh: 音高知觉（缺失基频与迭代波纹噪声）
+  family: perception
+  description:
+    en: >-
+      Sounds that carry a pitch without energy at the fundamental (iterated rippled noise, missing-fundamental complexes)
+      are contrasted with spectrally matched noise. A pitch onset response in MEG/EEG and activation of lateral Heschl's gyrus
+      mark the extraction of pitch from temporal regularity.
+    zh: >-
+      带音高但基频处无能量的声音（迭代波纹噪声、缺失基频复合音）与频谱匹配的噪声对比。MEG/EEG 的音高起始响应和外侧 Heschl 回的激活反映从时间规律中提取音高。
+  markers:
+  - MK.N1_auditory
+  - MK.BOLD_auditory_cortex
+  first_source:
+    citation: >-
+      Krumbholz K, Patterson RD, Seither-Preisler A, Lammertmann C, Lütkenhöner B. Neuromagnetic evidence for a pitch processing
+      center in Heschl's gyrus. Cerebral Cortex. 2003;13(7):765-772.
+    doi: 10.1093/cercor/13.7.765
+    year: 2003
+    verified: false
+  aliases:
+  - pitch onset response
+  - iterated rippled noise
+  - missing fundamental
+  - pitch centre localizer
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-PITCH-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-TGI
+  name:
+    en: Thermal grill illusion
+    zh: 热栅错觉
+  family: perception
+  description:
+    en: >-
+      Interlaced warm and cool bars, each innocuous alone, produce a painful burning sensation when touched together. The
+      illusion is contrasted with the warm and cool components alone; anterior cingulate activation appears only for the illusory
+      pain.
+    zh: >-
+      交错排列的温热与凉条，单独接触均无害，同时接触时产生灼痛感。错觉条件与单独的温热、凉条件对比，只有错觉性疼痛激活前扣带。
+  markers:
+  - MK.BOLD_dACC
+  - MK.BOLD_anterior_insula
+  first_source:
+    citation: >-
+      Craig AD, Reiman EM, Evans A, Bushnell MC. Functional imaging of an illusion of pain. Nature. 1996;384(6606):258-260.
+    doi: 10.1038/384258a0
+    year: 1996
+    verified: false
+  aliases:
+  - thermal grill
+  - paradoxical pain
+  - innocuous warm and cool grill
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-TGI-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-THERM
+  name:
+    en: Innocuous thermal stimulation
+    zh: 无害温度刺激
+  family: perception
+  description:
+    en: >-
+      Graded innocuous cooling or warming is applied to the skin while brain activity is recorded, without reaching pain threshold.
+      Activity in posterior and mid insula scales with stimulus temperature, dissociating thermosensation from nociception.
+    zh: >-
+      对皮肤施加分级的无害降温或升温并记录脑活动，不达痛阈。后部与中部岛叶活动随刺激温度变化，把温度感觉与伤害性感觉分开。
+  markers:
+  - MK.BOLD_posterior_insula
+  first_source:
+    citation: >-
+      Craig AD, Chen K, Bandy D, Reiman EM. Thermosensory activation of insular cortex. Nature Neuroscience. 2000;3(2):184-190.
+    doi: 10.1038/72131
+    year: 2000
+    verified: false
+  aliases:
+  - thermosensory stimulation
+  - innocuous cooling
+  - warm and cool stimulation
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-THERM-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-BLADR
+  name:
+    en: Bladder filling and micturition control
+    zh: 膀胱充盈与排尿控制
+  family: perception
+  description:
+    en: >-
+      The bladder is filled through a catheter or by natural diuresis and brain activity is compared between empty, full and
+      voiding states, or during infusion. Periaqueductal grey, insula and anterior cingulate activity follow bladder sensation
+      and the decision to void.
+    zh: >-
+      通过导管或自然利尿充盈膀胱，比较空腹、充盈与排尿状态或灌注过程中的脑活动。中脑导水管周围灰质、岛叶与前扣带活动随膀胱感觉和排尿决定变化。
+  markers:
+  - MK.BOLD_anterior_insula
+  - MK.BOLD_dACC
+  first_source:
+    citation: >-
+      Blok BF, Willemsen AT, Holstege G. A PET study on brain control of micturition in humans. Brain. 1997;120(1):111-121.
+    doi: 10.1093/brain/120.1.111
+    year: 1997
+    verified: false
+  aliases:
+  - bladder distension
+  - visceral interoception (bladder)
+  - micturition paradigm
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-BLADR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-VILL
+  name:
+    en: Geometric visual illusions (Müller-Lyer)
+    zh: 几何视错觉（Müller-Lyer）
+  family: perception
+  description:
+    en: >-
+      Participants judge the length or bisection of lines with inward or outward arrowheads, whose perceived length is distorted,
+      against control figures. Lateral occipital and parietal activity increases with illusion strength, separating the illusion
+      from the visuospatial judgement itself.
+    zh: >-
+      被试判断带内向或外向箭头的线段的长度或二分点，其知觉长度被扭曲，并与对照图形比较。外侧枕叶与顶叶活动随错觉强度增强，把错觉与视空间判断本身分开。
+  markers:
+  - MK.BOLD_visual_cortex
+  - MK.BOLD_frontoparietal
+  first_source:
+    citation: >-
+      Weidner R, Fink GR. The neural mechanisms underlying the Müller-Lyer illusion and its interaction with visuospatial
+      judgments. Cerebral Cortex. 2007;17(4):878-884.
+    doi: 10.1093/cercor/bhk042
+    year: 2007
+    verified: false
+  aliases:
+  - Müller-Lyer illusion
+  - geometric-optical illusion
+  - length illusion judgement
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-VILL-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-CONTI
+  name:
+    en: Contour integration
+    zh: 轮廓整合
+  family: perception
+  description:
+    en: >-
+      Collinear Gabor elements embedded in a field of randomly oriented elements form a global contour or shape that must
+      be detected, compared with random arrangements. Lateral occipital and early visual areas respond more to the integrated
+      contour, and an occipital ERP difference emerges at about 150-250 ms.
+    zh: >-
+      嵌在随机方向元素场中的共线 Gabor 元素构成需要检测的整体轮廓或形状，与随机排列比较。外侧枕叶与早期视觉区对整合后的轮廓反应更强，枕区 ERP 差异出现在约 150–250 ms。
+  markers:
+  - MK.BOLD_visual_cortex
+  - MK.BOLD_category_selective
+  first_source:
+    citation: >-
+      Altmann CF, Bülthoff HH, Kourtzi Z. Perceptual organization of local elements into global shapes in the human visual
+      cortex. Current Biology. 2003;13(4):342-349.
+    doi: 10.1016/S0960-9822(03)00052-6
+    year: 2003
+    verified: false
+  aliases:
+  - contour integration
+  - Gabor path detection
+  - collinear element grouping
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-CONTI-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-VECT
+  name:
+    en: Optic-flow self-motion perception (vection)
+    zh: 光流自身运动知觉（视觉诱导自身运动）
+  family: perception
+  description:
+    en: >-
+      Large-field optic flow is presented so that the same motion is perceived either as object motion or as self-motion (vection),
+      and the two percepts are contrasted. Self-motion perception engages parieto-insular vestibular cortex and medial superior
+      temporal areas and deactivates visual motion areas relative to object motion.
+    zh: >-
+      呈现大视野光流，使同一运动被知觉为物体运动或自身运动（视觉诱导自身运动），比较两种知觉。自身运动知觉激活顶岛前庭皮层与内侧颞上区，并相对物体运动抑制视觉运动区。
+  markers:
+  - MK.BOLD_visual_cortex
+  - MK.BOLD_vestibular_cortex
+  first_source:
+    citation: >-
+      Kleinschmidt A, Thilo KV, Büchel C, Gresty MA, Bronstein AM, Frackowiak RSJ. Neural correlates of visual-motion perception
+      as object- or self-motion. NeuroImage. 2002;16(4):873-882.
+    doi: 10.1006/nimg.2002.1181
+    year: 2002
+    verified: false
+  aliases:
+  - vection
+  - optic flow self-motion
+  - object motion vs self motion
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-VECT-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-MAE
+  name:
+    en: Motion aftereffect
+    zh: 运动后效
+  family: perception
+  description:
+    en: >-
+      After prolonged viewing of motion in one direction, a stationary pattern appears to move in the opposite direction.
+      Activity in area MT/V5 persists during the aftereffect and decays with its perceived duration, providing a neural correlate
+      of the illusory motion.
+    zh: >-
+      长时间观看单向运动后，静止图案显得向相反方向运动。MT/V5 区活动在后效期间持续并随知觉持续时间衰减，是错觉运动的神经对应。
+  markers:
+  - MK.BOLD_visual_cortex
+  first_source:
+    citation: >-
+      Tootell RB, Reppas JB, Dale AM, Look RB, Sereno MI, Malach R, Brady TJ, Rosen BR. Visual motion aftereffect in human
+      cortical area MT revealed by functional magnetic resonance imaging. Nature. 1995;375(6527):139-141.
+    doi: 10.1038/375139a0
+    year: 1995
+    verified: false
+  aliases:
+  - waterfall illusion
+  - motion aftereffect
+  - MT adaptation
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-MAE-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-AMOT
+  name:
+    en: Apparent motion
+    zh: 似动
+  family: perception
+  description:
+    en: >-
+      Two stimuli flashed alternately at separate locations are perceived as a single object moving between them when the
+      timing allows, and this percept is contrasted with flicker without motion. Area MT/V5 and early visual areas respond
+      to the apparent-motion percept, which can be tracked with perceptual switches.
+    zh: >-
+      在两个位置交替闪现的刺激在合适的时间间隔下被知觉为同一物体在两点间运动，并与无运动的闪烁对比。MT/V5 与早期视觉区对似动知觉有响应，可随知觉切换追踪。
+  markers:
+  - MK.BOLD_visual_cortex
+  first_source:
+    citation: >-
+      Muckli L, Kriegeskorte N, Lanfermann H, Zanella FE, Singer W, Goebel R. Apparent motion: event-related functional magnetic
+      resonance imaging of perceptual switches and states. Journal of Neuroscience. 2002;22(9):RC219.
+    doi: 10.1523/JNEUROSCI.22-09-j0003.2002
+    year: 2002
+    verified: false
+  aliases:
+  - apparent motion
+  - phi motion
+  - long-range apparent motion
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-AMOT-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-STEREO
+  name:
+    en: Stereoscopic depth perception
+    zh: 立体视深度知觉
+  family: perception
+  description:
+    en: >-
+      Random-dot stereograms with binocular disparity are contrasted with zero-disparity or monocular controls, and disparity
+      magnitude is varied. Dorsal visual areas (V3A, V7, intraparietal) show activity that correlates with perceived depth.
+    zh: >-
+      带双眼视差的随机点立体图与零视差或单眼对照比较，并改变视差大小。背侧视觉区（V3A、V7、顶内）活动与知觉深度相关。
+  markers:
+  - MK.BOLD_visual_cortex
+  first_source:
+    citation: >-
+      Backus BT, Fleet DJ, Parker AJ, Heeger DJ. Human cortical activity correlates with stereoscopic depth perception. Journal
+      of Neurophysiology. 2001;86(4):2054-2068.
+    doi: 10.1152/jn.2001.86.4.2054
+    year: 2001
+    verified: false
+  aliases:
+  - binocular disparity
+  - random-dot stereogram
+  - stereopsis localizer
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-STEREO-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-COLOR
+  name:
+    en: Colour perception (colour localiser)
+    zh: 颜色知觉（颜色定位）
+  family: perception
+  description:
+    en: >-
+      Multicoloured abstract patterns (Mondrians) are contrasted with luminance-matched grey versions in blocks. The contrast
+      isolates colour-selective cortex (V4 / V8 in the fusiform gyrus) from the rest of the visual response.
+    zh: >-
+      彩色抽象图案（Mondrian）与亮度匹配的灰色版本按组块对比。该对比把颜色选择性皮层（梭状回的 V4/V8）从其余视觉反应中分离出来。
+  markers:
+  - MK.BOLD_visual_cortex
+  first_source:
+    citation: >-
+      Zeki S, Watson JD, Lueck CJ, Friston KJ, Kennard C, Frackowiak RS. A direct demonstration of functional specialization
+      in human visual cortex. Journal of Neuroscience. 1991;11(3):641-649.
+    doi: 10.1523/JNEUROSCI.11-03-00641.1991
+    year: 1991
+    verified: false
+  aliases:
+  - colour Mondrian
+  - V4 localizer
+  - coloured vs achromatic patterns
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-COLOR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-MOTLOC
+  name:
+    en: Visual motion localiser (moving vs stationary dots)
+    zh: 视觉运动定位（运动与静止点）
+  family: perception
+  description:
+    en: >-
+      Fields of moving dots are alternated with the same dots held stationary, in blocks. The contrast localises motion-selective
+      area MT/V5 and is the standard way to define this region in individual participants.
+    zh: >-
+      运动点场与同样点的静止状态按组块交替。该对比定位运动选择区 MT/V5，是在个体内定义该区的标准方法。
+  markers:
+  - MK.BOLD_visual_cortex
+  first_source:
+    citation: >-
+      Zeki S, Watson JD, Lueck CJ, Friston KJ, Kennard C, Frackowiak RS. A direct demonstration of functional specialization
+      in human visual cortex. Journal of Neuroscience. 1991;11(3):641-649.
+    doi: 10.1523/JNEUROSCI.11-03-00641.1991
+    year: 1991
+    verified: false
+  aliases:
+  - MT localizer
+  - V5 localizer
+  - moving vs static random dots
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-MOTLOC-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-ORIDISC
+  name:
+    en: Orientation discrimination and perceptual learning
+    zh: 方向辨别与知觉学习
+  family: perception
+  description:
+    en: >-
+      Participants discriminate small differences in the orientation of gratings or texture elements at a fixed retinal location
+      over several training sessions, and transfer to untrained locations or orientations is tested. The early visual response
+      (C1/P1) and primary visual cortex activity change with training, providing a neural signature of perceptual learning.
+    zh: >-
+      被试在固定视网膜位置经多次训练辨别光栅或纹理元素方向的细微差异，并测试向未训练位置或方向的迁移。早期视觉响应（C1/P1）和初级视皮层活动随训练变化，是知觉学习的神经标记。
+  markers:
+  - MK.P1_visual
+  first_source:
+    citation: >-
+      Pourtois G, Rauss KS, Vuilleumier P, Schwartz S. Effects of perceptual learning on primary visual cortex activity in
+      humans. Vision Research. 2008;48(1):55-62.
+    doi: 10.1016/j.visres.2007.10.027
+    year: 2008
+    verified: false
+  aliases:
+  - orientation discrimination
+  - perceptual learning (orientation)
+  - texture discrimination training
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-ORIDISC-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-ORIDEC
+  name:
+    en: Orientation decoding from visual cortex
+    zh: 从视皮层解码方向
+  family: perception
+  description:
+    en: >-
+      Gratings of several orientations are shown in blocks and the orientation is decoded from the multivoxel activity pattern
+      of early visual cortex, including when two superimposed gratings are shown and only one is attended. The paradigm reads
+      out feature-selective information that is invisible to average activation.
+    zh: >-
+      按组块呈现多个方向的光栅，从早期视皮层多体素活动模式中解码方向，包括叠加两个光栅而只注意其一的情形。该范式读出平均激活看不到的特征选择性信息。
+  markers:
+  - MK.BOLD_visual_cortex
+  first_source:
+    citation: >-
+      Kamitani Y, Tong F. Decoding the visual and subjective contents of the human brain. Nature Neuroscience. 2005;8(5):679-685.
+    doi: 10.1038/nn1444
+    year: 2005
+    verified: false
+  aliases:
+  - orientation decoding
+  - multivariate pattern analysis of V1
+  - grating orientation classification
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-ORIDEC-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-CRF
+  name:
+    en: Contrast response function of visual cortex
+    zh: 视皮层对比度响应函数
+  family: perception
+  description:
+    en: >-
+      Gratings are presented at several contrast levels and the response of visual cortex is measured as a function of contrast.
+      The BOLD or VEP amplitude increases monotonically and saturates, and the function is used to probe gain changes with
+      attention, adaptation or disease.
+    zh: >-
+      以多个对比度水平呈现光栅，测量视皮层响应随对比度的函数。BOLD 或 VEP 幅度单调增大并饱和，该函数用于检验注意、适应或疾病引起的增益变化。
+  markers:
+  - MK.BOLD_visual_cortex
+  first_source:
+    citation: >-
+      Boynton GM, Demb JB, Glover GH, Heeger DJ. Neuronal basis of contrast discrimination. Vision Research. 1999;39(2):257-269.
+    doi: 10.1016/S0042-6989(98)00113-8
+    year: 1999
+    verified: false
+  aliases:
+  - contrast response function
+  - parametric contrast
+  - contrast-dependent BOLD
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-CRF-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-SPCHLOC
+  name:
+    en: Speech versus non-speech sound contrast
+    zh: 言语与非言语声音对比
+  family: perception
+  description:
+    en: >-
+      Words, pseudowords or reversed speech are contrasted with non-speech sounds (tones, noise) matched in duration and intensity,
+      in blocks. Superior temporal sulcus responds more to speech-like sounds than to tones and noise, providing a localiser
+      for speech-selective auditory cortex.
+    zh: >-
+      词、假词或倒放言语与时长和强度匹配的非言语声音（纯音、噪声）按组块对比。颞上沟对类言语声音的反应强于纯音和噪声，用于定位言语选择性听觉皮层。
+  markers:
+  - MK.BOLD_auditory_cortex
+  - MK.BOLD_language_network
+  first_source:
+    citation: >-
+      Binder JR, Frost JA, Hammeke TA, Bellgowan PS, Springer JA, Kaufman JN, Possing ET. Human temporal lobe activation by
+      speech and nonspeech sounds. Cerebral Cortex. 2000;10(5):512-528.
+    doi: 10.1093/cercor/10.5.512
+    year: 2000
+    verified: false
+  aliases:
+  - speech vs nonspeech
+  - temporal lobe speech localizer
+  - words vs tones vs noise
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-SPCHLOC-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-LIPR
+  name:
+    en: Silent lip-reading (visual speech)
+    zh: 无声唇读（视觉言语）
+  family: perception
+  description:
+    en: >-
+      Participants watch a face silently articulating words or numbers, compared with a static face or non-linguistic mouth
+      movements, without any sound. Auditory cortex in the superior temporal gyrus is activated by the visual speech alone.
+    zh: >-
+      被试观看无声说出词或数字的面孔，与静止面孔或非语言的口部运动比较，全程无声。仅视觉言语即可激活颞上回的听觉皮层。
+  markers:
+  - MK.BOLD_auditory_cortex
+  - MK.BOLD_pSTS
+  first_source:
+    citation: >-
+      Calvert GA, Bullmore ET, Brammer MJ, Campbell R, Williams SC, McGuire PK, Woodruff PW, Iversen SD, David AS. Activation
+      of auditory cortex during silent lipreading. Science. 1997;276(5312):593-596.
+    doi: 10.1126/science.276.5312.593
+    year: 1997
+    verified: false
+  aliases:
+  - lipreading
+  - visual speech
+  - silent speech viewing
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-LIPR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-ECHO
+  name:
+    en: Human echolocation
+    zh: 人类回声定位
+  family: perception
+  description:
+    en: >-
+      Recordings of mouth clicks and their echoes from objects are played back to expert blind echolocators and sighted controls,
+      with and without echoes. In echolocators the echo information activates calcarine (visual) cortex rather than auditory
+      cortex.
+    zh: >-
+      向熟练的盲人回声定位者和视力正常的对照回放口腔咔嗒声及其从物体反射的回声，含或不含回声。回声定位者中回声信息激活距状（视觉）皮层而非听觉皮层。
+  markers:
+  - MK.BOLD_visual_cortex
+  - MK.BOLD_auditory_cortex
+  first_source:
+    citation: >-
+      Thaler L, Arnott SR, Goodale MA. Neural correlates of natural human echolocation in early and late blind echolocation
+      experts. PLoS ONE. 2011;6(5):e20162.
+    doi: 10.1371/journal.pone.0020162
+    year: 2011
+    verified: false
+  aliases:
+  - echolocation
+  - click-based echolocation
+  - blind echolocation
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-ECHO-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-SENSUB
+  name:
+    en: Visual-to-auditory sensory substitution
+    zh: 视觉到听觉的感觉替代
+  family: perception
+  description:
+    en: >-
+      Shapes or objects are encoded as soundscapes by a sensory-substitution algorithm and trained blind or sighted participants
+      recognise them from sound alone, compared with scrambled soundscapes. Lateral occipital cortex, normally visual, responds
+      to object shape delivered through audition.
+    zh: >-
+      感觉替代算法把形状或物体编码为声景，经训练的盲人或明眼被试仅凭声音识别，并与打乱的声景比较。通常属视觉的外侧枕叶对经听觉传递的物体形状有反应。
+  markers:
+  - MK.BOLD_category_selective
+  first_source:
+    citation: >-
+      Amedi A, Stern WM, Borowsky JA, Bermpohl F, Merabet LB, Camprodon JA, Hallett M, Pascual-Leone A. Shape conveyed by
+      visual-to-auditory sensory substitution activates the lateral occipital complex. Nature Neuroscience. 2007;10(6):687-689.
+    doi: 10.1038/nn1912
+    year: 2007
+    verified: false
+  aliases:
+  - sensory substitution device
+  - vOICe
+  - soundscape object recognition
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-SENSUB-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-HAPT
+  name:
+    en: Haptic object recognition
+    zh: 触觉物体识别
+  family: perception
+  description:
+    en: >-
+      Participants explore three-dimensional objects by touch without vision and recognise them, compared with textures or
+      empty-hand movement. Lateral occipital cortex is activated by haptic object shape in addition to somatosensory areas,
+      revealing a multisensory object area.
+    zh: >-
+      被试在无视觉下用手探索三维物体并识别，与纹理或空手运动比较。触觉物体形状除激活体感区外还激活外侧枕叶，显示多感觉物体区。
+  markers:
+  - MK.BOLD_category_selective
+  first_source:
+    citation: >-
+      Amedi A, Malach R, Hendler T, Peled S, Zohary E. Visuo-haptic object-related activation in the ventral visual pathway.
+      Nature Neuroscience. 2001;4(3):324-330.
+    doi: 10.1038/85201
+    year: 2001
+    verified: false
+  aliases:
+  - haptic object recognition
+  - visuo-haptic object processing
+  - tactile shape recognition
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-HAPT-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-TEXT
+  name:
+    en: Tactile texture (roughness) perception
+    zh: 触觉纹理（粗糙度）知觉
+  family: perception
+  description:
+    en: >-
+      Surfaces of graded roughness are passed under the fingertip or actively explored and roughness is estimated or discriminated.
+      Parietal operculum and posterior insula activity scales with roughness beyond the primary somatosensory response.
+    zh: >-
+      不同粗糙度的表面在指尖下移动或由被试主动探索，被试估计或辨别粗糙度。顶盖与后岛叶活动在初级体感反应之外随粗糙度变化。
+  markers:
+  - MK.BOLD_posterior_insula
+  first_source:
+    citation: >-
+      Kitada R, Hashimoto T, Kochiyama T, Kito T, Naito E, Matsumura M, Lederman SJ, Sadato N. Tactile estimation of the roughness
+      of gratings yields a graded response in the human brain: an fMRI study. NeuroImage. 2005;25(1):90-100.
+    doi: 10.1016/j.neuroimage.2004.11.026
+    year: 2005
+    verified: false
+  aliases:
+  - tactile roughness
+  - texture discrimination by touch
+  - surface roughness estimation
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-TEXT-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-ITCH
+  name:
+    en: Experimental itch (histamine)
+    zh: 实验性瘙痒（组胺）
+  family: perception
+  description:
+    en: >-
+      Histamine is applied to the skin by iontophoresis or prick to induce itch, with saline as control, and itch intensity
+      is rated while brain activity is recorded. Anterior cingulate, insula, premotor and parietal activity accompany itch,
+      overlapping with but distinct from pain.
+    zh: >-
+      通过离子导入或点刺在皮肤施加组胺诱发瘙痒，以生理盐水为对照，记录脑活动的同时评定痒感强度。前扣带、岛叶、运动前区与顶叶活动伴随瘙痒，与疼痛部分重叠但有区别。
+  markers:
+  - MK.BOLD_dACC
+  - MK.BOLD_anterior_insula
+  first_source:
+    citation: >-
+      Drzezga A, Darsow U, Treede RD, Siebner H, Frisch M, Munz F, Weilke F, Ring J, Schwaiger M, Bartenstein P. Central activation
+      by histamine-induced itch: analogies to pain processing: a correlational analysis of O-15 H2O positron emission tomography
+      studies. Pain. 2001;92(1-2):295-305.
+    doi: 10.1016/S0304-3959(01)00271-8
+    year: 2001
+    verified: false
+  aliases:
+  - histamine itch
+  - itch induction
+  - pruritus paradigm
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-ITCH-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-VISC
+  name:
+    en: Visceral (rectal) distension pain
+    zh: 内脏（直肠）扩张痛
+  family: perception
+  description:
+    en: >-
+      A balloon in the rectum is inflated to non-painful and painful pressures and brain activity is compared with rest or
+      sham distension. Anterior cingulate, insula and prefrontal activity increase with distension and differ between healthy
+      participants and patients with irritable bowel syndrome.
+    zh: >-
+      直肠内气囊充至无痛和疼痛的压力，脑活动与静息或假扩张比较。前扣带、岛叶与前额叶活动随扩张增强，在健康被试与肠易激综合征患者之间不同。
+  markers:
+  - MK.BOLD_dACC
+  - MK.BOLD_anterior_insula
+  first_source:
+    citation: >-
+      Silverman DH, Munakata JA, Ennes H, Mandelkern MA, Hoh CK, Mayer EA. Regional cerebral activity in normal and pathological
+      perception of visceral pain. Gastroenterology. 1997;112(1):64-72.
+    doi: 10.1016/S0016-5085(97)70220-8
+    year: 1997
+    verified: false
+  aliases:
+  - rectal distension
+  - visceral pain
+  - balloon distension
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-VISC-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: PER-FLAVOR
+  name:
+    en: Flavour integration (taste and retronasal odour)
+    zh: 风味整合（味觉与鼻后嗅觉）
+  family: perception
+  description:
+    en: >-
+      Tastes and retronasal odours are delivered alone or together, congruent or incongruent, and the combined response is
+      compared with the sum of the unimodal responses. Supra-additive activity in anterior insula / frontal operculum and
+      orbitofrontal cortex marks flavour integration.
+    zh: >-
+      味觉与鼻后气味单独或同时给予，一致或不一致，比较合并反应与单通道反应之和。前岛叶/额盖与眶额皮层的超加性活动反映风味整合。
+  markers:
+  - MK.BOLD_anterior_insula
+  - MK.BOLD_vmPFC_value
+  first_source:
+    citation: >-
+      Small DM, Voss J, Mak YE, Simmons KB, Parrish T, Gitelman D. Experience-dependent neural integration of taste and smell
+      in the human brain. Journal of Neurophysiology. 2004;92(3):1892-1903.
+    doi: 10.1152/jn.00050.2004
+    year: 2004
+    verified: false
+  aliases:
+  - taste-odour integration
+  - flavor perception
+  - congruent taste and smell
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from PER-FLAVOR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: CTL-HRULE
+  name:
+    en: Hierarchical rule learning
+    zh: 层级规则学习
+  family: control
+  description:
+    en: >-
+      Participants learn by trial and error which response rule applies to a stimulus, where in one condition a higher-order
+      feature determines which lower-order mapping is in force. Discovery of the abstract rule engages rostral lateral prefrontal
+      cortex along a rostro-caudal gradient of abstraction.
+    zh: >-
+      被试通过试错学习对刺激适用的反应规则，在一个条件中由高阶特征决定当前生效的低阶映射。抽象规则的发现沿着前额叶由尾到喙的抽象梯度激活喙侧外侧前额叶。
+  markers:
+  - MK.BOLD_dlPFC
+  - MK.BOLD_frontopolar
+  first_source:
+    citation: >-
+      Badre D, Kayser AS, D'Esposito M. Frontal cortex and the discovery of abstract action rules. Neuron. 2010;66(2):315-326.
+    doi: 10.1016/j.neuron.2010.03.025
+    year: 2010
+    verified: false
+  aliases:
+  - abstract rule learning
+  - second-order rule
+  - policy abstraction task
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from CTL-HRULE-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: CTL-CURIO
+  name:
+    en: Curiosity and information seeking
+    zh: 好奇心与信息寻求
+  family: control
+  description:
+    en: >-
+      Questions or ambiguous stimuli elicit graded curiosity that is rated before the answer or resolution is shown. Anticipation
+      of information under high curiosity engages striatal and midbrain reward regions and enhances later memory for the answer.
+    zh: >-
+      问题或模糊刺激引起程度不同的好奇心，在答案或解答出现前评定。高好奇心下对信息的期待激活纹状体与中脑奖赏区，并增强对答案的后续记忆。
+  markers:
+  - MK.BOLD_striatum_reward
+  - MK.BOLD_hippocampus
+  - MK.BOLD_anterior_insula
+  first_source:
+    citation: >-
+      Kang MJ, Hsu M, Krajbich IM, Loewenstein G, McClure SM, Wang JT, Camerer CF. The wick in the candle of learning: epistemic
+      curiosity activates reward circuitry and enhances memory. Psychological Science. 2009;20(8):963-973.
+    doi: 10.1111/j.1467-9280.2009.02402.x
+    year: 2009
+    verified: false
+  aliases:
+  - trivia curiosity task
+  - epistemic curiosity
+  - information seeking
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from CTL-CURIO-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: CTL-ENUM
+  name:
+    en: Enumeration (subitizing versus counting)
+    zh: 计数（感数与数数）
+  family: control
+  description:
+    en: >-
+      Participants report the number of items in brief displays whose set size spans the subitizing range (1-4) and beyond.
+      Lateralised ERP components such as the N2pc and CDA increase with set size and saturate at the subitizing limit, dissociating
+      the two enumeration modes.
+    zh: >-
+      被试报告短暂呈现的显示中物体的数量，集合大小跨越感数范围（1–4）及以上。N2pc、CDA 等偏侧化 ERP 成分随集合大小增大并在感数上限处饱和，把两种计数方式分开。
+  markers:
+  - MK.N2pc
+  - MK.CDA
+  first_source:
+    citation: >-
+      Ester EF, Drew T, Klee D, Vogel EK, Awh E. Neural measures reveal a fixed item limit in subitizing. Journal of Neuroscience.
+      2012;32(21):7169-7177.
+    doi: 10.1523/JNEUROSCI.1218-12.2012
+    year: 2012
+    verified: false
+  aliases:
+  - subitizing
+  - enumeration task
+  - visual number enumeration
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from CTL-ENUM-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: CTL-HAYL
+  name:
+    en: Hayling sentence completion
+    zh: Hayling 句子补全
+  family: control
+  description:
+    en: >-
+      Sentences missing the last word are completed either with a sensible word (initiation) or with a word unconnected to
+      the sentence (suppression of the prepotent completion). Suppression engages left inferior frontal cortex more than initiation,
+      providing a verbal inhibition task.
+    zh: >-
+      缺少末词的句子要么用合理的词补全（启动），要么用与句子无关的词补全（抑制优势补全）。抑制比启动更强地激活左额下回，是一种言语抑制任务。
+  markers:
+  - MK.BOLD_left_IFG
+  first_source:
+    citation: >-
+      Nathaniel-James DA, Fletcher P, Frith CD. The functional anatomy of verbal initiation and suppression using the Hayling
+      Test. Neuropsychologia. 1997;35(4):559-566.
+    doi: 10.1016/S0028-3932(96)00104-2
+    year: 1997
+    verified: false
+  aliases:
+  - Hayling test
+  - verbal initiation and suppression
+  - sentence completion suppression
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from CTL-HAYL-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: ERR-EYEBL
+  name:
+    en: Eyeblink conditioning
+    zh: 眨眼条件化
+  family: error
+  description:
+    en: >-
+      A tone (conditioned stimulus) is repeatedly paired with an air puff to the eye (unconditioned stimulus) until the tone
+      alone elicits a timed eyeblink, compared with unpaired presentations. Cerebellar and hippocampal activity change with
+      acquisition of the conditioned response.
+    zh: >-
+      纯音（条件刺激）与向眼睛吹气（非条件刺激）反复配对，直到纯音单独即可引起定时的眨眼，与非配对呈现比较。小脑与海马活动随条件反应的获得而变化。
+  markers:
+  - MK.BOLD_motor_network
+  - MK.BOLD_hippocampus
+  first_source:
+    citation: >-
+      Logan CG, Grafton ST. Functional anatomy of human eyeblink conditioning determined with regional cerebral glucose metabolism
+      and positron-emission tomography. Proceedings of the National Academy of Sciences. 1995;92(16):7500-7504.
+    doi: 10.1073/pnas.92.16.7500
+    year: 1995
+    verified: false
+  aliases:
+  - classical eyeblink conditioning
+  - delay eyeblink conditioning
+  - airpuff conditioning
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from ERR-EYEBL-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: ERR-AVOID
+  name:
+    en: Avoidance learning
+    zh: 回避学习
+  family: error
+  description:
+    en: >-
+      Participants learn by trial and error which of two stimuli to choose to avoid losing money, in parallel with choices
+      made to obtain reward. Successful avoidance of an aversive outcome engages the same ventromedial prefrontal and striatal
+      value signals as reward, which the paradigm is designed to test.
+    zh: >-
+      被试通过试错学习在两个刺激中选择哪一个可避免输钱，并与为获得奖赏而作的选择并行。成功回避厌恶结果激活与奖赏相同的腹内侧前额叶和纹状体价值信号，该范式正是为此设计。
+  markers:
+  - MK.BOLD_vmPFC_value
+  - MK.BOLD_striatum_reward
+  first_source:
+    citation: >-
+      Kim H, Shimojo S, O'Doherty JP. Is avoiding an aversive outcome rewarding? Neural substrates of avoidance learning in
+      the human brain. PLoS Biology. 2006;4(8):e233.
+    doi: 10.1371/journal.pbio.0040233
+    year: 2006
+    verified: false
+  aliases:
+  - active avoidance
+  - passive avoidance
+  - avoidance of punishment
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from ERR-AVOID-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: ERR-DEVAL
+  name:
+    en: Outcome devaluation (goal-directed versus habitual action)
+    zh: 结果贬值（目标导向与习惯化动作）
+  family: error
+  description:
+    en: >-
+      Actions are trained to earn food outcomes, one outcome is then devalued by feeding to satiety, and the actions are tested
+      in extinction. The reduction in responding for the devalued outcome, and the drop in its ventromedial prefrontal value
+      signal, mark goal-directed control; its persistence after overtraining marks habit.
+    zh: >-
+      训练动作以获得食物结果，随后通过进食至饱使其中一种结果贬值，再在消退中测试动作。对贬值结果的反应减少及其腹内侧前额叶价值信号下降反映目标导向控制；过度训练后反应持续则反映习惯。
+  markers:
+  - MK.BOLD_vmPFC_value
+  - MK.BOLD_striatum_reward
+  first_source:
+    citation: >-
+      Valentin VV, Dickinson A, O'Doherty JP. Determining the neural substrates of goal-directed learning in the human brain.
+      Journal of Neuroscience. 2007;27(15):4019-4026.
+    doi: 10.1523/JNEUROSCI.0564-07.2007
+    year: 2007
+    verified: false
+  aliases:
+  - outcome devaluation
+  - selective satiety devaluation
+  - goal-directed learning test
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from ERR-DEVAL-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: ERR-PIT
+  name:
+    en: Pavlovian-instrumental transfer
+    zh: 巴甫洛夫–工具性迁移
+  family: error
+  description:
+    en: >-
+      Pavlovian cues are paired with outcomes, separate instrumental responses are trained for the same outcomes, and the
+      cues are then presented during instrumental responding in extinction. The cue-driven increase in responding (specific
+      or general transfer) engages ventral striatum and amygdala.
+    zh: >-
+      先把巴甫洛夫线索与结果配对，再分别训练获得同一结果的工具性反应，然后在消退中的工具性反应期间呈现线索。线索引起的反应增强（特异或一般迁移）激活腹侧纹状体与杏仁核。
+  markers:
+  - MK.BOLD_striatum_reward
+  - MK.BOLD_amygdala
+  first_source:
+    citation: >-
+      Talmi D, Seymour B, Dayan P, Dolan RJ. Human Pavlovian-instrumental transfer. Journal of Neuroscience. 2008;28(2):360-368.
+    doi: 10.1523/JNEUROSCI.4028-07.2008
+    year: 2008
+    verified: false
+  aliases:
+  - PIT
+  - outcome-specific transfer
+  - general transfer
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from ERR-PIT-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: MEM-RECJ
+  name:
+    en: Recency judgement (temporal order memory)
+    zh: 新近性判断（时间顺序记忆）
+  family: memory
+  description:
+    en: >-
+      After a sequence of items, two previously seen items are shown and the participant judges which appeared more recently,
+      compared with a recognition judgement on the same items. Recency judgements engage dorsolateral prefrontal cortex beyond
+      the regions used for recognition.
+    zh: >-
+      在一个项目序列之后呈现两个见过的项目，被试判断哪个更晚出现，并与对同样项目的再认判断比较。新近性判断在再认所用区域之外激活背外侧前额叶。
+  markers:
+  - MK.BOLD_dlPFC
+  first_source:
+    citation: >-
+      Konishi S, Uchida I, Okuaki T, Machida T, Shirouzu I, Miyashita Y. Neural correlates of recency judgment. Journal of
+      Neuroscience. 2002;22(21):9549-9555.
+    doi: 10.1523/JNEUROSCI.22-21-09549.2002
+    year: 2002
+    verified: false
+  aliases:
+  - recency discrimination
+  - temporal order judgement (memory)
+  - relative recency task
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from MEM-RECJ-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: MEM-MISINF
+  name:
+    en: Misinformation effect (false memory from post-event information)
+    zh: 误导信息效应（事后信息造成的错误记忆）
+  family: memory
+  description:
+    en: >-
+      An event is encoded, misleading details are later introduced as if they were part of the original event, and a memory
+      test probes whether the misinformation is reported as a memory of the event. Encoding activity in hippocampus and perirhinal
+      cortex during the original and the misinformation phases predicts true and false memories.
+    zh: >-
+      先编码一个事件，随后把误导性细节当作原事件的一部分引入，再用记忆测试考察误导信息是否被当作事件记忆报告。原事件和误导阶段海马与鼻周皮层的编码活动可预测真记忆与错误记忆。
+  markers:
+  - MK.BOLD_hippocampus
+  first_source:
+    citation: >-
+      Okado Y, Stark CE. Neural activity during encoding predicts false memories created by misinformation. Learning & Memory.
+      2005;12(1):3-11.
+    doi: 10.1101/lm.87605
+    year: 2005
+    verified: false
+  aliases:
+  - misinformation paradigm
+  - post-event misinformation
+  - Loftus misinformation
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from MEM-MISINF-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: MEM-TEST
+  name:
+    en: Retrieval practice (testing effect)
+    zh: 提取练习（测试效应）
+  family: memory
+  description:
+    en: >-
+      Studied material is either restudied or retrieved in a practice test, and a final test shows better retention after
+      retrieval practice. Retrieval-practice trials engage hippocampus, medial prefrontal and lateral temporal regions whose
+      activity predicts the later retention benefit.
+    zh: >-
+      学过的材料要么重学，要么在练习测试中提取，最终测试显示提取练习后保持更好。提取练习试次激活海马、内侧前额叶与外侧颞叶，其活动可预测后来的保持收益。
+  markers:
+  - MK.BOLD_hippocampus
+  - MK.BOLD_mPFC
+  first_source:
+    citation: >-
+      Wing EA, Marsh EJ, Cabeza R. Neural correlates of retrieval-based memory enhancement: an fMRI study of the testing effect.
+      Neuropsychologia. 2013;51(12):2360-2370.
+    doi: 10.1016/j.neuropsychologia.2013.04.004
+    year: 2013
+    verified: false
+  aliases:
+  - testing effect
+  - retrieval-based learning
+  - test-enhanced learning
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from MEM-TEST-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: MEM-RSPAN
+  name:
+    en: Running memory span (working memory updating)
+    zh: 运行记忆广度（工作记忆更新）
+  family: memory
+  description:
+    en: >-
+      A list of unpredictable length is presented and only the last few items must be reported, so that the contents of working
+      memory are continuously updated. Updating engages dorsolateral prefrontal and parietal cortex beyond simple maintenance.
+    zh: >-
+      呈现长度不可预测的列表，只需报告最后几项，因此工作记忆内容须不断更新。更新在单纯保持之外激活背外侧前额叶与顶叶。
+  markers:
+  - MK.BOLD_dlPFC
+  - MK.BOLD_frontoparietal
+  first_source:
+    citation: >-
+      Salmon E, Van der Linden M, Collette F, Delfiore G, Maquet P, Degueldre C, Luxen A, Franck G. Regional brain activity
+      during working memory tasks. Brain. 1996;119(5):1617-1625.
+    doi: 10.1093/brain/119.5.1617
+    year: 1996
+    verified: false
+  aliases:
+  - running span
+  - keep-track task
+  - memory updating
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from MEM-RSPAN-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: MEM-PHON
+  name:
+    en: Phonological loop (letter rehearsal and rhyme judgement)
+    zh: 语音环路（字母复述与押韵判断）
+  family: memory
+  description:
+    en: >-
+      Letters are held in memory across a delay and matched to a probe, compared with the same task on unpronounceable symbols,
+      and with a rhyme judgement that requires rehearsal without storage. The contrasts separate the phonological store (supramarginal
+      gyrus) from subvocal rehearsal (Broca's area).
+    zh: >-
+      字母在延迟后与探测匹配，与对不可发音符号的同样任务比较，并与只需复述不需存储的押韵判断比较。这些对比把语音存储（缘上回）与默读复述（Broca 区）分开。
+  markers:
+  - MK.BOLD_left_IFG
+  - MK.BOLD_language_network
+  first_source:
+    citation: >-
+      Paulesu E, Frith CD, Frackowiak RS. The neural correlates of the verbal component of working memory. Nature. 1993;362(6418):342-345.
+    doi: 10.1038/362342a0
+    year: 1993
+    verified: false
+  aliases:
+  - phonological store and rehearsal
+  - verbal working memory components
+  - Paulesu letter task
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from MEM-PHON-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: MEM-EMOENC
+  name:
+    en: Emotional memory enhancement at encoding
+    zh: 编码时的情绪记忆增强
+  family: memory
+  description:
+    en: >-
+      Emotionally arousing and neutral films or pictures are encoded and memory is tested days later. Amygdala activity during
+      encoding of the emotional material predicts later recall, linking arousal to memory consolidation.
+    zh: >-
+      编码情绪唤醒和中性的影片或图片，数天后测试记忆。编码情绪材料时的杏仁核活动预测后来的回忆，把唤醒与记忆巩固联系起来。
+  markers:
+  - MK.BOLD_amygdala
+  first_source:
+    citation: >-
+      Cahill L, Haier RJ, Fallon J, Alkire MT, Tang C, Keator D, Wu J, McGaugh JL. Amygdala activity at encoding correlated
+      with long-term, free recall of emotional information. Proceedings of the National Academy of Sciences. 1996;93(15):8016-8021.
+    doi: 10.1073/pnas.93.15.8016
+    year: 1996
+    verified: false
+  aliases:
+  - emotional memory
+  - amygdala encoding and recall
+  - emotional film memory
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from MEM-EMOENC-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: LAN-SPIN
+  name:
+    en: Speech perception in noise
+    zh: 噪声中的言语知觉
+  family: language
+  description:
+    en: >-
+      Words or sentences are presented at several signal-to-noise ratios and the listener identifies them. Superior temporal
+      responses follow intelligibility, and cortical tracking of the speech envelope remains selective for the target speech
+      as the noise increases.
+    zh: >-
+      在多种信噪比下呈现词或句子，听者识别。颞上响应随可懂度变化，噪声增大时皮层对言语包络的跟踪仍选择性地跟随目标言语。
+  markers:
+  - MK.BOLD_auditory_cortex
+  - MK.BOLD_language_network
+  - MK.speech_envelope_tracking
+  first_source:
+    citation: >-
+      Binder JR, Liebenthal E, Possing ET, Medler DA, Ward BD. Neural correlates of sensory and decision processes in auditory
+      object identification. Nature Neuroscience. 2004;7(3):295-301.
+    doi: 10.1038/nn1198
+    year: 2004
+    verified: false
+  aliases:
+  - speech in noise
+  - SPIN
+  - words in noise
+  - noise-vocoded and masked speech
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from LAN-SPIN-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: LAN-FIG
+  name:
+    en: Figurative language comprehension (metaphor and idiom)
+    zh: 比喻语言理解（隐喻与习语）
+  family: language
+  description:
+    en: >-
+      Metaphorical or idiomatic sentences are compared with literal sentences matched for structure and familiarity, with
+      a meaningfulness judgement. Metaphors elicit a larger N400 than literal sentences and engage left inferior frontal and
+      temporal regions beyond the literal-language response.
+    zh: >-
+      隐喻或习语句子与结构和熟悉度匹配的字面句子比较，做有意义性判断。隐喻比字面句子诱发更大的 N400，并在字面语言反应之外激活左额下回与颞叶。
+  markers:
+  - MK.N400
+  - MK.BOLD_left_IFG
+  - MK.BOLD_language_network
+  first_source:
+    citation: >-
+      Pynte J, Besson M, Faïta-Hainaut F, Poli J. The time-course of metaphor comprehension: an event-related potential study.
+      Brain and Language. 1996;55(3):293-316.
+    doi: 10.1006/brln.1996.0107
+    year: 1996
+    verified: false
+  aliases:
+  - metaphor comprehension
+  - idiom processing
+  - non-literal language
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from LAN-FIG-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: LAN-BRAIL
+  name:
+    en: Braille reading
+    zh: 盲文阅读
+  family: language
+  description:
+    en: >-
+      Blind participants read Braille words with the fingertip, compared with non-reading tactile discrimination of the same
+      dot patterns and with rest. In early-blind readers the task activates primary and extrastriate visual cortex, which
+      is deactivated in sighted controls.
+    zh: >-
+      盲人被试用指尖阅读盲文词，与对同样点阵的非阅读触觉辨别及静息比较。早盲阅读者中该任务激活初级和纹外视皮层，而明眼对照中这些区域反而抑制。
+  markers:
+  - MK.BOLD_visual_cortex
+  first_source:
+    citation: >-
+      Sadato N, Pascual-Leone A, Grafman J, Ibañez V, Deiber MP, Dold G, Hallett M. Activation of the primary visual cortex
+      by Braille reading in blind subjects. Nature. 1996;380(6574):526-528.
+    doi: 10.1038/380526a0
+    year: 1996
+    verified: false
+  aliases:
+  - Braille reading in blind readers
+  - tactile reading
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from LAN-BRAIL-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: LAN-SHADOW
+  name:
+    en: Speech shadowing
+    zh: 言语跟读
+  family: language
+  description:
+    en: >-
+      Heard pseudowords or sentences are repeated aloud as fast as possible while speech continues, compared with listening
+      alone and with delayed repetition. Shadowing engages the auditory-motor dorsal stream from superior temporal to premotor
+      cortex.
+    zh: >-
+      听到的假词或句子在言语继续播放时尽快出声复述，与单纯聆听及延迟复述比较。跟读激活从颞上到运动前区的听觉–运动背侧通路。
+  markers:
+  - MK.BOLD_language_network
+  - MK.BOLD_motor_network
+  first_source:
+    citation: >-
+      Peschke C, Ziegler W, Kappes J, Baumgaertner A. Auditory-motor integration during fast repetition: the neuronal correlates
+      of shadowing. NeuroImage. 2009;47(1):392-402.
+    doi: 10.1016/j.neuroimage.2009.03.061
+    year: 2009
+    verified: false
+  aliases:
+  - shadowing
+  - fast repetition of speech
+  - auditory-motor repetition
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from LAN-SHADOW-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: LAN-TONE
+  name:
+    en: Lexical tone perception
+    zh: 声调知觉
+  family: language
+  description:
+    en: >-
+      Native speakers of a tone language and non-tone-language speakers discriminate pitch patterns of syllables that are
+      lexical tones for the former, compared with discrimination of non-speech pitch patterns. Left frontal and temporal language
+      areas are engaged only when the pitch pattern is linguistically relevant to the listener.
+    zh: >-
+      声调语言母语者与非声调语言者辨别音节的音高模式（对前者是声调），并与对非言语音高模式的辨别比较。只有当音高模式对听者具有语言意义时才激活左额叶与颞叶语言区。
+  markers:
+  - MK.BOLD_language_network
+  - MK.BOLD_left_IFG
+  first_source:
+    citation: >-
+      Gandour J, Wong D, Hsieh L, Weinzapfel B, Van Lancker D, Hutchins GD. A crosslinguistic PET study of tone perception.
+      Journal of Cognitive Neuroscience. 2000;12(1):207-222.
+    doi: 10.1162/089892900561841
+    year: 2000
+    verified: false
+  aliases:
+  - Mandarin tone discrimination
+  - pitch pattern discrimination in speech
+  - tone language processing
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from LAN-TONE-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: LAN-SPROD
+  name:
+    en: Sentence production from pictures
+    zh: 看图句子产生
+  family: language
+  description:
+    en: >-
+      Participants describe animated scenes aloud as full sentences, as word lists or as single words, so that syntactic encoding
+      in production can be isolated. Sentence-level encoding engages left inferior frontal (Broca's) and posterior temporal
+      regions.
+    zh: >-
+      被试出声描述动画场景，分别用完整句子、词表或单个词，以分离产生中的句法编码。句子层面的编码激活左额下回（Broca 区）与后颞叶。
+  markers:
+  - MK.BOLD_left_IFG
+  - MK.BOLD_language_network
+  first_source:
+    citation: >-
+      Indefrey P, Brown CM, Hellwig F, Amunts K, Herzog H, Seitz RJ, Hagoort P. A neural correlate of syntactic encoding during
+      speech production. Proceedings of the National Academy of Sciences. 2001;98(10):5933-5936.
+    doi: 10.1073/pnas.101118098
+    year: 2001
+    verified: false
+  aliases:
+  - sentence generation
+  - syntactic encoding in production
+  - scene description
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from LAN-SPROD-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: LAN-SING
+  name:
+    en: Overt singing versus speaking
+    zh: 出声歌唱与说话
+  family: language
+  description:
+    en: >-
+      Words are spoken, sung, hummed or intoned aloud in alternating blocks, with passive listening as control. Singing engages
+      a bilateral network including right superior temporal and premotor regions beyond the left-lateralised speech network.
+    zh: >-
+      按组块交替出声说、唱、哼唱或吟诵词语，以被动聆听为对照。歌唱在左侧化的言语网络之外激活包括右颞上回与运动前区的双侧网络。
+  markers:
+  - MK.BOLD_auditory_cortex
+  - MK.BOLD_motor_network
+  first_source:
+    citation: >-
+      Özdemir E, Norton A, Schlaug G. Shared and distinct neural correlates of singing and speaking. NeuroImage. 2006;33(2):628-635.
+    doi: 10.1016/j.neuroimage.2006.07.013
+    year: 2006
+    verified: false
+  aliases:
+  - singing
+  - song production
+  - vocal music production
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from LAN-SING-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: EMO-AEST
+  name:
+    en: Aesthetic judgement
+    zh: 审美判断
+  family: emotion
+  description:
+    en: >-
+      Paintings or other images are judged as beautiful, neutral or ugly, with the categories defined by each participant's
+      own ratings. Medial orbitofrontal activity increases with judged beauty, and the late positive potential tracks aesthetic
+      valence.
+    zh: >-
+      对绘画或其他图像判断为美、中性或丑，类别由每位被试自己的评分定义。内侧眶额活动随判断的美感程度增强，晚期正电位反映审美效价。
+  markers:
+  - MK.BOLD_vmPFC_value
+  first_source:
+    citation: >-
+      Kawabata H, Zeki S. Neural correlates of beauty. Journal of Neurophysiology. 2004;91(4):1699-1705.
+    doi: 10.1152/jn.00696.2003
+    year: 2004
+    verified: false
+  aliases:
+  - beauty judgement
+  - aesthetic appreciation
+  - art viewing
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from EMO-AEST-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: EMO-AGGR
+  name:
+    en: Reactive aggression (provocation paradigms)
+    zh: 反应性攻击（挑衅范式）
+  family: emotion
+  description:
+    en: >-
+      A competitive reaction-time game against a putative opponent who sets increasingly severe punishments provokes the participant,
+      who in turn chooses the punishment for the opponent. Provocation engages dorsal anterior cingulate and insula, and retaliation
+      engages medial prefrontal and striatal regions.
+    zh: >-
+      与一个设置越来越重惩罚的假想对手进行反应时竞赛，激怒被试，被试再为对手选择惩罚。挑衅激活背侧前扣带与岛叶，报复激活内侧前额叶与纹状体。
+  markers:
+  - MK.BOLD_dACC
+  - MK.BOLD_anterior_insula
+  - MK.BOLD_striatum_reward
+  first_source:
+    citation: >-
+      Krämer UM, Jansma H, Tempelmann C, Münte TF. Tit-for-tat: the neural basis of reactive aggression. NeuroImage. 2007;38(1):203-211.
+    doi: 10.1016/j.neuroimage.2007.07.029
+    year: 2007
+    verified: false
+  aliases:
+  - Taylor aggression paradigm
+  - point subtraction aggression paradigm
+  - provocation and retaliation
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from EMO-AGGR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: EMO-CHILL
+  name:
+    en: Music-evoked chills
+    zh: 音乐诱发的战栗
+  family: emotion
+  description:
+    en: >-
+      Each participant brings music that reliably gives them chills, which is played alternately with another participant's
+      music as control while chills are reported. Chill intensity correlates with activity in ventral striatum, insula and
+      orbitofrontal cortex and with decreases in amygdala.
+    zh: >-
+      每位被试自带能可靠引起战栗的音乐，与另一位被试的音乐作为对照交替播放，同时报告战栗。战栗强度与腹侧纹状体、岛叶和眶额皮层活动增强及杏仁核活动降低相关。
+  markers:
+  - MK.BOLD_striatum_reward
+  - MK.BOLD_anterior_insula
+  first_source:
+    citation: >-
+      Blood AJ, Zatorre RJ. Intensely pleasurable responses to music correlate with activity in brain regions implicated in
+      reward and emotion. Proceedings of the National Academy of Sciences. 2001;98(20):11818-11823.
+    doi: 10.1073/pnas.191355898
+    year: 2001
+    verified: false
+  aliases:
+  - musical chills
+  - frisson
+  - intensely pleasurable music
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from EMO-CHILL-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: EMO-CONS
+  name:
+    en: Musical consonance and dissonance
+    zh: 音乐协和与不协和
+  family: emotion
+  description:
+    en: >-
+      A novel melody is harmonised at graded levels of dissonance and rated for pleasantness. Paralimbic regions (parahippocampal
+      gyrus, precuneus) respond to increasing dissonance and orbitofrontal and subcallosal regions to consonance, separating
+      valence from musical structure.
+    zh: >-
+      一段新旋律以分级的不协和程度配和声，并评定愉悦度。旁边缘区（海马旁回、楔前叶）随不协和增强而反应，眶额与胼胝体下区对协和反应，把效价与音乐结构分开。
+  markers:
+  - MK.BOLD_parahippocampal
+  - MK.BOLD_vmPFC_value
+  first_source:
+    citation: >-
+      Blood AJ, Zatorre RJ, Bermudez P, Evans AC. Emotional responses to pleasant and unpleasant music correlate with activity
+      in paralimbic brain regions. Nature Neuroscience. 1999;2(4):382-387.
+    doi: 10.1038/7299
+    year: 1999
+    verified: false
+  aliases:
+  - dissonance manipulation
+  - consonant vs dissonant melodies
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from EMO-CONS-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: EMO-ODOR
+  name:
+    en: Odour valence and intensity
+    zh: 气味效价与强度
+  family: emotion
+  description:
+    en: >-
+      Pleasant and unpleasant odours are delivered at low and high concentration and rated, so that valence and intensity
+      are manipulated independently. Amygdala activity follows intensity whereas orbitofrontal activity follows valence.
+    zh: >-
+      以低浓度和高浓度给予愉快和不愉快的气味并评定，使效价与强度独立操纵。杏仁核活动跟随强度，眶额活动跟随效价。
+  markers:
+  - MK.BOLD_amygdala
+  - MK.BOLD_olfactory_cortex
+  first_source:
+    citation: >-
+      Anderson AK, Christoff K, Stappen I, Panitz D, Ghahremani DG, Glover G, Gabrieli JD, Sobel N. Dissociated neural representations
+      of intensity and valence in human olfaction. Nature Neuroscience. 2003;6(2):196-202.
+    doi: 10.1038/nn1001
+    year: 2003
+    verified: false
+  aliases:
+  - hedonic odour
+  - pleasant vs unpleasant odours
+  - olfactory valence
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from EMO-ODOR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: EMO-BABY
+  name:
+    en: Baby schema (infant face cuteness)
+    zh: 婴儿图式（婴儿面孔可爱度）
+  family: emotion
+  description:
+    en: >-
+      Infant faces are manipulated to have higher or lower baby-schema features (round face, large eyes) and rated for cuteness.
+      Baby-schema features activate nucleus accumbens and fusiform regions, linking cuteness to reward and caregiving motivation.
+    zh: >-
+      婴儿面孔被处理成婴儿图式特征（圆脸、大眼）更强或更弱，并评定可爱度。婴儿图式特征激活伏隔核与梭状回，把可爱度与奖赏和照料动机联系起来。
+  markers:
+  - MK.BOLD_striatum_reward
+  - MK.BOLD_category_selective
+  first_source:
+    citation: >-
+      Glocker ML, Langleben DD, Ruparel K, Loughead JW, Valdez JN, Griffin MD, Sachser N, Gur RC. Baby schema modulates the
+      brain reward system in nulliparous women. Proceedings of the National Academy of Sciences. 2009;106(22):9115-9119.
+    doi: 10.1073/pnas.0811620106
+    year: 2009
+    verified: false
+  aliases:
+  - baby schema
+  - cuteness response
+  - infant faces
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from EMO-BABY-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: EMO-LOVE
+  name:
+    en: Romantic attachment (viewing a loved person)
+    zh: 浪漫依恋（观看所爱之人）
+  family: emotion
+  description:
+    en: >-
+      Photographs of the participant's romantic partner are viewed alternately with photographs of equally familiar friends.
+      The partner's face activates medial insula, anterior cingulate and striatal regions and deactivates prefrontal and amygdala
+      regions.
+    zh: >-
+      交替观看被试恋人的照片和同样熟悉的朋友的照片。恋人面孔激活内侧岛叶、前扣带与纹状体，抑制前额叶与杏仁核。
+  markers:
+  - MK.BOLD_anterior_insula
+  - MK.BOLD_striatum_reward
+  first_source:
+    citation: >-
+      Bartels A, Zeki S. The neural basis of romantic love. NeuroReport. 2000;11(17):3829-3834.
+    doi: 10.1097/00001756-200011270-00046
+    year: 2000
+    verified: false
+  aliases:
+  - romantic love fMRI
+  - partner face viewing
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from EMO-LOVE-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: SOC-TRAIT
+  name:
+    en: Facial trait judgement (trustworthiness)
+    zh: 面孔特质判断（可信度）
+  family: social
+  description:
+    en: >-
+      Faces previously rated for trustworthiness are viewed while the participant judges trustworthiness explicitly or performs
+      an unrelated judgement. Amygdala activity increases with untrustworthiness regardless of task, whereas superior temporal
+      and insular responses depend on the explicit judgement.
+    zh: >-
+      观看预先按可信度评定的面孔，被试显式判断可信度或做无关判断。杏仁核活动随不可信程度增强且与任务无关，而颞上与岛叶反应依赖于显式判断。
+  markers:
+  - MK.BOLD_amygdala
+  - MK.BOLD_pSTS
+  first_source:
+    citation: >-
+      Winston JS, Strange BA, O'Doherty J, Dolan RJ. Automatic and intentional brain responses during evaluation of trustworthiness
+      of faces. Nature Neuroscience. 2002;5(3):277-283.
+    doi: 10.1038/nn816
+    year: 2002
+    verified: false
+  aliases:
+  - face trustworthiness
+  - social face evaluation
+  - dominance judgement
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from SOC-TRAIT-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: SOC-MPG
+  name:
+    en: Competitive strategic games (matching pennies, rock-paper-scissors)
+    zh: 竞争性策略博弈（猜硬币、石头剪刀布）
+  family: social
+  description:
+    en: >-
+      A zero-sum guessing game is played against what the participant believes to be a human opponent or a computer following
+      a rule, with identical stimuli. Playing against a presumed intentional agent activates medial prefrontal cortex, and
+      feedback evokes outcome-related responses.
+    zh: >-
+      与被试认为是真人对手或按规则运行的电脑进行零和猜测博弈，刺激完全相同。与假定有意图的对手对弈激活内侧前额叶，反馈诱发结果相关反应。
+  markers:
+  - MK.BOLD_mPFC
+  first_source:
+    citation: >-
+      Gallagher HL, Jack AI, Roepstorff A, Frith CD. Imaging the intentional stance in a competitive game. NeuroImage. 2002;16(3):814-821.
+    doi: 10.1006/nimg.2002.1117
+    year: 2002
+    verified: false
+  aliases:
+  - matching pennies
+  - rock-paper-scissors
+  - intentional stance game
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from SOC-MPG-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: SOC-OBSL
+  name:
+    en: Observational learning from others' choices
+    zh: 观察他人选择的学习
+  family: social
+  description:
+    en: >-
+      The participant watches another player choose between options and receive outcomes, and later chooses between the same
+      options. Observed outcomes drive a vicarious prediction error in ventral striatum and the other's choices an action
+      prediction error in dorsolateral prefrontal cortex.
+    zh: >-
+      被试观看另一玩家在选项间选择并获得结果，之后自己在同样选项中选择。观察到的结果在腹侧纹状体驱动替代性预测误差，他人的选择在背外侧前额叶驱动动作预测误差。
+  markers:
+  - MK.BOLD_striatum_reward
+  - MK.BOLD_dlPFC
+  first_source:
+    citation: >-
+      Burke CJ, Tobler PN, Baddeley M, Schultz W. Neural mechanisms of observational learning. Proceedings of the National
+      Academy of Sciences. 2010;107(32):14431-14436.
+    doi: 10.1073/pnas.1003111107
+    year: 2010
+    verified: false
+  aliases:
+  - observational learning
+  - vicarious reinforcement learning
+  - social learning of value
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from SOC-OBSL-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: SOC-AGENCY
+  name:
+    en: Sense of agency (self- versus other-caused action feedback)
+    zh: 主体感（自我与他人引起的动作反馈）
+  family: social
+  description:
+    en: >-
+      The participant moves a joystick and sees a virtual hand whose movements are their own, partly distorted, or controlled
+      by another person, and attributes the action. Inferior parietal activity increases as the feedback departs from the
+      participant's own action, and insular activity when the action is felt as one's own.
+    zh: >-
+      被试操纵摇杆并看到一只虚拟手，其运动是自己的、部分被扭曲的或由他人控制的，被试判断动作归属。反馈越偏离自己的动作顶下小叶活动越强，感到动作属于自己时岛叶活动增强。
+  markers:
+  - MK.BOLD_premotor_parietal
+  - MK.BOLD_anterior_insula
+  first_source:
+    citation: >-
+      Farrer C, Frith CD. Experiencing oneself vs another person as being the cause of an action: the neural correlates of
+      the experience of agency. NeuroImage. 2002;15(3):596-603.
+    doi: 10.1006/nimg.2001.1009
+    year: 2002
+    verified: false
+  aliases:
+  - agency attribution
+  - self versus other action
+  - action feedback manipulation
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from SOC-AGENCY-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: SOC-STORY
+  name:
+    en: Speaker-listener neural coupling during storytelling
+    zh: 讲故事时的说者–听者神经耦合
+  family: social
+  description:
+    en: >-
+      One person tells an unrehearsed story in the scanner and others later listen to the recording; the listener's brain
+      activity is modelled from the speaker's. Coupling in auditory, linguistic and extralinguistic regions, sometimes anticipatory,
+      tracks the success of communication.
+    zh: >-
+      一人在扫描仪中讲述未经排练的故事，其他人随后收听录音；用说者的脑活动预测听者的脑活动。听觉、语言与超语言区的耦合（有时是预期性的）反映沟通的成功程度。
+  markers:
+  - MK.ISC
+  - MK.BOLD_language_network
+  first_source:
+    citation: >-
+      Stephens GJ, Silbert LJ, Hasson U. Speaker-listener neural coupling underlies successful communication. Proceedings
+      of the National Academy of Sciences. 2010;107(32):14425-14430.
+    doi: 10.1073/pnas.1008662107
+    year: 2010
+    verified: false
+  aliases:
+  - speaker-listener coupling
+  - narrative communication
+  - brain-to-brain coupling
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from SOC-STORY-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: SOC-HIER
+  name:
+    en: Social hierarchy (status) processing
+    zh: 社会等级（地位）加工
+  family: social
+  description:
+    en: >-
+      Players of higher or lower status than the participant are shown in a game context, in stable or unstable hierarchies.
+      Viewing a superior player engages occipito-parietal, striatal and ventrolateral prefrontal regions, and unstable hierarchies
+      additionally engage amygdala and medial prefrontal cortex.
+    zh: >-
+      在游戏情境中呈现地位高于或低于被试的玩家，等级稳定或不稳定。观看高地位玩家激活枕顶区、纹状体与腹外侧前额叶，不稳定等级另外激活杏仁核与内侧前额叶。
+  markers:
+  - MK.BOLD_striatum_reward
+  - MK.BOLD_amygdala
+  - MK.BOLD_mPFC
+  first_source:
+    citation: >-
+      Zink CF, Tong Y, Chen Q, Bassett DS, Stein JL, Meyer-Lindenberg A. Know your place: neural processing of social hierarchy
+      in humans. Neuron. 2008;58(2):273-283.
+    doi: 10.1016/j.neuron.2008.01.025
+    year: 2008
+    verified: false
+  aliases:
+  - social status
+  - social rank
+  - hierarchy viewing
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from SOC-HIER-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: SOC-ADVICE
+  name:
+    en: Advice taking and social reliability learning
+    zh: 采纳建议与社会可靠性学习
+  family: social
+  description:
+    en: >-
+      On each trial the participant chooses between two options whose reward probabilities drift, while a confederate's advice
+      about the correct option is shown and is itself reliable to a varying degree. Learning signals for reward and for the
+      advisor's reliability are carried by separate regions (striatum and anterior cingulate gyrus respectively).
+    zh: >-
+      每个试次被试在两个奖赏概率漂移的选项间选择，同时显示一名同谋者关于正确选项的建议，其可靠性本身也在变化。奖赏学习信号与建议者可靠性的学习信号由不同区域承载（分别是纹状体与前扣带回）。
+  markers:
+  - MK.BOLD_striatum_reward
+  - MK.BOLD_dACC
+  - MK.BOLD_mPFC
+  first_source:
+    citation: >-
+      Behrens TE, Hunt LT, Woolrich MW, Rushworth MF. Associative learning of social value. Nature. 2008;456(7219):245-249.
+    doi: 10.1038/nature07538
+    year: 2008
+    verified: false
+  aliases:
+  - advice taking
+  - confederate advice task
+  - social reward learning
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from SOC-ADVICE-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: STA-EXER
+  name:
+    en: Acute exercise and brain activity
+    zh: 急性运动与脑活动
+  family: state
+  description:
+    en: >-
+      A bout of moderate aerobic exercise is compared with rest, with brain activity measured during or shortly after exercise,
+      often during a cognitive task. Exercise increases prefrontal oxygenation during the task and shifts resting EEG power.
+    zh: >-
+      一段中等强度的有氧运动与静息比较，在运动中或运动后不久测量脑活动，常在认知任务中进行。运动增强任务中的前额叶氧合，并改变静息脑电功率。
+  markers:
+  - MK.HbO_prefrontal
+  first_source:
+    citation: >-
+      Yanagisawa H, Dan I, Tsuzuki D, Kato M, Okamoto M, Kyutoku Y, Soya H. Acute moderate exercise elicits increased dorsolateral
+      prefrontal activation and improves cognitive performance with Stroop test. NeuroImage. 2010;50(4):1702-1710.
+    doi: 10.1016/j.neuroimage.2009.12.023
+    year: 2010
+    verified: false
+  aliases:
+  - acute aerobic exercise
+  - exercise-cognition fNIRS
+  - post-exercise EEG
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from STA-EXER-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: STA-LUCID
+  name:
+    en: Lucid dreaming with pre-agreed signals
+    zh: 带预先约定信号的清醒梦
+  family: state
+  description:
+    en: >-
+      Participants trained in lucid dreaming signal the onset of lucidity during REM sleep with a pre-agreed pattern of eye
+      movements recorded in the electro-oculogram, which marks the lucid episode in the polysomnogram. Lucid REM shows increased
+      frontal gamma power and frontopolar activation relative to non-lucid REM.
+    zh: >-
+      受过清醒梦训练的被试在 REM 睡眠中用预先约定的眼动模式（眼电记录）标示清醒的开始，从而在多导睡眠图中标记清醒梦片段。清醒 REM 相对非清醒 REM 显示额区 γ 功率增强和额极激活。
+  markers:
+  - MK.gamma_power
+  - MK.alpha_posterior
+  first_source:
+    citation: >-
+      LaBerge SP, Nagel LE, Dement WC, Zarcone VP. Lucid dreaming verified by volitional communication during REM sleep. Perceptual
+      and Motor Skills. 1981;52(3):727-732.
+    doi: 10.2466/pms.1981.52.3.727
+    year: 1981
+    verified: false
+  aliases:
+  - lucid dreaming
+  - signal-verified lucid dream
+  - two-way dream communication
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from STA-LUCID-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: STA-ALC
+  name:
+    en: Acute alcohol administration
+    zh: 急性酒精给药
+  family: state
+  description:
+    en: >-
+      Alcohol is given orally or by intravenous clamp to a target blood level, compared with placebo, and brain activity is
+      recorded at rest or during a task. Alcohol increases striatal activity, reduces amygdala responses to threat and slows
+      resting EEG.
+    zh: >-
+      口服或静脉钳夹给予酒精至目标血液浓度，与安慰剂比较，在静息或任务中记录脑活动。酒精增强纹状体活动，降低杏仁核对威胁的反应，并使静息脑电减慢。
+  markers:
+  - MK.BOLD_striatum_reward
+  - MK.BOLD_amygdala
+  first_source:
+    citation: >-
+      Gilman JM, Ramchandani VA, Davis MB, Bjork JM, Hommer DW. Why we like to drink: a functional magnetic resonance imaging
+      study of the rewarding and anxiolytic effects of alcohol in humans. Journal of Neuroscience. 2008;28(18):4583-4591.
+    doi: 10.1523/JNEUROSCI.0086-08.2008
+    year: 2008
+    verified: false
+  aliases:
+  - alcohol infusion
+  - ethanol challenge
+  - alcohol and brain activity
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from STA-ALC-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: STA-KET
+  name:
+    en: Ketamine administration
+    zh: 氯胺酮给药
+  family: state
+  description:
+    en: >-
+      Subanaesthetic ketamine is infused against placebo in a crossover design and brain activity is recorded at rest or during
+      a task. Ketamine increases frontal and cingulate activity, reduces resting alpha and raises gamma power, modelling a
+      glutamatergic altered state.
+    zh: >-
+      以交叉设计静脉输注亚麻醉剂量氯胺酮与安慰剂，在静息或任务中记录脑活动。氯胺酮增强额叶与扣带活动，降低静息 α 并提高 γ 功率，模拟谷氨酸能的意识改变状态。
+  markers:
+  - MK.BOLD_dACC
+  - MK.BOLD_dlPFC
+  first_source:
+    citation: >-
+      Deakin JF, Lees J, McKie S, Hallak JE, Williams SR, Dursun SM. Glutamate and the neural basis of the subjective effects
+      of ketamine: a pharmaco-magnetic resonance imaging study. Archives of General Psychiatry. 2008;65(2):154-164.
+    doi: 10.1001/archgenpsychiatry.2007.37
+    year: 2008
+    verified: false
+  aliases:
+  - ketamine challenge
+  - NMDA antagonist state
+  - subanaesthetic ketamine
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from STA-KET-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: STM-CALOR
+  name:
+    en: Caloric vestibular stimulation
+    zh: 冷热前庭刺激
+  family: stimulation
+  description:
+    en: >-
+      Cold or warm water is irrigated into the external ear canal to stimulate the vestibular organ, producing nystagmus and
+      vertigo, and brain activity is compared with sham irrigation. The stimulation activates the parieto-insular vestibular
+      cortex, superior temporal and inferior parietal regions, mainly contralateral to the stimulated ear.
+    zh: >-
+      向外耳道灌注冷水或温水刺激前庭器官，产生眼震与眩晕，脑活动与假灌注比较。刺激激活顶岛前庭皮层、颞上与顶下区，主要在刺激耳的对侧。
+  markers:
+  - MK.BOLD_vestibular_cortex
+  first_source:
+    citation: >-
+      Bottini G, Sterzi R, Paulesu E, Vallar G, Cappa SF, Erminio F, Passingham RE, Frith CD, Frackowiak RS. Identification
+      of the central vestibular projections in man: a positron emission tomography activation study. Experimental Brain Research.
+      1994;99(1):164-169.
+    doi: 10.1007/BF00241421
+    year: 1994
+    verified: false
+  aliases:
+  - caloric stimulation
+  - cold-water irrigation
+  - vestibular activation by irrigation
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from STM-CALOR-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: STM-CIEP
+  name:
+    en: Electrically evoked auditory responses in cochlear implant users
+    zh: 人工耳蜗使用者的电诱发听觉响应
+  family: stimulation
+  description:
+    en: >-
+      Biphasic current pulses are delivered through the electrodes of a cochlear implant and auditory brainstem (or cortical)
+      responses are recorded with scalp EEG, with the stimulus artefact removed. Response amplitude grows with current level
+      and is used to set implant stimulation levels.
+    zh: >-
+      通过人工耳蜗电极给予双相电流脉冲，用头皮脑电记录听觉脑干（或皮层）响应并去除刺激伪迹。响应幅度随电流水平增大，用于设定植入体的刺激水平。
+  markers:
+  - MK.ABR
+  first_source:
+    citation: >-
+      Abbas PJ, Brown CJ. Electrically evoked auditory brainstem response: growth of response with current level. Hearing
+      Research. 1991;51(1):123-137.
+    doi: 10.1016/0378-5955(91)90011-W
+    year: 1991
+    verified: false
+  aliases:
+  - EABR
+  - electrically evoked auditory brainstem response
+  - cochlear implant evoked potentials
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from STM-CIEP-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: STM-LIGHT
+  name:
+    en: Light exposure (non-visual effects of light)
+    zh: 光照暴露（光的非视觉效应）
+  family: stimulation
+  description:
+    en: >-
+      Bright or monochromatic light is delivered for minutes before or during a cognitive task, compared with darkness or
+      dim light, and the effect on task-related brain activity is measured. Light increases thalamic and prefrontal responses
+      during the task, with the strongest effect for short-wavelength light.
+    zh: >-
+      在认知任务前或任务中给予数分钟的强光或单色光，与黑暗或暗光比较，测量对任务相关脑活动的影响。光增强任务中的丘脑与前额叶反应，短波长光效应最强。
+  markers:
+  - MK.BOLD_dlPFC
+  - MK.BOLD_frontoparietal
+  first_source:
+    citation: >-
+      Vandewalle G, Balteau E, Phillips C, Degueldre C, Moreau V, Sterpenich V, Albouy G, Darsaud A, Desseilles M, Dang-Vu
+      TT, Peigneux P, Luxen A, Dijk DJ, Maquet P. Daytime light exposure dynamically enhances brain responses. Current Biology.
+      2006;16(16):1616-1621.
+    doi: 10.1016/j.cub.2006.06.031
+    year: 2006
+    verified: false
+  aliases:
+  - bright light exposure
+  - blue light and cognition
+  - melanopsin-driven light effects
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from STM-LIGHT-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: STM-ACUP
+  name:
+    en: Acupuncture stimulation
+    zh: 针刺刺激
+  family: stimulation
+  description:
+    en: >-
+      Needles at classical acupuncture points are stimulated manually or electrically, compared with sham points or no stimulation,
+      while brain activity is recorded. Stimulation produces widespread modulation including deactivation of limbic and paralimbic
+      regions and activation of somatosensory and insular cortex.
+    zh: >-
+      在传统穴位进行手法或电针刺激，与假穴位或无刺激比较，同时记录脑活动。刺激产生广泛调节，包括边缘与旁边缘区的抑制以及体感与岛叶皮层的激活。
+  markers:
+  - MK.BOLD_stimulated_region
+  - MK.BOLD_anterior_insula
+  - MK.BOLD_amygdala
+  - MK.BOLD_hippocampus
+  first_source:
+    citation: >-
+      Wu MT, Hsieh JC, Xiong J, Yang CF, Pan HB, Chen YC, Tsai G, Rosen BR, Kwong KK. Central nervous pathway for acupuncture
+      stimulation: localization of processing with functional MR imaging of the brain - preliminary experience. Radiology.
+      1999;212(1):133-141.
+    doi: 10.1148/radiology.212.1.r99jl04133
+    year: 1999
+    verified: false
+  aliases:
+  - acupuncture fMRI
+  - electroacupuncture
+  - manual needling
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from STM-ACUP-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: MOT-PANT
+  name:
+    en: Tool-use pantomime (praxis)
+    zh: 工具使用的哑剧动作（实践能力）
+  family: motor
+  description:
+    en: >-
+      Participants pantomime the use of named or pictured tools, or imitate the experimenter's tool-use gestures, compared
+      with meaningless movements. The left parieto-premotor praxis network is engaged, mirroring the lesion sites of apraxia.
+    zh: >-
+      被试对命名或图示的工具做出使用动作的哑剧，或模仿实验者的工具使用手势，与无意义动作比较。激活左侧顶–运动前实践网络，与失用症的损伤部位对应。
+  markers:
+  - MK.BOLD_premotor_parietal
+  - MK.BOLD_motor_network
+  first_source:
+    citation: >-
+      Choi SH, Na DL, Kang E, Lee KM, Lee SW, Na DG. Functional magnetic resonance imaging during pantomiming tool-use gestures.
+      Experimental Brain Research. 2001;139(3):311-317.
+    doi: 10.1007/s002210100777
+    year: 2001
+    verified: false
+  aliases:
+  - pantomime of tool use
+  - praxis task
+  - imitation of tool use
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from MOT-PANT-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: IMG-EMO
+  name:
+    en: Script-driven emotional imagery
+    zh: 脚本引导的情绪想象
+  family: imagery
+  description:
+    en: >-
+      Personalised scripts describing a traumatic or neutral event from the participant's own life are read to them, and they
+      imagine the event vividly for a fixed period. Traumatic scripts activate amygdala, insula and anterior cingulate and
+      reduce medial prefrontal activity, most strongly in post-traumatic stress disorder.
+    zh: >-
+      向被试读出描述其亲身经历的创伤或中性事件的个人化脚本，被试在固定时段内生动想象该事件。创伤脚本激活杏仁核、岛叶与前扣带并降低内侧前额叶活动，在创伤后应激障碍中最明显。
+  markers:
+  - MK.BOLD_amygdala
+  - MK.BOLD_mPFC
+  first_source:
+    citation: >-
+      Rauch SL, van der Kolk BA, Fisler RE, Alpert NM, Orr SP, Savage CR, Fischman AJ, Jenike MA, Pitman RK. A symptom provocation
+      study of posttraumatic stress disorder using positron emission tomography and script-driven imagery. Archives of General
+      Psychiatry. 1996;53(5):380-387.
+    doi: 10.1001/archpsyc.1996.01830050014003
+    year: 1996
+    verified: false
+  aliases:
+  - script-driven imagery
+  - symptom provocation imagery
+  - personalised trauma script
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from IMG-EMO-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer
+- id: SSR-AV40
+  name:
+    en: 40-Hz audiovisual sensory stimulation
+    zh: 40 Hz 视听感觉刺激
+  family: steady_state
+  description:
+    en: >-
+      Light flicker and click trains are delivered together at 40 Hz for tens of minutes, alone or in combination, and the
+      entrained 40-Hz response is measured in EEG. The combined stimulation entrains gamma activity beyond visual cortex and
+      is being tested as an intervention in dementia.
+    zh: >-
+      以 40 Hz 同时给予光闪烁和咔嗒声串数十分钟，单独或组合，用脑电测量夹带的 40 Hz 响应。组合刺激在视皮层之外夹带 γ 活动，正被作为痴呆的干预手段测试。
+  markers:
+  - MK.SSVEP
+  - MK.ASSR
+  first_source:
+    citation: >-
+      He Q, Colon-Motas KM, Pybus AF, Piendel L, Seppa JK, Walker ML, Manzanares CM, Qiu D, Miocinovic S, Wood LB, Levey AI,
+      Lah JJ, Singer AC. A feasibility trial of gamma sensory flicker for patients with prodromal Alzheimer's disease. Alzheimer's
+      & Dementia: Translational Research & Clinical Interventions. 2021;7(1):e12178.
+    doi: 10.1002/trc2.12178
+    year: 2021
+    verified: false
+  aliases:
+  - gamma sensory stimulation
+  - 40 Hz light and sound
+  - GENUS
+  notes: >-
+    [maintainer sprint 8, 2026-12-03] New class from the sprint 8 gap analysis (D-086); class origin taken from SSR-AV40-001
+    (D-062).
+  status: draft
+  contributors:
+  - maintainer

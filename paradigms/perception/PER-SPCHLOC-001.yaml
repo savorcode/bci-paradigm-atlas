@@ -1,0 +1,51 @@
+schema_version: '0.2'
+id: PER-SPCHLOC-001
+class: PER-SPCHLOC
+name:
+  en: Speech versus tones and noise (fMRI block)
+  zh: 言语与纯音、噪声对比（功能磁共振组块）
+aliases:
+- speech localizer
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_auditory_cortex
+- MK.BOLD_language_network
+description:
+  en: >-
+    Words, pseudowords, reversed speech, tones and unstructured noise are presented in blocks with a simple detection task.
+    Superior temporal sulcus responds more to all speech-like sounds than to tones and noise, with a further word-specific
+    response in ventral temporal cortex.
+  zh: >-
+    按组块呈现词、假词、倒放言语、纯音和无结构噪声，做简单检测任务。颞上沟对所有类言语声音的反应强于纯音和噪声，腹侧颞叶还有词特异反应。
+protocol:
+  n_classes: 5
+  classes:
+  - words
+  - pseudowords
+  - reversed speech
+  - tones
+  - noise
+  cue: sound blocks; detection task
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): words, pseudowords and reversed speech contrasted with
+    tones and noise in blocks (Binder et al. 2000). No sibling protocol yet.
+first_source:
+  citation: >-
+    Binder JR, Frost JA, Hammeke TA, Bellgowan PS, Springer JA, Kaufman JN, Possing ET. Human temporal lobe activation by
+    speech and nonspeech sounds. Cerebral Cortex. 2000;10(5):512-528.
+  doi: 10.1093/cercor/10.5.512
+  year: 2000
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

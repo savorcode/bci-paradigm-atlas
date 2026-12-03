@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: ERR-EYEBL-001
+class: ERR-EYEBL
+name:
+  en: Delay eyeblink conditioning (PET)
+  zh: 延迟眨眼条件化（正电子发射断层）
+aliases:
+- tone-airpuff conditioning
+family: error
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- auditory
+- somatosensory
+markers:
+- MK.BOLD_motor_network
+- MK.BOLD_hippocampus
+description:
+  en: >-
+    A tone is paired with a corneal air puff in a delay procedure until conditioned blinks appear, and brain activity during
+    conditioning is compared with an unpaired pseudo-conditioning session. Learning-related changes occur in cerebellum, hippocampus
+    and striatum.
+  zh: >-
+    以延迟程序把纯音与角膜吹气配对直到出现条件性眨眼，比较条件化过程与非配对的假条件化会话的脑活动。学习相关变化出现在小脑、海马与纹状体。
+protocol:
+  n_classes: 2
+  classes:
+  - paired tone-airpuff (conditioning)
+  - unpaired (pseudo-conditioning)
+  cue: tone CS followed by air puff US; no instructed response
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): paired delay conditioning versus unpaired pseudo-conditioning
+    with a PET read-out (Logan & Grafton 1995). No sibling protocol yet.
+first_source:
+  citation: >-
+    Logan CG, Grafton ST. Functional anatomy of human eyeblink conditioning determined with regional cerebral glucose metabolism
+    and positron-emission tomography. Proceedings of the National Academy of Sciences. 1995;92(16):7500-7504.
+  doi: 10.1073/pnas.92.16.7500
+  year: 1995
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

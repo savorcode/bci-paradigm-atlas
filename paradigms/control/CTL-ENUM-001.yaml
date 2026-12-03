@@ -1,0 +1,46 @@
+schema_version: '0.2'
+id: CTL-ENUM-001
+class: CTL-ENUM
+name:
+  en: Lateralised enumeration with N2pc/CDA read-out
+  zh: 偏侧化计数与 N2pc/CDA 读出
+aliases:
+- subitizing ERP
+family: control
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.N2pc
+- MK.CDA
+description:
+  en: >-
+    Arrays of one to eight items are flashed in the cued hemifield with matched items in the other hemifield, and the participant
+    reports the number. Contralateral ERP components increase with set size up to about three or four items and then plateau,
+    marking the capacity limit of subitizing.
+  zh: >-
+    在提示的半视野闪现 1–8 个项目，另一半视野有匹配项目，被试报告数量。对侧 ERP 成分随集合大小增大到约 3–4 个后趋于平台，反映感数的容量上限。
+protocol:
+  classes:
+  - set sizes 1-8
+  cue: arrow cue to one hemifield, then bilateral arrays; number report
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): lateralised arrays of 1-8 items with contralateral N2pc/CDA
+    read-out (Ester et al. 2012). No sibling protocol yet.
+first_source:
+  citation: >-
+    Ester EF, Drew T, Klee D, Vogel EK, Awh E. Neural measures reveal a fixed item limit in subitizing. Journal of Neuroscience.
+    2012;32(21):7169-7177.
+  doi: 10.1523/JNEUROSCI.1218-12.2012
+  year: 2012
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

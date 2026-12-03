@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: EMO-AGGR-001
+class: EMO-AGGR
+name:
+  en: Taylor aggression paradigm (fMRI)
+  zh: Taylor 攻击范式（功能磁共振）
+aliases:
+- TAP fMRI
+family: emotion
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+- somatosensory
+markers:
+- MK.BOLD_dACC
+- MK.BOLD_anterior_insula
+- MK.BOLD_striatum_reward
+description:
+  en: >-
+    A reaction-time competition against a fictitious opponent includes a decision phase in which the participant selects the
+    punishment for the opponent, an outcome phase, and provocation by the opponent's escalating punishment choices. Provocation
+    engages dorsal anterior cingulate and insula, and retaliatory punishment engages medial prefrontal and striatal regions.
+  zh: >-
+    与虚构对手的反应时竞赛包含被试为对手选择惩罚的决定阶段、结果阶段，以及对手不断升级的惩罚带来的挑衅。挑衅激活背侧前扣带与岛叶，报复性惩罚激活内侧前额叶与纹状体。
+protocol:
+  n_classes: 2
+  classes:
+  - high provocation
+  - low provocation
+  cue: opponent's punishment selection shown, reaction-time trial, participant's punishment selection
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): Taylor aggression paradigm with high and low provocation
+    and an fMRI read-out of decision and outcome phases (Krämer et al. 2007). No sibling protocol yet.
+first_source:
+  citation: >-
+    Krämer UM, Jansma H, Tempelmann C, Münte TF. Tit-for-tat: the neural basis of reactive aggression. NeuroImage. 2007;38(1):203-211.
+  doi: 10.1016/j.neuroimage.2007.07.029
+  year: 2007
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: MOT-SACC-003
+class: MOT-SACC
+name:
+  en: Gap and overlap saccade paradigm
+  zh: 间隙与重叠眼跳范式
+aliases:
+- gap paradigm
+- express saccades
+- gap-overlap task
+family: motor
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.presaccadic_potential
+description:
+  en: >-
+    The fixation point is extinguished shortly before the peripheral target appears (gap), stays on (overlap), or goes off
+    with target onset. Saccade latency is shortest in the gap condition, with express saccades, and presaccadic potentials
+    differ between conditions.
+  zh: >-
+    注视点在周边目标出现前不久熄灭（间隙）、保持亮着（重叠）或与目标同时熄灭。间隙条件下眼跳潜伏期最短并出现快速眼跳，各条件的眼跳前电位不同。
+protocol:
+  n_classes: 3
+  classes:
+  - gap
+  - step
+  - overlap
+  cue: fixation offset timing relative to target onset
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 3: the timing of fixation offset relative to target onset (gap, step, overlap) defines the conditions, instead
+    of a single visually guided saccade (MOT-SACC-001) (Saslow 1967, behavioural origin, D-031).
+first_source:
+  citation: >-
+    Saslow MG. Effects of components of displacement-step stimuli upon latency for saccadic eye movement. Journal of the Optical
+    Society of America. 1967;57(8):1024-1029.
+  doi: 10.1364/JOSA.57.001024
+  year: 1967
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

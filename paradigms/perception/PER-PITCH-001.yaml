@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: PER-PITCH-001
+class: PER-PITCH
+name:
+  en: Pitch onset response to iterated rippled noise (MEG)
+  zh: 迭代波纹噪声的音高起始响应（脑磁）
+aliases:
+- pitch onset response
+- POR
+family: perception
+bci_category:
+- none
+recording_modality:
+- MEG
+- EEG
+stimulus_modality:
+- auditory
+markers:
+- MK.N1_auditory
+description:
+  en: >-
+    Continuous noise changes into iterated rippled noise of the same spectrum at a given moment, so that a pitch appears without
+    any change in energy. The transition evokes a pitch onset response whose latency decreases with pitch salience and whose
+    source lies in lateral Heschl's gyrus.
+  zh: >-
+    连续噪声在某一时刻变为频谱相同的迭代波纹噪声，音高出现而能量不变。该转变诱发音高起始响应，其潜伏期随音高显著度缩短，源位于外侧 Heschl 回。
+protocol:
+  n_classes: 2
+  classes:
+  - noise to pitch transition
+  - noise continuation
+  cue: continuous noise with transitions to iterated rippled noise; passive listening
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): noise-to-pitch transitions of iterated rippled noise with
+    a pitch-onset-response read-out in MEG (Krumbholz et al. 2003). Sibling PER-PITCH-002 uses blocked pitch versus noise
+    stimulation with an fMRI read-out (criterion 3).
+first_source:
+  citation: >-
+    Krumbholz K, Patterson RD, Seither-Preisler A, Lammertmann C, Lütkenhöner B. Neuromagnetic evidence for a pitch processing
+    center in Heschl's gyrus. Cerebral Cortex. 2003;13(7):765-772.
+  doi: 10.1093/cercor/13.7.765
+  year: 2003
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

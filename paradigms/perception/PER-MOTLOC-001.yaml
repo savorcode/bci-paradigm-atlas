@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-MOTLOC-001
+class: PER-MOTLOC
+name:
+  en: Moving versus stationary dots (MT localiser)
+  zh: 运动与静止点（MT 定位）
+aliases:
+- MT/V5 localizer
+family: perception
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+description:
+  en: >-
+    A field of small squares moves coherently in alternating blocks and is held stationary in the others while the participant
+    fixates. The contrast localises the motion-selective area MT/V5 at the occipito-temporal junction.
+  zh: >-
+    小方块场按组块交替作一致运动或保持静止，被试注视中心。该对比在枕颞交界处定位运动选择区 MT/V5。
+protocol:
+  n_classes: 2
+  classes:
+  - moving dots
+  - stationary dots
+  cue: dot field in motion or stationary; fixation
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): moving versus stationary dot blocks to localise MT/V5
+    (Zeki et al. 1991). No sibling protocol yet.
+first_source:
+  citation: >-
+    Zeki S, Watson JD, Lueck CJ, Friston KJ, Kennard C, Frackowiak RS. A direct demonstration of functional specialization
+    in human visual cortex. Journal of Neuroscience. 1991;11(3):641-649.
+  doi: 10.1523/JNEUROSCI.11-03-00641.1991
+  year: 1991
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

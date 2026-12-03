@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: PER-TGI-001
+class: PER-TGI
+name:
+  en: Thermal grill illusion (PET)
+  zh: 热栅错觉（正电子发射断层）
+aliases:
+- thermal grill
+family: perception
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_dACC
+- MK.BOLD_anterior_insula
+description:
+  en: >-
+    The palm rests on a grill of alternating warm (40 °C) and cool (20 °C) bars, or on the warm or cool bars alone, in separate
+    scans. Only the interlaced condition is painful, and only it activates anterior cingulate cortex, whereas insula responds
+    to all thermal conditions.
+  zh: >-
+    手掌放在温（40 °C）与凉（20 °C）交错的栅条上，或分别只放在温条或凉条上，分次扫描。只有交错条件产生疼痛，也只有它激活前扣带皮层，而岛叶对所有温度条件都有反应。
+protocol:
+  n_classes: 3
+  classes:
+  - interlaced warm and cool (illusion)
+  - warm only
+  - cool only
+  cue: hand placed on the grill for the scan duration
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): interlaced warm-cool grill versus warm-only and cool-only
+    grills with a PET read-out (Craig et al. 1996). No sibling protocol yet.
+first_source:
+  citation: >-
+    Craig AD, Reiman EM, Evans A, Bushnell MC. Functional imaging of an illusion of pain. Nature. 1996;384(6606):258-260.
+  doi: 10.1038/384258a0
+  year: 1996
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: ERR-PIT-001
+class: ERR-PIT
+name:
+  en: Specific and general Pavlovian-instrumental transfer (fMRI)
+  zh: 特异与一般巴甫洛夫–工具性迁移（功能磁共振）
+aliases:
+- PIT fMRI
+family: error
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+- auditory
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_amygdala
+description:
+  en: >-
+    A Pavlovian cue is paired with a reward, an instrumental response is trained for the same reward, and in a transfer test
+    the cue is presented while the participant responds in extinction. The cue increases instrumental responding, with nucleus
+    accumbens and amygdala activity during the transfer.
+  zh: >-
+    先把巴甫洛夫线索与奖赏配对，再训练获得同一奖赏的工具性反应，迁移测试中在消退反应期间呈现线索。线索增强工具性反应，迁移时伴伏隔核与杏仁核活动。
+protocol:
+  n_classes: 2
+  classes:
+  - cue paired with reward (CS+)
+  - unpaired cue (CS-)
+  cue: Pavlovian conditioning phase, instrumental phase, then transfer test with cues during responding
+  paradigm_timing: block
+  feedback: discrete
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): three-phase Pavlovian, instrumental and transfer design
+    with an fMRI read-out of the transfer phase (Talmi et al. 2008). No sibling protocol yet.
+first_source:
+  citation: >-
+    Talmi D, Seymour B, Dayan P, Dolan RJ. Human Pavlovian-instrumental transfer. Journal of Neuroscience. 2008;28(2):360-368.
+  doi: 10.1523/JNEUROSCI.4028-07.2008
+  year: 2008
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

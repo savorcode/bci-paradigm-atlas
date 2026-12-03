@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: EMO-LOVE-001
+class: EMO-LOVE
+name:
+  en: Partner versus friend face viewing (fMRI)
+  zh: 恋人与朋友面孔观看（功能磁共振）
+aliases:
+- romantic love fMRI
+family: emotion
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_anterior_insula
+- MK.BOLD_striatum_reward
+description:
+  en: >-
+    Photographs of the romantic partner alternate in blocks with photographs of three friends of the same sex as the partner
+    and similar familiarity. The partner condition activates medial insula, anterior cingulate, caudate and putamen and deactivates
+    posterior cingulate, amygdala and prefrontal regions.
+  zh: >-
+    恋人的照片与三位与恋人同性别、熟悉度相近的朋友的照片按组块交替。恋人条件激活内侧岛叶、前扣带、尾状核与壳核，抑制后扣带、杏仁核与前额叶。
+protocol:
+  n_classes: 2
+  classes:
+  - partner face
+  - friend face
+  cue: photographs shown for a fixed duration; passive viewing
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): partner versus familiar-friend photographs in blocks (Bartels
+    & Zeki 2000). No sibling protocol yet.
+first_source:
+  citation: >-
+    Bartels A, Zeki S. The neural basis of romantic love. NeuroReport. 2000;11(17):3829-3834.
+  doi: 10.1097/00001756-200011270-00046
+  year: 2000
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

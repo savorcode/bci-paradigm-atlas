@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: MEM-PHON-001
+class: MEM-PHON
+name:
+  en: Letter memory versus Korean-letter memory and rhyme judgement (PET)
+  zh: 英文字母记忆、韩文字母记忆与押韵判断（正电子发射断层）
+aliases:
+- phonological loop PET
+family: memory
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_left_IFG
+- MK.BOLD_language_network
+description:
+  en: >-
+    English letters or unfamiliar Korean letters are held across a delay and matched to a probe, and in a third task letters
+    are judged for rhyme without being stored. Subtracting the tasks separates the phonological store in the left supramarginal
+    gyrus from subvocal rehearsal in Broca's area.
+  zh: >-
+    英文字母或陌生的韩文字母在延迟后与探测匹配，第三个任务只对字母作押韵判断而不存储。任务相减把左缘上回的语音存储与 Broca 区的默读复述分开。
+protocol:
+  n_classes: 3
+  classes:
+  - English letter memory
+  - Korean letter memory
+  - rhyme judgement
+  cue: visual letter strings; probe matching or rhyme decision
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): letter memory, non-phonological letter memory and rhyme
+    judgement contrasted under PET (Paulesu, Frith & Frackowiak 1993). No sibling protocol yet.
+first_source:
+  citation: >-
+    Paulesu E, Frith CD, Frackowiak RS. The neural correlates of the verbal component of working memory. Nature. 1993;362(6418):342-345.
+  doi: 10.1038/362342a0
+  year: 1993
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: CTL-HAYL-001
+class: CTL-HAYL
+name:
+  en: Hayling initiation and suppression (PET)
+  zh: Hayling 启动与抑制（正电子发射断层）
+aliases:
+- Hayling PET
+family: control
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- auditory
+- cognitive_task
+markers:
+- MK.BOLD_left_IFG
+description:
+  en: >-
+    Sentences with the final word missing are read to the participant, who completes them with a fitting word in initiation
+    blocks and with an unrelated word in suppression blocks, with a repetition control. Suppression activates left inferior
+    frontal cortex beyond initiation.
+  zh: >-
+    向被试读出缺末词的句子，启动组块用合适的词补全，抑制组块用无关的词补全，并设复述对照。抑制在启动之外激活左额下回。
+protocol:
+  n_classes: 3
+  classes:
+  - initiation
+  - suppression
+  - repetition control
+  cue: spoken incomplete sentence; spoken completion
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): spoken sentence completion with initiation and suppression
+    blocks and a PET read-out (Nathaniel-James, Fletcher & Frith 1997). No sibling protocol yet.
+first_source:
+  citation: >-
+    Nathaniel-James DA, Fletcher P, Frith CD. The functional anatomy of verbal initiation and suppression using the Hayling
+    Test. Neuropsychologia. 1997;35(4):559-566.
+  doi: 10.1016/S0028-3932(96)00104-2
+  year: 1997
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

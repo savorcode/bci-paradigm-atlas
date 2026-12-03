@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: MEM-MISINF-001
+class: MEM-MISINF
+name:
+  en: Misinformation paradigm with fMRI at encoding
+  zh: 编码期功能磁共振的误导信息范式
+aliases:
+- misinformation fMRI
+family: memory
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_hippocampus
+description:
+  en: >-
+    Slide-show events are encoded in the scanner, a second slide show later presents some details changed (misinformation),
+    and a source-memory test asks which version was in the original event. Encoding activity in hippocampus and perirhinal
+    cortex during both phases predicts whether the original or the misinformation is later remembered.
+  zh: >-
+    在扫描仪中编码幻灯片事件，稍后第二组幻灯片把部分细节改变（误导信息），来源记忆测试询问哪个版本出现在原事件中。两个阶段中海马与鼻周皮层的编码活动预测后来记住的是原信息还是误导信息。
+protocol:
+  n_classes: 2
+  classes:
+  - true memory (original detail)
+  - false memory (misinformation reported)
+  cue: two slide shows of the same events with changed details; later source test
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): original and misinformation slide shows both encoded under
+    fMRI with a later source test (Okado & Stark 2005). No sibling protocol yet.
+first_source:
+  citation: >-
+    Okado Y, Stark CE. Neural activity during encoding predicts false memories created by misinformation. Learning & Memory.
+    2005;12(1):3-11.
+  doi: 10.1101/lm.87605
+  year: 2005
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

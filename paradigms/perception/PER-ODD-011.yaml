@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-ODD-011
+class: PER-ODD
+name:
+  en: Region-based P300 speller
+  zh: 区域式 P300 拼写器
+aliases:
+- region-based paradigm
+- two-level speller
+family: perception
+bci_category:
+- reactive
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.P3b
+description:
+  en: >-
+    Characters are grouped into seven regions of the screen that flash as wholes; after a region is selected its characters
+    are redistributed over the regions and a second selection identifies the character. The two-level coding reduces adjacency
+    and crowding errors of the matrix speller.
+  zh: >-
+    字符分成屏幕上的七个区域，各区域整体闪烁；选中某区域后，其字符重新分配到各区域，第二次选择确定字符。两级编码减少了矩阵拼写器的邻近与拥挤错误。
+protocol:
+  classes:
+  - seven regions, then characters within the selected region
+  cue: seven screen regions flashing in random order in two selection levels
+  stimulus_coding: region flashing, two-level selection
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Criterion 2: a two-level region-flashing code replaces row/column flashing (PER-ODD-003) and single-item flashing (PER-ODD-007)
+    (Fazel-Rezai & Abhari 2009).
+first_source:
+  citation: >-
+    Fazel-Rezai R, Abhari K. A region-based P300 speller for brain-computer interface. Canadian Journal of Electrical and
+    Computer Engineering. 2009;34(3):81-85.
+  doi: 10.1109/CJECE.2009.5443854
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

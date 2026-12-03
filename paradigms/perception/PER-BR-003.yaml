@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-BR-003
+class: PER-BR
+name:
+  en: Necker cube reversals with ERP
+  zh: Necker 立方体翻转与 ERP
+aliases:
+- ambiguous figure reversal ERP
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.P1_visual
+- MK.P3b
+description:
+  en: >-
+    A Necker cube is presented intermittently and the participant reports whether its perceived orientation has reversed since
+    the previous presentation. Reversal trials show an early occipital difference and a later positivity relative to stable-percept
+    trials.
+  zh: >-
+    间断呈现 Necker 立方体，被试报告其知觉朝向是否相对上一次呈现发生了翻转。翻转试次相对稳定知觉试次显示早期枕区差异和晚期正波。
+protocol:
+  n_classes: 2
+  classes:
+  - perceptual reversal
+  - stable percept
+  cue: intermittent Necker cube presentations; reversal report
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: a single ambiguous figure shown intermittently to both eyes, instead of dichoptic rivalry (PER-BR-001) or
+    frequency-tagged rivalry (PER-BR-002) (Kornmeier & Bach 2004).
+first_source:
+  citation: >-
+    Kornmeier J, Bach M. Early neural activity in Necker-cube reversal: evidence for low-level processing of a gestalt phenomenon.
+    Psychophysiology. 2004;41(1):1-8.
+  doi: 10.1046/j.1469-8986.2003.00126.x
+  year: 2004
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

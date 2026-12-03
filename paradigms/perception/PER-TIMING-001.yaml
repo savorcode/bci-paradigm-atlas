@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: PER-TIMING-001
+class: PER-TIMING
+name:
+  en: Duration reproduction (CNV timing)
+  zh: 时距复现（CNV 计时）
+aliases:
+- temporal reproduction
+- duration production
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+- visual
+markers:
+- MK.CNV
+description:
+  en: >-
+    A target interval is presented and the participant reproduces it by pressing a key when the same time has elapsed, under
+    a motor-timing control. The CNV over the supplementary motor area rises during the interval and reaches a higher amplitude
+    for longer reproduced durations.
+  zh: >-
+    呈现目标时距，被试在感觉同样时间过去后按键复现，并设运动计时对照。辅助运动区的 CNV 在时距内上升，复现时距越长幅度越大。
+protocol:
+  n_classes: 2
+  classes:
+  - short interval
+  - long interval
+  cue: standard interval marked by tones or flashes, then reproduction by key press
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): reproduction of a presented interval by a key press with
+    the CNV read out over the supplementary motor area (Macar, Vidal & Casini 1999). Sibling PER-TIMING-002 is temporal bisection,
+    a categorical judgement without reproduction (criterion 1).
+first_source:
+  citation: >-
+    Macar F, Vidal F, Casini L. The supplementary motor area in motor and sensory timing: evidence from slow brain potential
+    changes. Experimental Brain Research. 1999;125(3):271-280.
+  doi: 10.1007/s002210050683
+  year: 1999
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

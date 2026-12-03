@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: SSR-ASSR-003
+class: SSR-ASSR
+name:
+  en: Multiple simultaneous ASSR (MASTER)
+  zh: 多重同时听觉稳态响应（MASTER）
+aliases:
+- MASTER
+- multiple ASSR
+family: steady_state
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+markers:
+- MK.ASSR
+description:
+  en: >-
+    Several carrier tones, each amplitude-modulated at its own rate near 80-100 Hz, are presented simultaneously to both ears,
+    and the response at each modulation frequency is extracted. The technique assesses hearing at several frequencies in one
+    recording.
+  zh: >-
+    多个载波音各以 80–100 Hz 附近自己的速率调幅，同时呈现给双耳，提取每个调制频率上的响应。该技术在一次记录中评估多个频率的听力。
+protocol:
+  classes:
+  - carrier frequencies, each with its own modulation rate
+  cue: simultaneous amplitude-modulated tones; passive listening
+  stimulus_coding: one modulation frequency per carrier
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Criteria 1, 2: several carriers with distinct modulation rates presented at once, instead of a single stream at about
+    40 Hz (SSR-ASSR-001) (John et al. 1998).
+first_source:
+  citation: >-
+    John MS, Lins OG, Boucher BL, Picton TW. Multiple auditory steady-state responses (MASTER): stimulus and recording parameters.
+    Audiology. 1998;37(2):59-82.
+  doi: 10.3109/00206099809072962
+  year: 1998
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

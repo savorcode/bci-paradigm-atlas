@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: STM-ACUP-002
+class: STM-ACUP
+name:
+  en: Manual acupuncture needling (fMRI)
+  zh: 手法针刺（功能磁共振）
+aliases:
+- manual acupuncture fMRI
+family: stimulation
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_amygdala
+- MK.BOLD_hippocampus
+description:
+  en: >-
+    Needles at an acupoint are manipulated manually in blocks, compared with superficial tactile stimulation, while fMRI is
+    acquired. Manual needling that produces the characteristic sensation deactivates limbic and subcortical structures including
+    amygdala and hippocampus.
+  zh: >-
+    按组块对穴位上的针进行手法捻转，与浅表触觉刺激比较，同时采集功能磁共振。产生特征性针感的手法针刺抑制包括杏仁核与海马在内的边缘和皮层下结构。
+protocol:
+  n_classes: 2
+  classes:
+  - manual needling
+  - superficial tactile control
+  cue: needle manipulation in blocks
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 2: manual needle manipulation producing the characteristic sensation instead of electrical stimulation through
+    the needles (STM-ACUP-001), with a limbic deactivation read-out (Hui et al. 2000).
+first_source:
+  citation: >-
+    Hui KK, Liu J, Makris N, Gollub RL, Chen AJ, Moore CI, Kennedy DN, Rosen BR, Kwong KK. Acupuncture modulates the limbic
+    system and subcortical gray structures of the human brain: evidence from fMRI studies in normal subjects. Human Brain
+    Mapping. 2000;9(1):13-25.
+  doi: 10.1002/(SICI)1097-0193(2000)9:1<13::AID-HBM2>3.0.CO;2-F
+  year: 2000
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

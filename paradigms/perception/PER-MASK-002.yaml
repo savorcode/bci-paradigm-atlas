@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-MASK-002
+class: PER-MASK
+name:
+  en: Metacontrast masking with visibility ratings
+  zh: 元对比掩蔽与可见度评定
+aliases:
+- metacontrast masking ERP
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.VAN
+- MK.P3b
+description:
+  en: >-
+    A target disc is followed by a non-overlapping annulus mask at varying stimulus onset asynchronies, and the participant
+    rates target visibility. Target visibility follows a U-shaped function of the asynchrony, and ERP components separate
+    visibility from mask-related processing.
+  zh: >-
+    靶圆盘之后以不同刺激起始异步呈现不重叠的环形掩蔽，被试评定靶的可见度。可见度随异步呈 U 形，ERP 成分把可见度与掩蔽相关加工分开。
+protocol:
+  n_classes: 2
+  classes:
+  - target seen
+  - target unseen
+  cue: target disc followed by an annulus mask at variable SOA; visibility rating
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the mask surrounds the target without overlapping it (metacontrast) instead of a pattern mask at the target
+    location (PER-MASK-001) (Railo & Koivisto 2009).
+first_source:
+  citation: >-
+    Railo H, Koivisto M. The electrophysiological correlates of stimulus visibility and metacontrast masking. Consciousness
+    and Cognition. 2009;18(3):794-803.
+  doi: 10.1016/j.concog.2009.01.006
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

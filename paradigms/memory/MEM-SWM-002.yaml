@@ -1,0 +1,51 @@
+schema_version: '0.2'
+id: MEM-SWM-002
+class: MEM-SWM
+name:
+  en: Oculomotor delayed response (memory-guided saccade with fMRI)
+  zh: 眼动延迟反应（记忆引导眼跳与功能磁共振）
+aliases:
+- spatial delayed response
+- ODR task
+family: memory
+bci_category:
+- none
+recording_modality:
+- fMRI
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_oculomotor
+- MK.BOLD_dlPFC
+description:
+  en: >-
+    A peripheral target is flashed, its location is held in memory across a delay while fixating, and a saccade is then made
+    to the remembered location, compared with visually guided saccades. Delay-period activity in dorsolateral prefrontal and
+    parietal cortex maintains the spatial location.
+  zh: >-
+    短暂闪现周边目标，注视期间在延迟中记住其位置，然后向记忆位置作眼跳，并与视觉引导眼跳比较。延迟期背外侧前额叶与顶叶活动保持空间位置。
+protocol:
+  n_classes: 2
+  classes:
+  - memory-guided saccade
+  - visually guided saccade
+  cue: brief peripheral target, delay with fixation, go signal
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criteria 1, 2: a single remembered location is reported by a saccade after a delay, instead of a sequence of block positions
+    reproduced by tapping (MEM-SWM-001) (Sweeney et al. 1996). Overlaps MOT-SACC-002 by design: here the delay period is the
+    read-out, there the saccade.
+first_source:
+  citation: >-
+    Sweeney JA, Mintun MA, Kwee S, Wiseman MB, Brown DL, Rosenberg DR, Carl JR. Positron emission tomography study of voluntary
+    saccadic eye movements and spatial working memory. Journal of Neurophysiology. 1996;75(1):454-468.
+  doi: 10.1152/jn.1996.75.1.454
+  year: 1996
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

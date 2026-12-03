@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-PITCH-002
+class: PER-PITCH
+name:
+  en: Pitch versus noise block contrast (fMRI)
+  zh: 音高与噪声组块对比（功能磁共振）
+aliases:
+- temporal pitch fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_auditory_cortex
+description:
+  en: >-
+    Blocks of iterated rippled noise with fixed pitch, with varying pitch (melody) and spectrally matched noise are presented
+    during passive listening. Pitch activates lateral Heschl's gyrus beyond the noise response, and melody additionally engages
+    planum polare and superior temporal gyrus.
+  zh: >-
+    被动聆听时按组块呈现固定音高、变化音高（旋律）的迭代波纹噪声和频谱匹配的噪声。音高在噪声反应之外激活外侧 Heschl 回，旋律进一步激活颞极平面与颞上回。
+protocol:
+  n_classes: 3
+  classes:
+  - noise
+  - fixed pitch
+  - melody
+  cue: sound blocks; passive listening
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 3: blocked presentation of noise, fixed-pitch and melody conditions instead of single transitions (PER-PITCH-001),
+    with a haemodynamic read-out (Patterson et al. 2002).
+first_source:
+  citation: >-
+    Patterson RD, Uppenkamp S, Johnsrude IS, Griffiths TD. The processing of temporal pitch and melody information in auditory
+    cortex. Neuron. 2002;36(4):767-776.
+  doi: 10.1016/S0896-6273(02)01060-7
+  year: 2002
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

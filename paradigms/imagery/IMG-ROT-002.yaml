@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: IMG-ROT-002
+class: IMG-ROT
+name:
+  en: Hand laterality judgement (implicit motor imagery)
+  zh: 手的左右判断（内隐运动想象）
+aliases:
+- hand laterality task
+- mental rotation of hands
+family: imagery
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_motor_network
+- MK.BOLD_frontoparietal
+description:
+  en: >-
+    Pictures of left or right hands in various orientations are shown and the participant judges which hand is shown, which
+    requires mentally rotating their own hand into the depicted posture. The judgement engages motor and premotor cortex in
+    addition to parietal regions.
+  zh: >-
+    呈现不同朝向的左手或右手图片，被试判断是哪只手，这需要在心里把自己的手转到图示姿势。该判断在顶叶之外激活运动与运动前皮层。
+protocol:
+  n_classes: 2
+  classes:
+  - left hand
+  - right hand
+  cue: hand pictures at various orientations; laterality response
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the rotated stimuli are body parts (hands) judged for laterality, which engages implicit motor imagery, instead
+    of abstract block figures (IMG-ROT-001) (Parsons et al. 1995).
+first_source:
+  citation: >-
+    Parsons LM, Fox PT, Downs JH, Glass T, Hirsch TB, Martin CC, Jerabek PA, Lancaster JL. Use of implicit motor imagery for
+    visual shape discrimination as revealed by PET. Nature. 1995;375(6526):54-58.
+  doi: 10.1038/375054a0
+  year: 1995
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

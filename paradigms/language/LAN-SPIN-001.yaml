@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: LAN-SPIN-001
+class: LAN-SPIN
+name:
+  en: Word identification across signal-to-noise ratios (fMRI)
+  zh: 多信噪比下的词识别（功能磁共振）
+aliases:
+- words in noise fMRI
+family: language
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_auditory_cortex
+- MK.BOLD_language_network
+description:
+  en: >-
+    Spoken words are presented in noise at several signal-to-noise ratios and the listener identifies the word on each trial.
+    Superior temporal activity follows the acoustic signal while anterior temporal and inferior frontal activity follows identification
+    accuracy and decision difficulty.
+  zh: >-
+    在多种信噪比的噪声中呈现口语词，听者逐试次识别。颞上活动跟随声学信号，而前颞叶与额下回活动跟随识别正确率和决策难度。
+protocol:
+  classes:
+  - signal-to-noise ratio levels
+  cue: single spoken word in noise; forced-choice identification
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): single-word identification at parametrically varied signal-to-noise
+    ratios with an fMRI read-out (Binder et al. 2004). Sibling LAN-SPIN-002 uses continuous speech in noise with an envelope-tracking
+    read-out (criteria 2, 3).
+first_source:
+  citation: >-
+    Binder JR, Liebenthal E, Possing ET, Medler DA, Ward BD. Neural correlates of sensory and decision processes in auditory
+    object identification. Nature Neuroscience. 2004;7(3):295-301.
+  doi: 10.1038/nn1198
+  year: 2004
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

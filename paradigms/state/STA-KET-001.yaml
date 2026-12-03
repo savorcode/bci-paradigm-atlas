@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: STA-KET-001
+class: STA-KET
+name:
+  en: Subanaesthetic ketamine infusion with pharmacological MRI
+  zh: 亚麻醉剂量氯胺酮输注与药理磁共振
+aliases:
+- ketamine phMRI
+family: state
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- pharmacological
+markers:
+- MK.BOLD_dACC
+- MK.BOLD_dlPFC
+description:
+  en: >-
+    Ketamine is infused intravenously at a subanaesthetic dose against saline in a crossover design and the BOLD signal is
+    followed over the infusion. Ketamine produces widespread increases in cortical signal, most strongly in anterior cingulate
+    and prefrontal cortex.
+  zh: >-
+    以交叉设计静脉输注亚麻醉剂量氯胺酮或生理盐水，并在输注期间追踪 BOLD 信号。氯胺酮产生广泛的皮层信号增强，在前扣带与前额叶最强。
+protocol:
+  n_classes: 2
+  classes:
+  - ketamine
+  - saline
+  cue: intravenous infusion during continuous scanning
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): subanaesthetic ketamine versus saline with a continuous
+    pharmacological MRI read-out (Deakin et al. 2008). No sibling protocol yet.
+first_source:
+  citation: >-
+    Deakin JF, Lees J, McKie S, Hallak JE, Williams SR, Dursun SM. Glutamate and the neural basis of the subjective effects
+    of ketamine: a pharmaco-magnetic resonance imaging study. Archives of General Psychiatry. 2008;65(2):154-164.
+  doi: 10.1001/archgenpsychiatry.2007.37
+  year: 2008
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

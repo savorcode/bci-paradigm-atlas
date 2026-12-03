@@ -1,0 +1,45 @@
+schema_version: '0.2'
+id: PER-PLAC-002
+class: PER-PLAC
+name:
+  en: Placebo modulation of laser-evoked potentials
+  zh: 安慰剂对激光诱发电位的调节
+aliases:
+- placebo LEP
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- somatosensory
+markers:
+- MK.LEP
+description:
+  en: >-
+    Laser heat pulses are delivered to a placebo-treated and a control skin site after a conditioning manipulation, and the
+    laser-evoked potential is compared between sites. Placebo reduces the N2-P2 amplitude together with pain ratings.
+  zh: >-
+    条件化操纵后，向安慰剂处理部位和对照部位施加激光热脉冲，比较两部位的激光诱发电位。安慰剂降低 N2–P2 幅度和疼痛评分。
+protocol:
+  n_classes: 2
+  classes:
+  - placebo site
+  - control site
+  cue: laser heat pulses to the two sites in separate blocks
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the painful stimulus is a brief laser pulse and the read-out the stimulus-locked LEP, instead of the sustained
+    thermal/electric stimulation and haemodynamic read-out of PER-PLAC-001 (Wager, Matre & Casey 2006).
+first_source:
+  citation: >-
+    Wager TD, Matre D, Casey KL. Placebo effects in laser-evoked pain potentials. Brain, Behavior, and Immunity. 2006;20(3):219-230.
+  doi: 10.1016/j.bbi.2006.01.007
+  year: 2006
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

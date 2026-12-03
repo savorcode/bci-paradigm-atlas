@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-LIPR-001
+class: PER-LIPR
+name:
+  en: Silent lip-reading versus static face
+  zh: 无声唇读与静止面孔
+aliases:
+- silent lipreading fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_auditory_cortex
+- MK.BOLD_pSTS
+description:
+  en: >-
+    A face silently mouths numbers in some blocks and remains still in others, and the participant silently repeats the numbers.
+    Auditory cortex in the superior temporal gyrus and posterior superior temporal sulcus are activated by the silent visual
+    speech.
+  zh: >-
+    面孔在部分组块中无声地说出数字，在其他组块中保持静止，被试默念数字。无声视觉言语激活颞上回的听觉皮层和后颞上沟。
+protocol:
+  n_classes: 2
+  classes:
+  - silent speech
+  - static face
+  cue: video of a face mouthing numbers or still; silent repetition
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): silent mouthing of numbers versus a static face in blocks
+    (Calvert et al. 1997). No sibling protocol yet.
+first_source:
+  citation: >-
+    Calvert GA, Bullmore ET, Brammer MJ, Campbell R, Williams SC, McGuire PK, Woodruff PW, Iversen SD, David AS. Activation
+    of auditory cortex during silent lipreading. Science. 1997;276(5312):593-596.
+  doi: 10.1126/science.276.5312.593
+  year: 1997
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

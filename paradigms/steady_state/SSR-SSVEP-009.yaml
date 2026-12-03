@@ -1,0 +1,46 @@
+schema_version: '0.2'
+id: SSR-SSVEP-009
+class: SSR-SSVEP
+name:
+  en: Multiple-frequency sequential coding SSVEP BCI
+  zh: 多频率序列编码 SSVEP 脑机接口
+aliases:
+- MFSC
+- sequential frequency coding
+family: steady_state
+bci_category:
+- reactive
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.SSVEP
+description:
+  en: >-
+    Each target flickers with a sequence of two or more frequencies within one trial, so that a small set of frequencies codes
+    many targets. The target is identified from the order of frequencies detected in successive time windows.
+  zh: >-
+    每个目标在一个试次内以两个或多个频率的序列闪烁，用少量频率编码多个目标。根据连续时间窗中检测到的频率顺序识别目标。
+protocol:
+  classes:
+  - one target per frequency sequence
+  cue: targets flickering with sequential frequency codes
+  stimulus_coding: multiple-frequency sequential coding
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Criterion 2 (coding scheme): a temporal sequence of frequencies per target replaces single-frequency coding (SSR-SSVEP-002)
+    and joint frequency-phase coding (SSR-SSVEP-005) (Zhang et al. 2012).
+first_source:
+  citation: >-
+    Zhang Y, Xu P, Liu T, Hu J, Zhang R, Yao D. Multiple frequencies sequential coding for SSVEP-based brain-computer interface.
+    PLoS ONE. 2012;7(3):e29519.
+  doi: 10.1371/journal.pone.0029519
+  year: 2012
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-VECT-001
+class: PER-VECT
+name:
+  en: Object-motion versus self-motion percept of optic flow
+  zh: 光流的物体运动与自身运动知觉
+aliases:
+- vection fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+- MK.BOLD_vestibular_cortex
+description:
+  en: >-
+    A rotating optic-flow pattern is viewed continuously and the participant reports whether it is perceived as a moving object
+    or as self-rotation; the two percept periods are compared. Self-motion periods show increased activity in parieto-insular
+    vestibular cortex and decreased activity in visual motion areas.
+  zh: >-
+    被试连续观看旋转的光流图案，报告知觉为物体运动还是自身旋转，比较两种知觉时段。自身运动时段顶岛前庭皮层活动增强，视觉运动区活动降低。
+protocol:
+  n_classes: 2
+  classes:
+  - self-motion percept
+  - object-motion percept
+  cue: continuous large-field rotating pattern; button press at each percept switch
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): spontaneous alternation between object-motion and self-motion
+    percepts of the same optic flow, analysed by percept period (Kleinschmidt et al. 2002). No sibling protocol yet.
+first_source:
+  citation: >-
+    Kleinschmidt A, Thilo KV, Büchel C, Gresty MA, Bronstein AM, Frackowiak RSJ. Neural correlates of visual-motion perception
+    as object- or self-motion. NeuroImage. 2002;16(4):873-882.
+  doi: 10.1006/nimg.2002.1181
+  year: 2002
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

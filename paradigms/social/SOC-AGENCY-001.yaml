@@ -1,0 +1,51 @@
+schema_version: '0.2'
+id: SOC-AGENCY-001
+class: SOC-AGENCY
+name:
+  en: Virtual-hand agency attribution (PET)
+  zh: 虚拟手的主体归属（正电子发射断层）
+aliases:
+- agency attribution PET
+family: social
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- visual
+- motor_execution
+markers:
+- MK.BOLD_premotor_parietal
+- MK.BOLD_anterior_insula
+description:
+  en: >-
+    The participant moves a joystick and watches a virtual hand that follows their movement, follows it with an angular distortion,
+    or is driven by the experimenter, and judges who caused the movement. Right inferior parietal activity rises as the feedback
+    departs from the own movement, and insular activity when the movement is attributed to oneself.
+  zh: >-
+    被试操纵摇杆并观看一只虚拟手，它或跟随自己的运动、或带角度偏差地跟随、或由实验者驱动，被试判断动作由谁引起。反馈越偏离自身运动右顶下小叶活动越强，动作归于自己时岛叶活动增强。
+protocol:
+  n_classes: 3
+  classes:
+  - own movement
+  - distorted own movement
+  - other's movement
+  cue: joystick movement with a virtual hand on screen; attribution judgement
+  paradigm_timing: block
+  feedback: continuous
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): own, distorted and other-driven virtual-hand feedback
+    with attribution judgements (Farrer & Frith 2002). No sibling protocol yet.
+first_source:
+  citation: >-
+    Farrer C, Frith CD. Experiencing oneself vs another person as being the cause of an action: the neural correlates of the
+    experience of agency. NeuroImage. 2002;15(3):596-603.
+  doi: 10.1006/nimg.2001.1009
+  year: 2002
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

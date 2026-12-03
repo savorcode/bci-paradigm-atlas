@@ -1,0 +1,46 @@
+schema_version: '0.2'
+id: LAN-FIG-002
+class: LAN-FIG
+name:
+  en: Metaphoric versus literal sentence judgement (fMRI)
+  zh: 隐喻与字面句子判断（功能磁共振）
+aliases:
+- metaphor fMRI
+family: language
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_left_IFG
+- MK.BOLD_language_network
+description:
+  en: >-
+    Metaphoric and literal sentences of the same structure are read and judged for positive or negative connotation. Metaphors
+    additionally engage left inferior frontal and left temporal regions.
+  zh: >-
+    阅读结构相同的隐喻句和字面句，判断其含义是褒是贬。隐喻另外激活左额下回与左颞叶。
+protocol:
+  n_classes: 2
+  classes:
+  - metaphoric sentences
+  - literal sentences
+  cue: whole sentences; connotation judgement
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criteria 1, 3: whole-sentence presentation with a connotation judgement and an fMRI contrast of metaphoric versus literal
+    sentences, instead of word-by-word reading for the N400 (LAN-FIG-001) (Rapp et al. 2004).
+first_source:
+  citation: >-
+    Rapp AM, Leube DT, Erb M, Grodd W, Kircher TT. Neural correlates of metaphor processing. Cognitive Brain Research. 2004;20(3):395-402.
+  doi: 10.1016/j.cogbrainres.2004.03.017
+  year: 2004
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography corrected (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer
