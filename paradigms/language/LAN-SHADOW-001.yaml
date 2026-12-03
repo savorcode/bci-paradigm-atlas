@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: LAN-SHADOW-001
+class: LAN-SHADOW
+name:
+  en: Pseudoword shadowing versus listening (fMRI)
+  zh: 假词跟读与聆听（功能磁共振）
+aliases:
+- shadowing fMRI
+family: language
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_language_network
+- MK.BOLD_motor_network
+description:
+  en: >-
+    Pseudowords are heard and repeated aloud immediately (shadowing) or after a delay, and compared with passive listening.
+    Immediate repetition engages the dorsal auditory-motor stream including the left posterior temporal, parietal operculum
+    and premotor cortex.
+  zh: >-
+    听到假词后立即出声复述（跟读）或延迟复述，与被动聆听比较。立即复述激活包括左后颞叶、顶盖与运动前区的背侧听觉–运动通路。
+protocol:
+  n_classes: 3
+  classes:
+  - immediate shadowing
+  - delayed repetition
+  - listening
+  cue: spoken pseudowords; overt repetition
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): immediate versus delayed repetition of pseudowords with
+    a listening control (Peschke et al. 2009). No sibling protocol yet.
+first_source:
+  citation: >-
+    Peschke C, Ziegler W, Kappes J, Baumgaertner A. Auditory-motor integration during fast repetition: the neuronal correlates
+    of shadowing. NeuroImage. 2009;47(1):392-402.
+  doi: 10.1016/j.neuroimage.2009.03.061
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

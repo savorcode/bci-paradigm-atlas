@@ -1,0 +1,6 @@
+proposed_class,name_en,closest_existing,reason_not_built,note
+LAN-NWR,Nonword repetition,LAN-PHA,no confident earliest neural source,search fMRI phonological working memory with pseudowords (e.g. Strand et al. 2008)
+CTL-DSST,Digit symbol substitution test,CTL-SW,no confident earliest neural source,fNIRS/fMRI studies exist; find origin
+CTL-CGT,Cambridge gamble task,CTL-IGT,possible overlap with CTL-IGT and CTL-BART,decide under D-058 whether a separate class is needed
+STA-PHARM,Other pharmacological challenges (caffeine; hypoxia),STA-ALC; STA-KET,no confident earliest source,candidates for January
+PER-TONIC-003,Capsaicin-induced tonic pain,PER-TONIC,carried from sprint 7 proposals,needs first source search

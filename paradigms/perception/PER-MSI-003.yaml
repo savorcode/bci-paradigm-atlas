@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: PER-MSI-003
+class: PER-MSI
+name:
+  en: Sound-induced flash illusion with ERP
+  zh: 声音诱发闪光错觉与 ERP
+aliases:
+- double-flash illusion
+- fission illusion
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+- auditory
+markers:
+- MK.AV_interaction_ERP
+description:
+  en: >-
+    A single flash accompanied by two beeps is often perceived as two flashes, and trials are sorted by whether the illusion
+    occurred. Illusory double-flash trials show an early audiovisual interaction over occipital cortex that is absent on non-illusion
+    trials.
+  zh: >-
+    伴随两声蜂鸣的单次闪光常被知觉为两次闪光，试次按错觉是否发生分类。出现错觉的试次在枕区显示早期视听交互，未出现错觉的试次则没有。
+protocol:
+  n_classes: 2
+  classes:
+  - illusion (two flashes perceived)
+  - no illusion
+  cue: one flash with two beeps; report of number of flashes
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criteria 1, 2: a single flash paired with two beeps and trials sorted by the illusory percept, instead of McGurk speech
+    (PER-MSI-001) or additive-model tone-flash combinations (PER-MSI-002) (Mishra et al. 2007).
+first_source:
+  citation: >-
+    Mishra J, Martinez A, Sejnowski TJ, Hillyard SA. Early cross-modal interactions in auditory and visual cortex underlie
+    a sound-induced visual illusion. Journal of Neuroscience. 2007;27(15):4120-4131.
+  doi: 10.1523/JNEUROSCI.4912-06.2007
+  year: 2007
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

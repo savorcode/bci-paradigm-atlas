@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: MEM-RSPAN-001
+class: MEM-RSPAN
+name:
+  en: Running span (report the last items) with PET
+  zh: 运行广度（报告最后几项）与正电子发射断层
+aliases:
+- running memory span PET
+family: memory
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_dlPFC
+- MK.BOLD_frontoparietal
+description:
+  en: >-
+    Spoken consonant lists of unpredictable length are presented and the last four items must be reported, compared with a
+    fixed-length span task. The continuous updating demand activates dorsolateral prefrontal cortex beyond the maintenance
+    network.
+  zh: >-
+    呈现长度不可预测的口语辅音列表，须报告最后四项，与固定长度的广度任务比较。持续更新的要求在保持网络之外激活背外侧前额叶。
+protocol:
+  n_classes: 2
+  classes:
+  - running span (last four items)
+  - fixed span control
+  cue: spoken letter lists; recall of the final items
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): running span with unpredictable list length contrasted
+    with fixed-length span under PET (Salmon et al. 1996). No sibling protocol yet.
+first_source:
+  citation: >-
+    Salmon E, Van der Linden M, Collette F, Delfiore G, Maquet P, Degueldre C, Luxen A, Franck G. Regional brain activity
+    during working memory tasks. Brain. 1996;119(5):1617-1625.
+  doi: 10.1093/brain/119.5.1617
+  year: 1996
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

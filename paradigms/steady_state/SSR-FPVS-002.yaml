@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: SSR-FPVS-002
+class: SSR-FPVS
+name:
+  en: FPVS face categorisation in natural-image streams
+  zh: 自然图像流中的 FPVS 面孔分类
+aliases:
+- generic face categorisation FPVS
+family: steady_state
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.FPVS_oddball
+description:
+  en: >-
+    Natural images of objects are shown at a fast fixed rate with a face inserted at every fifth position, so that face-selective
+    responses appear at the face frequency. The response quantifies generic face categorisation across widely varying images.
+  zh: >-
+    以快速固定速率呈现物体的自然图像，每第五张插入一张面孔，面孔选择性反应出现在面孔频率。该反应量化跨多样图像的一般面孔分类。
+protocol:
+  n_classes: 2
+  classes:
+  - base-rate object images
+  - oddball face images
+  cue: image stream at 6 Hz with faces at 1.2 Hz; fixation task
+  stimulus_coding: face category at the oddball frequency
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Criterion 1: the oddball category is faces among objects (generic categorisation) rather than a different face identity
+    among identical faces (SSR-FPVS-001) (Rossion et al. 2015).
+first_source:
+  citation: >-
+    Rossion B, Torfs K, Jacques C, Liu-Shuang J. Fast periodic presentation of natural images reveals a robust face-selective
+    electrophysiological response in the human brain. Journal of Vision. 2015;15(1):18.
+  doi: 10.1167/15.1.18
+  year: 2015
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

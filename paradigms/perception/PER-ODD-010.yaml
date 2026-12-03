@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-ODD-010
+class: PER-ODD
+name:
+  en: P300 speller with famous-face flashing
+  zh: 名人面孔闪烁的 P300 拼写器
+aliases:
+- face-flashing speller
+- faces speller
+family: perception
+bci_category:
+- reactive
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.P3b
+- MK.N170
+description:
+  en: >-
+    In a row/column matrix speller the flashing of characters is replaced by superimposing famous faces on them, so that each
+    attended flash evokes face-specific components (N170, N400f) in addition to the P300. The additional components raise
+    single-trial classification accuracy.
+  zh: >-
+    在行/列矩阵拼写器中，字符的闪烁改为在字符上叠加名人面孔，使被注意的闪烁在 P300 之外诱发面孔特异成分（N170、N400f）。这些附加成分提高单试次分类正确率。
+protocol:
+  classes:
+  - characters of the matrix
+  cue: character matrix with famous faces superimposed on rows and columns in random order
+  stimulus_coding: row/column face flashing
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Criterion 2: the flash stimulus is a famous face superimposed on the characters instead of an intensification (PER-ODD-003),
+    adding face-specific components to the read-out (Kaufmann et al. 2011).
+first_source:
+  citation: >-
+    Kaufmann T, Schulz SM, Grünzinger C, Kübler A. Flashing characters with famous faces improves ERP-based brain-computer
+    interface performance. Journal of Neural Engineering. 2011;8(5):056016.
+  doi: 10.1088/1741-2560/8/5/056016
+  year: 2011
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

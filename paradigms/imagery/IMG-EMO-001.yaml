@@ -1,0 +1,51 @@
+schema_version: '0.2'
+id: IMG-EMO-001
+class: IMG-EMO
+name:
+  en: Personalised trauma versus neutral script imagery (PET)
+  zh: 个人化创伤与中性脚本想象（正电子发射断层）
+aliases:
+- symptom provocation PET
+family: imagery
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- auditory
+- mental_imagery
+markers:
+- MK.BOLD_amygdala
+- MK.BOLD_mPFC
+description:
+  en: >-
+    Scripts of the participant's own traumatic and neutral experiences are read aloud and then imagined for 30 s each, in
+    separate scans, with heart rate recorded. Traumatic imagery increases blood flow in right limbic, paralimbic and visual
+    regions and decreases it in left inferior frontal cortex.
+  zh: >-
+    在不同扫描中朗读被试亲身的创伤与中性经历脚本，随后各想象 30 s，同时记录心率。创伤想象增加右侧边缘、旁边缘与视觉区的血流，降低左额下回的血流。
+protocol:
+  n_classes: 2
+  classes:
+  - traumatic script imagery
+  - neutral script imagery
+  cue: recorded personalised script, then imagery period
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): personalised traumatic versus neutral scripts followed
+    by imagery periods with a PET read-out (Rauch et al. 1996). No sibling protocol yet.
+first_source:
+  citation: >-
+    Rauch SL, van der Kolk BA, Fisler RE, Alpert NM, Orr SP, Savage CR, Fischman AJ, Jenike MA, Pitman RK. A symptom provocation
+    study of posttraumatic stress disorder using positron emission tomography and script-driven imagery. Archives of General
+    Psychiatry. 1996;53(5):380-387.
+  doi: 10.1001/archpsyc.1996.01830050014003
+  year: 1996
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

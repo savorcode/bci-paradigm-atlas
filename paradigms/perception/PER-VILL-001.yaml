@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: PER-VILL-001
+class: PER-VILL
+name:
+  en: Müller-Lyer illusion judgement (fMRI)
+  zh: Müller-Lyer 错觉判断（功能磁共振）
+aliases:
+- Müller-Lyer fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+- MK.BOLD_frontoparietal
+description:
+  en: >-
+    Müller-Lyer figures and control figures with the same shaft are shown and participants judge the position of a mark relative
+    to the midpoint (landmark judgement) or perform a non-spatial control judgement. Illusion-related activity in lateral
+    occipital and superior parietal cortex is separated from the spatial judgement itself.
+  zh: >-
+    呈现 Müller-Lyer 图形和同样线段的对照图形，被试判断刻痕相对中点的位置（地标判断）或做非空间对照判断。外侧枕叶与顶上小叶的错觉相关活动与空间判断本身分开。
+protocol:
+  n_classes: 4
+  classes:
+  - illusion figure, spatial judgement
+  - control figure, spatial judgement
+  - illusion figure, control judgement
+  - control figure, control judgement
+  cue: line figures with arrowheads; two-choice judgement
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): Müller-Lyer versus control figures crossed with spatial
+    and non-spatial judgements in fMRI (Weidner & Fink 2007). No sibling protocol yet.
+first_source:
+  citation: >-
+    Weidner R, Fink GR. The neural mechanisms underlying the Müller-Lyer illusion and its interaction with visuospatial judgments.
+    Cerebral Cortex. 2007;17(4):878-884.
+  doi: 10.1093/cercor/bhk042
+  year: 2007
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

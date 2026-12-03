@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: MEM-TEST-001
+class: MEM-TEST
+name:
+  en: Retrieval practice versus restudy (fMRI)
+  zh: 提取练习与重学（功能磁共振）
+aliases:
+- testing effect fMRI
+family: memory
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_hippocampus
+- MK.BOLD_mPFC
+description:
+  en: >-
+    Word pairs are studied and then either restudied or practised by cued recall in the scanner, and a final cued-recall test
+    follows after a delay. Retrieval-practice trials that lead to later retention engage hippocampus, medial prefrontal and
+    lateral temporal cortex more than restudy.
+  zh: >-
+    学习词对后在扫描仪中要么重学，要么通过线索回忆练习，延迟后进行最终线索回忆测试。导致后来保持的提取练习试次比重学更强地激活海马、内侧前额叶与外侧颞叶。
+protocol:
+  n_classes: 2
+  classes:
+  - retrieval practice
+  - restudy
+  cue: word pairs; cue-only trials for retrieval practice, full pairs for restudy; final cued recall
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): retrieval practice versus restudy of word pairs under
+    fMRI with a delayed final test (Wing, Marsh & Cabeza 2013). No sibling protocol yet.
+first_source:
+  citation: >-
+    Wing EA, Marsh EJ, Cabeza R. Neural correlates of retrieval-based memory enhancement: an fMRI study of the testing effect.
+    Neuropsychologia. 2013;51(12):2360-2370.
+  doi: 10.1016/j.neuropsychologia.2013.04.004
+  year: 2013
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

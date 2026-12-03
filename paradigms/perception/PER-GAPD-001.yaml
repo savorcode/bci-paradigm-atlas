@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-GAPD-001
+class: PER-GAPD
+name:
+  en: Gap detection in noise (gap-evoked N1-P2)
+  zh: 噪声中的间隙检测（间隙诱发 N1–P2）
+aliases:
+- gap-evoked potential
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+markers:
+- MK.N1_auditory
+- MK.P2_auditory
+description:
+  en: >-
+    Silent gaps of varying duration are inserted into continuous broadband noise and the participant presses a button on detecting
+    a gap. Gaps at and above threshold evoke an N1-P2 complex whose amplitude grows with gap duration.
+  zh: >-
+    在连续宽带噪声中插入时长不同的静音间隙，被试检测到间隙时按键。阈限及以上的间隙诱发 N1–P2 复合波，幅度随间隙时长增大。
+protocol:
+  n_classes: 2
+  classes:
+  - gap present
+  - no gap
+  cue: continuous noise with occasional gaps of 2-50 ms; button press on detection
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): gaps of varying duration in continuous noise with a gap-evoked
+    N1-P2 read-out (Michalewski et al. 2005). No sibling protocol yet.
+first_source:
+  citation: >-
+    Michalewski HJ, Starr A, Nguyen TT, Kong YY, Zeng FG. Auditory temporal processes in normal-hearing individuals and in
+    patients with auditory neuropathy. Clinical Neurophysiology. 2005;116(3):669-680.
+  doi: 10.1016/j.clinph.2004.09.027
+  year: 2005
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

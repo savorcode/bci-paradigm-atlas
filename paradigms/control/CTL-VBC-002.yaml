@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: CTL-VBC-002
+class: CTL-VBC
+name:
+  en: Food choice with health and taste ratings (self-control)
+  zh: 带健康与口味评定的食物选择（自我控制）
+aliases:
+- dietary self-control task
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_vmPFC_value
+- MK.BOLD_dlPFC
+description:
+  en: >-
+    Food items are first rated for taste and health, then on each trial the participant chooses whether to eat the shown item
+    instead of a reference item. Ventromedial prefrontal value signals reflect taste in everyone and health in self-controllers,
+    with dorsolateral prefrontal modulation on self-control trials.
+  zh: >-
+    先对食物评定口味和健康程度，然后每个试次选择是否吃所示食物而非参照食物。腹内侧前额叶价值信号在所有人中反映口味，在自控者中还反映健康，自控试次伴背外侧前额叶调节。
+protocol:
+  n_classes: 2
+  classes:
+  - accept item
+  - reject item
+  cue: food picture; yes/no choice against a reference item after taste and health ratings
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criteria 1, 2: binary accept/reject choices against a reference item with separate taste and health ratings, instead of
+    the incentive-compatible bidding of CTL-VBC-001 (Hare, Camerer & Rangel 2009).
+first_source:
+  citation: >-
+    Hare TA, Camerer CF, Rangel A. Self-control in decision-making involves modulation of the vmPFC valuation system. Science.
+    2009;324(5927):646-648.
+  doi: 10.1126/science.1168450
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

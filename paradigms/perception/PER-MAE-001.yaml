@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-MAE-001
+class: PER-MAE
+name:
+  en: Motion aftereffect in area MT (fMRI)
+  zh: MT 区的运动后效（功能磁共振）
+aliases:
+- waterfall illusion fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+description:
+  en: >-
+    Expanding or contracting rings are viewed for tens of seconds and then replaced by a stationary pattern; the aftereffect
+    period is compared with a stationary pattern after bidirectional (non-adapting) motion. MT/V5 activity remains elevated
+    during the aftereffect and decays with the reported illusion.
+  zh: >-
+    观看扩张或收缩的环数十秒后换为静止图案，后效时段与双向（不产生适应）运动后的静止图案比较。MT/V5 活动在后效期间保持升高，并随报告的错觉衰减。
+protocol:
+  n_classes: 2
+  classes:
+  - stationary after unidirectional adaptation (aftereffect)
+  - stationary after bidirectional motion (control)
+  cue: adapting motion for 40 s, then a stationary test pattern
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): unidirectional versus bidirectional adaptation followed
+    by a stationary test with an MT read-out (Tootell et al. 1995). No sibling protocol yet.
+first_source:
+  citation: >-
+    Tootell RB, Reppas JB, Dale AM, Look RB, Sereno MI, Malach R, Brady TJ, Rosen BR. Visual motion aftereffect in human cortical
+    area MT revealed by functional magnetic resonance imaging. Nature. 1995;375(6527):139-141.
+  doi: 10.1038/375139a0
+  year: 1995
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

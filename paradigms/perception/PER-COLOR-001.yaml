@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-COLOR-001
+class: PER-COLOR
+name:
+  en: Coloured versus grey Mondrian blocks
+  zh: 彩色与灰色 Mondrian 组块
+aliases:
+- colour Mondrian PET
+family: perception
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+description:
+  en: >-
+    A multicoloured Mondrian display alternates with an achromatic version of equal luminance while the participant fixates.
+    The colour contrast activates a region in the fusiform gyrus (V4) distinct from the motion-selective region.
+  zh: >-
+    彩色 Mondrian 图案与等亮度的无彩色版本交替，被试注视中心。颜色对比激活梭状回的一个区域（V4），与运动选择区不同。
+protocol:
+  n_classes: 2
+  classes:
+  - coloured Mondrian
+  - grey Mondrian
+  cue: abstract colour patches; fixation
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): coloured versus achromatic Mondrian blocks (Zeki et al.
+    1991). No sibling protocol yet; this source also provides the class origin of PER-MOTLOC.
+first_source:
+  citation: >-
+    Zeki S, Watson JD, Lueck CJ, Friston KJ, Kennard C, Frackowiak RS. A direct demonstration of functional specialization
+    in human visual cortex. Journal of Neuroscience. 1991;11(3):641-649.
+  doi: 10.1523/JNEUROSCI.11-03-00641.1991
+  year: 1991
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

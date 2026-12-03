@@ -1,0 +1,52 @@
+schema_version: '0.2'
+id: MOT-MI-013
+class: MOT-MI
+name:
+  en: Locomotor motor imagery (standing, walking, obstacle stepping)
+  zh: 行走运动想象（站立、行走、跨越障碍）
+aliases:
+- gait imagery
+- walking imagery PET
+family: motor
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- mental_imagery
+markers:
+- MK.BOLD_motor_network
+- MK.BOLD_parahippocampal
+description:
+  en: >-
+    Participants imagine standing, initiating gait, walking, and walking over obstacles, in separate scans, after practising
+    the real tasks. Imagined locomotion engages supplementary motor, premotor and precuneus regions, with additional parahippocampal
+    and cerebellar activity for obstacle walking.
+  zh: >-
+    被试在练习真实任务后，在不同扫描中想象站立、起步、行走和跨越障碍行走。想象行走激活辅助运动区、运动前区与楔前叶，跨越障碍时另有海马旁回与小脑活动。
+protocol:
+  n_classes: 4
+  classes:
+  - imagined standing
+  - imagined gait initiation
+  - imagined walking
+  - imagined obstacle walking
+  cue: verbal instruction; eyes closed imagery for the scan duration
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 1: the imagined actions are whole-body locomotor tasks of graded complexity instead of cued limb movements (MOT-MI-001
+    to -012), in blocks without single-trial cues (Malouin et al. 2003).
+first_source:
+  citation: >-
+    Malouin F, Richards CL, Jackson PL, Dumas F, Doyon J. Brain activations during motor imagery of locomotor-related tasks:
+    a PET study. Human Brain Mapping. 2003;19(1):47-62.
+  doi: 10.1002/hbm.10103
+  year: 2003
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

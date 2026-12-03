@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: MOT-MI-014
+class: MOT-MI
+name:
+  en: Kinesthetic versus visual motor imagery
+  zh: 动觉与视觉运动想象
+aliases:
+- imagery mode (kinesthetic vs visual)
+family: motor
+bci_category:
+- active
+recording_modality:
+- EEG
+stimulus_modality:
+- mental_imagery
+- visual
+markers:
+- MK.SMR_ERD
+description:
+  en: >-
+    Right-hand movements are imagined either kinesthetically (feeling the movement) or visually (watching oneself move), and
+    compared with observation and execution. Kinesthetic imagery produces the sensorimotor ERD pattern used in BCIs, whereas
+    visual imagery produces mainly posterior changes.
+  zh: >-
+    以动觉方式（感受动作）或视觉方式（看着自己动）想象右手动作，并与观察和执行比较。动觉想象产生 BCI 所用的感觉运动 ERD 模式，视觉想象主要引起后部变化。
+protocol:
+  n_classes: 4
+  classes:
+  - kinesthetic imagery
+  - visual imagery
+  - observation
+  - execution
+  cue: visual cue; instruction on imagery mode per block
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 1: the imagery mode (kinesthetic versus visual) is the manipulated condition for the same hand movement, instead
+    of the limb or movement type (MOT-MI-001 to -013) (Neuper et al. 2005).
+first_source:
+  citation: >-
+    Neuper C, Scherer R, Reiner M, Pfurtscheller G. Imagery of motor actions: differential effects of kinesthetic and visual-motor
+    mode of imagery in single-trial EEG. Cognitive Brain Research. 2005;25(3):668-677.
+  doi: 10.1016/j.cogbrainres.2005.08.014
+  year: 2005
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

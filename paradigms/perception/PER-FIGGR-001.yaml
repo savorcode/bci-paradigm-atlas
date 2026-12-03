@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-FIGGR-001
+class: PER-FIGGR
+name:
+  en: Texture-segregation VEP
+  zh: 纹理分割视觉诱发电位
+aliases:
+- tsVEP
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.N2_posterior
+description:
+  en: >-
+    Line textures are shown either homogeneous or with a figure defined by orientation contrast, in alternation, and the VEP
+    difference between segregated and homogeneous textures is extracted. A segregation-specific negativity appears over occipital
+    sites after the pattern-specific components.
+  zh: >-
+    线条纹理交替呈现为均匀或含方向对比定义的图形，提取分割与均匀纹理的 VEP 差异。分割特异负波出现在模式特异成分之后的枕区。
+protocol:
+  n_classes: 2
+  classes:
+  - segregated texture (figure present)
+  - homogeneous texture
+  cue: texture patterns alternating between figure and homogeneous states; fixation
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): orientation-defined figure versus homogeneous texture
+    with the texture-segregation VEP read-out (Bach & Meigen 1992). No sibling protocol yet.
+first_source:
+  citation: >-
+    Bach M, Meigen T. Electrophysiological correlates of texture segregation in the human visual evoked potential. Vision
+    Research. 1992;32(3):417-424.
+  doi: 10.1016/0042-6989(92)90233-9
+  year: 1992
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (Crossref, 2026-12-03).
+status: draft
+contributors:
+- maintainer

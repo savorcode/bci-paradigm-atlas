@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: STM-CALOR-001
+class: STM-CALOR
+name:
+  en: Cold-water caloric irrigation (PET)
+  zh: 冷水前庭灌注（正电子发射断层）
+aliases:
+- caloric PET
+family: stimulation
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_vestibular_cortex
+description:
+  en: >-
+    The left external ear canal is irrigated with cold water during the scan, producing nystagmus and vertigo, compared with
+    a rest scan. The stimulation activates the parieto-insular vestibular cortex, superior temporal gyrus and inferior parietal
+    lobule, mainly in the right hemisphere.
+  zh: >-
+    扫描中向左外耳道灌注冷水，产生眼震与眩晕，并与静息扫描比较。刺激激活顶岛前庭皮层、颞上回与顶下小叶，以右半球为主。
+protocol:
+  n_classes: 2
+  classes:
+  - caloric irrigation
+  - rest
+  cue: cold-water irrigation of one ear during the scan
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): unilateral cold-water caloric irrigation versus rest with
+    a PET read-out (Bottini et al. 1994). No sibling protocol yet.
+first_source:
+  citation: >-
+    Bottini G, Sterzi R, Paulesu E, Vallar G, Cappa SF, Erminio F, Passingham RE, Frith CD, Frackowiak RS. Identification
+    of the central vestibular projections in man: a positron emission tomography activation study. Experimental Brain Research.
+    1994;99(1):164-169.
+  doi: 10.1007/BF00241421
+  year: 1994
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,2 @@
+marker_id,name_en,name_zh,type,recording_modality,requested_by,note
+MK.sustained_regularity_response,Sustained response to the emergence of auditory regularity,听觉规律性出现的持续响应,oscillatory,MEG; EEG,PER-REGTR-001,"Sustained DC-like increase in MEG/EEG power a few tones after a random-to-regular transition (Barascud et al. 2016, doi:10.1073/pnas.1508523113). PER-REGTR-001 temporarily uses MK.MMN. The seven sprint 7 requests (curation/work/sprint7/paradigms_Q*/marker_requests.csv) remain open and are to be decided together with this one (maintainer, sprint 8, 2026-12-03)."

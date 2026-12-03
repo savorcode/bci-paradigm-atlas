@@ -1,0 +1,44 @@
+schema_version: '0.2'
+id: PER-ORIDEC-001
+class: PER-ORIDEC
+name:
+  en: Grating orientation decoding (fMRI MVPA)
+  zh: 光栅方向解码（功能磁共振多体素模式分析）
+aliases:
+- orientation MVPA
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+description:
+  en: >-
+    Gratings of eight orientations are shown in blocks while the participant fixates, and a classifier is trained on early
+    visual cortex activity patterns to predict the orientation; in a second run two gratings are superimposed and the participant
+    attends to one. The decoded orientation follows the attended grating.
+  zh: >-
+    按组块呈现八个方向的光栅，被试注视中心，用早期视皮层活动模式训练分类器预测方向；第二轮叠加两个光栅，被试注意其一。解码出的方向跟随被注意的光栅。
+protocol:
+  classes:
+  - eight grating orientations
+  cue: oriented gratings in blocks; fixation; attention instruction for the superimposed condition
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): eight-orientation grating blocks with multivoxel decoding,
+    plus an attended-orientation condition with superimposed gratings (Kamitani & Tong 2005). No sibling protocol yet.
+first_source:
+  citation: >-
+    Kamitani Y, Tong F. Decoding the visual and subjective contents of the human brain. Nature Neuroscience. 2005;8(5):679-685.
+  doi: 10.1038/nn1444
+  year: 2005
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

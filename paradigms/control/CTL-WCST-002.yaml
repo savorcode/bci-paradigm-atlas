@@ -1,0 +1,51 @@
+schema_version: '0.2'
+id: CTL-WCST-002
+class: CTL-WCST
+name:
+  en: Intra-/extra-dimensional set shifting (CANTAB ID/ED)
+  zh: 维度内/维度外定势转换（CANTAB ID/ED）
+aliases:
+- ID/ED task
+- attentional set shifting
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+- PET
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_dlPFC
+- MK.BOLD_vmPFC_value
+description:
+  en: >-
+    Compound stimuli of shapes and lines are discriminated by feedback, and the relevant dimension shifts either within a
+    dimension (new exemplars) or to the other dimension, with reversals interleaved. Extra-dimensional shifts engage lateral
+    prefrontal cortex and reversals orbitofrontal cortex.
+  zh: >-
+    通过反馈辨别由形状与线条组成的复合刺激，相关维度在维度内（新样例）或向另一维度转换，并穿插反转。维度外转换激活外侧前额叶，反转激活眶额皮层。
+protocol:
+  n_classes: 3
+  classes:
+  - intra-dimensional shift
+  - extra-dimensional shift
+  - reversal
+  cue: two compound stimuli; choice with correct/incorrect feedback; unsignalled rule changes
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Criterion 2: compound two-dimensional stimuli with staged intra- and extra-dimensional shifts and reversals, instead of
+    card sorting by colour, shape or number (CTL-WCST-001) (Rogers et al. 2000).
+first_source:
+  citation: >-
+    Rogers RD, Andrews TC, Grasby PM, Brooks DJ, Robbins TW. Contrasting cortical and subcortical activations produced by
+    attentional-set shifting and reversal learning in humans. Journal of Cognitive Neuroscience. 2000;12(1):142-162.
+  doi: 10.1162/089892900561931
+  year: 2000
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

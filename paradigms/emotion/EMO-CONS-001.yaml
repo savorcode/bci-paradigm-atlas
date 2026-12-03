@@ -1,0 +1,46 @@
+schema_version: '0.2'
+id: EMO-CONS-001
+class: EMO-CONS
+name:
+  en: Graded dissonance of a novel melody (PET)
+  zh: 新旋律的分级不协和（正电子发射断层）
+aliases:
+- dissonance PET
+family: emotion
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_parahippocampal
+- MK.BOLD_vmPFC_value
+description:
+  en: >-
+    A novel melody is presented with chords at six levels of dissonance in separate scans and rated for pleasantness. Parahippocampal
+    and precuneus activity increase with dissonance, orbitofrontal and subcallosal activity with consonance.
+  zh: >-
+    一段新旋律配以六个不协和级别的和弦在不同扫描中呈现，并评定愉悦度。海马旁回与楔前叶活动随不协和增强，眶额与胼胝体下区活动随协和增强。
+protocol:
+  classes:
+  - six dissonance levels
+  cue: melody with harmonisation at a fixed dissonance level per scan; pleasantness rating
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): one melody harmonised at six dissonance levels with pleasantness
+    ratings in PET (Blood et al. 1999). No sibling protocol yet.
+first_source:
+  citation: >-
+    Blood AJ, Zatorre RJ, Bermudez P, Evans AC. Emotional responses to pleasant and unpleasant music correlate with activity
+    in paralimbic brain regions. Nature Neuroscience. 1999;2(4):382-387.
+  doi: 10.1038/7299
+  year: 1999
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: EMO-CHILL-001
+class: EMO-CHILL
+name:
+  en: Self-selected chill-inducing music (PET)
+  zh: 自选的战栗诱发音乐（正电子发射断层）
+aliases:
+- chills PET
+family: emotion
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_anterior_insula
+description:
+  en: >-
+    Each participant's self-selected chill-inducing music is played in alternation with another participant's selection as
+    control, and chill intensity is rated after each scan. Chill intensity correlates with activity in ventral striatum, insula
+    and orbitofrontal cortex.
+  zh: >-
+    交替播放每位被试自选的战栗诱发音乐与另一位被试的选曲作为对照，每次扫描后评定战栗强度。战栗强度与腹侧纹状体、岛叶和眶额皮层活动相关。
+protocol:
+  n_classes: 2
+  classes:
+  - own chill-inducing music
+  - control music
+  cue: music excerpts; chill rating after each scan
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): self-selected versus control music with chill-intensity
+    correlation in PET (Blood & Zatorre 2001). No sibling protocol yet.
+first_source:
+  citation: >-
+    Blood AJ, Zatorre RJ. Intensely pleasurable responses to music correlate with activity in brain regions implicated in
+    reward and emotion. Proceedings of the National Academy of Sciences. 2001;98(20):11818-11823.
+  doi: 10.1073/pnas.191355898
+  year: 2001
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

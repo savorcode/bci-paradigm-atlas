@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: CTL-CPT-004
+class: CTL-CPT
+name:
+  en: Mackworth clock vigilance test
+  zh: Mackworth 时钟警觉测验
+aliases:
+- Mackworth clock
+- clock test
+family: control
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.P3b
+- MK.alpha_posterior
+description:
+  en: >-
+    A pointer moves in regular steps around a blank clock face and occasionally makes a double step, which the participant
+    must detect over a long session. Detection declines over time (vigilance decrement), tracked by P3 amplitude and posterior
+    alpha.
+  zh: >-
+    指针在空白钟面上以固定步进移动，偶尔跳两步，被试须在长时间会话中检测。检测随时间下降（警觉衰减），由 P3 幅度和后部 α 跟踪。
+protocol:
+  n_classes: 2
+  classes:
+  - double jump (target)
+  - single step
+  cue: stepping clock pointer; response to double jumps
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Criteria 2, 3: a continuously stepping pointer with rare double jumps over a long session, instead of a stream of discrete
+    letters (CTL-CPT-001) (Mackworth 1948, behavioural origin, D-031).
+first_source:
+  citation: >-
+    Mackworth NH. The breakdown of vigilance during prolonged visual search. Quarterly Journal of Experimental Psychology.
+    1948;1(1):6-21.
+  doi: 10.1080/17470214808416738
+  year: 1948
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

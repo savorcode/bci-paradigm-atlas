@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: CTL-CURIO-001
+class: CTL-CURIO
+name:
+  en: Trivia-question curiosity with answer anticipation
+  zh: 常识问题好奇心与答案期待
+aliases:
+- trivia curiosity fMRI
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+- cognitive_task
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_hippocampus
+description:
+  en: >-
+    Trivia questions are presented, curiosity about the answer is rated, and after a delay the answer appears; a surprise
+    memory test follows. High-curiosity questions increase caudate and inferior frontal activity before the answer and improve
+    later recall.
+  zh: >-
+    呈现常识问题，评定对答案的好奇心，延迟后出现答案，随后进行意外记忆测试。高好奇心问题在答案出现前增强尾状核与额下回活动，并改善后来的回忆。
+protocol:
+  n_classes: 2
+  classes:
+  - high curiosity
+  - low curiosity
+  cue: trivia question, curiosity rating, anticipation period, answer
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): trivia questions rated for curiosity with an anticipation
+    period before the answer and a later memory test (Kang et al. 2009). Sibling CTL-CURIO-002 uses blurred pictures whose
+    resolution is the information withheld (criterion 2).
+first_source:
+  citation: >-
+    Kang MJ, Hsu M, Krajbich IM, Loewenstein G, McClure SM, Wang JT, Camerer CF. The wick in the candle of learning: epistemic
+    curiosity activates reward circuitry and enhances memory. Psychological Science. 2009;20(8):963-973.
+  doi: 10.1111/j.1467-9280.2009.02402.x
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

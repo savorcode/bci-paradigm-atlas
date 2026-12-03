@@ -1,0 +1,46 @@
+schema_version: '0.2'
+id: STM-CIEP-001
+class: STM-CIEP
+name:
+  en: Electrically evoked auditory brainstem response growth function
+  zh: 电诱发听觉脑干响应的生长函数
+aliases:
+- EABR growth function
+family: stimulation
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- electrical_stimulation
+- auditory
+markers:
+- MK.ABR
+description:
+  en: >-
+    Biphasic current pulses are delivered through a cochlear implant electrode at a series of current levels and the brainstem
+    response is averaged from scalp EEG after artefact rejection. Wave amplitude increases with current level, giving a growth
+    function used to estimate stimulation thresholds.
+  zh: >-
+    通过人工耳蜗电极以一系列电流水平给予双相电流脉冲，去除伪迹后从头皮脑电平均得到脑干响应。波幅随电流水平增大，形成用于估计刺激阈值的生长函数。
+protocol:
+  classes:
+  - current levels
+  cue: pulse trains through the implant at fixed current levels
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): EABR recorded at a series of current levels through a
+    cochlear implant (Abbas & Brown 1991). No sibling protocol yet.
+first_source:
+  citation: >-
+    Abbas PJ, Brown CJ. Electrically evoked auditory brainstem response: growth of response with current level. Hearing Research.
+    1991;51(1):123-137.
+  doi: 10.1016/0378-5955(91)90011-W
+  year: 1991
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography corrected (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

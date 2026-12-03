@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-SCENE-001
+class: PER-SCENE
+name:
+  en: Scene localiser (scenes vs objects and faces, block design)
+  zh: 场景定位（场景与物体、面孔，组块设计）
+aliases:
+- PPA localizer
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Blocks of indoor and outdoor scene photographs alternate with blocks of objects, faces and scrambled pictures while the
+    participant passively views or performs a one-back task. The parahippocampal place area responds selectively to scenes,
+    including empty rooms, but not to objects or faces.
+  zh: >-
+    室内外场景照片组块与物体、面孔和打乱图片组块交替，被试被动观看或做一后任务。海马旁回场所区对场景（含空房间）选择性反应，对物体和面孔无反应。
+protocol:
+  n_classes: 4
+  classes:
+  - scenes
+  - objects
+  - faces
+  - scrambled images
+  cue: photographs in category blocks; passive viewing or one-back task
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): scene blocks contrasted with object, face and scrambled
+    blocks to define the parahippocampal place area (Epstein & Kanwisher 1998). No sibling protocol yet.
+first_source:
+  citation: >-
+    Epstein R, Kanwisher N. A cortical representation of the local visual environment. Nature. 1998;392(6676):598-601.
+  doi: 10.1038/33402
+  year: 1998
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

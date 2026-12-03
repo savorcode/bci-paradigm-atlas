@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: CTL-NUM-004
+class: CTL-NUM
+name:
+  en: Non-symbolic numerosity adaptation (fMRI)
+  zh: 非符号数量适应（功能磁共振）
+aliases:
+- numerosity adaptation
+- dot-array adaptation
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_frontoparietal
+description:
+  en: >-
+    Dot arrays of a fixed numerosity are shown repeatedly while the participant fixates, and occasional deviant arrays differ
+    in number or in shape. Intraparietal activity recovers from adaptation in proportion to the numerical distance of the
+    deviant, without any explicit number task.
+  zh: >-
+    被试注视时反复呈现数量固定的点阵，偶尔出现数量或形状不同的偏差阵列。顶内沟活动从适应中恢复的程度与偏差的数值距离成比例，无需任何显式数量任务。
+protocol:
+  n_classes: 2
+  classes:
+  - number deviant
+  - shape deviant
+  cue: passive viewing of repeated dot arrays with occasional deviants
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2 (and 1): non-symbolic dot arrays in a passive adaptation design with numerical-distance deviants, instead
+    of symbolic digit comparison with a response (CTL-NUM-001 to -003) (Piazza et al. 2004).
+first_source:
+  citation: >-
+    Piazza M, Izard V, Pinel P, Le Bihan D, Dehaene S. Tuning curves for approximate numerosity in the human intraparietal
+    sulcus. Neuron. 2004;44(3):547-555.
+  doi: 10.1016/j.neuron.2004.10.014
+  year: 2004
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

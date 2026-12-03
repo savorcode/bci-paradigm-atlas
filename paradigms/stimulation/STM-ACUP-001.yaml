@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: STM-ACUP-001
+class: STM-ACUP
+name:
+  en: Electroacupuncture at acupoints (fMRI)
+  zh: 穴位电针（功能磁共振）
+aliases:
+- electroacupuncture fMRI
+family: stimulation
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- electrical_stimulation
+- somatosensory
+markers:
+- MK.BOLD_stimulated_region
+- MK.BOLD_anterior_insula
+description:
+  en: >-
+    Electrical stimulation through needles at classical acupoints is alternated with rest, and compared with stimulation at
+    non-acupoint sites, during fMRI. Acupoint stimulation activates hypothalamic and limbic regions and somatosensory cortex
+    beyond the non-acupoint response.
+  zh: >-
+    在功能磁共振中，通过置于传统穴位的针进行电刺激并与静息交替，再与非穴位刺激比较。穴位刺激在非穴位反应之外激活下丘脑、边缘区与体感皮层。
+protocol:
+  n_classes: 2
+  classes:
+  - electroacupuncture at acupoint
+  - electroacupuncture at non-acupoint
+  cue: electrical stimulation through inserted needles in blocks
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): electroacupuncture at acupoints versus non-acupoints in
+    blocks with fMRI (Wu et al. 1999). Sibling STM-ACUP-002 uses manual needle manipulation (criterion 2).
+first_source:
+  citation: >-
+    Wu MT, Hsieh JC, Xiong J, Yang CF, Pan HB, Chen YC, Tsai G, Rosen BR, Kwong KK. Central nervous pathway for acupuncture
+    stimulation: localization of processing with functional MR imaging of the brain - preliminary experience. Radiology. 1999;212(1):133-141.
+  doi: 10.1148/radiology.212.1.r99jl04133
+  year: 1999
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

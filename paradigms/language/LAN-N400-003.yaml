@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: LAN-N400-003
+class: LAN-N400
+name:
+  en: Auditory sentence semantic anomaly
+  zh: 听觉句子语义异常
+aliases:
+- spoken sentence N400
+family: language
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+markers:
+- MK.N400
+description:
+  en: >-
+    Sentences are heard with a final word that is semantically congruent or incongruent, and in some conditions physically
+    deviant (e.g. a different voice). The semantic incongruity elicits an N400 in the auditory modality, separate from the
+    response to the physical deviance.
+  zh: >-
+    听到的句子末词在语义上一致或不一致，部分条件下还在物理上偏离（如换声音）。语义不一致在听觉通道诱发 N400，与对物理偏离的反应不同。
+protocol:
+  n_classes: 2
+  classes:
+  - semantically congruent
+  - semantically incongruent
+  cue: spoken sentences; passive listening or judgement
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: sentences are spoken rather than read word by word (LAN-N400-001), with a physical-deviance condition as
+    control (McCallum, Farmer & Pocock 1984).
+first_source:
+  citation: >-
+    McCallum WC, Farmer SF, Pocock PV. The effects of physical and semantic incongruities on auditory event-related potentials.
+    Electroencephalography and Clinical Neurophysiology. 1984;59(6):477-488.
+  doi: 10.1016/0168-5597(84)90006-6
+  year: 1984
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (Crossref, 2026-12-03).
+status: draft
+contributors:
+- maintainer

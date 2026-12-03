@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: LAN-FIG-001
+class: LAN-FIG
+name:
+  en: Metaphor versus literal sentence ERP
+  zh: 隐喻与字面句子的 ERP
+aliases:
+- metaphor N400
+family: language
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.N400
+description:
+  en: >-
+    Short sentences with a metaphorical or literal final word are read word by word, with or without a preceding context.
+    The metaphorical ending elicits a larger N400, which is reduced when a supportive context precedes it.
+  zh: >-
+    逐词阅读末词为隐喻或字面意义的短句，前面有或没有语境。隐喻结尾诱发更大的 N400，前有支持性语境时减小。
+protocol:
+  n_classes: 2
+  classes:
+  - metaphorical ending
+  - literal ending
+  cue: word-by-word sentences; meaningfulness judgement
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): metaphorical versus literal sentence-final words with
+    an N400 read-out (Pynte et al. 1996). Sibling LAN-FIG-002 is a block-design fMRI version with novel and conventional metaphors
+    (criteria 1, 3).
+first_source:
+  citation: >-
+    Pynte J, Besson M, Faïta-Hainaut F, Poli J. The time-course of metaphor comprehension: an event-related potential study.
+    Brain and Language. 1996;55(3):293-316.
+  doi: 10.1006/brln.1996.0107
+  year: 1996
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

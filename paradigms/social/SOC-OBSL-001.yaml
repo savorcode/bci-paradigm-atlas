@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: SOC-OBSL-001
+class: SOC-OBSL
+name:
+  en: Observing another player's choices and outcomes (fMRI)
+  zh: 观察另一玩家的选择与结果（功能磁共振）
+aliases:
+- observational learning fMRI
+family: social
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_dlPFC
+description:
+  en: >-
+    The participant watches a confederate choose between two abstract stimuli with probabilistic monetary outcomes and then
+    makes their own choices between the same stimuli. Observed outcomes generate prediction errors in ventral striatum and
+    observed choices generate prediction errors in dorsolateral prefrontal cortex.
+  zh: >-
+    被试观看同谋者在两个带概率性金钱结果的抽象刺激间选择，然后自己在同样刺激间选择。观察到的结果在腹侧纹状体产生预测误差，观察到的选择在背外侧前额叶产生预测误差。
+protocol:
+  n_classes: 2
+  classes:
+  - observation trials
+  - own-choice trials
+  cue: other player's choice and outcome displayed; own two-alternative choice
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): interleaved observation and own-choice trials with separate
+    outcome and action prediction-error read-outs (Burke et al. 2010). No sibling protocol yet.
+first_source:
+  citation: >-
+    Burke CJ, Tobler PN, Baddeley M, Schultz W. Neural mechanisms of observational learning. Proceedings of the National Academy
+    of Sciences. 2010;107(32):14431-14436.
+  doi: 10.1073/pnas.1003111107
+  year: 2010
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

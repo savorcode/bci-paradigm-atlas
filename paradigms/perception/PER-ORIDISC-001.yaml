@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-ORIDISC-001
+class: PER-ORIDISC
+name:
+  en: Orientation discrimination training with C1/P1 read-out
+  zh: 方向辨别训练与 C1/P1 读出
+aliases:
+- perceptual learning ERP
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.P1_visual
+description:
+  en: >-
+    Participants train over several days to detect a small orientation difference in a peripheral texture target at one location,
+    and ERPs to the target are recorded before and after training at trained and untrained locations. The earliest visual
+    component changes specifically at the trained location.
+  zh: >-
+    被试连续数天训练检测某一位置的周边纹理靶的细微方向差异，训练前后在训练位置和未训练位置记录对靶的 ERP。最早的视觉成分只在训练位置发生变化。
+protocol:
+  n_classes: 2
+  classes:
+  - trained location
+  - untrained location
+  cue: brief texture target in the periphery; orientation-difference detection
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): multi-day orientation-discrimination training with pre/post
+    ERPs at trained and untrained locations (Pourtois et al. 2008). No sibling protocol yet.
+first_source:
+  citation: >-
+    Pourtois G, Rauss KS, Vuilleumier P, Schwartz S. Effects of perceptual learning on primary visual cortex activity in humans.
+    Vision Research. 2008;48(1):55-62.
+  doi: 10.1016/j.visres.2007.10.027
+  year: 2008
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

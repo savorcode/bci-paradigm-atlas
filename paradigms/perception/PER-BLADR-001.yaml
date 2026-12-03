@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: PER-BLADR-001
+class: PER-BLADR
+name:
+  en: Bladder filling and micturition (PET)
+  zh: 膀胱充盈与排尿（正电子发射断层）
+aliases:
+- micturition PET
+family: perception
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_anterior_insula
+- MK.BOLD_dACC
+description:
+  en: >-
+    Participants are scanned with a full bladder while withholding urine, during voiding, and with an empty bladder. Micturition
+    engages the pontine micturition centre, periaqueductal grey, hypothalamus and right prefrontal cortex; withholding engages
+    anterior cingulate.
+  zh: >-
+    被试在膀胱充盈并憋尿、排尿中以及膀胱排空三种状态下扫描。排尿激活脑桥排尿中枢、中脑导水管周围灰质、下丘脑和右前额叶；憋尿激活前扣带。
+protocol:
+  n_classes: 3
+  classes:
+  - full bladder, withholding
+  - voiding
+  - empty bladder
+  cue: natural bladder filling before the scan; instruction to withhold or void
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): full-bladder withholding, voiding and empty-bladder scans
+    (Blok, Willemsen & Holstege 1997). No sibling protocol yet.
+first_source:
+  citation: >-
+    Blok BF, Willemsen AT, Holstege G. A PET study on brain control of micturition in humans. Brain. 1997;120(1):111-121.
+  doi: 10.1093/brain/120.1.111
+  year: 1997
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,46 @@
+schema_version: '0.2'
+id: PER-TEXT-001
+class: PER-TEXT
+name:
+  en: Roughness estimation of passively presented surfaces
+  zh: 被动呈现表面的粗糙度估计
+aliases:
+- roughness fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_posterior_insula
+description:
+  en: >-
+    Surfaces with gratings of different spatial period are moved across the fingertip and the participant estimates roughness,
+    compared with a control without judgement. Parietal operculum and posterior insula activity increase with roughness.
+  zh: >-
+    不同空间周期的光栅表面在指尖下移动，被试估计粗糙度，并与不作判断的对照比较。顶盖与后岛叶活动随粗糙度增强。
+protocol:
+  n_classes: 2
+  classes:
+  - roughness estimation
+  - passive touch without estimation
+  cue: surfaces moved under the fingertip; magnitude estimation
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): passive presentation of graded-roughness surfaces with
+    magnitude estimation (Kitada et al. 2005). No sibling protocol yet.
+first_source:
+  citation: >-
+    Kitada R, Hashimoto T, Kochiyama T, Kito T, Naito E, Matsumura M, Lederman SJ, Sadato N. Tactile estimation of the roughness
+    of gratings yields a graded response in the human brain: an fMRI study. NeuroImage. 2005;25(1):90-100.
+  doi: 10.1016/j.neuroimage.2004.11.026
+  year: 2005
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: PER-BOI-002
+class: PER-BOI
+name:
+  en: Full-body ownership illusion (body swap) with fMRI
+  zh: 全身拥有错觉（换身）与功能磁共振
+aliases:
+- body swap illusion
+- full-body illusion fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+- somatosensory
+markers:
+- MK.BOLD_premotor_parietal
+description:
+  en: >-
+    The participant views a mannequin's body from its first-person perspective through head-mounted displays while the mannequin's
+    abdomen and their own are stroked synchronously or asynchronously. The illusion of owning the whole artificial body is
+    accompanied by premotor and intraparietal activity.
+  zh: >-
+    被试通过头戴显示器从人体模型的第一人称视角观看其身体，同时同步或异步刷模型和自己的腹部。拥有整个人造身体的错觉伴随运动前区与顶内沟活动。
+protocol:
+  n_classes: 2
+  classes:
+  - synchronous stroking
+  - asynchronous stroking
+  cue: first-person view of a mannequin with visuo-tactile stroking
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the owned object is a whole artificial body seen from the first-person perspective instead of a rubber hand
+    (PER-BOI-001) (Petkova et al. 2011).
+first_source:
+  citation: >-
+    Petkova VI, Björnsdotter M, Gentile G, Jonsson T, Li TQ, Ehrsson HH. From part- to whole-body ownership in the multisensory
+    brain. Current Biology. 2011;21(13):1118-1122.
+  doi: 10.1016/j.cub.2011.05.022
+  year: 2011
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

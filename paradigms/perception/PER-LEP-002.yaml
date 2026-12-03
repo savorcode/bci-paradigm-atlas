@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-LEP-002
+class: PER-LEP
+name:
+  en: Contact-heat evoked potentials (CHEPS)
+  zh: 接触热诱发电位（CHEPS）
+aliases:
+- CHEPS
+- contact heat evoked potential
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- somatosensory
+markers:
+- MK.LEP
+description:
+  en: >-
+    A rapidly heating thermode delivers brief heat pulses to the skin and the evoked N2-P2 complex is recorded, as with laser
+    pulses but without the risk of skin damage. The latency is longer and the amplitude lower than for laser stimulation at
+    the same site.
+  zh: >-
+    快速升温的热电极向皮肤施加短暂热脉冲并记录诱发的 N2–P2 复合波，与激光脉冲类似但无皮肤损伤风险。同一部位的潜伏期比激光刺激长、幅度低。
+protocol:
+  n_classes: 1
+  classes:
+  - contact heat pulse
+  cue: brief contact heat pulses from a thermode
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: heat is delivered by a contact thermode instead of a laser (PER-LEP-001), giving slower rise times and longer
+    latencies (Granovsky et al. 2005).
+first_source:
+  citation: >-
+    Granovsky Y, Matre D, Sokolik A, Lorenz J, Casey KL. Thermoreceptive innervation of human glabrous and hairy skin: a contact
+    heat evoked potential analysis. Pain. 2005;115(3):238-247.
+  doi: 10.1016/j.pain.2005.02.017
+  year: 2005
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

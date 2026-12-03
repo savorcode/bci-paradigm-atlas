@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: MOT-ME-006
+class: MOT-ME
+name:
+  en: Pedalling with EEG
+  zh: 踩踏（骑行）与脑电
+aliases:
+- cycling EEG
+- pedalling
+family: motor
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- motor_execution
+markers:
+- MK.SMR_ERD
+description:
+  en: >-
+    Participants pedal an ergometer at a steady cadence, actively or passively moved, with EEG recorded and compared with
+    rest. Sensorimotor beta power decreases during active pedalling and is modulated within the pedalling cycle.
+  zh: >-
+    被试以稳定节律主动踩踏功率车或被动带动，记录脑电并与静息比较。主动踩踏时感觉运动区 β 功率下降，并在踩踏周期内调制。
+protocol:
+  n_classes: 3
+  classes:
+  - active pedalling
+  - passive pedalling
+  - rest
+  cue: instruction to pedal at a set cadence
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Criterion 1: continuous cyclic lower-limb pedalling, active or passive, instead of walking (MOT-ME-003) or discrete hand
+    movements (MOT-ME-001) (Jain et al. 2013).
+first_source:
+  citation: >-
+    Jain S, Gourab K, Schindler-Ivens S, Schmit BD. EEG during pedaling: evidence for cortical control of locomotor tasks.
+    Clinical Neurophysiology. 2013;124(2):379-390.
+  doi: 10.1016/j.clinph.2012.08.021
+  year: 2013
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

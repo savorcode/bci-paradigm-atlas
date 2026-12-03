@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-LINEB-001
+class: PER-LINEB
+name:
+  en: Landmark (line bisection judgement) task
+  zh: 地标（线段二分判断）任务
+aliases:
+- landmark task
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_frontoparietal
+description:
+  en: >-
+    Pre-bisected horizontal lines are shown and the participant judges whether the mark is at the centre, compared with a
+    control judgement on the same lines (e.g. whether the mark is present). Right posterior parietal cortex and cerebellum
+    are more active for the spatial judgement.
+  zh: >-
+    呈现预先二分的横线，被试判断刻痕是否在中心，与对同样线段的对照判断（如刻痕是否存在）比较。空间判断更强激活右后顶叶与小脑。
+protocol:
+  n_classes: 2
+  classes:
+  - bisection judgement
+  - control judgement
+  cue: horizontal line with a transection mark; two-choice response
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): landmark judgement on pre-bisected lines contrasted with
+    a non-spatial control judgement in fMRI (Fink et al. 2000). No sibling protocol yet.
+first_source:
+  citation: >-
+    Fink GR, Marshall JC, Shah NJ, Weiss PH, Halligan PW, Grosse-Ruyken M, Ziemons K, Zilles K, Freund HJ. Line bisection
+    judgments implicate right parietal cortex and cerebellum as assessed by fMRI. Neurology. 2000;54(6):1324-1331.
+  doi: 10.1212/WNL.54.6.1324
+  year: 2000
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

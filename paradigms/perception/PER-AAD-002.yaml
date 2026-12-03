@@ -1,0 +1,46 @@
+schema_version: '0.2'
+id: PER-AAD-002
+class: PER-AAD
+name:
+  en: Dichotic tone-pip selective attention (N1 attention effect)
+  zh: 双耳分听纯音选择性注意（N1 注意效应）
+aliases:
+- Hillyard dichotic listening
+- auditory selective attention ERP
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+markers:
+- MK.N1_auditory
+description:
+  en: >-
+    Rapid tone pips of different pitch are delivered to the two ears and the participant attends to one ear to detect occasional
+    softer targets. Tones in the attended ear evoke a larger N1 than the same tones when the other ear is attended.
+  zh: >-
+    向双耳快速给予音高不同的短纯音，被试注意一只耳以检测偶尔出现的较弱靶音。被注意耳的音比注意另一耳时的同一音诱发更大的 N1。
+protocol:
+  n_classes: 2
+  classes:
+  - attend left ear
+  - attend right ear
+  cue: dichotic tone-pip streams; target detection in the attended ear
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Criteria 1, 2: dichotic tone pips with target detection and an N1 read-out, instead of concurrent speech streams decoded
+    by envelope reconstruction (PER-AAD-001) (Hillyard et al. 1973).
+first_source:
+  citation: >-
+    Hillyard SA, Hink RF, Schwent VL, Picton TW. Electrical signs of selective attention in the human brain. Science. 1973;182(4108):177-180.
+  doi: 10.1126/science.182.4108.177
+  year: 1973
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

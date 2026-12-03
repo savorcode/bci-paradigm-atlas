@@ -1,0 +1,45 @@
+schema_version: '0.2'
+id: PER-NAT-002
+class: PER-NAT
+name:
+  en: Static natural-image viewing with encoding models
+  zh: 静态自然图像观看与编码模型
+aliases:
+- natural image identification fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+description:
+  en: >-
+    Thousands of natural photographs are each shown briefly while the participant fixates, and voxel-wise encoding models
+    of early visual cortex are fitted to predict responses to new images. The models identify which image was seen from the
+    activity pattern.
+  zh: >-
+    短暂呈现数千张自然照片，被试注视中心，拟合早期视皮层的体素级编码模型以预测对新图像的反应。模型可从活动模式识别看到的是哪张图像。
+protocol:
+  n_classes: 1
+  classes:
+  - natural images (thousands, each shown briefly)
+  cue: rapid sequence of static photographs with fixation
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criteria 2, 3: static photographs shown as discrete events instead of a continuous film (PER-NAT-001), analysed with voxel-wise
+    encoding models rather than inter-subject correlation (Kay et al. 2008).
+first_source:
+  citation: >-
+    Kay KN, Naselaris T, Prenger RJ, Gallant JL. Identifying natural images from human brain activity. Nature. 2008;452(7185):352-355.
+  doi: 10.1038/nature06713
+  year: 2008
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

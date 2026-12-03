@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: SOC-STORY-001
+class: SOC-STORY
+name:
+  en: Speaker-listener coupling with recorded storytelling (fMRI)
+  zh: 录音讲故事的说者–听者耦合（功能磁共振）
+aliases:
+- speaker-listener fMRI
+family: social
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- auditory
+- naturalistic
+markers:
+- MK.ISC
+- MK.BOLD_language_network
+description:
+  en: >-
+    A speaker tells a real-life story in the scanner; the recording is later played to listeners in the scanner, who answer
+    comprehension questions. The listener's activity is predicted from the speaker's with a lag, and the extent of coupling,
+    including anticipatory listener activity, correlates with comprehension.
+  zh: >-
+    说者在扫描仪中讲述真实经历；录音随后在扫描仪中播放给听者，听者回答理解问题。听者的活动可由说者的活动带延迟地预测，耦合程度（含听者的预期性活动）与理解成绩相关。
+protocol:
+  n_classes: 2
+  classes:
+  - comprehensible story
+  - unintelligible (foreign-language) story
+  cue: natural storytelling recording; comprehension questionnaire
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): one speaker's production scan and listeners' comprehension
+    scans of the same recording, with speaker-listener coupling as the read-out (Stephens, Silbert & Hasson 2010). No sibling
+    protocol yet.
+first_source:
+  citation: >-
+    Stephens GJ, Silbert LJ, Hasson U. Speaker-listener neural coupling underlies successful communication. Proceedings of
+    the National Academy of Sciences. 2010;107(32):14425-14430.
+  doi: 10.1073/pnas.1008662107
+  year: 2010
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

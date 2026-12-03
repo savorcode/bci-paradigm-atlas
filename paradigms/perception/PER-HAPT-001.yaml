@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: PER-HAPT-001
+class: PER-HAPT
+name:
+  en: Haptic object versus texture exploration (fMRI)
+  zh: 触觉物体与纹理探索（功能磁共振）
+aliases:
+- visuo-haptic object fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- somatosensory
+markers:
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Participants explore everyday objects or textures with the hand, eyes closed, in blocks, and view the same objects or
+    textures in separate blocks. A lateral occipital region responds to objects more than textures in both the haptic and
+    the visual modality.
+  zh: >-
+    被试闭眼按组块用手探索日常物体或纹理，并在另外的组块中观看同样的物体或纹理。外侧枕叶的一个区域在触觉和视觉两种通道中都对物体的反应强于纹理。
+protocol:
+  n_classes: 4
+  classes:
+  - haptic objects
+  - haptic textures
+  - visual objects
+  - visual textures
+  cue: hand exploration of objects placed in the hand; viewing of the same items
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): haptic objects versus textures with matching visual blocks
+    (Amedi et al. 2001). No sibling protocol yet.
+first_source:
+  citation: >-
+    Amedi A, Malach R, Hendler T, Peled S, Zohary E. Visuo-haptic object-related activation in the ventral visual pathway.
+    Nature Neuroscience. 2001;4(3):324-330.
+  doi: 10.1038/85201
+  year: 2001
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

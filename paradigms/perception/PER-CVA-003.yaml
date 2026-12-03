@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: PER-CVA-003
+class: PER-CVA
+name:
+  en: Covert spatial attention to auditory and visual targets (alpha lateralisation)
+  zh: 对听觉与视觉目标的隐蔽空间注意（α 偏侧化）
+aliases:
+- auditory spatial attention alpha
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+- visual
+markers:
+- MK.alpha_lateralization
+description:
+  en: >-
+    A central cue directs attention to the left or right for an upcoming auditory or visual target, in separate blocks. Alpha
+    lateralisation over parieto-occipital cortex appears for both modalities, with a modality-specific topography.
+  zh: >-
+    中央线索指示对即将出现的听觉或视觉目标向左或向右注意，按组块区分通道。两种通道都出现顶枕区 α 偏侧化，地形分布因通道而异。
+protocol:
+  n_classes: 4
+  classes:
+  - attend left, auditory
+  - attend right, auditory
+  - attend left, visual
+  - attend right, visual
+  cue: central arrow cue, then lateralised auditory or visual target
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the anticipated target is auditory in half of the blocks, extending the visual cue-target design of PER-CVA-001
+    to audition (Banerjee et al. 2011).
+first_source:
+  citation: >-
+    Banerjee S, Snyder AC, Molholm S, Foxe JJ. Oscillatory alpha-band mechanisms and the deployment of spatial attention to
+    anticipated auditory and visual target locations: supramodal or sensory-specific control mechanisms? Journal of Neuroscience.
+    2011;31(27):9923-9932.
+  doi: 10.1523/JNEUROSCI.4660-10.2011
+  year: 2011
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,49 @@
+schema_version: '0.2'
+id: ERR-DEVAL-002
+class: ERR-DEVAL
+name:
+  en: Overtraining and habit formation with devaluation test
+  zh: 过度训练与习惯形成及贬值测试
+aliases:
+- habit learning fMRI
+family: error
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+- gustatory
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_vmPFC_value
+description:
+  en: >-
+    Instrumental responding for food outcomes is trained over one day or extensively over three days, followed by selective
+    devaluation and an extinction test. Extensively trained participants keep responding for the devalued outcome, and task-related
+    activity shifts to the posterior putamen.
+  zh: >-
+    对食物结果的工具性反应训练一天或连续三天大量训练，随后选择性贬值并在消退中测试。大量训练的被试对贬值结果仍持续反应，任务相关活动转移到后壳核。
+protocol:
+  n_classes: 2
+  classes:
+  - moderate training
+  - extensive training
+  cue: free-operant key presses for food outcomes on variable-interval schedules
+  paradigm_timing: block
+  feedback: discrete
+  distinguishing: >-
+    Criterion 3: free-operant training on variable-interval schedules over one versus three days before devaluation, instead
+    of the single-session two-action design of ERR-DEVAL-001 (Tricomi, Balleine & O'Doherty 2009).
+first_source:
+  citation: >-
+    Tricomi E, Balleine BW, O'Doherty JP. A specific role for posterior dorsolateral striatum in human habit learning. European
+    Journal of Neuroscience. 2009;29(11):2225-2232.
+  doi: 10.1111/j.1460-9568.2009.06796.x
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

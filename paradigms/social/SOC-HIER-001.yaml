@@ -1,0 +1,52 @@
+schema_version: '0.2'
+id: SOC-HIER-001
+class: SOC-HIER
+name:
+  en: Viewing superior and inferior players in stable and unstable hierarchies (fMRI)
+  zh: 稳定与不稳定等级中观看高低地位玩家（功能磁共振）
+aliases:
+- social hierarchy fMRI
+family: social
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_amygdala
+- MK.BOLD_mPFC
+description:
+  en: >-
+    In a simple reaction game the participant is assigned a middle rank and sees the pictures and ranks of superior and inferior
+    players, in one version with fixed ranks and in another where ranks can change with performance. Superior players engage
+    occipito-parietal, striatal and ventrolateral prefrontal regions; unstable hierarchies additionally engage amygdala and
+    medial prefrontal cortex.
+  zh: >-
+    在一个简单反应游戏中被试被分配到中等等级，并看到高地位和低地位玩家的照片与等级，一个版本等级固定，另一个版本等级随成绩变化。高地位玩家激活枕顶区、纹状体与腹外侧前额叶；不稳定等级另外激活杏仁核与内侧前额叶。
+protocol:
+  n_classes: 4
+  classes:
+  - superior player, stable
+  - inferior player, stable
+  - superior player, unstable
+  - inferior player, unstable
+  cue: player picture with rank stars before each game round
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): superior versus inferior players crossed with stable versus
+    unstable hierarchy in a game context (Zink et al. 2008). No sibling protocol yet.
+first_source:
+  citation: >-
+    Zink CF, Tong Y, Chen Q, Bassett DS, Stein JL, Meyer-Lindenberg A. Know your place: neural processing of social hierarchy
+    in humans. Neuron. 2008;58(2):273-283.
+  doi: 10.1016/j.neuron.2008.01.025
+  year: 2008
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

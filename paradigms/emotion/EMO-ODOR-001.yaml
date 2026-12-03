@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: EMO-ODOR-001
+class: EMO-ODOR
+name:
+  en: Odour valence by intensity (fMRI)
+  zh: 气味效价与强度（功能磁共振）
+aliases:
+- hedonic odour fMRI
+family: emotion
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- olfactory
+markers:
+- MK.BOLD_amygdala
+- MK.BOLD_olfactory_cortex
+description:
+  en: >-
+    A pleasant and an unpleasant odorant are each delivered at low and high concentration by olfactometer, and valence and
+    intensity are rated. Amygdala responses track intensity independently of valence, and orbitofrontal responses track valence
+    independently of intensity.
+  zh: >-
+    通过嗅觉仪分别以低浓度和高浓度给予一种愉快和一种不愉快气味，并评定效价和强度。杏仁核反应随强度而与效价无关，眶额反应随效价而与强度无关。
+protocol:
+  n_classes: 4
+  classes:
+  - pleasant low
+  - pleasant high
+  - unpleasant low
+  - unpleasant high
+  cue: odour pulse cued by a sniff instruction; ratings
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): two odorants at two concentrations in a valence x intensity
+    design with fMRI (Anderson et al. 2003). No sibling protocol yet.
+first_source:
+  citation: >-
+    Anderson AK, Christoff K, Stappen I, Panitz D, Ghahremani DG, Glover G, Gabrieli JD, Sobel N. Dissociated neural representations
+    of intensity and valence in human olfaction. Nature Neuroscience. 2003;6(2):196-202.
+  doi: 10.1038/nn1001
+  year: 2003
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

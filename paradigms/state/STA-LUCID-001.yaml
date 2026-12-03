@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: STA-LUCID-001
+class: STA-LUCID
+name:
+  en: Eye-signalled lucid dreaming in polysomnography
+  zh: 多导睡眠图中的眼动信号清醒梦
+aliases:
+- LRLR signal
+- signal-verified lucidity
+family: state
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- cognitive_task
+markers:
+- MK.gamma_power
+- MK.alpha_posterior
+description:
+  en: >-
+    Lucid dreamers sleep in the laboratory and, on becoming lucid during REM sleep, perform a pre-agreed sequence of left-right
+    eye movements that is visible in the electro-oculogram. The signals verify lucidity within REM sleep and define the lucid
+    episodes for EEG analysis.
+  zh: >-
+    清醒梦者在实验室睡眠，在 REM 睡眠中意识到做梦时执行预先约定的左右眼动序列，可在眼电中看到。该信号在 REM 睡眠内验证清醒状态，并为脑电分析划定清醒片段。
+protocol:
+  n_classes: 2
+  classes:
+  - lucid REM (signalled)
+  - non-lucid REM
+  cue: pre-sleep instruction to signal lucidity by eye movements; no external stimulus
+  paradigm_timing: asynchronous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): pre-agreed eye-movement signals during REM sleep verifying
+    lucidity (LaBerge et al. 1981). Sibling STA-LUCID-002 adds questions put to the dreamer and answered from within the dream
+    (criteria 2, 4).
+first_source:
+  citation: >-
+    LaBerge SP, Nagel LE, Dement WC, Zarcone VP. Lucid dreaming verified by volitional communication during REM sleep. Perceptual
+    and Motor Skills. 1981;52(3):727-732.
+  doi: 10.2466/pms.1981.52.3.727
+  year: 1981
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

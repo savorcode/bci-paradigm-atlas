@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: LAN-TONE-001
+class: LAN-TONE
+name:
+  en: Lexical tone discrimination in tone and non-tone language speakers (PET)
+  zh: 声调语言与非声调语言者的声调辨别（正电子发射断层）
+aliases:
+- Mandarin tone PET
+family: language
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_language_network
+- MK.BOLD_left_IFG
+description:
+  en: >-
+    Pairs of Chinese syllables differing in tone, pairs of filtered pitch patterns and pairs of consonants are discriminated
+    by Chinese and English speakers. Left frontal language areas are engaged by tone discrimination only in the Chinese speakers,
+    for whom the pitch patterns are linguistic.
+  zh: >-
+    中文和英语母语者辨别声调不同的汉语音节对、滤波后的音高模式对和辅音对。只有中文母语者在声调辨别时激活左额叶语言区，因为音高模式对他们是语言信息。
+protocol:
+  n_classes: 3
+  classes:
+  - tone discrimination
+  - pitch pattern discrimination
+  - consonant discrimination
+  cue: pairs of spoken syllables or filtered pitch patterns; same/different judgement
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): tone, pitch-pattern and consonant discrimination in tone-language
+    and non-tone-language speakers (Gandour et al. 2000). No sibling protocol yet.
+first_source:
+  citation: >-
+    Gandour J, Wong D, Hsieh L, Weinzapfel B, Van Lancker D, Hutchins GD. A crosslinguistic PET study of tone perception.
+    Journal of Cognitive Neuroscience. 2000;12(1):207-222.
+  doi: 10.1162/089892900561841
+  year: 2000
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

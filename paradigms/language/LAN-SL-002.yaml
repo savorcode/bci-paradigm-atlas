@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: LAN-SL-002
+class: LAN-SL
+name:
+  en: Visual statistical learning of shape sequences (fMRI)
+  zh: 形状序列的视觉统计学习（功能磁共振）
+aliases:
+- visual statistical learning
+family: language
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_hippocampus
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Streams of abstract shapes contain triplets that always occur in the same order (structured) or appear in random order,
+    and the participant performs a cover task. Structured streams engage hippocampus, striatum and lateral occipital cortex
+    more than random streams, without awareness of the regularities.
+  zh: >-
+    抽象形状流中含有总以相同顺序出现的三联组（结构化）或随机顺序，被试做掩盖任务。结构化流比随机流更强地激活海马、纹状体与外侧枕叶，被试并未察觉规律。
+protocol:
+  n_classes: 2
+  classes:
+  - structured shape stream
+  - random shape stream
+  cue: continuous stream of shapes; cover task
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: visual shape streams instead of auditory syllable streams (LAN-SL-001), with an fMRI contrast of structured
+    versus random streams (Turk-Browne et al. 2009).
+first_source:
+  citation: >-
+    Turk-Browne NB, Scholl BJ, Chun MM, Johnson MK. Neural evidence of statistical learning: efficient detection of visual
+    regularities without awareness. Journal of Cognitive Neuroscience. 2009;21(10):1934-1945.
+  doi: 10.1162/jocn.2009.21131
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

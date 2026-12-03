@@ -1,0 +1,44 @@
+schema_version: '0.2'
+id: PER-CRF-001
+class: PER-CRF
+name:
+  en: Parametric contrast gratings (BOLD contrast response)
+  zh: 参数化对比度光栅（BOLD 对比度响应）
+aliases:
+- contrast response fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_visual_cortex
+description:
+  en: >-
+    Contrast-reversing gratings are shown at a series of contrast levels in separate blocks and the BOLD amplitude in V1 and
+    extrastriate areas is measured for each. The response rises with contrast and saturates, matching the neuronal contrast
+    response function.
+  zh: >-
+    按组块呈现一系列对比度水平的对比翻转光栅，测量 V1 与纹外区每个水平的 BOLD 幅度。响应随对比度上升并饱和，与神经元对比度响应函数一致。
+protocol:
+  classes:
+  - five contrast levels (e.g. 3-100%)
+  cue: grating blocks at fixed contrast; fixation task
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): blocked gratings over a range of contrasts with a parametric
+    BOLD read-out (Boynton et al. 1999). No sibling protocol yet.
+first_source:
+  citation: >-
+    Boynton GM, Demb JB, Glover GH, Heeger DJ. Neuronal basis of contrast discrimination. Vision Research. 1999;39(2):257-269.
+  doi: 10.1016/S0042-6989(98)00113-8
+  year: 1999
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

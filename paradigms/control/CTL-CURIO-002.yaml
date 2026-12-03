@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: CTL-CURIO-002
+class: CTL-CURIO
+name:
+  en: Perceptual curiosity with blurred pictures
+  zh: 模糊图片的知觉好奇心
+aliases:
+- blurred picture curiosity
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_anterior_insula
+- MK.BOLD_striatum_reward
+description:
+  en: >-
+    Blurred pictures of objects are shown and are either followed by the clear picture (relief of curiosity) or not. The blurred
+    picture engages anterior insula and anterior cingulate, and its resolution engages striatal regions and enhances memory
+    for the picture.
+  zh: >-
+    呈现模糊的物体图片，随后或出现清晰图片（好奇心得到满足）或不出现。模糊图片激活前岛叶与前扣带，解答激活纹状体并增强对图片的记忆。
+protocol:
+  n_classes: 2
+  classes:
+  - blurred picture followed by clear picture
+  - blurred picture without resolution
+  cue: blurred object picture, then clear picture or fixation
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: the information withheld is the identity of a blurred picture rather than a trivia answer (CTL-CURIO-001),
+    with relief of curiosity manipulated by showing or not showing the clear picture (Jepma et al. 2012).
+first_source:
+  citation: >-
+    Jepma M, Verdonschot RG, van Steenbergen H, Rombouts SA, Nieuwenhuis S. Neural mechanisms underlying the induction and
+    relief of perceptual curiosity. Frontiers in Behavioral Neuroscience. 2012;6:5.
+  doi: 10.3389/fnbeh.2012.00005
+  year: 2012
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

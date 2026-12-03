@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: ERR-GAM-004
+class: ERR-GAM
+name:
+  en: Slot-machine near-miss task
+  zh: 老虎机险胜任务
+aliases:
+- near-miss gambling task
+family: error
+bci_category:
+- none
+recording_modality:
+- fMRI
+- EEG
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_striatum_reward
+- MK.FRN
+description:
+  en: >-
+    A two-reel slot machine delivers wins, full misses and near-misses (the payline icon stopping one position from a match),
+    and the participant selects the play icon on some trials. Near-misses recruit win-related striatal and insular activity
+    and increase the motivation to continue.
+  zh: >-
+    双转轮老虎机给出赢、完全未中和险胜（图标停在距匹配一格处）三种结果，部分试次由被试选择图标。险胜激活与赢相关的纹状体和岛叶，并增强继续玩的动机。
+protocol:
+  n_classes: 3
+  classes:
+  - win
+  - near-miss
+  - full miss
+  cue: slot-machine reels; icon selection on participant-chosen trials
+  paradigm_timing: synchronous
+  feedback: discrete
+  distinguishing: >-
+    Criterion 1: a near-miss outcome class is added between win and loss, with participant versus computer selection as a
+    factor, instead of the gain/loss outcomes of ERR-GAM-001 to -003 (Clark et al. 2009).
+first_source:
+  citation: >-
+    Clark L, Lawrence AJ, Astley-Jones F, Gray N. Gambling near-misses enhance motivation to gamble and recruit win-related
+    brain circuitry. Neuron. 2009;61(3):481-490.
+  doi: 10.1016/j.neuron.2008.12.031
+  year: 2009
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

@@ -1,0 +1,47 @@
+schema_version: '0.2'
+id: PER-SENSUB-001
+class: PER-SENSUB
+name:
+  en: Soundscape object recognition with a sensory-substitution device
+  zh: 感觉替代装置的声景物体识别
+aliases:
+- vOICe fMRI
+family: perception
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- auditory
+markers:
+- MK.BOLD_category_selective
+description:
+  en: >-
+    Trained blind and sighted participants hear soundscapes generated from object images by a visual-to-auditory substitution
+    algorithm and recognise the objects, compared with scrambled soundscapes and with the same objects seen or touched. Lateral
+    occipital cortex responds to object shape conveyed by the soundscapes.
+  zh: >-
+    经训练的盲人和明眼被试聆听由视觉到听觉替代算法从物体图像生成的声景并识别物体，与打乱的声景以及看到或摸到同一物体比较。外侧枕叶对声景传递的物体形状有反应。
+protocol:
+  n_classes: 2
+  classes:
+  - object soundscape
+  - scrambled soundscape
+  cue: soundscapes of objects; recognition task
+  paradigm_timing: block
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): object versus scrambled soundscapes in trained users of
+    a visual-to-auditory substitution device (Amedi et al. 2007). No sibling protocol yet.
+first_source:
+  citation: >-
+    Amedi A, Stern WM, Borowsky JA, Bermpohl F, Merabet LB, Camprodon JA, Hallett M, Pascual-Leone A. Shape conveyed by visual-to-auditory
+    sensory substitution activates the lateral occipital complex. Nature Neuroscience. 2007;10(6):687-689.
+  doi: 10.1038/nn1912
+  year: 2007
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

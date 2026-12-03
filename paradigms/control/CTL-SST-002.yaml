@@ -1,0 +1,51 @@
+schema_version: '0.2'
+id: CTL-SST-002
+class: CTL-SST
+name:
+  en: Stop-change task
+  zh: 停止–改变任务
+aliases:
+- stop-change paradigm
+- change signal task
+family: control
+bci_category:
+- none
+recording_modality:
+- EEG
+- fMRI
+stimulus_modality:
+- visual
+- auditory
+markers:
+- MK.NoGo_P3
+- MK.rIFG_beta
+description:
+  en: >-
+    As in the stop-signal task a go response is occasionally interrupted by a signal, but the signal requires the participant
+    to replace the planned response with an alternative response rather than to withhold it. The task separates stopping from
+    the re-programming of action.
+  zh: >-
+    与停止信号任务一样，Go 反应偶尔被信号打断，但信号要求被试用另一种反应替换原计划反应，而不是撤回反应。该任务把停止与动作重编程分开。
+protocol:
+  n_classes: 2
+  classes:
+  - go trial
+  - stop-change trial
+  cue: go stimulus; change signal after a variable delay on a minority of trials
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 1: the signal trials require a change to an alternative response instead of withholding the response (CTL-SST-001),
+    adding a re-programmed response class (Logan & Burkell 1986, behavioural origin, D-031).
+first_source:
+  citation: >-
+    Logan GD, Burkell J. Dependence and independence in responding to double stimulation: a comparison of stop, change, and
+    dual-task paradigms. Journal of Experimental Psychology: Human Perception and Performance. 1986;12(4):549-563.
+  doi: 10.1037/0096-1523.12.4.549
+  year: 1986
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

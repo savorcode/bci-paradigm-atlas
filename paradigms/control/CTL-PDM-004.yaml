@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: CTL-PDM-004
+class: CTL-PDM
+name:
+  en: Random-dot motion under speed versus accuracy instruction
+  zh: 速度与准确性指导语下的随机点运动决策
+aliases:
+- speed-accuracy trade-off fMRI
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+markers:
+- MK.BOLD_striatum_reward
+- MK.BOLD_motor_network
+description:
+  en: >-
+    Random-dot motion direction is judged under a cue that instructs either fast or accurate responding on each trial. The
+    speed instruction raises activity in striatum and pre-supplementary motor area before the stimulus, consistent with a
+    lowered decision threshold.
+  zh: >-
+    在每个试次由提示要求快速或准确反应的情况下判断随机点运动方向。速度指导语在刺激前提高纹状体与前辅助运动区活动，与降低决策阈值一致。
+protocol:
+  n_classes: 2
+  classes:
+  - speed emphasis
+  - accuracy emphasis
+  cue: instruction cue, then random-dot kinematogram; direction response
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 1: an instruction factor (speed versus accuracy emphasis) is added to the direction classes of CTL-PDM-001,
+    with the pre-stimulus period as the read-out (Forstmann et al. 2008).
+first_source:
+  citation: >-
+    Forstmann BU, Dutilh G, Brown S, Neumann J, von Cramon DY, Ridderinkhof KR, Wagenmakers EJ. Striatum and pre-SMA facilitate
+    decision-making under time pressure. Proceedings of the National Academy of Sciences. 2008;105(45):17538-17542.
+  doi: 10.1073/pnas.0805903105
+  year: 2008
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

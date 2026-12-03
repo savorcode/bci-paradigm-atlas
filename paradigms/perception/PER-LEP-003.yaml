@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-LEP-003
+class: PER-LEP
+name:
+  en: Intra-epidermal electrical stimulation evoked potentials
+  zh: 表皮内电刺激诱发电位
+aliases:
+- IES
+- intra-epidermal needle electrode stimulation
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- electrical_stimulation
+- somatosensory
+markers:
+- MK.LEP
+description:
+  en: >-
+    A needle electrode inserted just into the epidermis delivers weak electrical pulses that preferentially excite A-delta
+    nociceptors, and the evoked potentials are recorded. The responses resemble laser-evoked potentials and can be elicited
+    with cheaper equipment.
+  zh: >-
+    插入表皮浅层的针电极给予微弱电脉冲，优先兴奋 A-δ 伤害感受器，记录诱发电位。响应与激光诱发电位相似，设备更廉价。
+protocol:
+  n_classes: 1
+  classes:
+  - intra-epidermal electrical pulse
+  cue: brief electrical pulses through an intra-epidermal needle electrode
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 2: electrical pulses delivered intra-epidermally instead of laser heat (PER-LEP-001) or contact heat (PER-LEP-002)
+    (Inui et al. 2002).
+first_source:
+  citation: >-
+    Inui K, Tran TD, Hoshiyama M, Kakigi R. Preferential stimulation of Aδ fibers by intra-epidermal needle electrode in humans.
+    Pain. 2002;96(3):247-252.
+  doi: 10.1016/S0304-3959(01)00453-5
+  year: 2002
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

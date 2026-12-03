@@ -1,0 +1,50 @@
+schema_version: '0.2'
+id: SSR-AV40-001
+class: SSR-AV40
+name:
+  en: Combined 40-Hz light and sound stimulation with EEG
+  zh: 40 Hz 光声联合刺激与脑电
+aliases:
+- GENUS EEG
+family: steady_state
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- visual
+- auditory
+markers:
+- MK.SSVEP
+- MK.ASSR
+description:
+  en: >-
+    A device delivers synchronised 40-Hz light flicker and 40-Hz click trains for an hour daily over weeks, and the 40-Hz
+    steady-state response is measured in EEG at the start and over the course of the intervention. The combined stimulation
+    entrains a 40-Hz response over occipital and frontal sites.
+  zh: >-
+    设备每天同步给予 40 Hz 光闪烁与 40 Hz 咔嗒声串一小时，持续数周，在干预开始及过程中用脑电测量 40 Hz 稳态响应。联合刺激在枕区与额区夹带 40 Hz 响应。
+protocol:
+  n_classes: 2
+  classes:
+  - 40-Hz audiovisual stimulation
+  - sham or baseline
+  cue: light panel and speakers driven at 40 Hz; passive exposure
+  paradigm_timing: continuous
+  feedback: none
+  distinguishing: >-
+    Standard configuration (earliest published, i.e. first_source): synchronised 40-Hz light and sound exposure with a steady-state
+    EEG read-out in a clinical feasibility design (He et al. 2021). No sibling protocol yet.
+first_source:
+  citation: >-
+    He Q, Colon-Motas KM, Pybus AF, Piendel L, Seppa JK, Walker ML, Manzanares CM, Qiu D, Miocinovic S, Wood LB, Levey AI,
+    Lah JJ, Singer AC. A feasibility trial of gamma sensory flicker for patients with prodromal Alzheimer's disease. Alzheimer's
+    & Dementia: Translational Research & Clinical Interventions. 2021;7(1):e12178.
+  doi: 10.1002/trc2.12178
+  year: 2021
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer

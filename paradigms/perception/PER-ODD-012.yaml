@@ -1,0 +1,48 @@
+schema_version: '0.2'
+id: PER-ODD-012
+class: PER-ODD
+name:
+  en: Single-stimulus P300 paradigm
+  zh: 单刺激 P300 范式
+aliases:
+- single-stimulus paradigm
+- no-standard oddball
+family: perception
+bci_category:
+- none
+recording_modality:
+- EEG
+stimulus_modality:
+- auditory
+- visual
+markers:
+- MK.P3b
+description:
+  en: >-
+    Only the target stimulus is presented, at unpredictable intervals, without any standard stimulus, and the participant
+    responds to each target. The P300 obtained is comparable to that of the oddball paradigm, showing that standards are not
+    necessary to elicit it.
+  zh: >-
+    只在不可预测的间隔呈现靶刺激，没有标准刺激，被试对每个靶反应。得到的 P300 与 oddball 范式相当，说明标准刺激并非诱发所必需。
+protocol:
+  n_classes: 1
+  classes:
+  - target only
+  cue: single stimulus at random intervals; response to each
+  paradigm_timing: synchronous
+  feedback: none
+  distinguishing: >-
+    Criterion 1: the condition set contains only the target, with no standard stimulus (PER-ODD-001 has standards and targets)
+    (Mertens & Polich 1997).
+first_source:
+  citation: >-
+    Mertens R, Polich J. P300 from a single-stimulus paradigm: passive versus active tasks and stimulus modality. Electroencephalography
+    and Clinical Neurophysiology/Evoked Potentials Section. 1997;104(6):488-497.
+  doi: 10.1016/S0168-5597(97)00041-5
+  year: 1997
+  verified: false
+notes: >-
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+status: draft
+contributors:
+- maintainer
