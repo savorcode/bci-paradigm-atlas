@@ -1,4 +1,4 @@
-# Paradigm families / 范式族 (draft)
+# Paradigm families / 范式族 (draft; optional `definition` per D-082)
 # Directory names under paradigms/ use these ids. paradigms/ 下的目录名使用这些 id。
 version: 0.1
 terms:
@@ -10,7 +10,22 @@ terms:
   - {id: memory, prefix: MEM, en: Memory, zh: 记忆}
   - {id: emotion, prefix: EMO, en: Emotion and affect, zh: 情绪与情感}
   - {id: control, prefix: CTL, en: Cognitive control, zh: 认知控制}
-  - {id: imagery, prefix: IMG, en: Non-motor imagery, zh: 非运动想象}
+  - id: imagery
+    prefix: IMG
+    en: Mental imagery and mental tasks
+    zh: 心理意象与心理任务
+    # D-082 (2026-12-03): renamed from "Non-motor imagery / 非运动想象"; prefix and ids unchanged.
+    definition:
+      en: >-
+        Paradigms whose signal of interest comes from an internally generated representation or a covert mental
+        operation rather than from processing an external stimulus or making an overt movement: sensory imagery
+        (visual, auditory, tactile, olfactory), imagined speech, mental arithmetic and mental rotation, covert
+        somatosensory attentional orientation, and imagery-based command following. Cued limb motor imagery as a
+        control signal belongs to the motor family (MOT-MI); motor imagery used to probe command following stays in
+        IMG-CMD.
+      zh: >-
+        所关注的脑信号来自头脑中生成的表征或内部心理操作，而不是来自对外部刺激的加工或外显动作的范式：感觉意象（视觉、听觉、触觉、嗅觉）、想象言语、心算与心理旋转、体感注意定向，以及基于想象的指令跟随。作为控制信号的肢体运动想象归运动族（MOT-MI）；用于检测能否执行指令的运动想象留在
+        IMG-CMD。
   - {id: social, prefix: SOC, en: Social cognition, zh: 社会认知}
   - {id: state, prefix: STA, en: Brain state (rest, sleep, vigilance), zh: 脑状态（静息、睡眠、警觉）}
   - {id: stimulation, prefix: STM, en: Stimulation-evoked, zh: 刺激诱发}

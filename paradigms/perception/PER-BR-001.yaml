@@ -31,7 +31,7 @@ protocol:
   - percept A dominant
   - percept B dominant
   cue: dissimilar images presented dichoptically, perceptual switches reported by key press
-  stimulus_coding: 频率标记版本拆为 PER-BR-002（准则 2）；歧义图形版本在 split_log 中提议。
+  stimulus_coding: Frequency-tagged version split off as PER-BR-002 (criterion 2); an ambiguous-figure version is proposed in split_log.
   paradigm_timing: continuous
   feedback: none
   distinguishing: 标准配置（最早发表，即 first_source）：双眼分视不同图像，被试连续按键报告当前主导知觉。同类其他具体范式：PER-BR-002（区别见各自 distinguishing；维护者 sprint 2

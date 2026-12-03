@@ -37,8 +37,8 @@ protocol:
   paradigm_timing: continuous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: finger tapping on or between metronome beats (R1118). A synchronization-continuation
-    protocol is proposed in split_log (no checked lead).
+    Standard configuration (earliest published): finger tapping on or between metronome beats (R1118). A
+    synchronization-continuation protocol is proposed in split_log (no checked lead).
 first_source:
   citation: >-
     Mayville JM. Neural correlates of human sensorimotor coordination: EEG, MEG, and functional MRI. Florida Atlantic University

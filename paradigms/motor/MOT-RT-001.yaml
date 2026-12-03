@@ -36,8 +36,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: two-choice reaction time with left/right-hand responses, LRP
-    (Gratton et al. 1988). A simple-RT protocol (single response) is proposed in split_log (no checked lead).
+    Standard configuration (earliest published): two-choice reaction time with left/right-hand responses, LRP (Gratton et
+    al. 1988). A simple-RT protocol (single response) is proposed in split_log (no checked lead).
 first_source:
   citation: >-
     Gratton G, Coles MGH, Sirevaag EJ, Eriksen CW, Donchin E. Pre- and post-stimulus activation of response channels: a psychophysiological

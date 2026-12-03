@@ -38,9 +38,9 @@ protocol:
   paradigm_timing: synchronous
   feedback: continuous
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: one-dimensional (vertical) cursor movement driven by mu-rhythm
-    amplitude, continuous visual cursor feedback (Wolpaw et al. 1991). Siblings: -002 two-dimensional EEG cursor control (criterion
-    1), -003 intracortical point-and-click keyboard typing (criteria 1, 2).
+    Standard configuration (earliest published): one-dimensional (vertical) cursor movement driven by mu-rhythm amplitude,
+    continuous visual cursor feedback (Wolpaw et al. 1991). Siblings: -002 two-dimensional EEG cursor control (criterion 1),
+    -003 intracortical point-and-click keyboard typing (criteria 1, 2).
 first_source:
   citation: >-
     Wolpaw JR, McFarland DJ, Neat GW, Forneris CA. An EEG-based brain-computer interface for cursor control. Electroencephalography

@@ -28,7 +28,7 @@ protocol:
   cue: rapid periodic thermal (laser) stimulation of the skin (e.g. 7 Hz)
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：皮肤快速周期性激光热刺激。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：皮肤快速周期性激光热刺激。本类暂无其他具体范式。
 first_source:
   citation: Mouraux A, Iannetti GD, Colon E, Nozaradan S, Legrain V, Plaghki L. Nociceptive steady-state evoked potentials
     elicited by rapid periodic thermal stimulation of cutaneous nociceptors. The Journal of Neuroscience. 2011.

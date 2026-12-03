@@ -33,10 +33,10 @@ protocol:
   classes:
   - continuous film
   cue: free viewing of a continuous feature film without task
-  stimulus_coding: 静态自然图像观看在 split_log 中提议。
+  stimulus_coding: Static natural-image viewing is proposed in split_log.
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：自由观看连续影片，无任务，计算被试间相关。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：自由观看连续影片，无任务，计算被试间相关。本类暂无其他具体范式。
 first_source:
   citation: Hasson U, Nir Y, Levy I, Fuhrmann Alpert G, Malach R. Intersubject synchronization of cortical activity during
     natural vision. Science. 2004;303(5664):1634-1640.

@@ -33,10 +33,10 @@ protocol:
   - seen
   - unseen
   cue: brief target followed by a backward mask at variable target-mask SOA
-  stimulus_coding: 元对比掩蔽在 split_log 中提议，暂无专门线索。
+  stimulus_coding: Metacontrast masking is proposed in split_log; no dedicated lead yet.
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：后向掩蔽，靶–掩蔽 SOA 围绕阈限变化，按看见/未看见分类。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：后向掩蔽，靶–掩蔽 SOA 围绕阈限变化，按看见/未看见分类。本类暂无其他具体范式。
 first_source:
   citation: Del Cul, A., Baillet, S., & Dehaene, S. Brain dynamics underlying the nonlinear threshold for access to consciousness.
     PLoS Biology. 2007.

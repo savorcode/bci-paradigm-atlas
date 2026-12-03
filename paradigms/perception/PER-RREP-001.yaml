@@ -27,7 +27,7 @@ protocol:
   cue: brief airway occlusion at inspiration onset through a mouthpiece
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：吸气起始时经口器短暂阻断气道。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：吸气起始时经口器短暂阻断气道。本类暂无其他具体范式。
 first_source:
   citation: Davenport PW, Friedman WA, Thompson FJ, Franzén O. Respiratory-related cortical potentials evoked by inspiratory
     occlusion in humans. J Appl Physiol. 1986;60(6):1843-1848.

@@ -56,9 +56,8 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    准则 2（相对 STM-RTMS-001）：条件刺激为成簇的 theta 爆发模式（50 Hz 三联脉冲以 5 Hz 重复，连续或间歇），而非固定频率的规则脉冲串（Huang et al. 2005）。
-    Criterion 2 vs STM-RTMS-001: patterned theta-burst coding (50-Hz triplets at 5 Hz, continuous vs intermittent) instead
-    of regular fixed-frequency trains (Huang et al. 2005).
+    Criterion 2 vs STM-RTMS-001: the conditioning stimulus is patterned theta-burst stimulation (50-Hz triplets repeated at
+    5 Hz, continuous or intermittent) instead of regular fixed-frequency trains (Huang et al. 2005).
 first_source:
   citation: >-
     Huang YZ, Edwards MJ, Rounis E, Bhatia KP, Rothwell JC. Theta burst stimulation of the human motor cortex. Neuron.

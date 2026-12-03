@@ -34,9 +34,9 @@ protocol:
   cue: instruction to hold a steady contraction
   paradigm_timing: block
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: maintained isometric contraction with simultaneous EEG/MEG and
-    EMG for corticomuscular coherence (R1050). Feedback mode (force display or none) to be checked against the original. No
-    sibling protocol yet.
+    Standard configuration (earliest published): maintained isometric contraction with simultaneous EEG/MEG and EMG for
+    corticomuscular coherence (R1050). Feedback mode (force display or none) to be checked against the original. No sibling
+    protocol yet.
 first_source:
   citation: >-
     Conway BA, Halliday DM, Farmer SF, Shahani U, Maas P, Weir AI, Rosenberg JR. Synchronization between motor cortex and

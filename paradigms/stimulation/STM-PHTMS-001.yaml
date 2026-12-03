@@ -35,8 +35,9 @@ protocol:
   paradigm_timing: asynchronous
   feedback: discrete
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: each TMS pulse triggered by the real-time mu-rhythm phase (brain-state-dependent,
-    pulse-wise closed loop), compared with random-phase stimulation (Zrenner et al. 2018). No sibling protocol yet.
+    Standard configuration (earliest published): each TMS pulse triggered by the real-time mu-rhythm phase
+    (brain-state-dependent, pulse-wise closed loop), compared with random-phase stimulation (Zrenner et al. 2018). No
+    sibling protocol yet.
 first_source:
   citation: >-
     Zrenner C, Desideri D, Belardinelli P, Ziemann U. Real-time EEG-defined excitability states determine efficacy of TMS-induced

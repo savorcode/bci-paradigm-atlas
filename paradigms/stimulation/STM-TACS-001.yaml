@@ -36,8 +36,8 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: fixed-frequency tACS vs sham with EEG before and after stimulation
-    (Zaehle et al. 2010). No sibling protocol yet; closed-loop phase-locked tACS is not split (no lead).
+    Standard configuration (earliest published): fixed-frequency tACS vs sham with EEG before and after stimulation (Zaehle
+    et al. 2010). No sibling protocol yet; closed-loop phase-locked tACS is not split (no lead).
 first_source:
   citation: >-
     Zaehle T, Rach S, Herrmann CS. Transcranial alternating current stimulation enhances individual alpha activity in human

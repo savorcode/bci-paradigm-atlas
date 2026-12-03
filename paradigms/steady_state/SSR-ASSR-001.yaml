@@ -29,7 +29,7 @@ protocol:
   classes:
   - about 40 Hz click / modulation rate
   cue: click trains or amplitude-modulated tones at a constant rate (about 40 Hz)
-  stimulus_coding: ASSR 听觉 BCI 拆为 SSR-ASSR-002（准则 1;2;4）；80–100 Hz 载频为参数。
+  stimulus_coding: ASSR auditory BCI split off as SSR-ASSR-002 (criteria 1;2;4); the 80-100 Hz carrier is a parameter.
   paradigm_timing: continuous
   feedback: none
   distinguishing: 标准配置（最早发表，即 first_source）：约 40 Hz 短声串/调幅音，被动聆听。同类其他具体范式：SSR-ASSR-002（区别见各自 distinguishing；维护者 sprint 2 QA

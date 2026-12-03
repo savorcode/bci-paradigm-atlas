@@ -43,9 +43,9 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: fMRI blocks of tennis imagery and house-navigation imagery alternating
-    with rest, instructed verbally (Owen et al. 2006). Siblings: -002 bedside EEG motor-imagery trials (criteria 1, 2, 3),
-    -003 yes/no communication by imagery type (criterion 1).
+    Standard configuration (earliest published): fMRI blocks of tennis imagery and house-navigation imagery alternating with
+    rest, instructed verbally (Owen et al. 2006). Siblings: -002 bedside EEG motor-imagery trials (criteria 1, 2, 3), -003
+    yes/no communication by imagery type (criterion 1).
 first_source:
   citation: >-
     Owen AM, Coleman MR, Boly M, Davis MH, Laureys S, Pickard JD. Detecting awareness in the vegetative state. Science. 2006;313(5792):1402.

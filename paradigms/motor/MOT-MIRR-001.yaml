@@ -33,8 +33,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: continuous
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: repeated tracing of a figure under mirror-reversed visual feedback
-    of the hand (behavioural origin R0106, D-031). No sibling protocol yet.
+    Standard configuration (earliest published): repeated tracing of a figure under mirror-reversed visual feedback of the
+    hand (behavioural origin R0106, D-031). No sibling protocol yet.
 first_source:
   citation: >-
     Gabrieli, J. D. E., Corkin, S., Mickel, S. F., & Growdon, J. H. Intact acquisition and long-term retention of mirror-tracing

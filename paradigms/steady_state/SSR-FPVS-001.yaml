@@ -29,10 +29,10 @@ protocol:
   - base-rate images
   - oddball-category images
   cue: images at a fast fixed rate (e.g. 6 Hz) with oddball images at a slower periodic rate
-  stimulus_coding: 面孔类别 vs 面孔身份等条件集在 split_log 中提议。
+  stimulus_coding: Condition sets such as face category vs face identity are proposed in split_log.
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：快速固定速率图像序列中按较慢周期插入 oddball 图像。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：快速固定速率图像序列中按较慢周期插入 oddball 图像。本类暂无其他具体范式。
 first_source:
   citation: Liu-Shuang J, Norcia AM, Rossion B. An objective index of individual face discrimination in the right occipito-temporal
     cortex by means of fast periodic oddball stimulation. Neuropsychologia. 2014;52:57-72.

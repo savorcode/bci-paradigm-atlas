@@ -27,7 +27,7 @@ protocol:
   classes:
   - vibration at one frequency
   cue: vibrotactile stimulation at a constant frequency (typically 20-30 Hz) to a finger or wrist
-  stimulus_coding: 双侧注意 BCI 拆为 SSR-SSSEP-002（准则 1;2）。
+  stimulus_coding: Bilateral-attention BCI split off as SSR-SSSEP-002 (criteria 1;2).
   paradigm_timing: continuous
   feedback: none
   distinguishing: 标准配置（最早发表，即 first_source）：单一部位恒定频率振动刺激，被动。同类其他具体范式：SSR-SSSEP-002（区别见各自 distinguishing；维护者 sprint 2 QA 更正）。

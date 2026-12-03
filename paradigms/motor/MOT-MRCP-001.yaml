@@ -35,8 +35,8 @@ protocol:
   paradigm_timing: asynchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: self-paced brief voluntary movements, EEG back-averaged to movement
-    onset (Kornhuber & Deecke 1965). Siblings: -002 visually cued movements (criteria 2, 3), -003 online self-paced detection
+    Standard configuration (earliest published): self-paced brief voluntary movements, EEG back-averaged to movement onset
+    (Kornhuber & Deecke 1965). Siblings: -002 visually cued movements (criteria 2, 3), -003 online self-paced detection
     triggering peripheral stimulation (criterion 4).
 first_source:
   citation: >-

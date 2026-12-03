@@ -831,3 +831,44 @@
 - **待定**：PER-SMMN、STM-TACEP 也可分别作为 PER-MMN、STM-SEP 的具体范式（取决于 D-060）；MOT-SATT 与 MOT-IB 部分重叠；新的标记物申请 7 条（`paradigms_Q*/marker_requests.csv`）与 PER-TONIC-003 等提议留待下一轮。
 - **影响**：范式类 284 → 308，有效具体范式 427 → 469（含 D-079 新建的 6 个）。
 
+
+## 二十五、语言规范、范式族与核实记录（2026 年 12 月第 1 周）
+
+### D-081 语言规范：中英文分字段，其余自由文本一律英文（已确认（负责人裁定，2026-12-03））
+> 状态：已确认（负责人裁定，2026-12-03）。工作文件见 `curation/work/2026-12_w1/language/`。
+- **问题**：数据文件中英文混写。2026-12-03 基线（`scripts/lint_language.py`）：`protocol.distinguishing` 470 条中英文 117、中文 257、混写 96（多为 "Standard configuration (earliest published) / 标准配置（最早发表）:" 双语前缀加英文正文，或中文正文夹英文旁注）；`protocol.stimulus_coding` 有 20 条中文说明（4 条夹英文）；`notes` 有 9 条英文中夹中文状态词（候议、提议、待例会、源头候选）；变体 `note` 1 条。`.en` 字段未发现中文。
+- **决定**：
+  1. **双语字段**：凡含 `en` / `zh` 键的对象（name、description、词表与分类表标签、范式族定义）分字段写：`en` 只写英文（不含汉字和全角标点）；`zh` 写中文，其中的拉丁字母只限缩写、符号、专名、引文、ID 和不超过三个词的英文原名。
+  2. **其余自由文本一律英文**：`notes`、变体 `note`、`protocol` 各字段（含 `distinguishing`、`classes`、`cue`、`stimulus_coding`）、`aliases`、数据集名称、`trial_structure`、生成源与反映构念的说明、词表 `definition`。每个值只用一种语言。
+  3. **豁免**：书目字段（`citation`、`title`、`journal`、`authors`）保留原文献语言。
+  4. **构念中文释义的例外**（schema 0.3 前）：`knowledge/constructs.yaml` 的 `notes` 只放范式工厂读取的 `中文释义（<来源>）：<一句话>`，这句话按第 1 款 `zh` 的规则写；原来写在 `notes` 中的 Cognitive Atlas 对应说明移入新的可选字段 `cognitive_atlas_note`（英文）。schema 0.3 提议把中文释义改为结构化字段（如 `definition_zh`），工厂同步改读该字段后取消本例外。
+  5. **检查**：`scripts/lint_language.py` 报两类问题：`MIX`（同一值内两种语言混写，任何时候都是错误）与 `LANG`（单一语言，但不是该字段规定的语言；默认为警告，`--strict` 时为错误）。12 月 31 日（v0.2.0）前须 `--strict` 为 0。
+- **理由**：`protocol` 其余字段、`notes` 和 schema 字段名都是英文，`distinguishing` 跟随同一块使用英文，便于国际读者与论文附表直接引用；中文读者看 `name.zh`、`description.zh`。双语前缀那种"一句两写"既不利于检查也容易两边不一致。
+- **执行**（2026-12-03，`apply_language_fixes.py`，逐条记录在 `changes.csv`，126 个值）：去掉 49 条 `distinguishing` 的中文前缀半句（R1）；从 44 条中文 `distinguishing` 和 4 条 `stimulus_coding` 删去英文旁注"（no sibling protocol yet）"（R2）；`notes` 与变体 `note` 中 10 处中文状态词改为英文（R3）；20 条 `stimulus_coding` 说明和 3 条中英重复的 `distinguishing`（STM-RTMS-001、STM-RTMS-002、STM-TRNS-001）改写为英文（M，见 `manual.csv`）。结果：`MIX` 0，`LANG` 301（全部是中文 `distinguishing`，清单见 `lang_backlog.csv`），待在第 4 周逐条核对（核对清单第 4 项）时译为英文。`validate.py` 0 问题；`check_siblings.py` 结果与改动前相同。
+- **影响**：`CONTRIBUTING.md` 增加"语言"一节；`vocabulary.schema.json` 增加可选字段 `cognitive_atlas_note`（schema_version 仍为 0.2）。不涉及纳入标准、核实规则和标识符。
+
+### D-082 IMG 族改名为"心理意象与心理任务"；分类轴统一列为 schema 0.3 提议（已确认（负责人裁定，2026-12-03））
+> 状态：已确认（负责人裁定，2026-12-03）。工作文件见 `curation/work/2026-12_w1/families/`。
+- **问题**：IMG 族名 "Non-motor imagery / 非运动想象" 是否定式定义，且与族内实际内容不符：心算与五分类心理任务（D-001 已注明"主动心理任务，非感知性想象"）、心理旋转、体感注意定向（IMG-SAO）都不是想象；意识评估的指令跟随 IMG-CMD-002 用的正是运动想象。另外，12 个族混用了两种分类轴：多数按认知领域（感知、记忆、语言……），steady_state 与 stimulation 按信号或诱发方式，state 按记录时的脑状态。
+- **决定**：
+  1. IMG 族改名：en "Mental imagery and mental tasks"，zh "心理意象与心理任务"（与构念根节点 `CN.mental_imagery` 心理意象一致）。只改 `taxonomy/families.yaml` 中的 en/zh 标签，并新增该族的 `definition`（en/zh）；族 id `imagery`、前缀 `IMG`、全部范式 ID 不变（D-063）。定义写明：肢体运动想象作为控制信号归运动族（MOT-MI），用于检测能否执行指令的运动想象留在 IMG-CMD。
+  2. 分类轴统一**本月不迁移**，作为 schema 0.3 提议记录（`schema_0.3_axis_proposal.md`）：族与前缀只作 ID 命名空间和展示分组；范式类新增 `domain`（取构念根节点之一）与 `elicitation`（`stimulus_evoked` / `frequency_tagged` / `task_induced` / `spontaneous` / `direct_stimulation` / `closed_loop`）两个字段，覆盖度报告与论文改按 `domain × elicitation` 统计。依据：steady_state 14 个类的标记物所反映的构念以感知（10）、注意（5）为主，stimulation 19 个类以脑状态（15）、感知（8）为主，两族没有自己的认知领域。
+  3. 其余 11 个族本月不改名；族定义随 schema 0.3 提议一并补齐。
+- **影响**：网站数据（`story-data.json`、`catalog.json`）已重新生成；历史报告（coverage_M1…v0.1.0、工作包任务单）保留旧名不改。论文与范式工厂中的族名需同步改为新名。
+
+### D-083 补齐构念中文释义（草案，待负责人确认；已执行）
+> 状态：草案，待负责人确认（释义措辞）；已执行（2026-12-03）。工作文件见 `curation/work/2026-12_w1/constructs/`。
+- **内容**：按 10-28 交接（范式工厂会话 1025）补 `knowledge/constructs.yaml` 的中文释义。交接列出 56 个；本次核对发现另有 4 个构念同样没有释义（`CN.context_updating`、`CN.motor_imagery`、`CN.novelty_orienting`、`CN.sustained_visual_attention`），一并补上，共 60 个。95 个构念现在全部有释义。
+- **写法**：一句话，按英文 `definition` 意译，尽量不用其他专业词；格式 `中文释义（图谱）：……`（工厂原有 35 条为"（范式工厂）"，来源标注区分两者）。4 个构念原有的英文 Cognitive Atlas 说明移入 `cognitive_atlas_note`（D-081 第 4 款）。
+- **影响**：工厂按交接所述自动读取，无需改工厂代码。
+
+### D-084 内容核实的记录格式（定稿，待负责人确认）
+> 状态：草案，待负责人确认。不改 D-072 的核实规则，只规定怎么记录。
+- **问题**：D-072 规定了内容核实的含义，但没有规定记录在哪里、写成什么样。12 月要对 144 个 BCI 用过的具体范式做内容核实并转为 `reviewed`，需要一个可复查、可由脚本检查的格式。
+- **决定**：
+  1. 新增 `curation/verification/content_check.csv`，一行一次核实，只追加不改写，以日期最新的一行为准。列：`entity_type, entity_id, variant_name, source_doi, source_pmid, fulltext_access, fulltext_ref, locator, describes_task, match_classes, match_cue, match_timing, match_feedback, earliest, earlier_candidate, outcome, replaced_by, checker, approver, date, note`。四个 `match_*` 列对应编号四准则（D-057）。不保存全文，不摘抄原文。
+  2. `outcome` 四种：`pass`（描述了该任务、四准则一致、检索后无更早来源）→ 出处 `verified: true`，notes（变体为 `note`）加 `content verified (<fulltext_access>, <date>)`；`fail_replace`（文献未描述该配置、准则不符或须换源）→ 旧条目作废、给新号，新条目从 draft 开始，不按原文改写已冻结条目的 `protocol`；`fail_disputed`（有分歧但不足以换源）→ `verified` 保持 false，notes 加 `content disputed (<date>): <说明>`；`blocked`（取不到全文）→ YAML 不变。`fulltext_access` 取 `PMC`、`publisher`、`library`、`author`、`preprint`、`archive`。
+  3. 转 `reviewed`：全部出处最新结论为 `pass`，且 `approver` 不是该条目的 contributor（方法说明 §6）。
+  4. `scripts/verification_report.py` 新增第 7 节，检查 `verified: true`、最新结论与 notes 短语三者一致，`fail_replace` 的旧条目已作废，CSV 中的 DOI 与 YAML 一致，`reviewed` 条目有合格批准人；不一致数须为 0。
+- **理由**：一行一次、只追加，留下完整过程（含拿不到全文的尝试）；四准则逐项记录，使"关键参数与 protocol 一致"可复查；固定短语与 D-072 的书目短语同一写法，脚本可检查。
+- **影响**：`curation/verification/README.md` 新增"内容核实的记录格式"一节；`content_check.csv` 目前只有表头。schema 0.3 若采纳 D-072 第 5 款的 `source_check.content`，其日期取本表 `pass` 行的日期。

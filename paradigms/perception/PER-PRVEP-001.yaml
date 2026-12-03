@@ -27,10 +27,10 @@ protocol:
   classes:
   - pattern reversal
   cue: black-and-white checkerboard reversing at a fixed rate, central fixation
-  stimulus_coding: 翻转率、方格大小为参数。本类暂无其他具体范式（no sibling protocol yet）。
+  stimulus_coding: 'Parameters: reversal rate and check size. No sibling protocol yet.'
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：黑白棋盘格以固定速率翻转，注视中心。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：黑白棋盘格以固定速率翻转，注视中心。本类暂无其他具体范式。
 first_source:
   citation: Halliday AM, McDonald WI, Mushin J. Delayed visual evoked response in optic neuritis. Lancet. 1972;299(7758):982-985.
   doi: 10.1016/S0140-6736(72)91155-5

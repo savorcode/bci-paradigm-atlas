@@ -33,8 +33,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: repeated single-pulse stimulation of one contact pair with averaging
-    at all other contacts (Matsumoto et al. 2004). No sibling protocol yet.
+    Standard configuration (earliest published): repeated single-pulse stimulation of one contact pair with averaging at all
+    other contacts (Matsumoto et al. 2004). No sibling protocol yet.
 first_source:
   citation: >-
     Matsumoto R, Nair DR, LaPresto E, Najm I, Bingaman W, Shibasaki H, Lüders HO. Functional connectivity in the human language

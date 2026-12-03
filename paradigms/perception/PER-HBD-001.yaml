@@ -30,7 +30,7 @@ protocol:
   - tones synchronous with heartbeat
   - tones delayed relative to heartbeat
   cue: external tones triggered by the R-wave at short or long delays
-  stimulus_coding: 默数心跳（Schandry 计数版）拆为 PER-HBD-002（准则 2）。
+  stimulus_coding: Silent heartbeat counting (Schandry counting version) split off as PER-HBD-002 (criterion 2).
   paradigm_timing: synchronous
   feedback: none
   distinguishing: 标准配置（最早发表，即 first_source）：心跳辨别：外部声音与心跳同步或延迟，被试判断是否同步。同类其他具体范式：PER-HBD-002（区别见各自 distinguishing；维护者 sprint

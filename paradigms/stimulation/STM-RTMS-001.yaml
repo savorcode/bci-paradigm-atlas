@@ -51,9 +51,9 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    标准配置（最早发表，即 first_source）：以固定频率的规则 TMS 脉冲串作为条件刺激，在刺激前后以单脉冲读出兴奋性（Pascual-Leone et al. 1994，MEP 读出，D-031）。
-    Standard configuration (earliest published): regular fixed-frequency rTMS trains with single-pulse read-out before and
-    after. Sibling STM-RTMS-002 differs by stimulus coding (criterion 2: patterned theta-burst stimulation).
+    Standard configuration (earliest published): regular fixed-frequency rTMS trains as the conditioning stimulus, with
+    single-pulse read-out of excitability before and after (Pascual-Leone et al. 1994, MEP read-out, D-031). Sibling
+    STM-RTMS-002 differs by stimulus coding (criterion 2: patterned theta-burst stimulation).
 first_source:
   citation: >-
     Pascual-Leone A, Valls-Solé J, Wassermann EM, Hallett M. Responses to rapid-rate transcranial magnetic stimulation of

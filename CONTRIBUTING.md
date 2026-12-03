@@ -16,6 +16,7 @@ Contributions from researchers and developers are welcome: new paradigms, neural
    ```bash
    pip install -r scripts/requirements.txt
    python scripts/validate.py
+   python scripts/lint_language.py
    ```
 5. Open a pull request. Sign off your commits (`git commit -s`) under the [Developer Certificate of Origin](https://developercertificate.org/).
 
@@ -30,9 +31,13 @@ Identifiers have two levels (methodology §1, §6; decision D-057). A **paradigm
 
 Parameter changes alone (durations, ISI, number of trials, values within the same scheme) stay in `variants` or parameter ranges. State the criterion in `protocol.distinguishing` and in the pull request. Serial numbers are permanent and never reused; `-001` is the earliest published or canonical configuration. A new class needs an entry in `paradigms/_classes.yaml`.
 
+## Language
+
+Decision D-081. Fields with `en` / `zh` keys (names, descriptions, vocabulary and taxonomy labels) are written separately in each language: `en` in English only; `zh` in Chinese, with Latin script limited to abbreviations, symbols, proper names, citations, identifiers and English terms of at most three words. Every other free-text field is English only, one language per value: `notes`, variant notes, all `protocol` fields including `distinguishing`, `aliases`, dataset names, trial structure and marker link notes. Bibliographic fields keep the language of the source. Until schema 0.3 the only exception is the Chinese gloss `中文释义（<source>）：…` in the `notes` of `knowledge/constructs.yaml`. `scripts/lint_language.py` reports mixed values (MIX, an error) and values in the wrong language (LANG, a warning; an error with `--strict`).
+
 ## Review
 
-New entries start as `draft`. A maintainer verifies each source against the original publication, sets `verified: true` on the source, and changes the entry to `reviewed` once all sources are verified.
+New entries start as `draft`. A maintainer verifies each source against the original publication, records the check in `curation/verification/content_check.csv` (D-084), sets `verified: true` on the source, and changes the entry to `reviewed` once all sources are verified and a maintainer who is not a contributor of the entry has approved it.
 
 ## Credit
 
@@ -56,6 +61,7 @@ All contributors are listed in the entries they contribute to. Authorship criter
    ```bash
    pip install -r scripts/requirements.txt
    python scripts/validate.py
+   python scripts/lint_language.py
    ```
 5. 提交 PR。提交时请签署（`git commit -s`），遵循 DCO。
 
@@ -70,9 +76,13 @@ All contributors are listed in the entries they contribute to. Authorship criter
 
 只改参数（时长、ISI、试次数、同一方案内的取值）的写入 `variants` 或参数范围。依据的准则写在 `protocol.distinguishing` 和 PR 中。序号永久有效、不复用；`-001` 为最早发表或公认的标准配置。新的范式类需要在 `paradigms/_classes.yaml` 中登记。
 
+## 语言
+
+决议 D-081。含 `en` / `zh` 键的字段（名称、描述、词表与分类表标签）分语言填写：`en` 只写英文；`zh` 写中文，其中的拉丁字母只限缩写、符号、专名、引文、ID 和不超过三个词的英文原名。其余自由文本字段一律英文，每个值只用一种语言：`notes`、变体说明、`protocol` 全部字段（含 `distinguishing`）、`aliases`、数据集名称、试次结构、标记物关联说明。书目字段保留原文献语言。schema 0.3 之前唯一的例外是 `knowledge/constructs.yaml` 的 `notes` 中的 `中文释义（<来源>）：…`。`scripts/lint_language.py` 报告混写（MIX，错误）和语言不符（LANG，警告；加 `--strict` 时为错误）。
+
 ## 审核
 
-新条目状态为 `draft`。维护者对照原始文献核实每条出处并标记 `verified: true`，全部出处核实后将条目改为 `reviewed`。
+新条目状态为 `draft`。维护者对照原始文献核实每条出处，记入 `curation/verification/content_check.csv`（D-084），标记 `verified: true`；全部出处核实、且有一位非该条目贡献者的维护者批准后，将条目改为 `reviewed`。
 
 ## 致谢与署名
 

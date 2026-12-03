@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/savorcode/bci-paradigm-atlas/schema/vocabulary.schema.json",
   "title": "Knowledge vocabulary",
-  "description": "List of brain regions or cognitive constructs. Schema 0.2 (optional fields atlas_refs, coordinate_space, sources, notes added in the knowledge-layer update).",
+  "description": "List of brain regions or cognitive constructs. Schema 0.2 (optional fields atlas_refs, coordinate_space, sources, notes added in the knowledge-layer update; cognitive_atlas_note added by D-081).",
   "type": "object",
   "required": [
     "schema_version",
@@ -52,6 +52,10 @@
           },
           "cognitive_atlas": {
             "type": "string"
+          },
+          "cognitive_atlas_note": {
+            "type": "string",
+            "description": "English remark on the Cognitive Atlas mapping (no match found, or the closest concept is broader). Kept out of notes so that notes holds one language (D-081)."
           },
           "parent": {
             "type": "string"

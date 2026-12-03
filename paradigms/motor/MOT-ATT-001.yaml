@@ -36,8 +36,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: cued attempted foot movements contrasted with passive foot movements
-    in paraplegic participants, scalp-EEG beta changes analysed offline (R0922). Siblings: -002 attempted movements to spoken
+    Standard configuration (earliest published): cued attempted foot movements contrasted with passive foot movements in
+    paraplegic participants, scalp-EEG beta changes analysed offline (R0922). Siblings: -002 attempted movements to spoken
     command in disorders of consciousness (criterion 2), -003 multi-class upper-limb attempts with online feedback (criteria
     1, 4).
 first_source:

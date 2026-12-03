@@ -32,8 +32,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: single-pulse TMS with TMS-compatible EEG and averaging (Ilmoniemi
-    et al. 1997). No sibling protocol yet.
+    Standard configuration (earliest published): single-pulse TMS with TMS-compatible EEG and averaging (Ilmoniemi et al.
+    1997). No sibling protocol yet.
 first_source:
   citation: >-
     Ilmoniemi RJ, Virtanen J, Ruohonen J, Karhu J, Aronen HJ, Näätänen R, Katila T. Neuronal responses to magnetic stimulation

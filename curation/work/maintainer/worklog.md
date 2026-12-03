@@ -212,3 +212,18 @@
 - 覆盖度快照改名 `coverage_M1.md`、`coverage_M2-start.md`、`coverage_M2.md`、`coverage_M3.md`；新生成 `coverage_v0.1.0.md` 与 `BCI范式图谱_v0.1.0_总览.xlsx`；发布说明 `release_v0.1.0.md`（替代内部发布说明）。
 - `CHANGELOG.md` 合并为 [0.1.0] - 2026-10-08；README 中英文"当前状态"与路线图更新。
 - 校验：`validate.py` 0 问题、0 警告；`check_siblings.py` 0 duplicate、35 to review；`build_graph.py`、`verification_report.py` 正常。
+
+## 2026-12-03 · 12 月第 1 周 · maintainer（规则与工具）
+
+**范围**：语言规范与检查脚本、IMG 族改名、构念中文释义、内容核实记录格式。纳入标准、核实规则、标识符不变。工作文件在 `curation/work/2026-12_w1/`。
+
+- D-081 语言规范（负责人裁定 `distinguishing` 用英文）：新增 `scripts/lint_language.py`，基线 MIX 109、LANG 274；执行修正 126 个值后 MIX 0、LANG 301（全部为中文 `distinguishing`，见 `lang_backlog.csv`）。CI 增加语言检查步骤。
+- D-082：IMG 族改名为“心理意象与心理任务”并加族定义；分类轴分离写成 schema 0.3 提议。网站数据重新生成。
+- D-083：补 60 个构念中文释义（交接 56 + 本次发现 4），95 个构念全部有释义；`vocabulary.schema.json` 增加可选字段 `cognitive_atlas_note`。
+- D-084：`content_check.csv` 格式与 `verification_report.py` 第 7 节。
+- 校验：`validate.py` 0 问题、0 警告；`check_siblings.py` 0 duplicate、35 to review（与改动前相同）；`verification_report.py` 内容核实不一致 0。
+
+### 待办
+- [ ] 负责人确认 D-083（释义措辞）、D-084；确定第二维护者。
+- [ ] 301 条中文 `distinguishing` 译为英文（第 4 周核对清单第 4 项），之后 `lint_language.py --strict` 为 0。
+- [ ] 论文与范式工厂中的 IMG 族名同步改为新名。

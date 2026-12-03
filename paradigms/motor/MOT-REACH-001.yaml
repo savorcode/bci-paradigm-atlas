@@ -44,8 +44,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: two-dimensional centre-out arm movements to eight radially arranged
-    targets (R1020, non-human primate origin, D-031). Sibling: -002 four-direction wrist centre-out movements with MEG (criterion
+    Standard configuration (earliest published): two-dimensional centre-out arm movements to eight radially arranged targets
+    (R1020, non-human primate origin, D-031). Sibling: -002 four-direction wrist centre-out movements with MEG (criterion
     1).
 first_source:
   citation: >-

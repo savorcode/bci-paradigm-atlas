@@ -39,8 +39,8 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: pitch comparison between two words of a familiar song, in imagery
-    vs perception (Zatorre et al. 1996, PET). Sibling: -002 continuation of a familiar tune in imagery after its first notes
+    Standard configuration (earliest published): pitch comparison between two words of a familiar song, in imagery vs
+    perception (Zatorre et al. 1996, PET). Sibling: -002 continuation of a familiar tune in imagery after its first notes
     are heard (criteria 1, 2).
 first_source:
   citation: >-

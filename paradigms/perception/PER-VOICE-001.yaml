@@ -28,7 +28,7 @@ protocol:
   cue: blocks of vocal sounds vs non-vocal environmental sounds
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：嗓音与非嗓音环境声的组块对比（定位器）。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：嗓音与非嗓音环境声的组块对比（定位器）。本类暂无其他具体范式。
 first_source:
   citation: Belin P, Zatorre RJ, Lafaille P, Ahad P, Pike B. Voice-selective areas in human auditory cortex. Nature. 2000;403(6767):309-312.
   doi: 10.1038/35002078

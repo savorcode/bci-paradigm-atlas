@@ -11,6 +11,11 @@ counts by check_status; the sources still TBD in the atlas (citation starting wi
 `verified` flag is true (content verification per methodology §3 - expected 0 after a bibliographic-only sprint);
 and a consistency check between check_status and the notes phrase `bibliography confirmed|corrected` (D-072) and
 the D-073 phrase for records fetched from a recalled DOI candidate.
+
+Section 7 checks content verification (D-084) against curation/verification/content_check.csv (append-only, one row
+per check; the latest row per source counts): `verified: true` <-> notes phrase `content verified (<access>, <date>)`
+<-> latest row outcome `pass`; `fail_disputed` <-> phrase `content disputed (<date>)`; `fail_replace` -> entity
+deprecated; row DOI = YAML source DOI; `reviewed` entries have an approver who is not a contributor.
 """
 
 from __future__ import annotations
@@ -19,6 +24,7 @@ import argparse
 import csv
 import re
 from collections import Counter, defaultdict
+from pathlib import Path
 
 from atlas import ROOT, load
 
@@ -26,6 +32,10 @@ CHECK_FILE = ROOT / "curation" / "verification" / "sources_check.csv"
 STATUSES = ["confirmed", "corrected", "tbd_resolved", "tbd_open", "not_found", "mismatch"]
 OK = {"confirmed", "corrected", "tbd_resolved"}
 PHRASE = re.compile(r"bibliography (confirmed|corrected)")
+CONTENT_FILE = ROOT / "curation" / "verification" / "content_check.csv"
+CONTENT_OK = re.compile(r"content verified \((PMC|publisher|library|author|preprint|archive), (\d{4}-\d{2}-\d{2})\)")
+CONTENT_DISPUTED = re.compile(r"content disputed \((\d{4}-\d{2}-\d{2})\)")
+OUTCOMES = ["pass", "fail_replace", "fail_disputed", "blocked"]
 D073 = "origin candidate recalled, record confirmed via"
 
 
@@ -55,10 +65,101 @@ def notes_of(row: dict, atlas) -> str | None:
     return str(d.get("notes", ""))
 
 
+def source_of(entity_type: str, entity_id: str, variant_name: str, atlas) -> tuple[dict | None, dict | None]:
+    """(source dict, owning entity dict) for a content_check row; (None, None) if the entity is missing."""
+    if entity_type == "class":
+        t = atlas.classes.get(entity_id)
+        return (None, None) if t is None else (t.get("first_source") or {}, t)
+    if entity_id not in atlas.paradigms:
+        return None, None
+    d = atlas.paradigms[entity_id][1]
+    if entity_type == "variant":
+        for v in d.get("variants", []):
+            if v.get("name") == variant_name:
+                return v.get("source") or {}, d
+        return None, None
+    return d.get("first_source") or {}, d
+
+
+def content_section(path: str, atlas) -> tuple[list[str], int]:
+    """Section 7: content verification consistency (D-084). Returns lines and the number of problems."""
+    rows: list[dict] = []
+    file = Path(path) if Path(path).is_absolute() else ROOT / path
+    if file.exists():
+        with open(file, encoding="utf-8-sig", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+    latest: dict[tuple, dict] = {}
+    for r in sorted(rows, key=lambda r: r.get("date", "")):
+        latest[(r["entity_type"], r["entity_id"], r.get("variant_name", ""))] = r
+    problems: list[list[str]] = []
+
+    def bad(kind: str, key: tuple, what: str) -> None:
+        problems.append([kind, key[0], key[1] + (f" / {key[2]}" if key[2] else ""), what])
+
+    for key, r in latest.items():
+        src, owner = source_of(*key, atlas)
+        if src is None:
+            bad("row", key, "entity not found")
+            continue
+        if r["outcome"] not in OUTCOMES:
+            bad("row", key, f"unknown outcome '{r['outcome']}'")
+        doi = str(src.get("doi", "")).lower().strip()
+        if r.get("source_doi") and doi and r["source_doi"].lower().strip() != doi:
+            bad("row", key, f"source changed after check (row {r['source_doi']}, YAML {doi})")
+        if key[0] == "variant":
+            note = next((str(v.get("note", "")) for v in owner.get("variants", []) if v.get("name") == key[2]), "")
+        else:
+            note = str(owner.get("notes", "") or "")
+        if r["outcome"] == "pass" and src.get("verified") is not True:
+            bad("yaml", key, "latest row is pass but verified is not true")
+        if r["outcome"] == "pass":
+            m = CONTENT_OK.search(note)
+            if not m or m.group(1) != r.get("fulltext_access") or m.group(2) != r.get("date"):
+                bad("yaml", key, "notes phrase `content verified (<access>, <date>)` missing or not matching the row")
+        if r["outcome"] == "fail_disputed" and not CONTENT_DISPUTED.search(note):
+            bad("yaml", key, "notes phrase `content disputed (<date>)` missing")
+        if r["outcome"] == "fail_replace" and owner.get("status") != "deprecated" and key[0] != "variant":
+            bad("yaml", key, "outcome fail_replace but entity not deprecated")
+
+    entities = [("concrete", pid, "", d.get("first_source") or {}, d, str(d.get("notes", "")))
+                for pid, (_, d) in atlas.paradigms.items()]
+    entities += [("variant", pid, v.get("name", ""), v.get("source") or {}, d, str(v.get("note", "")))
+                 for pid, (_, d) in atlas.paradigms.items() for v in d.get("variants", []) if v.get("source")]
+    entities += [("class", cid, "", t.get("first_source") or {}, t, str(t.get("notes", ""))) for cid, t in atlas.classes.items()]
+    n_true = 0
+    for etype, eid, vname, src, owner, note in entities:
+        key = (etype, eid, vname)
+        if src.get("verified") is True:
+            n_true += 1
+            if key not in latest or latest[key]["outcome"] != "pass":
+                bad("yaml", key, "verified: true without a content_check row with outcome pass")
+        elif CONTENT_OK.search(note) and (etype != "concrete" or not any(
+                k[0] == "variant" and k[1] == eid and r["outcome"] == "pass" for k, r in latest.items())):
+            # a concrete file's notes may carry the phrase for one of its variants only
+            bad("yaml", key, "phrase `content verified` but verified is not true")
+    for pid, (_, d) in atlas.paradigms.items():
+        if d.get("status") == "reviewed":
+            r = latest.get(("concrete", pid, ""))
+            if not r or r["outcome"] != "pass":
+                bad("status", ("concrete", pid, ""), "reviewed without a passed content check")
+            elif not r.get("approver") or r["approver"] in (d.get("contributors") or []):
+                bad("status", ("concrete", pid, ""), "reviewed without an approver who is not a contributor")
+
+    by_outcome = Counter(r["outcome"] for r in latest.values())
+    lines = ["## 7. 内容核实一致性（D-084）", "",
+             f"来源：`{CONTENT_FILE.relative_to(ROOT)}`（{len(rows)} 行，{len(latest)} 个出处的最新结论）。"
+             f"按结论：" + "、".join(f"{o} {by_outcome.get(o, 0)}" for o in OUTCOMES) + f"；YAML 中 `verified: true` {n_true} 条。", "",
+             f"- 不一致：{len(problems)}", ""]
+    if problems:
+        lines += table(["类别", "实体类型", "ID", "问题"], problems) + [""]
+    return lines, len(problems)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", default="", help="output path (default: stdout)")
     ap.add_argument("--check", default=str(CHECK_FILE), help="sources_check.csv path")
+    ap.add_argument("--content", default=str(CONTENT_FILE), help="content_check.csv path (D-084)")
     args = ap.parse_args()
 
     atlas = load()
@@ -145,6 +246,9 @@ def main() -> None:
             lines += [f"### {title}", ""] + table(["包", "实体类型", "ID", "状态"],
                                                   [[r["pkg"], r["entity_type"], r["entity_id"], r["check_status"]] for r in lst]) + [""]
 
+    content_lines, n_content = content_section(args.content, atlas)
+    lines += content_lines
+
     text = "\n".join(lines) + "\n"
     if args.out:
         (ROOT / args.out).write_text(text, encoding="utf-8")
@@ -152,7 +256,7 @@ def main() -> None:
     else:
         print(text, end="")
     print(f"# {len(rows)} rows; TBD concrete {len(tbd_concrete)}, class {len(tbd_class)}; verified:true {len(ver)}; "
-          f"phrase missing {len(missing)}, forbidden {len(forbidden) + len(concrete_forbidden)}")
+          f"phrase missing {len(missing)}, forbidden {len(forbidden) + len(concrete_forbidden)}; content-check problems {n_content}")
 
 
 if __name__ == "__main__":

@@ -36,9 +36,9 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: executed grasps of different natural grasp types decoded offline
-    from ECoG (R0888). Siblings: -002 four complex hand gestures (criterion 1), -003 self-paced reach-and-grasp with scalp
-    EEG (criteria 1, 3), -004 grasp-and-lift with load/friction changes (criteria 1, 2).
+    Standard configuration (earliest published): executed grasps of different natural grasp types decoded offline from ECoG
+    (R0888). Siblings: -002 four complex hand gestures (criterion 1), -003 self-paced reach-and-grasp with scalp EEG
+    (criteria 1, 3), -004 grasp-and-lift with load/friction changes (criteria 1, 2).
 first_source:
   citation: >-
     Pistohl T, Schulze-Bonhage A, Aertsen A, Mehring C, Ball T. Decoding natural grasp types from human ECoG. NeuroImage.
