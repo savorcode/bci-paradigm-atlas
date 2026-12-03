@@ -227,3 +227,10 @@
 - [ ] 负责人确认 D-083（释义措辞）、D-084；确定第二维护者。
 - [ ] 301 条中文 `distinguishing` 译为英文（第 4 周核对清单第 4 项），之后 `lint_language.py --strict` 为 0。
 - [ ] 论文与范式工厂中的 IMG 族名同步改为新名。
+
+## 2026-12-03 · 12 月第 1 周 · maintainer（续：译文与 D-085）
+
+- 301 条中文 `distinguishing` 译为英文（`curation/work/2026-12_w1/language/en/`，`changes_en.csv`）；`lint_language.py --strict` 0，CI 改为严格模式。目标 B 完成。
+- D-085：取消第二维护者，`reviewed` 由负责人批准（`approver = lead`）；方法说明 §6、CONTRIBUTING、核实 README、报告脚本同步。D-083、D-084 负责人确认。
+- 论文本地源码（`paper/`，未入库）中 IMG 族名改为新名：`make_figures.py`、`tables/family_*.tex`、`sections/families_*.tex` 小节标题。
+- 负责人决定把 12 月各周任务压缩到本周密集完成；后续会话依次做扩展、数据集与模态、核对与发布。

@@ -8,8 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Added / 新增
-- Language rules (D-081) and `scripts/lint_language.py`: fields with `en`/`zh` keys are written separately per language; every other free-text field is English only. The script reports mixed values (MIX, error; also run in CI) and values in the wrong language (LANG, warning; error with `--strict`). 126 values fixed (bilingual labels removed from `protocol.distinguishing`, Chinese remarks in `stimulus_coding` and status words in `notes` rewritten in English): MIX 0; 301 Chinese `distinguishing` values remain as LANG, to be translated during the December review.
-  语言规范（D-081）与 `scripts/lint_language.py`：含 `en`/`zh` 键的字段分语言填写，其余自由文本一律英文。脚本报告混写（MIX，错误，已加入 CI）与语言不符（LANG，警告；`--strict` 时为错误）。修正 126 个值（去掉 `distinguishing` 的双语前缀，`stimulus_coding` 中的中文说明与 `notes` 中的中文状态词改为英文）：MIX 为 0；中文 `distinguishing` 301 条记为 LANG，在 12 月逐条核对时译为英文。
+- Language rules (D-081) and `scripts/lint_language.py`: fields with `en`/`zh` keys are written separately per language; every other free-text field is English only. The script reports mixed values (MIX, error; also run in CI) and values in the wrong language (LANG, warning; error with `--strict`). 126 values fixed (bilingual labels removed from `protocol.distinguishing`, Chinese remarks in `stimulus_coding` and status words in `notes` rewritten in English): MIX 0; the 301 Chinese `distinguishing` values were then translated into English, so `--strict` reports 0 and CI runs it in strict mode.
+  语言规范（D-081）与 `scripts/lint_language.py`：含 `en`/`zh` 键的字段分语言填写，其余自由文本一律英文。脚本报告混写（MIX，错误，已加入 CI）与语言不符（LANG，警告；`--strict` 时为错误）。修正 126 个值（去掉 `distinguishing` 的双语前缀，`stimulus_coding` 中的中文说明与 `notes` 中的中文状态词改为英文）：MIX 为 0；随后 301 条中文 `distinguishing` 全部译为英文，`--strict` 为 0，CI 以严格模式运行。
 - Chinese glosses for the remaining 60 constructs (D-083; all 95 constructs now have one); English Cognitive Atlas remarks of 4 constructs moved to the new optional vocabulary field `cognitive_atlas_note`.
   为其余 60 个构念补中文释义（D-083；95 个构念全部有释义）；4 个构念的英文 Cognitive Atlas 说明移入新的可选字段 `cognitive_atlas_note`。
 - Content-verification record (D-084): `curation/verification/content_check.csv` (header only) and section 7 of `scripts/verification_report.py`, which checks that `verified: true`, the latest check outcome and the notes phrase `content verified (<access>, <date>)` agree.
@@ -33,6 +33,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   schema：词表条目新增可选字段 `atlas_refs`、`coordinate_space`、`sources`、`notes`。
 
 ### Changed / 变更
+- Review approval: an entry becomes `reviewed` when its sources pass content verification and the project lead approves (D-085); the earlier requirement of a second maintainer who is not a contributor is withdrawn (methodology §6, CONTRIBUTING, verification README and report).
+  审核批准：条目在出处通过内容核实、负责人批准后改为 `reviewed`（D-085）；取消“非贡献者本人的第二位维护者批准”的要求（方法说明 §6、CONTRIBUTING、核实 README 与报告脚本同步修改）。
 - Family `imagery` (IMG) renamed from "Non-motor imagery / 非运动想象" to "Mental imagery and mental tasks / 心理意象与心理任务", with a definition (D-082); prefix and identifiers unchanged. Separating the cognitive-domain and elicitation axes of the 12 families is recorded as a schema 0.3 proposal.
   范式族 `imagery`（IMG）由"非运动想象"改名为"心理意象与心理任务"，并新增族定义（D-082）；前缀与 ID 不变。12 个族的认知领域轴与诱发方式轴分离作为 schema 0.3 提议记录。
 

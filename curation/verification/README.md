@@ -31,7 +31,7 @@
 | `earlier_candidate` | `earliest = no` 时填更早文献（引文或 DOI） |
 | `outcome` | `pass` / `fail_replace` / `fail_disputed` / `blocked`，见下 |
 | `replaced_by` | `fail_replace` 时填新条目 ID |
-| `checker`, `approver`, `date` | 核实人；批准人（转 `reviewed` 时必填，且不得是该条目的 contributor）；`YYYY-MM-DD` |
+| `checker`, `approver`, `date` | 核实人；批准人（转 `reviewed` 时必填；D-085 起为负责人 `lead`）；`YYYY-MM-DD` |
 | `note` | 简短说明，英文（D-081） |
 
 ### 2. 结论与 YAML 中的写法
@@ -43,7 +43,7 @@
 | `fail_disputed` | 有分歧但不足以换源（如年份口径、只有转述） | `verified` 保持 false；notes 加 `content disputed (<date>): <一句英文说明>` |
 | `blocked` | 拿不到全文 | YAML 不变 |
 
-改为 `reviewed`：条目的全部出处最新结论为 `pass`，且该行 `approver` 不是条目的 contributor（方法说明 §6）。
+改为 `reviewed`：条目的全部出处最新结论为 `pass`，且该行 `approver` 为负责人（`lead`，D-085；方法说明 §6）。
 
 ### 3. 检查
 
