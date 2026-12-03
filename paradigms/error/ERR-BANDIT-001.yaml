@@ -44,7 +44,7 @@ protocol:
   cue: four visual options (slot machines) whose payoffs drift over trials
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：四臂"不安定"老虎机，各臂报酬随时间漂移，每次选择后给出点数反馈（Daw et al. 2006，R0338）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): four-armed restless bandit whose payoffs drift over time, with point feedback after each choice (Daw et al. 2006, R0338). Only configuration in this package.'
 first_source:
   citation: Daw ND, O'Doherty JP, Dayan P, Seymour B, Dolan RJ. Cortical substrates for exploratory decisions in humans. Nature.
     2006;441(7095):876-879.

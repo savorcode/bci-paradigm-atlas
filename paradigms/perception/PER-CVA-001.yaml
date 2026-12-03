@@ -32,8 +32,7 @@ protocol:
   stimulus_coding: Closed-loop alpha-lateralisation BCI split off as PER-CVA-002 (criterion 4).
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：中央线索指引隐蔽注意左/右视野，测线索–靶间期 α 偏侧化，开环。同类其他具体范式：PER-CVA-002（区别见各自 distinguishing；维护者
-    sprint 2 QA 更正）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): a central cue directs covert attention to the left or right hemifield, alpha lateralisation measured in the cue-target interval, open loop. Other concrete paradigm of the class: PER-CVA-002 (see its distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: Thut G, Nietzel A, Brandt SA, Pascual-Leone A. α-Band Electroencephalographic Activity over Occipital Cortex Indexes
     Visuospatial Attention Bias and Predicts Visual Target Detection. Journal of Neuroscience. 2006;26(37):9494-9502.

@@ -46,8 +46,7 @@ protocol:
   stimulus_coding: continuous contribution amount; marginal per-capita return below 1 and group size as parameters
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表，即 first_source）：小组成员私下在私人账户与公共账户之间分配资金，公共账户放大后平分，无惩罚阶段（Marwell & Ames 1979）。与 SOC-PGG-002（贡献后加同伴惩罚阶段，准则
-    3）区别。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): group members privately divide money between a private and a public account, the public account is multiplied and shared equally, no punishment stage (Marwell & Ames 1979). Differs from SOC-PGG-002 (peer-punishment stage after contributions, criterion 3).'
 first_source:
   citation: 'Marwell G, Ames RE. Experiments on the provision of public goods. I. Resources, interest, group size, and the
     free-rider problem. American Journal of Sociology. 1979;84(6):1335-1360.'

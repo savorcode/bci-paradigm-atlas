@@ -33,7 +33,7 @@ protocol:
   cue: spoken passages (interview excerpts and similar)
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 2：刺激由书面句子/非词（LAN-LOC-001）变为口语段落与声学退化版本。
+  distinguishing: 'Criterion 2: the stimulus changes from written sentences/non-words (LAN-LOC-001) to spoken passages and their acoustically degraded versions.'
 first_source:
   citation: Scott TL, Gallée J, Fedorenko E. A new fun and robust version of an fMRI localizer for the frontotemporal language
     system. Cognitive Neuroscience. 2017;8(3):167-176.

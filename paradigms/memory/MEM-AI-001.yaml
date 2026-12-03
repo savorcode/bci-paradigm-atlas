@@ -49,7 +49,7 @@ protocol:
   stimulus_coding: overlapping AB/BC pairs vs non-overlapping XY pairs
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：学习共享元素的 AB、BC 配对，测试直接配对与未学过的 AC 推理（Preston 等 2004，人类 fMRI）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): learn AB and BC pairs that share an element, then test the direct pairs and the untrained AC inference (Preston et al. 2004, human fMRI).'
 first_source:
   citation: Preston AR, Shrager Y, Dudukovic NM, Gabrieli JDE. Hippocampal contribution to the novel use of relational information
     in declarative memory. Hippocampus. 2004;14(2):148-152.

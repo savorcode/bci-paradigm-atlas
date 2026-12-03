@@ -35,7 +35,7 @@ protocol:
   stimulus_coding: frequency tagging of each eye's image
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 准则 2（编码方案）：两眼图像各带频率标记，以稳态响应读出主导知觉；-001 无频率标记，以报告与 BOLD 为读出。
+  distinguishing: 'Criterion 2 (coding scheme): the two eyes'' images are frequency-tagged and the dominant percept is read out from steady-state responses; -001 has no frequency tagging and uses reports and BOLD as read-out.'
 first_source:
   citation: Lansing RW. Electroencephalographic correlates of binocular rivalry in man. Science. 1964;146(3649):1325-1327.
   doi: 10.1126/science.146.3649.1325

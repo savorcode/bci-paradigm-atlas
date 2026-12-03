@@ -40,7 +40,7 @@ protocol:
   cue: words, pictures or faces in an incidental task
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：偶然任务中的首次 vs 重复呈现（源头 TBD）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): first vs repeated presentation in an incidental task (origin TBD). Only configuration in the class.'
 first_source:
   citation: 'Scarborough DL, Cortese C, Scarborough HS. Frequency and repetition effects in lexical memory. Journal of Experimental
     Psychology: Human Perception and Performance. 1977;3(1):1-17.'

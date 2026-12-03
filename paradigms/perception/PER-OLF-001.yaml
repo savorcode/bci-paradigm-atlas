@@ -29,7 +29,7 @@ protocol:
   cue: odour pulses embedded in a constant warm humidified air stream (olfactometer)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：嗅觉仪在恒定气流中给短气味脉冲。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): an olfactometer delivers brief odour pulses within a constant air stream. No sibling protocol yet.'
 first_source:
   citation: Kobal G, Hummel C. Cerebral chemosensory evoked potentials elicited by chemical stimulation of the human olfactory
     and respiratory nasal mucosa. Electroencephalogr Clin Neurophysiol. 1988;71(4):241-250.

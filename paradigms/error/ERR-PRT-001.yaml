@@ -36,7 +36,7 @@ protocol:
   cue: briefly presented cartoon face with a short or long mouth; correct identifications of one stimulus rewarded more often
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：信号检测任务，两类刺激的正确识别以不对称比例给奖赏，产生反应偏向（Pizzagalli et al. 2005，S_PIZZAGALLI2005）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): signal-detection task in which correct identifications of the two stimuli are rewarded in an asymmetric ratio, producing a response bias (Pizzagalli et al. 2005, S_PIZZAGALLI2005). Only configuration in this package.'
 first_source:
   citation: 'Pizzagalli DA, Jahn AL, O''Shea JP. Toward an objective characterization of an anhedonic phenotype: a signal-detection
     approach. Biological Psychiatry 57(3):319-327. 2005.'

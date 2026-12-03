@@ -34,7 +34,7 @@ protocol:
     statistics
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1：条件集由单一变点条件扩为变点 + oddball 两种生成统计（ERR-CHGPT-001 只有变点条件）。
+  distinguishing: 'Criterion 1: the condition set grows from a single change-point condition to two generative statistics, change point + oddball (ERR-CHGPT-001 has the change-point condition only).'
 first_source:
   citation: Nassar MR, Bruckner R, Frank MJ. Statistical context dictates the relationship between feedback-related EEG signals
     and learning. eLife. 2019;8:e46975.

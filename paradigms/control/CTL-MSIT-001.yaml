@@ -34,7 +34,7 @@ protocol:
   cue: three digits; report the identity of the digit that differs
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表）：三位数字中报告不同的那个，干扰与控制试次分组块呈现（Bush et al. 2003 线索 R1143）；组块设计待核对原文。
+  distinguishing: 'Standard configuration (earliest published): report the digit that differs among three, with interference and control trials in separate blocks (Bush et al. 2003, lead R1143); the block design is to be checked against the original.'
 first_source:
   citation: 'Bush G, Shin LM, Holmes J, Rosen BR, Vogt BA. The Multi-Source Interference Task: validation study with fMRI
     in individual subjects. Molecular Psychiatry. 2003;8(1):60-70.'

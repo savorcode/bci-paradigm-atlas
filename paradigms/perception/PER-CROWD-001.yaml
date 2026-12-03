@@ -49,7 +49,7 @@ protocol:
   stimulus_coding: target-flanker spacing and eccentricity varied
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：周边字母目标，单独或有侧翼字母，间距可变，测量识别率与临界间距（Bouma 1970）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): a peripheral letter target alone or with flanking letters at variable spacing, measuring identification rate and critical spacing (Bouma 1970).'
 first_source:
   citation: Bouma H. Interaction effects in parafoveal letter recognition. Nature. 1970;226(5241):177-178.
   doi: 10.1038/226177a0

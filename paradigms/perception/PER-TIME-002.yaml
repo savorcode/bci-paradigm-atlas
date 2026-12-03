@@ -49,7 +49,7 @@ protocol:
   stimulus_coding: SOA varied; response = synchrony judgement
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 与 PER-TIME-001 的区别：反应类别为“同时 / 不同时”而非“哪个先”（准则 1），并限定为视听刺激对（准则 2）。源头：Stone 等 2001（检索到的最早可引用的视听 SJ 记录）。
+  distinguishing: 'Difference from PER-TIME-001: the response classes are simultaneous/not simultaneous rather than which first (criterion 1), restricted to audiovisual stimulus pairs (criterion 2). Origin: Stone et al. 2001 (the earliest citable audiovisual SJ record found).'
 first_source:
   citation: 'Stone JV, Hunkin NM, Porrill J, Wood R, Keeler V, Beanland M, Port M, Porter NR. When is now? Perception of simultaneity.
     Proceedings of the Royal Society of London. Series B: Biological Sciences. 2001;268(1462):31-38.'

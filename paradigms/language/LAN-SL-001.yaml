@@ -36,7 +36,7 @@ protocol:
   stimulus_coding: frequency tagging of syllable and word rates (neural versions)
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表）：听觉音节流（Saffran et al. 1996, R1166，婴儿行为学源头）。视觉形状流版本暂记为提议。
+  distinguishing: 'Standard configuration (earliest published): auditory syllable stream (Saffran et al. 1996, R1166, infant behavioural origin). A visual shape-stream version is recorded as a proposal.'
 first_source:
   citation: Saffran JR, Aslin RN, Newport EL. Statistical Learning by 8-Month-Old Infants. Science. 1996;274(5294):1926-1928.
   doi: 10.1126/science.274.5294.1926

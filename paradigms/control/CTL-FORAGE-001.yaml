@@ -34,7 +34,7 @@ protocol:
   cue: offer and environment of alternative options with a search cost
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：接受当前选项或付出代价搜索（Kolling et al. 2012，R1147）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): accept the current offer or search at a cost (Kolling et al. 2012, R1147). Only configuration in this package.'
 first_source:
   citation: Kolling N, Behrens TEJ, Mars RB, Rushworth MFS. Neural mechanisms of foraging. Science 336:95-98. 2012.
   doi: 10.1126/science.1216930

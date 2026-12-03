@@ -33,7 +33,7 @@ protocol:
   cue: written sentences presented word by word
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：刺激由自然语音中的语调边界（LAN-CPS-001）变为书面句子中的逗号。
+  distinguishing: 'Criterion 2: the stimulus changes from intonational boundaries in natural speech (LAN-CPS-001) to commas in written sentences.'
 first_source:
   citation: 'Steinhauer K, Friederici AD. Prosodic Boundaries, Comma Rules, and Brain Responses: The Closure Positive Shift
     in ERPs as a Universal Marker for Prosodic Phrasing in Listeners and Readers. Journal of Psycholinguistic Research. 2001;30(3):267-295.'

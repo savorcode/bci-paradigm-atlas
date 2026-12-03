@@ -49,7 +49,7 @@ protocol:
   stimulus_coding: content (feared / neutral) crossed with movement direction; irrelevant-feature instruction
   paradigm_timing: synchronous
   feedback: continuous
-  distinguishing: 准则 2;4：提示由按效价指示（EMO-AAT-001）改为按与内容无关的图片格式指示（内隐版本）；摇杆位移连续控制图片缩放，形成连续视觉反馈（Rinck & Becker 2007）。
+  distinguishing: 'Criteria 2;4: the instruction changes from valence (EMO-AAT-001) to a content-irrelevant picture format (implicit version); joystick displacement continuously zooms the picture, giving continuous visual feedback (Rinck & Becker 2007).'
 first_source:
   citation: Rinck M, Becker ES. Approach and avoidance in fear of spiders. Journal of Behavior Therapy and Experimental
     Psychiatry. 2007;38(2):105-120.

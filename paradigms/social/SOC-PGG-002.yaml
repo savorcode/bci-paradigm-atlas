@@ -47,7 +47,7 @@ protocol:
   stimulus_coding: continuous contribution and punishment amounts
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 3：每轮在贡献与结果之间加入同伴惩罚阶段，并与无惩罚轮次对比，试次结构由一阶段变为两阶段（Fehr & Gächter 2000）。
+  distinguishing: 'Criterion 3: a peer-punishment stage is inserted between contribution and outcome in each round and contrasted with rounds without punishment, so the trial structure changes from one stage to two (Fehr & Gächter 2000).'
 first_source:
   citation: Fehr E, Gächter S. Cooperation and punishment in public goods experiments. American Economic Review. 2000;90(4):980-994.
   doi: 10.1257/aer.90.4.980

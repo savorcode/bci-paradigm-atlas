@@ -30,7 +30,7 @@ protocol:
   cue: symmetrical vs random dot or polygon patterns, about 1 s or longer
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：对称与随机点阵/多边形图案对比。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): symmetric vs random dot/polygon patterns contrasted. No sibling protocol yet.'
 first_source:
   citation: Damen EJP, Brunia CHM. Changes in heart rate and slow brain potentials related to motor preparation and stimulus
     anticipation in a time estimation task. Psychophysiology. 1987;24(6):700-713.

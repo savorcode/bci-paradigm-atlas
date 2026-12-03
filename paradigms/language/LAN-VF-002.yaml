@@ -35,7 +35,7 @@ protocol:
   cue: visual letter cue per trial
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1;3：由每线索一个计分时段的测验（LAN-VF-001）变为默想生词与休息两类的短提示试次，用作 BCI 分类；Shin 等数据集为开环（无反馈）。
+  distinguishing: 'Criteria 1;3: from a test with one scored period per cue (LAN-VF-001) to short cued trials of two classes, covert word generation vs rest, used for BCI classification; the Shin et al. dataset is open loop (no feedback).'
 first_source:
   citation: Shin J, von Lühmann A, Kim DW, Mehnert J, Hwang HJ, Müller KR. Simultaneous acquisition of EEG and NIRS during
     cognitive tasks for an open access dataset. Scientific Data 5:180003. 2018.

@@ -55,8 +55,7 @@ protocol:
   stimulus_coding: hours of continuous wakefulness
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：完全睡眠剥夺（连续一夜以上不睡），与正常睡眠对比，并在清醒期间重复测量（Patrick & Gilbert 1896 为最早的实验性睡眠剥夺研究；脑电配置见 variants 和
-    notes）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): total sleep deprivation (one night or more without sleep) compared with normal sleep, with repeated measurements while awake (Patrick & Gilbert 1896 is the earliest experimental sleep-deprivation study; EEG configurations in variants and notes).'
 first_source:
   citation: 'Patrick GTW, Gilbert JA. Studies from the psychological laboratory of the University of Iowa: On the effects
     of loss of sleep. Psychological Review. 1896;3(5):469-483.'

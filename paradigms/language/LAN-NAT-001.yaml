@@ -36,7 +36,7 @@ protocol:
   cue: continuous natural speech (audiobooks, stories, podcasts)
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表）：连续自然语音聆听，TRF/刺激重建分析（R1026、R1005）。本类只有这一配置；多说话人选择性注意属 PER-AAD（包 A）。
+  distinguishing: 'Standard configuration (earliest published): listening to continuous natural speech with TRF/stimulus-reconstruction analysis (R1026, R1005). Only configuration in the class; multi-talker selective attention belongs to PER-AAD (package A).'
 first_source:
   citation: Luo H, Poeppel D. Phase Patterns of Neuronal Responses Reliably Discriminate Speech in Human Auditory Cortex.
     Neuron. 2007;54(6):1001-1010.

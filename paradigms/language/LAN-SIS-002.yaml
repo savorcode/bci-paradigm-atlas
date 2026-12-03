@@ -38,7 +38,7 @@ protocol:
   cue: real-time manipulation of the participant's own voice
   paradigm_timing: synchronous
   feedback: continuous
-  distinguishing: 准则 1;4：在说/听对比（LAN-SIS-001）中加入实时改变的听觉反馈条件，反馈路径被实时操纵（连续闭环）。
+  distinguishing: 'Criteria 1;4: an altered-feedback condition is added to the speak/listen contrast (LAN-SIS-001), with the feedback path manipulated in real time (continuous closed loop).'
 first_source:
   citation: 'Houde JF, Nagarajan SS, Sekihara K, Merzenich MM. Modulation of the Auditory Cortex during Speech: An MEG Study.
     Journal of Cognitive Neuroscience. 2002;14(8):1125-1138.'

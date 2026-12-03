@@ -41,7 +41,7 @@ protocol:
     period
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：单次学习—自由回忆的词表（Murdock 1962, R1155）。与 -002（RAVLT：重复学习—回忆循环 + 干扰表 + 延迟回忆与再认，准则 1;3）区别。
+  distinguishing: 'Standard configuration (earliest published): single study-free recall of a word list (Murdock 1962, R1155). Differs from -002 (RAVLT: repeated study-recall cycles + interference list + delayed recall and recognition, criteria 1;3).'
 first_source:
   citation: Murdock BB. The serial position effect of free recall. Journal of Experimental Psychology. 1962;64(5):482-488.
   doi: 10.1037/h0045106

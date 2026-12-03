@@ -49,8 +49,7 @@ protocol:
   stimulus_coding: numerical distance between the two digits varied
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：并排两个一位数，选出较大者，反应时随数值距离下降（Moyer 与 Landauer 1967）。同类其他具体范式：CTL-NUM-002 奇偶判断 SNARC（任务与反应映射不同，准则
-    1）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): two single digits side by side, choose the larger, response time decreases with numerical distance (Moyer & Landauer 1967). Other concrete paradigm of the class: CTL-NUM-002 parity judgement SNARC (different task and response mapping, criterion 1).'
 first_source:
   citation: Moyer RS, Landauer TK. Time required for judgements of numerical inequality. Nature. 1967;215(5109):1519-1520.
   doi: 10.1038/2151519a0

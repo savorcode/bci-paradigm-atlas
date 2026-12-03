@@ -37,7 +37,7 @@ protocol:
   cue: small memory set of letters or words, then a single probe
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：Sternberg 式项目再认中加入近期负探测（源头 TBD，Monsell 1978 待核）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): recent negative probes added to Sternberg-type item recognition (origin TBD, Monsell 1978 to be checked). Only configuration in the class.'
 first_source:
   citation: Monsell S. Recency, immediate recognition memory, and reaction time. Cognitive Psychology. 1978;10(4):465-501.
   doi: 10.1016/0010-0285(78)90008-7

@@ -45,7 +45,7 @@ protocol:
   stimulus_coding: joint frequency-phase modulation (JFPM)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1（相对 -005）：12 目标而非 40 字符键盘；准则 2（相对 -002）：联合频率–相位编码。公开数据为离线记录（反馈未在数据集页面说明）。
+  distinguishing: 'Criterion 1 (vs -005): 12 targets instead of a 40-character keyboard; criterion 2 (vs -002): joint frequency-phase coding. The public data are offline recordings (feedback not stated on the dataset page).'
 first_source:
   citation: Nakanishi M, Wang Y, Wang Y-T, Jung T-P. A comparison study of canonical correlation analysis based methods for
     detecting steady-state visual evoked potentials. PLoS One. 2015;10(10):e0140703.

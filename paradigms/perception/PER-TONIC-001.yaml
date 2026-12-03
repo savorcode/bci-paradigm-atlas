@@ -54,7 +54,9 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    标准配置（最早发表，即 first_source）：手浸入冰水约 1 min 的冷加压试验，以基线或温水为对照（Hines & Brown 1936）。同类其他具体范式：PER-TONIC-002（持续热痛并连续评分，准则 2）。
+    Standard configuration (earliest published, i.e. first_source): cold pressor test with the hand immersed in ice water
+    for about 1 min, baseline or warm water as control (Hines & Brown 1936). Other concrete paradigm of the class:
+    PER-TONIC-002 (sustained heat pain with continuous rating, criterion 2).
 first_source:
   citation: >-
     Hines EA, Brown GE. The cold pressor test for measuring the reactibility of the blood pressure: data concerning 571

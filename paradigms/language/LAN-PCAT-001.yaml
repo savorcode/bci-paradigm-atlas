@@ -35,7 +35,7 @@ protocol:
   cue: syllables from an acoustic continuum between two (or three) phonemes
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：音位连续体上的音节辨认（R1169）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): syllable identification along a phonetic continuum (R1169). Only configuration in the class.'
 first_source:
   citation: Chang EF, Rieger JW, Johnson K, Berger MS, Barbaro NM, Knight RT. Categorical speech representation in human superior
     temporal gyrus. Nature Neuroscience. 2010;13(11):1428-1432.

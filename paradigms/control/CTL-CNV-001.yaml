@@ -31,7 +31,7 @@ protocol:
     speeded response
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：固定 S1–S2 间隔的预警反应时任务（Walter et al. 1964，R0010）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): warned reaction-time task with a fixed S1-S2 interval (Walter et al. 1964, R0010). Only configuration in this package.'
 first_source:
   citation: 'Walter WG, Cooper R, Aldridge VJ, McCallum WC, Winter AL. Contingent Negative Variation: An Electric Sign of
     Sensori-Motor Association and Expectancy in the Human Brain. Nature. 1964;203(4943):380-384.'

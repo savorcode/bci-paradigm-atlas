@@ -36,7 +36,7 @@ protocol:
     point rewards
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1、2：去掉常见/罕见转移（确定性转移），引入两个起始状态，奖赏为连续分数（ERR-TS-001 为概率转移与二值奖赏）。
+  distinguishing: 'Criteria 1, 2: common/rare transitions removed (deterministic transitions), two starting states introduced, and rewards are continuous points (ERR-TS-001 has probabilistic transitions and binary rewards).'
 first_source:
   citation: Kool W, Cushman FA, Gershman SJ. When Does Model-Based Control Pay Off?. PLOS Computational Biology. 2016;12(8):e1005090.
   doi: 10.1371/journal.pcbi.1005090

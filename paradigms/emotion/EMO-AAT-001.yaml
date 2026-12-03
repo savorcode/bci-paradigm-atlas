@@ -49,8 +49,7 @@ protocol:
     (respond to valence)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：按刺激效价指示推或拉杠杆，相容组块与不相容组块对比，无视觉缩放反馈（Solarz 1960；计算机化版本 Chen & Bargh 1999）。与 EMO-AAT-002（摇杆缩放反馈、对无关特征反应，准则
-    2;4）区别。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): push or pull a lever as instructed by stimulus valence, compatible vs incompatible blocks, no visual zoom feedback (Solarz 1960; computerised version Chen & Bargh 1999). Differs from EMO-AAT-002 (joystick zoom feedback, response to an irrelevant feature; criteria 2;4).'
 first_source:
   citation: Solarz AK. Latency of instrumental responses as a function of compatibility with the meaning of eliciting verbal
     signs. Journal of Experimental Psychology. 1960;59(4):239-245.

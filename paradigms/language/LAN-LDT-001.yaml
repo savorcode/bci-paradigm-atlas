@@ -34,7 +34,7 @@ protocol:
   cue: visually presented letter strings, one at a time
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：视觉词汇判断（类源头 Meyer & Schvaneveldt 1971, R0022）。听觉词汇判断暂记为提议（无线索）。
+  distinguishing: 'Standard configuration (earliest published): visual lexical decision (class origin Meyer & Schvaneveldt 1971, R0022). Auditory lexical decision is recorded as a proposal (no lead).'
 first_source:
   citation: 'Meyer, D. E., & Schvaneveldt, R. W. Facilitation in recognizing pairs of words: Evidence of a dependence between
     retrieval operations. Journal of Experimental Psychology, 90(2), 227-234. 1971.'

@@ -31,7 +31,7 @@ protocol:
   cue: harmonic complex tones with one harmonic in tune or mistuned
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：谐波复合音中某一谐波失谐或不失谐。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): one harmonic of a harmonic complex tone mistuned or in tune. No sibling protocol yet.'
 first_source:
   citation: Alain C, Schuler BM, McDonald KL. Neural activity associated with distinguishing concurrent auditory objects.
     J Acoust Soc Am. 2002;111(2):990-995.

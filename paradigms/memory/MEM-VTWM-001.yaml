@@ -59,7 +59,7 @@ protocol:
   stimulus_coding: parametric frequency of f1 (several base frequencies) with f2 offset up or down
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: '标准配置（最早发表，即 first_source）：指尖先后两个振动触觉刺激，保持 f1 频率并判断 f2 高于或低于 f1，无反馈（人类首篇 Preuschhof et al. 2006，fMRI）。'
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): two successive vibrotactile stimuli to the fingertip, hold the frequency f1 and judge whether f2 is higher or lower, no feedback (first human study Preuschhof et al. 2006, fMRI).'
 first_source:
   citation: Preuschhof C, Heekeren HR, Taskin B, Schubert T, Villringer A. Neural correlates of vibrotactile working memory
     in the human brain. J Neurosci. 2006;26(51):13231-13239.

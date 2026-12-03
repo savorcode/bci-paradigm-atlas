@@ -33,7 +33,7 @@ protocol:
   cue: written words in either language (language is given by the word, no cue)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1;2：任务由线索指定语言的命名产出（LAN-SWITCH-001）变为对两种语言词的理解判断，无语言提示线索。
+  distinguishing: 'Criteria 1;2: the task changes from cued-language naming (production, LAN-SWITCH-001) to comprehension judgements on words of two languages, without a language cue.'
 first_source:
   citation: Jackson GM, Swainson R, Mullin A, Cunnington R, Jackson SR. ERP Correlates of a Receptive Language-Switching Task.
     The Quarterly Journal of Experimental Psychology Section A. 2004;57(2):223-240.

@@ -45,7 +45,7 @@ protocol:
   stimulus_coding: block-wise manipulation of input reliability
   paradigm_timing: block
   feedback: continuous
-  distinguishing: '与 EMO-FRUST-001（标准配置：奖励缺失）相比，挫折由游戏中随机忽略玩家输入造成（准则 2：刺激类型为交互游戏），组块设计（准则 3），游戏画面即连续反馈（准则 4）。'
+  distinguishing: 'Compared with EMO-FRUST-001 (standard configuration: reward omission), frustration is produced by randomly ignoring the player''s input in a game (criterion 2: the stimulus is an interactive game), block design (criterion 3), and the game display is continuous feedback (criterion 4).'
 first_source:
   citation: 'Reuderink B, Nijholt A, Poel M. Affective Pacman: a frustrating game for brain-computer interface experiments.
     In: Intelligent Technologies for Interactive Entertainment (INTETAIN 2009). Lecture Notes of the Institute for Computer

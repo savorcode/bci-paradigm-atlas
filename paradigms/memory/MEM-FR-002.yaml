@@ -40,7 +40,7 @@ protocol:
   cue: auditory word list read by the examiner
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 1;3：同一列表的重复学习—回忆循环 + 干扰列表 + 延迟回忆与再认，取代 MEM-FR-001 的单次学习—回忆。
+  distinguishing: 'Criteria 1;3: repeated study-recall cycles of the same list + an interference list + delayed recall and recognition replace the single study-recall of MEM-FR-001.'
 first_source:
   citation: Lezak, M. D., Howieson, D. B., Bigler, E. D., & Tranel, D. Neuropsychological Assessment. Oxford University Press.
     2012.

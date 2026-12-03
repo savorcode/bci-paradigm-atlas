@@ -38,7 +38,7 @@ protocol:
   cue: two stimuli each requiring its own speeded response, separated by a variable stimulus onset asynchrony
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表线索）：心理不应期范式，两刺激间 SOA 可变（Telford 1931，R1135）；SOA 取值是参数。
+  distinguishing: 'Standard configuration (earliest published lead): psychological refractory period paradigm with a variable SOA between the two stimuli (Telford 1931, R1135); the SOA values are a parameter.'
 first_source:
   citation: Telford CW. The refractory phase of voluntary and associative responses. Journal of Experimental Psychology. 1931;14(1):1-36.
   doi: 10.1037/h0073262

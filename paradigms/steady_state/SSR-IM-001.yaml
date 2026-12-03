@@ -32,7 +32,7 @@ protocol:
   stimulus_coding: frequency tagging of parts (f1, f2), intermodulation readout
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：刺激两部分以 f1、f2 闪烁，比较对齐与错位。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): two parts of a stimulus flicker at f1 and f2, comparing aligned vs misaligned. No sibling protocol yet.'
 first_source:
   citation: Boremanse A, Norcia AM, Rossion B. Dissociation of part-based and integrated neural responses to faces by means
     of electroencephalographic frequency tagging. European Journal of Neuroscience. 2014.

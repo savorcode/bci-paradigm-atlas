@@ -35,7 +35,7 @@ protocol:
   cue: virtual 8-arm (or 4-on-8) maze with distal landmarks
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;2：环境与任务由城镇寻路（MEM-NAV-001）变为多臂迷宫中的赢—移（win-shift）觅食，类别为已访问/未访问、有/无奖励的臂；每次进入给出是否获得奖励的离散反馈（准则 4）。
+  distinguishing: 'Criteria 1;2: environment and task change from town wayfinding (MEM-NAV-001) to win-shift foraging in a multi-arm maze, with classes of visited/unvisited and rewarded/unrewarded arms; each arm entry gives discrete feedback on whether a reward was obtained (criterion 4).'
 first_source:
   citation: Astur RS, Tropp J, Sava S, Constable RT, Markus EJ. Sex differences and correlations in a virtual Morris water
     task, a virtual radial arm maze, and mental rotation. Behavioural Brain Research. 2004;151(1-2):103-115.

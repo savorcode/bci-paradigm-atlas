@@ -46,8 +46,7 @@ protocol:
   cue: sequence of frequent standards and infrequent targets (auditory or visual), targets counted or responded to
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：两刺激 oddball：高频标准刺激与低频靶刺激，被试计数或按键。同类其他具体范式：三刺激 -002（准则 1）；行/列拼写器 -003、RSVP -004、RSVP
-    拼写 -005、棋盘格 -006、单项闪烁 -007、听觉空间 -008、触觉 -009（维护者 sprint 2 QA：原写在 stimulus_coding 中的兄弟列表移到此处；两刺激 oddball 无编码方案，删去 stimulus_coding）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): two-stimulus oddball with frequent standards and rare targets, counted or responded to by key press. Other concrete paradigms of the class: three-stimulus -002 (criterion 1); row/column speller -003, RSVP -004, RSVP speller -005, checkerboard -006, single-item flashing -007, auditory spatial -008, tactile -009 (maintainer sprint 2 QA: the sibling list formerly in stimulus_coding moved here; a two-stimulus oddball has no coding scheme, so stimulus_coding was removed).'
 first_source:
   citation: Sutton S, Braren M, Zubin J, John ER. Evoked-potential correlates of stimulus uncertainty. Science. 1965;150(3700):1187-1188.
   doi: 10.1126/science.150.3700.1187

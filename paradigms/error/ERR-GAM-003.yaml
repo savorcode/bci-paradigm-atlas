@@ -33,7 +33,7 @@ protocol:
   cue: computer-generated slot-machine outcomes without a choice by the participant
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 3：试次中没有选择/反应阶段，结果与被试行为无关（ERR-GAM-001 先选择再得反馈）。
+  distinguishing: 'Criterion 3: no choice/response phase in the trial, the outcome is unrelated to the participant''s behaviour (ERR-GAM-001 has a choice before feedback).'
 first_source:
   citation: Yeung et al. 2004, as cited in R0714 (Somon et al. 2017); full reference not seen
   year: 2004

@@ -37,7 +37,7 @@ protocol:
   stimulus_coding: study-judgment-recall procedure
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1;3：判断对象与时序改变——学习后预测之后能否回忆（学习—判断—回忆），而不是回忆失败后预测能否再认（MEM-META-001 回忆—判断—再认）。
+  distinguishing: 'Criteria 1;3: the object and timing of the judgement change: after study, predict later recall (study-judgement-recall) rather than predicting recognition after a recall failure (MEM-META-001, recall-judgement-recognition).'
 first_source:
   citation: 'Nelson TO, Dunlosky J. When People''s Judgments of Learning (JOLs) are Extremely Accurate at Predicting Subsequent
     Recall: The "Delayed-JOL Effect". Psychological Science. 1991;2(4):267-271.'

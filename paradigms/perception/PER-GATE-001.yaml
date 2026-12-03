@@ -31,7 +31,7 @@ protocol:
   cue: pairs of identical clicks about 500 ms apart, several seconds between pairs
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：成对短声（约 500 ms 间隔），比较 S2/S1 的 P50。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): paired clicks (about 500 ms apart), comparing the P50 to S2 vs S1. No sibling protocol yet.'
 first_source:
   citation: Adler LE, Pachtman E, Franks RD, Pecevich M, Waldo MC, Freedman R. Neurophysiological evidence for a defect in
     neuronal mechanisms involved in sensory gating in schizophrenia. Biol Psychiatry. 1982;17(6):639-654.

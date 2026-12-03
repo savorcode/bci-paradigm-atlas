@@ -32,7 +32,7 @@ protocol:
   stimulus_coding: time-multiplexed motion onsets per target
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;4：类别为屏幕目标（多选一），逐次离散选择反馈；-001 为单一运动起始、被动观察。
+  distinguishing: 'Criteria 1;4: classes are on-screen targets (one of several), with discrete selection feedback on each trial; -001 is a single motion onset viewed passively.'
 first_source:
   citation: Guo F, Hong B, Gao X, Gao S. A brain–computer interface using motion-onset visual evoked potential. Journal of
     Neural Engineering. 2008;5.

@@ -25,7 +25,7 @@ description:
 protocol:
   cue: three visually presented cue words; find a fourth word associated with each
   paradigm_timing: synchronous
-  distinguishing: 标准配置（最早发表）：三个线索词找共同联想词（Mednick 1962，R0008）；顿悟报告是附加测量，不另给号。
+  distinguishing: 'Standard configuration (earliest published): find the word associated with three cue words (Mednick 1962, R0008); insight reports are an additional measure and get no separate number.'
 first_source:
   citation: Mednick S. The associative basis of the creative process. Psychological Review. 1962;69(3):220-232.
   doi: 10.1037/h0048850

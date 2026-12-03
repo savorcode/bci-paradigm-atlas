@@ -30,7 +30,7 @@ protocol:
   stimulus_coding: Speech-syllable FFR (cABR) split off as SSR-FFR-002 (criterion 2).
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：低频纯音重复呈现，平均锁相响应。同类其他具体范式：SSR-FFR-002（区别见各自 distinguishing；维护者 sprint 2 QA 更正）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): low-frequency pure tones presented repeatedly, averaged phase-locked response. Other concrete paradigm of the class: SSR-FFR-002 (see its distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: Worden FG, Marsh JT. Frequency-following (microphonic-like) neural responses evoked by sound. Electroencephalography
     and Clinical Neurophysiology. 1968;25(1):42-52.

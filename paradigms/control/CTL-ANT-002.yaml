@@ -44,7 +44,7 @@ protocol:
   cue: auditory alerting tone and peripheral visual cues of varying validity preceding arrow flankers
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：警觉信号改为听觉提示音；准则 1：定向线索引入有效/无效条件（CTL-ANT-001 为视觉警觉线索、只有有效的空间线索）。
+  distinguishing: 'Criterion 2: the alerting signal becomes an auditory warning tone; criterion 1: the orienting cue adds valid/invalid conditions (CTL-ANT-001 uses visual alerting cues and only valid spatial cues).'
 first_source:
   citation: 'Callejas A, Lupiáñez J, Tudela P. The three attentional networks: on their independence and interactions. Brain
     and Cognition 54(3): 225-227. 2004.'

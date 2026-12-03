@@ -45,8 +45,7 @@ protocol:
   stimulus_coding: statistical distortion levels of the prototype
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: '标准配置（最早发表，即 first_source）：多个原型的扭曲点阵，逐试次纠正反馈下学习分类，再测原型与新旧样例（Posner & Keele 1968）。同类其他具体范式：ERR-PROTO-002
-    为无反馈观看单一范畴样例后作"是/否属于该范畴"判断（准则 1、4）。'
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): distorted dot patterns from several prototypes, classification learned with corrective feedback on each trial, then tested on prototypes and old and new exemplars (Posner & Keele 1968). Other concrete paradigm of the class: ERR-PROTO-002 is an A/not-A judgement after viewing exemplars of a single category without feedback (criteria 1, 4).'
 first_source:
   citation: Posner MI, Keele SW. On the genesis of abstract ideas. J Exp Psychol. 1968;77(3, Pt.1):353-363.
   doi: 10.1037/h0025953

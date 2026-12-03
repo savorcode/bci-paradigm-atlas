@@ -34,7 +34,7 @@ protocol:
   cue: two-choice perceptual stimulus followed by a confidence rating from certainly wrong to certainly correct
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表线索）：每次知觉判断后作从"肯定错"到"肯定对"的信心评分（Boldt & Yeung 2015，R1145）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published lead): after each perceptual judgement a confidence rating from certainly wrong to certainly correct (Boldt & Yeung 2015, R1145). Only configuration in this package.'
 first_source:
   citation: Boldt A, Yeung N. Shared neural markers of decision confidence and error detection. Journal of Neuroscience 35:3478-3484.
     2015.

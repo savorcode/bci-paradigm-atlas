@@ -23,7 +23,7 @@ description:
   zh: 被试看到四张卡片和一条条件规则（“如果 P 则 Q”），须选出需要翻开以检验规则是否成立的卡片；成绩强烈依赖规则内容。该任务的神经影像研究报告基于规则推理时外侧前额叶的活动。
 protocol:
   cue: four cards and a conditional rule ('if P then Q'); select cards to test the rule
-  distinguishing: 标准配置（最早发表）：四卡选择任务（Wason 1966，R0015）；抽象 vs 主题/社会交换内容（R0058、R0089）是内容条件，未拆分。
+  distinguishing: 'Standard configuration (earliest published): four-card selection task (Wason 1966, R0015); abstract vs thematic/social-exchange content (R0058, R0089) is a content condition, not split off.'
 first_source:
   citation: Wason, P. C. Reasoning. New Horizons in Psychology. 1966.
   year: 1966

@@ -32,7 +32,7 @@ protocol:
   cue: repeated rhythmic sound pattern, with or without imagined meter
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：聆听节律声音，有/无想象节拍（二拍/三拍）。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): listening to rhythmic sounds with or without an imagined metre (duple/triple). No sibling protocol yet.'
 first_source:
   citation: Nozaradan S, Peretz I, Missal M, Mouraux A. Tagging the neuronal entrainment to beat and meter. The Journal of
     Neuroscience. 2011.

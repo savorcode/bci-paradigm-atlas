@@ -37,7 +37,7 @@ protocol:
   cue: visual sample stimulus, blank delay, single probe
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：样本—延迟—探测，判断探测是否与样本相同（类源头 Fuster & Alexander 1971, R0025，动物研究，D-031 第 2 款）。延迟非匹配（DNMS）配置无人类线索，暂记为提议。
+  distinguishing: 'Standard configuration (earliest published): sample-delay-probe, judge whether the probe matches the sample (class origin Fuster & Alexander 1971, R0025, animal study, D-031 clause 2). A delayed non-match-to-sample (DNMS) configuration has no human lead and is recorded as a proposal.'
 first_source:
   citation: Fuster JM, Alexander GE. Neuron Activity Related to Short-Term Memory. Science. 1971;173(3997):652-654.
   doi: 10.1126/science.173.3997.652

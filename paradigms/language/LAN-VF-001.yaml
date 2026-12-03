@@ -43,8 +43,7 @@ protocol:
   cue: spoken letter or category cue
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表）：神经心理测验（限时口头生成，每个线索一个固定时段；Benton et al. 1983, R0061）。与 -002（BCI 心理任务：短的提示试次中默想生词 vs 休息，准则 1;3）、-003（fNIRS
-    组块设计，生成与控制交替，准则 1）区别。
+  distinguishing: 'Standard configuration (earliest published): neuropsychological test (timed oral generation, one fixed period per cue; Benton et al. 1983, R0061). Differs from -002 (BCI mental task: covert word generation vs rest in short cued trials, criteria 1;3) and -003 (fNIRS block design alternating generation and control, criterion 1).'
 first_source:
   citation: 'Benton, A. L., Hamsher, K., & Sivan, A. B. Multilingual Aphasia Examination (3rd ed.). Iowa City: AJA Associates.
     1983.'

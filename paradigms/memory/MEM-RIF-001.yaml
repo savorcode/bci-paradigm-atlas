@@ -37,7 +37,7 @@ protocol:
   cue: category-exemplar word pairs; category plus word-stem cues for retrieval practice
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：学习—提取练习—最终测试三阶段（Anderson, Bjork & Bjork 1994, R1159）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): three phases of study, retrieval practice and final test (Anderson, Bjork & Bjork 1994, R1159). Only configuration in the class.'
 first_source:
   citation: 'Anderson MC, Bjork RA, Bjork EL. Remembering can cause forgetting: Retrieval dynamics in long-term memory. Journal
     of Experimental Psychology: Learning, Memory, and Cognition. 1994;20(5):1063-1087.'

@@ -47,7 +47,7 @@ protocol:
   stimulus_coding: elapsed time on task, analysed in successive intervals
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：连续约 2 小时任务切换、无休息，比较不同任务时段的行为与 ERP（Lorist et al. 2000）。载体任务的更换记为 variants（见 notes）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): about 2 hours of continuous task switching without breaks, comparing behaviour and ERPs across time on task (Lorist et al. 2000). Changes of the carrier task are recorded as variants (see notes).'
 first_source:
   citation: 'Lorist MM, Klein M, Nieuwenhuis S, de Jong R, Mulder G, Meijman TF. Mental fatigue and task control: Planning
     and preparation. Psychophysiology. 2000;37(5):614-625.'

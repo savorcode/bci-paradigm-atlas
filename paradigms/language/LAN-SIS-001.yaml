@@ -39,8 +39,7 @@ protocol:
   cue: self-produced speech sounds vs playback of the same recordings
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：说话 vs 听回放（Curio et al. 2000, R1167）。与 -002（实时改变听觉反馈，准则 1;4）区别；D-042 若并入 ERR-AAF-001，其音高扰动响应在本类下取
-    -003。
+  distinguishing: 'Standard configuration (earliest published): speaking vs listening to playback (Curio et al. 2000, R1167). Differs from -002 (altered auditory feedback in real time, criteria 1;4); if D-042 merges ERR-AAF-001 here, its pitch-perturbation response takes -003 in this class.'
 first_source:
   citation: Curio G, Neuloh G, Numminen J, Jousmäki V, Hari R. Speaking modifies voice-evoked activity in the human auditory
     cortex. Human Brain Mapping. 2000;9(4):183-191.

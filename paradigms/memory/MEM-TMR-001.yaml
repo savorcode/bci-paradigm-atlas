@@ -36,8 +36,7 @@ protocol:
   stimulus_coding: item-specific auditory cues
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（公认）/ canonical configuration：学习时项目特异的声音线索，在慢波睡眠中重放一部分（Rudoy et al. 2009, R0443）。与 -002（整段学习情境的气味线索，准则
-    1;2）区别；-001 为公认的项目特异 TMR 配置而非最早发表的配置——更早的兄弟为 -002（Rasch et al. 2007, R1327），范式类源头取自 -002（D-062）。
+  distinguishing: 'Canonical configuration: item-specific sound cues at learning, a subset replayed during slow-wave sleep (Rudoy et al. 2009, R0443). Differs from -002 (an odour cue for the whole learning context, criteria 1;2); -001 is the canonical item-specific TMR configuration rather than the earliest published one, the earlier sibling being -002 (Rasch et al. 2007, R1327), from which the class origin is taken (D-062).'
 first_source:
   citation: Rudoy JD, Voss JL, Westerberg CE, Paller KA. Strengthening Individual Memories by Reactivating Them During Sleep.
     Science. 2009;326(5956):1079.

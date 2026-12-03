@@ -34,7 +34,7 @@ protocol:
   cue: sentences presented visually word by word (RSVP)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：句末语义违例 vs 一致（Kutas & Hillyard 1980, R0924）。与 -002（按完形概率分级的期待性，准则 1）区别。
+  distinguishing: 'Standard configuration (earliest published): sentence-final semantic violation vs congruent ending (Kutas & Hillyard 1980, R0924). Differs from -002 (expectancy graded by cloze probability, criterion 1).'
 first_source:
   citation: Kutas M, Hillyard SA. Event-related brain potentials to semantically inappropriate and surprisingly large words.
     Biological Psychology. 1980;11(2):99-116.

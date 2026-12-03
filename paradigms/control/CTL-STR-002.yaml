@@ -35,7 +35,7 @@ protocol:
   cue: single colour word per trial in congruent or incongruent ink colour
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 3：单试次呈现、逐试次反应（CTL-STR-001 为整张卡片/列表连续命名的组块结构）；按键或口头反应、是否含中性试次只是参数。
+  distinguishing: 'Criterion 3: single-trial presentation with a response on every trial (CTL-STR-001 is the blocked, whole-card/list naming structure); key-press vs vocal response and inclusion of neutral trials are parameters.'
 first_source:
   citation: 'TBD: origin of the single-trial computerised colour-word Stroop not identified; HED task catalog lists manual
     (button-press) Stroop as preferred in neuroimaging, without a reference'

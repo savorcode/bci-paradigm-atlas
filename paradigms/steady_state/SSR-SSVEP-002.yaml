@@ -39,7 +39,7 @@ protocol:
   stimulus_coding: frequency coding
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;4：多个同时闪烁的目标（多选一）并逐次离散选择反馈；-001 为单一光源被动观察。准则 2（相对 -005）：仅频率编码，不编码相位。
+  distinguishing: 'Criteria 1;4: several simultaneously flickering targets (one of many) with discrete selection feedback per trial; -001 is passive viewing of a single source. Criterion 2 (vs -005): frequency coding only, no phase coding.'
 first_source:
   citation: Middendorf M, McMillan G, Calhoun G, Jones KS. Brain-computer interfaces based on the steady-state visual-evoked
     response. IEEE Trans Rehabil Eng. 2000;8(2):211-214.

@@ -43,7 +43,7 @@ protocol:
   stimulus_coding: critical-word manipulation dependent on the preceding discourse
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: '标准配置（最早发表，即 first_source）：书面短篇故事逐词呈现，关键词与语篇一致或在语篇层面异常（句内可接受），无反馈（van Berkum et al. 1999，实验 1）。'
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): written short stories presented word by word, with a critical word that is coherent with the discourse or anomalous at the discourse level (acceptable within the sentence), no feedback (van Berkum et al. 1999, experiment 1).'
 first_source:
   citation: 'van Berkum JJA, Hagoort P, Brown CM. Semantic integration in sentences and discourse: evidence from the N400.
     J Cogn Neurosci. 1999;11(6):657-671.'

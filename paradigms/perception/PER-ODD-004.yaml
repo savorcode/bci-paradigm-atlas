@@ -38,7 +38,7 @@ protocol:
   cue: rapid serial visual presentation of images at one location
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 准则 2;3：刺激为同一位置的高速图像流（RSVP），以连续流而非离散试次呈现；与 -001 同为二类开环检测。
+  distinguishing: 'Criteria 2;3: the stimulus is a rapid image stream at a single location (RSVP), presented as a continuous stream rather than discrete trials; like -001 a two-class open-loop detection.'
 first_source:
   citation: 'Potter, M. C. Short-term conceptual memory for pictures. Journal of Experimental Psychology: Human Learning and
     Memory. 1976.'

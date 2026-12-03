@@ -36,7 +36,7 @@ protocol:
   cue: two visual stimuli with probabilistic reward feedback; contingency reversed without warning
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（首个人类神经影像线索）：两刺激概率反馈学习，达到标准后无提示反转（Cools et al. 2002，R0223）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (first human neuroimaging lead): probabilistic feedback learning with two stimuli, reversed without warning once a criterion is reached (Cools et al. 2002, R0223). Only configuration in this package.'
 first_source:
   citation: Cools R, Clark L, Owen AM, Robbins TW. Defining the Neural Mechanisms of Probabilistic Reversal Learning Using
     Event-Related Functional Magnetic Resonance Imaging. The Journal of Neuroscience. 2002;22(11):4563-4567.

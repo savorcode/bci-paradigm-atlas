@@ -36,7 +36,7 @@ protocol:
   cue: cue words prompting a specific personal event
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：线索词引发回忆过去/想象未来事件，分构建与细化两阶段（Addis et al. 2007, R0376）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): cue words prompt remembering past or imagining future events, in construction and elaboration phases (Addis et al. 2007, R0376). Only configuration in the class.'
 first_source:
   citation: 'Addis DR, Wong AT, Schacter DL. Remembering the past and imagining the future: Common and distinct neural substrates
     during event construction and elaboration. Neuropsychologia. 2007;45(7):1363-1377.'

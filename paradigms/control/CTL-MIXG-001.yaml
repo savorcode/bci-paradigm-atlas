@@ -34,7 +34,7 @@ protocol:
   - reject gamble
   cue: 50/50 gambles combining independently varied potential gain and loss
   paradigm_timing: synchronous
-  distinguishing: 标准配置（最早发表）：接受或拒绝得失独立变化的 50/50 混合赌局（Tom et al. 2007，R1146）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): accept or reject 50/50 mixed gambles whose gains and losses vary independently (Tom et al. 2007, R1146). Only configuration in this package.'
 first_source:
   citation: Tom SM, Fox CR, Trepel C, Poldrack RA. The Neural Basis of Loss Aversion in Decision-Making Under Risk. Science.
     2007;315(5811):515-518.

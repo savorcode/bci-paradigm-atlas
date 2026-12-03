@@ -39,7 +39,7 @@ protocol:
     choice rewarded with slowly drifting probabilities
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（公认标准两步任务）：第一阶段选择以常见/罕见转移进入第二阶段，第二阶段奖赏概率缓慢漂移（Daw et al. 2011，R0510）。
+  distinguishing: 'Standard configuration (canonical two-step task): the first-stage choice leads to the second stage by a common or rare transition, and second-stage reward probabilities drift slowly (Daw et al. 2011, R0510).'
 first_source:
   citation: Daw ND, Gershman SJ, Seymour B, Dayan P, Dolan RJ. Model-Based Influences on Humans' Choices and Striatal Prediction
     Errors. Neuron. 2011;69(6):1204-1215.

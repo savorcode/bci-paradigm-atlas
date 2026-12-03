@@ -51,7 +51,7 @@ protocol:
   stimulus_coding: animated action cue
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1：类别集为吞咽想象/空闲，不同于 MOT-SWAL-001 的实际吞咽/静息；准则 2：提示为动画人物动作而非吞咽节律提示，任务为运动想象（Yang et al. 2014）。
+  distinguishing: 'Criterion 1: the class set is swallowing imagery/idle rather than the real swallowing/rest of MOT-SWAL-001; criterion 2: the cue is an animated character''s action rather than a swallowing-rhythm cue, and the task is motor imagery (Yang et al. 2014).'
 first_source:
   citation: Yang H, Guan C, Chua KSG, Chok SS, Wang CC, Soon PK, Tang CKY, Ang KK. Detection of motor imagery of swallow
     EEG signals based on the dual-tree complex wavelet transform and adaptive model selection. Journal of Neural Engineering.

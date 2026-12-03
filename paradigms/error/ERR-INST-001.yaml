@@ -33,7 +33,7 @@ protocol:
   cue: visual stimuli chosen by the participant, each associated probabilistically with a rewarding outcome
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（首个人类 fMRI 线索）：被试通过选择学习动作–结果关联，结果给出奖赏反馈（O'Doherty et al. 2004，S_ODOHERTY2004）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (first human fMRI lead): the participant learns action-outcome associations through choices, with reward feedback as the outcome (O''Doherty et al. 2004, S_ODOHERTY2004). Only configuration in this package.'
 first_source:
   citation: O'Doherty J, Dayan P, Schultz J, Deichmann R, Friston K, Dolan RJ. Dissociable Roles of Ventral and Dorsal Striatum
     in Instrumental Conditioning. Science. 2004;304(5669):452-454.

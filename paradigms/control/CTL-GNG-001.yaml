@@ -35,7 +35,7 @@ protocol:
   cue: frequent Go and infrequent NoGo stimuli
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：对 Go 刺激反应、对 NoGo 刺激抑制（Donders 1868/1969，R0019）；Go/NoGo 比例、刺激种类（字母、情绪面孔）只是参数。
+  distinguishing: 'Standard configuration (earliest published): respond to Go stimuli and withhold to NoGo stimuli (Donders 1868/1969, R0019); the Go/NoGo ratio and stimulus type (letters, emotional faces) are parameters.'
 first_source:
   citation: Donders FC. On the speed of mental processes. Acta Psychologica. 1969;30:412-431.
   doi: 10.1016/0001-6918(69)90065-1

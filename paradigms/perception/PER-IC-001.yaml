@@ -29,7 +29,7 @@ protocol:
   cue: Kanizsa-type inducers forming or not forming an illusory shape
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：Kanizsa 诱导物构成/不构成错觉图形。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): Kanizsa inducers forming or not forming an illusory figure. No sibling protocol yet.'
 first_source:
   citation: Kanizsa G. Subjective contours. Sci Am. 1976;234(4):48-52.
   doi: 10.1038/scientificamerican0476-48

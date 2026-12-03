@@ -33,7 +33,7 @@ protocol:
   cue: sentences presented word by word
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1：条件集由不合语法的违例句（LAN-P600-001）变为合语法但暂时歧义、需重新分析的句子与无歧义对照。
+  distinguishing: 'Criterion 1: the condition set changes from ungrammatical violation sentences (LAN-P600-001) to grammatical but temporarily ambiguous sentences that require reanalysis, with unambiguous controls.'
 first_source:
   citation: 'Osterhout L, Holcomb PJ, Swinney D. Brain potentials elicited by garden-path sentences: Evidence of the application
     of verb information during parsing. Journal of Experimental Psychology: Learning, Memory, and Cognition. 1994;20(4):786-803.'

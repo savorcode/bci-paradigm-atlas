@@ -34,7 +34,7 @@ protocol:
   cue: visually presented sentences and nonword sequences, word by word
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表）：阅读句子 vs 非词序列的组块设计（Fedorenko et al. 2010, R1162）。与 -002（听完整 vs 声学退化语音，准则 2）区别。
+  distinguishing: 'Standard configuration (earliest published): block design of reading sentences vs non-word sequences (Fedorenko et al. 2010, R1162). Differs from -002 (listening to intact vs acoustically degraded speech, criterion 2).'
 first_source:
   citation: 'Fedorenko E, Hsieh PJ, Nieto-Castañón A, Whitfield-Gabrieli S, Kanwisher N. New Method for fMRI Investigations
     of Language: Defining ROIs Functionally in Individual Subjects. Journal of Neurophysiology. 2010;104(2):1177-1194.'

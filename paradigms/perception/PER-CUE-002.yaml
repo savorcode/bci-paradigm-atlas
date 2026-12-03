@@ -36,7 +36,7 @@ protocol:
   cue: brief peripheral flash at one of the target locations (non-predictive)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2（提示类型）：外周突显线索（外源性、通常无预测性）取代 -001 的中央符号线索。
+  distinguishing: 'Criterion 2 (cue type): a peripheral onset cue (exogenous, usually non-predictive) replaces the central symbolic cue of -001.'
 first_source:
   citation: Posner, M. I. Orienting of attention. Quarterly Journal of Experimental Psychology. 1980.
   doi: 10.1080/00335558008248231

@@ -34,7 +34,7 @@ protocol:
   cue: naturally spoken sentences
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：听自然语音句子中的语调短语边界（Steinhauer et al. 1999, R1164）。与 -002（阅读，以逗号标记边界，准则 2）区别。
+  distinguishing: 'Standard configuration (earliest published): intonational phrase boundaries in naturally spoken sentences (Steinhauer et al. 1999, R1164). Differs from -002 (reading, boundaries marked by commas, criterion 2).'
 first_source:
   citation: Steinhauer K, Alter K, Friederici AD. Brain potentials indicate immediate use of prosodic cues in natural speech
     processing. Nature Neuroscience. 1999;2(2):191-196.

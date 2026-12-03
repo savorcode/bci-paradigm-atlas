@@ -36,7 +36,7 @@ protocol:
   cue: explicit task cue on every trial (e.g., word 'colour' or 'shape') followed by a bivalent target; random task sequence
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：每试次有显式任务线索、任务顺序随机（CTL-SW-001 为可预测 AABB 序列、无线索）；线索–刺激间隔是参数。
+  distinguishing: 'Criterion 2: an explicit task cue on every trial with random task order (CTL-SW-001 is a predictable AABB sequence without cues); the cue-stimulus interval is a parameter.'
 first_source:
   citation: 'Meiran N. Reconfiguration of processing mode prior to task performance. Journal of Experimental Psychology: Learning,
     Memory, and Cognition. 1996;22(6):1423-1442.'

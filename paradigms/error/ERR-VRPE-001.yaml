@@ -37,7 +37,7 @@ protocol:
     triggered prematurely
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：VR 中伸手触碰虚拟物体，少数试次的触碰反馈提前出现（失配，oddball 结构）（Gehrke et al. 2019，R1142）。
+  distinguishing: 'Standard configuration (earliest published): reaching to touch a virtual object in VR, with the touch feedback arriving early on a minority of trials (mismatch, oddball structure) (Gehrke et al. 2019, R1142).'
 first_source:
   citation: Gehrke L, Akman S, Lopes P, Chen A, Singh AK, Chen HT, Lin CT, Gramann K. Detecting Visuo-Haptic Mismatches in
     Virtual Reality using the Prediction Error Negativity of Event-Related Brain Potentials. Proceedings of the 2019 CHI Conference

@@ -36,7 +36,7 @@ protocol:
     action on a fixed proportion of trials
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：用户发出离散指令移动光标，界面以固定概率执行相反动作（模拟 BCI 交互），错误反馈锁时诱发 ErrP（Ferrez & Millán 2008，R0403）。
+  distinguishing: 'Standard configuration (earliest published): the user issues discrete commands to move a cursor and the interface executes the opposite action with a fixed probability (simulated BCI interaction); the error feedback elicits a time-locked ErrP (Ferrez & Millán 2008, R0403).'
 first_source:
   citation: Ferrez PW, Millán JdR. Error-Related EEG Potentials Generated during Simulated Brain-Computer Interaction. IEEE
     Transactions on Biomedical Engineering 55(3). 2008.

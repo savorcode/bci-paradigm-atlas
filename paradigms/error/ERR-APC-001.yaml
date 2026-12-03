@@ -37,7 +37,7 @@ protocol:
   cue: visual conditioned stimuli predicting delivery of a pleasant taste
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置：视觉条件刺激预测味觉奖赏，偶尔省略或意外给予奖赏，不要求反应（O'Doherty et al. 2003 线索 S_ODOHERTY2003）。本包仅此一个配置。
+  distinguishing: 'Standard configuration: a visual conditioned stimulus predicts a taste reward that is occasionally omitted or delivered unexpectedly, no response required (O''Doherty et al. 2003, lead S_ODOHERTY2003). Only configuration in this package.'
 first_source:
   citation: O'Doherty JP, Dayan P, Friston K, Critchley H, Dolan RJ. Temporal Difference Models and Reward-Related Learning
     in the Human Brain. Neuron. 2003;38(2):329-337.

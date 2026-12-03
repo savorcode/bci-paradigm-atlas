@@ -31,7 +31,7 @@ protocol:
   cue: target tones or speech with or without background noise / competing masker at varying SNR
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：靶声在安静与掩蔽噪声条件下呈现，信噪比为参数。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): target sounds in quiet and in masking noise, signal-to-noise ratio as a parameter. No sibling protocol yet.'
 first_source:
   citation: Wegel RL, Lane CE. The auditory masking of one pure tone by another and its probable relation to the dynamics
     of the inner ear. Phys Rev. 1924;23(2):266-285.

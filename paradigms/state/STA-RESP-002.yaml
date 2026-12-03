@@ -49,7 +49,9 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    准则 2：激发方式由过度换气（低碳酸血症，STA-RESP-001）变为屏气（高碳酸血症），读出由脑电慢波变为血流动力学响应；另含准则 3：多次重复的组块设计（Kastrup et al. 1998）。
+    Criterion 2: the challenge changes from hyperventilation (hypocapnia, STA-RESP-001) to breath holding (hypercapnia) and
+    the read-out from EEG slow waves to the haemodynamic response; also criterion 3: a repeated block design (Kastrup et al.
+    1998).
 first_source:
   citation: >-
     Kastrup A, Li TQ, Takahashi A, Glover GH, Moseley ME. Functional magnetic resonance imaging of regional cerebral blood

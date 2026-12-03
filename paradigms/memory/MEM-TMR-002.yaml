@@ -37,7 +37,7 @@ protocol:
   stimulus_coding: single context cue for the whole learning session (not item-specific)
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 1;2：线索由项目特异的声音（MEM-TMR-001）变为整段学习情境的单一气味，比较单位由被提示/未被提示项目变为有/无气味的睡眠条件。
+  distinguishing: 'Criteria 1;2: the cue changes from item-specific sounds (MEM-TMR-001) to a single odour for the whole learning context, and the unit of comparison from cued/uncued items to sleep conditions with/without odour.'
 first_source:
   citation: Rasch B, Büchel C, Gais S, Born J. Odor Cues During Slow-Wave Sleep Prompt Declarative Memory Consolidation. Science.
     2007;315(5817):1426-1429.

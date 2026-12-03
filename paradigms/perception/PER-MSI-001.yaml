@@ -37,8 +37,7 @@ protocol:
   stimulus_coding: Additive-model configuration with simple stimuli (tone + flash) split off as PER-MSI-002 (criteria 1;2).
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：视听音节，口型与语音一致或不一致（McGurk）。同类其他具体范式：PER-MSI-002（区别见各自 distinguishing；维护者 sprint
-    2 QA 更正）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): audiovisual syllables with congruent or incongruent mouth movements and speech (McGurk). Other concrete paradigm of the class: PER-MSI-002 (see its distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: 'McGurk, H.; MacDonald, J. Hearing lips and seeing voices. Nature 264 (5588): 746–748. 1976.'
   doi: 10.1038/264746a0

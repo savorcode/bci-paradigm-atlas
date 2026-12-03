@@ -44,7 +44,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    准则 2：刺激类型由电磁机械叩击（STM-TACEP-001）变为压缩空气喷射（无接触探头），可用于面部及 MEG/fMRI 环境（Schieppati & Ducati 1984）。
+    Criterion 2: the stimulus changes from electromagnetic mechanical taps (STM-TACEP-001) to compressed-air puffs (no
+    contact probe), usable on the face and in MEG/fMRI environments (Schieppati & Ducati 1984).
 first_source:
   citation: >-
     Schieppati M, Ducati A. Short-latency cortical potentials evoked by tactile air-jet stimulation of body and face in man.

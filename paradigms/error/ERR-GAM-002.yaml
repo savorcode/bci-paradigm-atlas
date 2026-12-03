@@ -33,7 +33,7 @@ protocol:
   cue: two doors; pure guess; fixed-magnitude gain/loss arrows
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 2：刺激为两扇门与固定金额的得失箭头，纯猜测；准则 1：只有得/失两个条件，金额不作为因素（与 ERR-GAM-001 的金额标注选项相区别，后者金额因素待核对原文）。
+  distinguishing: 'Criterion 2: stimuli are two doors with gain/loss arrows of a fixed amount, pure guessing; criterion 1: only the two conditions gain/loss, amount is not a factor (distinct from the amount-labelled options of ERR-GAM-001, whose amount factor is to be checked).'
 first_source:
   citation: 'TBD: origin of the doors task not identified (R1093, Proudfit 2015, describes the task without citing its origin)'
   verified: false

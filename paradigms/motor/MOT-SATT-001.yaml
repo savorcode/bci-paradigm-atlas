@@ -47,7 +47,7 @@ protocol:
   stimulus_coding: identical stimuli, contrasted by who initiates them
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：同样的短促声/闪光由被试按键自给或由仪器以相同时序外给，比较两者的诱发电位（Schafer & Marcus 1973）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): the same brief tones/flashes are either self-delivered by a key press or delivered externally with the same timing, and the evoked potentials are compared (Schafer & Marcus 1973).'
 first_source:
   citation: Schafer EWP, Marcus MM. Self-stimulation alters human sensory brain responses. Science. 1973;181(4095):175-177.
   doi: 10.1126/science.181.4095.175

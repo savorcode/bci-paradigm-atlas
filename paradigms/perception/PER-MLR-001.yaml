@@ -30,7 +30,7 @@ protocol:
   cue: clicks or tone bursts at moderate rate
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：中等速率短声/短纯音，分析 10–80 ms。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): medium-rate clicks/tone pips, analysed in the 10-80 ms window. No sibling protocol yet.'
 first_source:
   citation: Geisler CD, Frishkopf LS, Rosenblith WA. Extracranial responses to acoustic clicks in man. Science. 1958;128(3333):1210-1211.
   doi: 10.1126/science.128.3333.1210

@@ -45,7 +45,8 @@ protocol:
   paradigm_timing: continuous
   feedback: none
   distinguishing: >-
-    准则 2：刺激类型由冰水浸泡（PER-TONIC-001）变为接触式持续热刺激，并加入连续疼痛评分，使脑活动可与主观强度的时间过程对应（Schulz et al. 2015）。
+    Criterion 2: the stimulus changes from ice-water immersion (PER-TONIC-001) to sustained contact heat with a continuous
+    pain rating, so that brain activity can be related to the time course of subjective intensity (Schulz et al. 2015).
 first_source:
   citation: >-
     Schulz E, May ES, Postorino M, Tiemann L, Nickel MM, Witkovsky V, Schmidt P, Gross J, Ploner M. Prefrontal gamma

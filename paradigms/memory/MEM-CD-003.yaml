@@ -39,7 +39,7 @@ protocol:
   stimulus_coding: bilateral arrays with spatial pre-cue (contralateral minus ipsilateral subtraction)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：在全视野阵列（MEM-CD-001）之外加入指向一侧视野的箭头前线索与双侧阵列，使对侧–同侧差（CDA）可测。
+  distinguishing: 'Criterion 2: an arrow pre-cue pointing to one hemifield and bilateral arrays are added to the full-field array (MEM-CD-001), so that the contralateral-ipsilateral difference (CDA) can be measured.'
 first_source:
   citation: Vogel EK, Machizawa MG. Neural activity predicts individual differences in visual working memory capacity. Nature.
     2004;428(6984):748-751.

@@ -53,8 +53,10 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    标准配置（最早发表的脑电配置，即 first_source）：闪烁的前景配以有/无周边背景，改变前景对比度及前景与周边的方向关系，以前景频率上的 SSVEP 度量周边抑制（Vanegas et al. 2015）。范式类源头 Chubb
-    et al. 1989 为行为学对比度匹配任务，未单列具体范式（见 notes）。
+    Standard configuration (earliest published EEG configuration, i.e. first_source): a flickering centre with or without a
+    surround, varying centre contrast and centre-surround orientation relation, surround suppression measured from the SSVEP
+    at the centre frequency (Vanegas et al. 2015). The class origin Chubb et al. 1989 is a behavioural contrast-matching
+    task and has no separate concrete paradigm (see notes).
 first_source:
   citation: >-
     Vanegas MI, Blangero A, Kelly SP. Electrophysiological indices of surround suppression in humans. Journal of

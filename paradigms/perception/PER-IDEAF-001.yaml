@@ -45,7 +45,7 @@ protocol:
   stimulus_coding: single unexpected tone, awareness probed by question
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：视觉任务分低、高知觉负荷，关键试次呈现意外声音并随后询问是否听到（Macdonald & Lavie 2011）。同类 PER-IDEAF-002 为高负荷操作任务中的听觉警报 oddball（准则 2、3）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): a visual task under low or high perceptual load, with an unexpected sound on a critical trial followed by the question whether it was heard (Macdonald & Lavie 2011). Sibling PER-IDEAF-002 is an auditory alarm oddball during a high-load operating task (criteria 2, 3).'
 first_source:
   citation: Macdonald JSP, Lavie N. Visual perceptual load induces inattentional deafness. Attention, Perception, & Psychophysics.
     2011;73(6):1780-1789.

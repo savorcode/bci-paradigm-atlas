@@ -41,7 +41,7 @@ protocol:
   cue: letter cue followed by letter probe after a delay
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1：条件集由"目标/非目标"变为 AX、AY、BX、BY 四种线索–探测组合，目标定义取决于前一线索（CTL-CPT-001 为单一目标字母）。
+  distinguishing: 'Criterion 1: the condition set changes from target/non-target to the four cue-probe combinations AX, AY, BX, BY, where the target is defined by the preceding cue (CTL-CPT-001 has a single target letter).'
 first_source:
   citation: 'Servan-Schreiber D, Cohen JD, Steingard S. Schizophrenic deficits in the processing of context: a test of a theoretical
     model. Archives of General Psychiatry 53(12): 1105-1112. 1996.'

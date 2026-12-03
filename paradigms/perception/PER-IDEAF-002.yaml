@@ -53,7 +53,7 @@ protocol:
   stimulus_coding: auditory oddball (standard and deviant alarm tones) embedded in an operational decision task
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：刺激为嵌入操作任务的听觉警报 oddball（重复的标准音与偏差音），而非 PER-IDEAF-001 关键试次中的单个意外声音；准则 3：每个试次均有警报判断，负荷在试次间随机交错（Giraudet et al. 2015）。
+  distinguishing: 'Criterion 2: the stimulus is an auditory alarm oddball embedded in an operating task (repeated standard and deviant alarms) rather than the single unexpected sound of the critical trial in PER-IDEAF-001; criterion 3: every trial has an alarm judgement and load is randomly interleaved across trials (Giraudet et al. 2015).'
 first_source:
   citation: Giraudet L, St-Louis ME, Scannella S, Causse M. P300 event-related potential as an indicator of inattentional
     deafness? PLoS ONE. 2015;10(2):e0118556.

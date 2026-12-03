@@ -37,7 +37,7 @@ protocol:
   cue: auditory stimuli presented to the left or right ear; response to a non-spatial feature with a left or right key
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：听觉刺激呈现于左/右耳，按非空间特征作左/右反应（Simon & Rudell 1967，R0016）。
+  distinguishing: 'Standard configuration (earliest published): auditory stimuli to the left or right ear with a left/right response to a non-spatial feature (Simon & Rudell 1967, R0016).'
 first_source:
   citation: 'Simon JR, Rudell AP. Auditory S-R compatibility: The effect of an irrelevant cue on information processing. Journal
     of Applied Psychology. 1967;51(3):300-304.'

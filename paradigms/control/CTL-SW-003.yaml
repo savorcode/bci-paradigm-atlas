@@ -33,7 +33,7 @@ protocol:
   cue: bivalent target without task cue; participant selects the task (e.g., by response hand)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2、3：没有外部任务线索或预定序列，任务由被试逐试次自主选择（CTL-SW-001 为预定 AABB 序列，CTL-SW-002 为外部线索）。
+  distinguishing: 'Criteria 2, 3: no external task cue or predetermined sequence, the participant chooses the task on each trial (CTL-SW-001 is a predetermined AABB sequence, CTL-SW-002 uses external cues).'
 first_source:
   citation: 'TBD: origin of voluntary task switching not identified; HED task catalog lists the variant without a reference'
   verified: false

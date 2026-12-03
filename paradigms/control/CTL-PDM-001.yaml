@@ -39,7 +39,7 @@ protocol:
   cue: random-dot kinematogram with a variable fraction of coherently moving dots
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：每个试次呈现一段随机点运动，报告净运动方向（Britten et al. 1992，R0102，动物源头）。
+  distinguishing: 'Standard configuration (earliest published): a random-dot motion patch on each trial, report the net motion direction (Britten et al. 1992, R0102, animal origin).'
 first_source:
   citation: 'Britten KH, Shadlen MN, Newsome WT, Movshon JA. The analysis of visual motion: a comparison of neuronal and psychophysical
     performance. The Journal of Neuroscience. 1992;12(12):4745-4765.'

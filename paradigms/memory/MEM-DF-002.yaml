@@ -34,7 +34,7 @@ protocol:
   cue: one remember/forget instruction after the whole first list
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 3：遗忘指示由逐项给出（MEM-DF-001 item method）变为整列表后给出一次，比较单位由项目变为列表。
+  distinguishing: 'Criterion 3: the forget instruction changes from item by item (MEM-DF-001, item method) to once after the whole list, and the unit of comparison from item to list.'
 first_source:
   citation: Bjork RA, LaBerge D, Legrand R. The modification of short-term memory through instructions to forget. Psychonomic
     Science. 1968;10(2):55-56.

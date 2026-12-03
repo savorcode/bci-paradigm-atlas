@@ -51,8 +51,7 @@ protocol:
   stimulus_coding: sequential connection; B alternates between two sequences
   paradigm_timing: block
   feedback: discrete
-  distinguishing: 标准配置（最早发表，即 first_source）：纸笔版 A（数字 1–25）与 B（数字/字母交替）两部分计时（Reitan 1958）。计算机化或 fNIRS/fMRI 改编版仅改呈现方式与参数，记入
-    variants。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): timed paper-and-pencil parts A (digits 1-25) and B (alternating digits and letters) (Reitan 1958). Computerised or fNIRS/fMRI adaptations change presentation and parameters only and are recorded as variants.'
 first_source:
   citation: Reitan RM. Validity of the Trail Making Test as an indicator of organic brain damage. Perceptual and Motor Skills.
     1958;8(3):271-276.

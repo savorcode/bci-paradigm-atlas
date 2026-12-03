@@ -31,7 +31,7 @@ protocol:
   cue: alternating ABA- tone sequences with deviants defined within one stream; frequency separation and rate varied
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：ABA- 交替音序列，频率间隔/速率决定是否分流，流内偏差诱发 MMN。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): ABA- alternating tone sequence, frequency separation/rate determines whether it segregates into streams, within-stream deviants elicit an MMN. No sibling protocol yet.'
 first_source:
   citation: Sussman E, Ritter W, Vaughan HG. An investigation of the auditory streaming effect using event-related brain potentials.
     Psychophysiology. 1999;36(1):22-34.

@@ -30,7 +30,7 @@ protocol:
   stimulus_coding: Bilateral-attention BCI split off as SSR-SSSEP-002 (criteria 1;2).
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：单一部位恒定频率振动刺激，被动。同类其他具体范式：SSR-SSSEP-002（区别见各自 distinguishing；维护者 sprint 2 QA 更正）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): constant-frequency vibration at a single site, passive. Other concrete paradigm of the class: SSR-SSSEP-002 (see its distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: 'Snyder AZ. Steady-state vibration evoked potentials: description of technique and characterization of responses.
     Electroencephalogr Clin Neurophysiol. 1992;84(3):257-268.'

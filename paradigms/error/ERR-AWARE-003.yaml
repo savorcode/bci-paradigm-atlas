@@ -39,7 +39,7 @@ protocol:
   cue: serial colour words (congruent or incongruent font colour); separate error-signalling button on the next trial
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1、2：Go/NoGo 结构，错误是抑制失败（误按），用 Stroop 式颜色词作刺激，觉知用下一试次的错误报告键标示（ERR-AWARE-001 为选择任务 + 每次正确性判断）。
+  distinguishing: 'Criteria 1, 2: Go/NoGo structure where errors are failed inhibitions (false presses), Stroop-type colour words as stimuli, and awareness signalled with an error-report key on the next trial (ERR-AWARE-001 is a choice task with an accuracy judgement after every response).'
 first_source:
   citation: 'Hester R, Foxe JJ, Molholm S, Shpaner M, Garavan H. Neural mechanisms involved in error processing: A comparison
     of errors made with and without awareness. NeuroImage. 2005;27(3):602-608.'

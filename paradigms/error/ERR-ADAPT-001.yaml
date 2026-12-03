@@ -36,8 +36,7 @@ protocol:
   cue: visual reach targets; cursor feedback of hand position rotated relative to the actual movement direction
   paradigm_timing: synchronous
   feedback: continuous
-  distinguishing: 标准配置（最早发表线索）：伸手/光标运动中施加视觉旋转，被试依据光标位置的感觉误差逐渐适应（Krakauer et al. 2000，R0194）。光标反馈为连续或仅终点显示的区别待核对原文（见 split_log
-    待例会行）。
+  distinguishing: 'Standard configuration (earliest published lead): a visual rotation is applied during reaching/cursor movement and the participant adapts gradually from the sensory error of the cursor position (Krakauer et al. 2000, R0194). Whether cursor feedback is continuous or endpoint-only is to be checked against the original (see the split_log row pending meeting).'
 first_source:
   citation: Krakauer JW, Pine ZM, Ghilardi MF, Ghez C. Learning of Visuomotor Transformations for Vectorial Planning of Reaching
     Trajectories. The Journal of Neuroscience. 2000;20(23):8916-8924.

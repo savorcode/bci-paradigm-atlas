@@ -35,8 +35,7 @@ protocol:
   stimulus_coding: Peripheral flash cue (exogenous) split off as PER-CUE-002 (criterion 2).
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：中央符号（箭头）线索，有效/无效/中性三种条件（内源性线索）。同类其他具体范式：PER-CUE-002（区别见各自 distinguishing；维护者 sprint
-    2 QA 更正）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): central symbolic (arrow) cue with valid/invalid/neutral conditions (endogenous cueing). Other concrete paradigm of the class: PER-CUE-002 (see its distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: Posner, M. I. Orienting of attention. Quarterly Journal of Experimental Psychology. 1980.
   doi: 10.1080/00335558008248231

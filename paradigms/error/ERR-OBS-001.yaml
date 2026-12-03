@@ -36,7 +36,7 @@ protocol:
   cue: observer watches another person perform a speeded choice (flanker) task and its responses, without acting
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：观察者观看另一名被试完成 Eriksen flanker 任务（van Schie et al. 2004，R0279；同类研究见 R0714 所列 Carp et al. 2009 等）。
+  distinguishing: 'Standard configuration (earliest published): the observer watches another participant perform the Eriksen flanker task (van Schie et al. 2004, R0279; related studies such as Carp et al. 2009 listed under R0714).'
 first_source:
   citation: van Schie HT, Mars RB, Coles MGH, Bekkering H. Modulation of activity in medial frontal and motor cortices during
     error observation. Nature Neuroscience. 2004;7(5):549-554.

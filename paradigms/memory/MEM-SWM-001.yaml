@@ -38,7 +38,7 @@ protocol:
   cue: sequence of block locations tapped by the experimenter (or highlighted on screen)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：Corsi 方块敲击（Milner 1971, R0023；Corsi 1972, R0028），序列长度为参数。自定序空间搜索与偏侧化空间延迟反应配置暂记为提议。
+  distinguishing: 'Standard configuration (earliest published): Corsi block tapping (Milner 1971, R0023; Corsi 1972, R0028), sequence length as a parameter. Self-ordered spatial search and lateralised spatial delayed-response configurations are recorded as proposals.'
 first_source:
   citation: Milner B. Interhemispheric differences in the localization of psychological processes in man. British Medical
     Bulletin. 1971;27(3):272-277.

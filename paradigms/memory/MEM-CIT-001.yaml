@@ -42,7 +42,7 @@ protocol:
   stimulus_coding: 'three-stimulus oddball: rare probe and rare target among frequent irrelevants, one stimulus per trial'
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：三刺激（探测/无关/靶）单刺激试次序列（Farwell & Donchin 1991, R1160）。与 -002（复合试次协议 CTP，准则 3）区别。
+  distinguishing: 'Standard configuration (earliest published): three-stimulus (probe/irrelevant/target) single-stimulus trial sequence (Farwell & Donchin 1991, R1160). Differs from -002 (complex trial protocol, CTP, criterion 3).'
 first_source:
   citation: 'Farwell LA, Donchin E. The Truth Will Out: Interrogative Polygraphy ("Lie Detection") With Event-Related Brain
     Potentials. Psychophysiology. 1991;28(5):531-547.'

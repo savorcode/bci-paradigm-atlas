@@ -36,7 +36,7 @@ protocol:
   cue: cue or instruction to attend covertly to one hemifield
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 4（反馈方式）：单试次在线分类并反馈（闭环）；-001 为开环的线索–靶实验。
+  distinguishing: 'Criterion 4 (feedback mode): single-trial online classification with feedback (closed loop); -001 is an open-loop cue-target experiment.'
 first_source:
   citation: van Gerven M, Jensen O. Attention modulations of posterior alpha as a control signal for two-dimensional brain-computer
     interfaces. J Neurosci Methods. 2009;179(1):78-84.

@@ -55,7 +55,7 @@ protocol:
   stimulus_coding: same hand and action; classes differ in imagined isometric force
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1：类别为力量负荷（高/低/放松），不同于 MOT-KMI-001 的速度（快/慢）；准则 4：在线会话每个试次后给离散语音反馈，而 -001 无反馈（Wang et al. 2017）。
+  distinguishing: 'Criterion 1: classes are force load (high/low/relax) rather than the speed (fast/slow) of MOT-KMI-001; criterion 4: discrete voice feedback after each trial in online sessions, whereas -001 has no feedback (Wang et al. 2017).'
 first_source:
   citation: 'Wang K, Wang Z, Guo Y, He F, Qi H, Xu M, Ming D. A brain-computer interface driven by imagining different force
     loads on a single hand: an online feasibility study. Journal of NeuroEngineering and Rehabilitation. 2017;14(1):93.'

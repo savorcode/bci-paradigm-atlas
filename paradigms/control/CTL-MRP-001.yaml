@@ -35,7 +35,7 @@ protocol:
   cue: briefly presented masked arrow prime followed by a visible arrow target
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：掩蔽箭头启动刺激与可见目标相容/不相容（Eimer & Schlaghecken 1998，R1144）；启动–目标间隔是参数。
+  distinguishing: 'Standard configuration (earliest published): masked arrow primes compatible or incompatible with a visible target (Eimer & Schlaghecken 1998, R1144); the prime-target interval is a parameter.'
 first_source:
   citation: 'Eimer M, Schlaghecken F. Effects of masked stimuli on motor activation: behavioral and electrophysiological evidence.
     Journal of Experimental Psychology: Human Perception and Performance 24(6):1737-1747. 1998.'

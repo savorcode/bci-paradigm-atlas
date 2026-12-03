@@ -32,7 +32,7 @@ protocol:
   stimulus_coding: location of vibrotactile stimulus
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 2（刺激类型）：振动触觉刺激取代视觉/听觉刺激。类别为振动器位置（同质目标），振动器个数（2/4/6 个）为参数，不构成准则 1（D-058）。
+  distinguishing: 'Criterion 2 (stimulus type): vibrotactile stimuli replace visual/auditory stimuli. Classes are tactor positions (homogeneous targets); the number of tactors (2/4/6) is a parameter and does not constitute criterion 1 (D-058).'
 first_source:
   citation: Brouwer A-M, Van Erp JBF. A tactile P300 brain-computer interface. Front Neurosci. 2010;4:19.
   doi: 10.3389/fnins.2010.00019

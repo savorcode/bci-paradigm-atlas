@@ -35,7 +35,7 @@ protocol:
   cue: sentences presented visually word by word
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1：条件集由一致/语义违例二分（LAN-N400-001）变为同属可接受结尾、按完形概率分级的多个水平。
+  distinguishing: 'Criterion 1: the condition set changes from the congruent/semantic-violation dichotomy (LAN-N400-001) to several levels of acceptable endings graded by cloze probability.'
 first_source:
   citation: Kutas M, Hillyard SA. Brain potentials during reading reflect word expectancy and semantic association. Nature.
     1984;307(5947):161-163.

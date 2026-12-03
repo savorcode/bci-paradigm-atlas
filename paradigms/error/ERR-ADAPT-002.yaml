@@ -34,7 +34,7 @@ protocol:
   cue: reach target; binary colour feedback without cursor or hand-position information
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 4：反馈为二值奖赏（成功/失败），不显示手或光标位置（ERR-ADAPT-001 为旋转光标的感觉误差反馈）。
+  distinguishing: 'Criterion 4: feedback is a binary reward (success/failure) without hand or cursor position (ERR-ADAPT-001 gives sensory-error feedback from a rotated cursor).'
 first_source:
   citation: Palidis DJ, Cashaback JGA, Gribble PL. Neural Signatures of Reward and Sensory Prediction Error in Motor Learning.
     bioRxiv. 2018.

@@ -39,7 +39,7 @@ protocol:
   stimulus_coding: two concurrent streams; performance-adaptive n
   paradigm_timing: block
   feedback: discrete
-  distinguishing: 准则 4（及 3）：在双通道 n-back（MEM-NBK-003）基础上按组块成绩自适应调整 n 并给出成绩反馈，构成闭环训练；以多次训练组块取代单次测试。
+  distinguishing: 'Criterion 4 (and 3): on top of the dual n-back (MEM-NBK-003), n is adapted to block performance and performance feedback is given, forming closed-loop training; many training blocks replace a single test.'
 first_source:
   citation: Jaeggi SM, Buschkuehl M, Jonides J, Perrig WJ. Improving fluid intelligence with training on working memory. Proceedings
     of the National Academy of Sciences. 2008;105(19):6829-6833.

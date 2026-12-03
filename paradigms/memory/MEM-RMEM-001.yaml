@@ -35,7 +35,7 @@ protocol:
   cue: reward-value cue preceding each study item
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：每个学习项目前给出高/低奖赏提示，之后测试记忆（源头 TBD）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): a high/low reward cue precedes each study item and memory is tested afterwards (origin TBD). Only configuration in the class.'
 first_source:
   citation: 'Adcock RA, Thangavel A, Whitfield-Gabrieli S, Knutson B, Gabrieli JDE. Reward-Motivated Learning: Mesolimbic
     Activation Precedes Memory Formation. Neuron. 2006;50(3):507-517.'

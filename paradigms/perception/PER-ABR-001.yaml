@@ -31,7 +31,7 @@ protocol:
   stimulus_coding: 'Parameters: clicks vs tone pips, stimulation rate and intensity (variants). No sibling protocol yet.'
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：高速率短声/短纯音，被动聆听，平均前 10 ms 响应。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): high-rate clicks/tone pips, passive listening, averaged response within the first 10 ms. No sibling protocol yet.'
 first_source:
   citation: Jewett DL, Williston JS. Auditory-evoked far fields averaged from the scalp of humans. Brain. 1971;94(4):681-696.
   doi: 10.1093/brain/94.4.681

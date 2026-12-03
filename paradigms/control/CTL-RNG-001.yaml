@@ -35,7 +35,7 @@ protocol:
   cue: pacing tone; generate numbers as randomly as possible or count
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表线索）：按节拍声随机生成数字，与计数对照，PET 组块设计（Jahanshahi et al. 2000，R1149）；节拍速率是参数。
+  distinguishing: 'Standard configuration (earliest published lead): generate random digits in time with a pacing tone, contrasted with counting, PET block design (Jahanshahi et al. 2000, R1149); the pacing rate is a parameter.'
 first_source:
   citation: 'Jahanshahi M, Dirnberger G, Fuller R, Frith CD. The Role of the Dorsolateral Prefrontal Cortex in Random Number
     Generation: A Study with Positron Emission Tomography. NeuroImage. 2000;12(6):713-725.'

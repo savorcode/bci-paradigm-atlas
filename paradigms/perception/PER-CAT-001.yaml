@@ -34,7 +34,7 @@ protocol:
   cue: images of objects from several categories, often in rapid succession
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：多类别物体图像逐一呈现，按类别对比/解码。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): object images of several categories shown one at a time, contrasted or decoded by category. No sibling protocol yet.'
 first_source:
   citation: Ungerleider, L.G., Mishkin, M. Two cortical visual systems. Analysis of Visual Behavior (MIT Press). 1982.
   year: 1982

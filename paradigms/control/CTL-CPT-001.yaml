@@ -35,7 +35,7 @@ protocol:
   cue: rapid stream of single letters; respond to the target letter
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：在快速字母流中对目标字母作反应（Rosvold et al. 1956，R0003）。
+  distinguishing: 'Standard configuration (earliest published): respond to a target letter in a rapid letter stream (Rosvold et al. 1956, R0003).'
 first_source:
   citation: Rosvold HE, Mirsky AF, Sarason I, Bransome ED, Beck LH. A continuous performance test of brain damage. Journal
     of Consulting Psychology. 1956;20(5):343-350.

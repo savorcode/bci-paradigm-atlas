@@ -39,7 +39,7 @@ protocol:
   cue: choice between two visual options labelled with monetary amounts, followed by gain/loss feedback
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：在两个标有金额的选项中选择，随后呈现得/失反馈，得失与表现基本无关（Gehring & Willoughby 2002，R0235）；金额大小是否作为因素与 ERR-GAM-002 相区别，待核对原文。
+  distinguishing: 'Standard configuration (earliest published): choose between two options labelled with amounts, then gain/loss feedback that is essentially unrelated to performance (Gehring & Willoughby 2002, R0235); whether amount is a factor, which would distinguish it from ERR-GAM-002, is to be checked against the original.'
 first_source:
   citation: Gehring WJ, Willoughby AR. The medial frontal cortex and the rapid processing of monetary gains and losses. Science.
     2002.

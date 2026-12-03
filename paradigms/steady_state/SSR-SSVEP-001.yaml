@@ -34,8 +34,7 @@ protocol:
   stimulus_coding: single-frequency modulation
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：单一调制光源，按运行改变频率，被动观察，开环（Regan 1966）。多目标频率编码 BCI -002（准则 1;4）、临床光驱动 -003（准则 1;3）、多刺激频率标记注意
-    -004（准则 1;2）、JFPM 拼写 -005（40 目标标准配置，12 目标为其变体；原 -006 已按 D-058 作废）、含静息类 -007、异步 -008。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): a single modulated light source with frequency changed between runs, passive viewing, open loop (Regan 1966). Multi-target frequency-coded BCI -002 (criteria 1;4), clinical photic driving -003 (criteria 1;3), multi-stimulus frequency-tagged attention -004 (criteria 1;2), JFPM speller -005 (40-target standard configuration, 12 targets as its variant; former -006 deprecated under D-058), with a rest class -007, asynchronous -008.'
 first_source:
   citation: Regan D. Some characteristics of average steady-state and transient responses evoked by modulated light. Electroencephalogr
     Clin Neurophysiol. 1966;20(3):238-248.

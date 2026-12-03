@@ -25,7 +25,7 @@ description:
 protocol:
   cue: images of food items; bid in an incentive-compatible Becker-DeGroot-Marschak auction
   paradigm_timing: synchronous
-  distinguishing: 标准配置（最早发表）：对食物出价的 BDM 拍卖（Plassmann et al. 2007，R1148）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): BDM auction bids for food items (Plassmann et al. 2007, R1148). Only configuration in this package.'
 first_source:
   citation: Plassmann H, O'Doherty J, Rangel A. Orbitofrontal Cortex Encodes Willingness to Pay in Everyday Economic Transactions.
     Journal of Neuroscience 27(37):9984-9988. 2007.

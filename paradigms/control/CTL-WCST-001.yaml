@@ -39,7 +39,7 @@ protocol:
   cue: response cards matched to key cards; right/wrong feedback; rule changes without warning
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表线索）：按颜色/形状/数量分类，规则由反馈推断且无预告地改变（Grant & Berg 1948，R1136）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published lead): sort by colour, shape or number with the rule inferred from feedback and changed without warning (Grant & Berg 1948, R1136). Only configuration in this package.'
 first_source:
   citation: Grant DA, Berg E. A behavioral analysis of degree of reinforcement and ease of shifting to new responses in a
     Weigl-type card-sorting problem. Journal of Experimental Psychology. 1948;38(4):404-411.

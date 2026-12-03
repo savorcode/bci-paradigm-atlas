@@ -36,7 +36,7 @@ protocol:
   cue: ongoing-task stimuli; a clock that can be checked on request
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：前瞻记忆线索由外部事件（MEM-PM-001）变为时间（自我监控时钟），条件集相应增加“查看时钟”。
+  distinguishing: 'Criterion 2: the prospective-memory cue changes from an external event (MEM-PM-001) to time (self-monitored clock), and the condition set gains a clock-check condition.'
 first_source:
   citation: 'Einstein GO, McDaniel MA, Richardson SL, Guynn MJ, Cunfer AR. Aging and prospective memory: Examining the influences
     of self-initiated retrieval processes. Journal of Experimental Psychology: Learning, Memory, and Cognition. 1995;21(4):996-1007.'

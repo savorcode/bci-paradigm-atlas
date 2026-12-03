@@ -37,7 +37,7 @@ protocol:
   cue: brief real-time pitch shift of the participant's own voice heard through headphones during sustained vowel production
   paradigm_timing: synchronous
   feedback: continuous
-  distinguishing: 标准配置：持续元音发声时，耳机中实时回放的自身嗓音被短暂上移或下移音高（闭环听觉反馈扰动）。出处未定（TBD，见 first_source）；本包仅此一个配置。
+  distinguishing: 'Standard configuration: during sustained vowel phonation the participant''s own voice, played back in real time through headphones, is briefly shifted up or down in pitch (closed-loop auditory feedback perturbation). Source undetermined (TBD, see first_source); only configuration in this package.'
 first_source:
   citation: 'TBD: no origin source identified yet (see curation/work/pkg_C/status.csv)'
   verified: false

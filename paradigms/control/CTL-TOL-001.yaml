@@ -27,7 +27,7 @@ description:
   zh: 被试规划以最少步数把木桩上的彩球从初始状态重排为目标状态，问题难度由所需步数决定。规划负荷增加 fMRI 中的背外侧前额叶活动，以及 fNIRS 中前额叶的氧合血红蛋白。
 protocol:
   cue: start and goal arrangements of coloured balls on pegs of different capacity; problems graded by minimum number of moves
-  distinguishing: 标准配置（最早发表）：把起始状态的彩球移成目标状态，难度按最少步数（Shallice 1982，R0057）。计算机化与 Stockings of Cambridge 等版本未拆分（无线索核对其配置差异）。
+  distinguishing: 'Standard configuration (earliest published): move coloured balls from a start state to a goal state, difficulty set by the minimum number of moves (Shallice 1982, R0057). Computerised and Stockings of Cambridge versions are not split off (no lead to check their configuration differences).'
 first_source:
   citation: Shallice T. Specific impairments of planning. Philosophical Transactions of the Royal Society of London. B, Biological
     Sciences. 1982;298(1089):199-209.

@@ -30,7 +30,7 @@ protocol:
   cue: rhythmic visual stream near alpha frequency followed by a near-threshold target
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：近 α 频率的节律视觉流后呈现近阈靶，靶相位为条件。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): a near-threshold target after a rhythmic visual stream near the alpha frequency, target phase as the condition. No sibling protocol yet.'
 first_source:
   citation: 'Mathewson KE, Prudhomme C, Fabiani M, Beck DM, Lleras A, Gratton G. Making waves in the stream of consciousness:
     entraining oscillations in EEG alpha and fluctuations in visual awareness with rhythmic visual stimulation. J Cogn Neurosci.

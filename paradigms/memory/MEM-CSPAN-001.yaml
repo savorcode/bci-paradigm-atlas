@@ -54,8 +54,7 @@ protocol:
   stimulus_coding: processing = sentence reading; storage = sentence-final words
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：朗读句子并记住句末词，组大小 2–6，按序回忆（Daneman 与 Carpenter 1980）。同类其他具体范式：MEM-CSPAN-002 运算广度（加工任务为算式核对，准则
-    2）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): read sentences aloud and remember the sentence-final words, set sizes 2-6, serial recall (Daneman & Carpenter 1980). Other concrete paradigm of the class: MEM-CSPAN-002 operation span (processing task is equation verification, criterion 2).'
 first_source:
   citation: Daneman M, Carpenter PA. Individual differences in working memory and reading. Journal of Verbal Learning and
     Verbal Behavior. 1980;19(4):450-466.

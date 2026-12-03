@@ -37,7 +37,7 @@ protocol:
   cue: peripheral visual target onset; instruction to look towards (pro) or to the mirror location (anti)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：外周目标出现后向镜像位置扫视（Hallett 1978，R0045）；与前向扫视混合或分组只是参数。
+  distinguishing: 'Standard configuration (earliest published): saccade to the mirror location after a peripheral target appears (Hallett 1978, R0045); mixing or blocking with prosaccades is a parameter.'
 first_source:
   citation: Hallett PE. Primary and secondary saccades to goals defined by instructions. Vision Research. 1978;18(10):1279-1296.
   doi: 10.1016/0042-6989(78)90218-3

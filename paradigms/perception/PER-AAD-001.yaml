@@ -34,7 +34,7 @@ protocol:
   cue: instruction to attend one of two concurrent, dichotically presented speech streams
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：两路同时呈现（双耳分听）的连续语音，指示注意其中一路，按刺激包络重建解码被注意者，开环。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): two simultaneous continuous speech streams (dichotic), attend to one as instructed, the attended talker decoded by stimulus-envelope reconstruction, open loop. No sibling protocol yet.'
 first_source:
   citation: O'Sullivan JA, Power AJ, Mesgarani N, Rajaram S, Foxe JJ, Shinn-Cunningham BG, Slaney M, Shamma SA, Lalor EC.
     Attentional selection in a cocktail party environment can be decoded from single-trial EEG. Cereb Cortex. 2015;25(7):1697-1706.

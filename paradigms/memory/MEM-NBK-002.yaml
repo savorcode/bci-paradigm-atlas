@@ -46,7 +46,7 @@ protocol:
   cue: single stimulus stream (letters, digits or locations) with a block instruction screen indicating n
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 1;3：条件集由单一固定 n（MEM-NBK-001）变为含 0-back 控制的多个负荷水平，并采用负荷组块（与休息）交替的组块设计；具体负荷水平组合（如 0/1/2/3 或 0/2/3）为参数。
+  distinguishing: 'Criteria 1;3: the condition set changes from a single fixed n (MEM-NBK-001) to several load levels with a 0-back control, in a block design alternating load blocks (and rest); the specific load combination (e.g. 0/1/2/3 or 0/2/3) is a parameter.'
 first_source:
   citation: Braver TS, Cohen JD, Nystrom LE, Jonides J, Smith EE, Noll DC. A Parametric Study of Prefrontal Cortex Involvement
     in Human Working Memory. NeuroImage. 1997;5(1):49-62.

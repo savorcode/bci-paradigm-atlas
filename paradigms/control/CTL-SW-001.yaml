@@ -37,7 +37,7 @@ protocol:
   cue: task indicated by the stimulus position in a predictable AABB sequence; no explicit task cue
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：可预测的 AABB 交替序列，任务由位置决定、无显式线索（Rogers & Monsell 1995，R0121）。
+  distinguishing: 'Standard configuration (earliest published): predictable AABB alternating sequence, task defined by position without explicit cues (Rogers & Monsell 1995, R0121).'
 first_source:
   citation: 'Rogers RD, Monsell S. Costs of a predictible switch between simple cognitive tasks. Journal of Experimental Psychology:
     General. 1995;124(2):207-231.'

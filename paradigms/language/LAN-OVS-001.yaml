@@ -34,8 +34,7 @@ protocol:
   cue: visually or auditorily prompted syllables, read aloud
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：开环出声说出提示的辅音—元音音节，ECoG 记录腹侧感觉运动皮层（R0941）。与 -002（瘫痪者尝试说固定小词表、实时离散解码，准则 1;4）、-003（大词表句子、实时连续解码，准则
-    1;4）区别。
+  distinguishing: 'Standard configuration (earliest published): open-loop overt production of cued consonant-vowel syllables with ECoG over ventral sensorimotor cortex (R0941). Differs from -002 (attempted speech of a fixed small vocabulary by a paralysed participant, real-time discrete decoding, criteria 1;4) and -003 (large-vocabulary sentences, real-time continuous decoding, criteria 1;4).'
 first_source:
   citation: Bouchard KE, Mesgarani N, Johnson K, Chang EF. Functional organization of human sensorimotor cortex for speech
     articulation. Nature. 2013;495(7441):327-332.

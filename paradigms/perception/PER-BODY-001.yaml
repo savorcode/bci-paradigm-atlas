@@ -32,7 +32,7 @@ protocol:
   cue: static images of headless bodies vs objects (or faces, scrambled)
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：组块呈现无头身体图像与物体图像对比（定位器）。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): block contrast of headless-body images vs object images (localiser). No sibling protocol yet.'
 first_source:
   citation: Downing PE, Jiang Y, Shuman M, Kanwisher N. A cortical area selective for visual processing of the human body.
     Science. 2001;293(5539):2470-2473.

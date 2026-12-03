@@ -44,7 +44,7 @@ protocol:
   stimulus_coding: same limb and movement; classes differ in imagined speed
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：同一关节同一动作，仅想象速度（快/慢）不同的二分类，提示驱动，离线分析无反馈（Gu et al. 2009，ALS 患者伸腕）。同类 MOT-KMI-002 为力量负荷想象（准则 1）并有试次反馈（准则 4）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): the same movement of the same joint imagined at two speeds (fast/slow), a cue-driven two-class task analysed offline without feedback (Gu et al. 2009, wrist extension in ALS patients). Sibling MOT-KMI-002 is force-load imagery (criterion 1) with trial feedback (criterion 4).'
 first_source:
   citation: Gu Y, Farina D, Murguialday AR, Dremstrup K, Montoya P, Birbaumer N. Offline identification of imagined speed
     of wrist movements in paralyzed ALS patients from single-trial EEG. Frontiers in Neuroscience. 2009;3:62.

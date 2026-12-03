@@ -39,7 +39,7 @@ protocol:
   cue: word-word pairs at study; first word as cue at test
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：词—词配对学习与线索回忆（源头 TBD）。与 -002（物体—位置视空间配对联想，准则 2）区别。
+  distinguishing: 'Standard configuration (earliest published): word-word pair learning with cued recall (origin TBD). Differs from -002 (object-location visuospatial paired associates, criterion 2).'
 first_source:
   citation: 'TBD: no origin source identified yet (see curation/work/pkg_D/status.csv)'
   verified: false

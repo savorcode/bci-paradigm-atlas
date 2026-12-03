@@ -33,7 +33,7 @@ protocol:
   cue: scene images gradually transitioning from one to the next
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 准则 2、3：刺激为渐变过渡的场景图片、无离散刺激起始，按连续时间序列分析注意状态（CTL-CPT-001 为离散字母流的目标检测）。
+  distinguishing: 'Criteria 2, 3: stimuli are gradually morphing scene images without discrete onsets, and attentional state is analysed as a continuous time series (CTL-CPT-001 is target detection in a discrete letter stream).'
 first_source:
   citation: Esterman M, Noonan SK, Rosenberg M, DeGutis J. In the Zone or Zoning Out? Tracking Behavioral and Neural Fluctuations
     During Sustained Attention. Cerebral Cortex. 2013;23(11):2712-2723.

@@ -33,7 +33,7 @@ protocol:
   - semantic association judgement
   cue: 'two visually presented word pairs (A:B :: C:D)'
   paradigm_timing: synchronous
-  distinguishing: 标准配置（最早发表线索）：判断两词对是否关系相同，对照为语义关联判断（Bunge et al. 2005，R1150）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published lead): judge whether two word pairs share the same relation, with semantic-association judgement as the control (Bunge et al. 2005, R1150). Only configuration in this package.'
 first_source:
   citation: 'Bunge SA, Wendelken C, Badre D, Wagner AD. Analogical reasoning and prefrontal cortex: evidence for separable
     retrieval and integration mechanisms. Cerebral Cortex. 2005.'

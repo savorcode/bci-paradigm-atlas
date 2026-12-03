@@ -37,7 +37,7 @@ protocol:
   cue: sentences presented word by word
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：句法违例（一致性或短语结构错误）vs 合法句（R1071，SPS）。与 -002（花园路径暂时歧义句，准则 1）区别。
+  distinguishing: 'Standard configuration (earliest published): syntactic violations (agreement or phrase-structure errors) vs well-formed sentences (R1071, SPS). Differs from -002 (garden-path temporarily ambiguous sentences, criterion 1).'
 first_source:
   citation: Hagoort P, Brown C, Groothusen J. The syntactic positive shift (SPS) as an ERP measure of syntactic processing.
     Language and Cognitive Processes. 1993;8(4):439-483.

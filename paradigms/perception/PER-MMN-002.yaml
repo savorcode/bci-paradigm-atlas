@@ -36,7 +36,7 @@ protocol:
   cue: syllables or vowels as standards and deviants, sounds ignored
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2（刺激类型）：语音音节/元音取代 -001 的纯音。
+  distinguishing: 'Criterion 2 (stimulus type): speech syllables/vowels replace the pure tones of -001.'
 first_source:
   citation: Lawson EA, Gaillard AWK. Mismatch negativity in a phonetic discrimination task. Biol Psychol. 1981;13:281-288.
   doi: 10.1016/0301-0511(81)90043-0
