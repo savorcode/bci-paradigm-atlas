@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Added / 新增
+
+- 2026-12-03 · Bilingual README refresh with the SavorCode logo, a one-pass animated map of 469 active protocols, a P300 matrix speller example and a diagram tracing a dataset through to the evidence. The introduction describes the atlas’s contribution and the current closed-source status of Paradigm Factory.
+  中英文首页更新：加入思维刻度标识、469 个有效具体范式的单次播放封面动图、P300 行列拼写器示例及数据关系图，说明图谱的首创范围及范式工厂目前闭源。
 - Language rules (D-081) and `scripts/lint_language.py`: fields with `en`/`zh` keys are written separately per language; every other free-text field is English only. The script reports mixed values (MIX, error; also run in CI) and values in the wrong language (LANG, warning; error with `--strict`). 126 values fixed (bilingual labels removed from `protocol.distinguishing`, Chinese remarks in `stimulus_coding` and status words in `notes` rewritten in English): MIX 0; the 301 Chinese `distinguishing` values were then translated into English, so `--strict` reports 0 and CI runs it in strict mode.
   语言规范（D-081）与 `scripts/lint_language.py`：含 `en`/`zh` 键的字段分语言填写，其余自由文本一律英文。脚本报告混写（MIX，错误，已加入 CI）与语言不符（LANG，警告；`--strict` 时为错误）。修正 126 个值（去掉 `distinguishing` 的双语前缀，`stimulus_coding` 中的中文说明与 `notes` 中的中文状态词改为英文）：MIX 为 0；随后 301 条中文 `distinguishing` 全部译为英文，`--strict` 为 0，CI 以严格模式运行。
 - Chinese glosses for the remaining 60 constructs (D-083; all 95 constructs now have one); English Cognitive Atlas remarks of 4 constructs moved to the new optional vocabulary field `cognitive_atlas_note`.
