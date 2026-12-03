@@ -836,7 +836,7 @@
 
 ### D-081 语言规范：中英文分字段，其余自由文本一律英文（已确认（负责人裁定，2026-12-03））
 > 状态：已确认（负责人裁定，2026-12-03）。工作文件见 `curation/work/2026-12_w1/language/`。
-- **问题**：数据文件中英文混写。2026-12-03 基线（`scripts/lint_language.py`）：`protocol.distinguishing` 470 条中中文 255、英文 117、混写 98（多为 "Standard configuration (earliest published) / 标准配置（最早发表）:" 双语前缀加英文正文，或中文正文夹英文旁注）；`protocol.stimulus_coding` 有 20 条中文说明（4 条夹英文）；`notes` 有 9 条英文中夹中文状态词（候议、提议、待例会、源头候选）；变体 `note` 1 条。`.en` 字段未发现中文。
+- **问题**：数据文件中英文混写。2026-12-03 基线（`scripts/lint_language.py`）：`protocol.distinguishing` 470 条中英文 117、中文 257、混写 96（多为 "Standard configuration (earliest published) / 标准配置（最早发表）:" 双语前缀加英文正文，或中文正文夹英文旁注）；`protocol.stimulus_coding` 有 20 条中文说明（4 条夹英文）；`notes` 有 9 条英文中夹中文状态词（候议、提议、待例会、源头候选）；变体 `note` 1 条。`.en` 字段未发现中文。
 - **决定**：
   1. **双语字段**：凡含 `en` / `zh` 键的对象（name、description、词表与分类表标签、范式族定义）分字段写：`en` 只写英文（不含汉字和全角标点）；`zh` 写中文，其中的拉丁字母只限缩写、符号、专名、引文、ID 和不超过三个词的英文原名。
   2. **其余自由文本一律英文**：`notes`、变体 `note`、`protocol` 各字段（含 `distinguishing`、`classes`、`cue`、`stimulus_coding`）、`aliases`、数据集名称、`trial_structure`、生成源与反映构念的说明、词表 `definition`。每个值只用一种语言。
