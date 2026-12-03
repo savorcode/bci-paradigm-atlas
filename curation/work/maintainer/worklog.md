@@ -234,3 +234,11 @@
 - D-085：取消第二维护者，`reviewed` 由负责人批准（`approver = lead`）；方法说明 §6、CONTRIBUTING、核实 README、报告脚本同步。D-083、D-084 负责人确认。
 - 论文本地源码（`paper/`，未入库）中 IMG 族名改为新名：`make_figures.py`、`tables/family_*.tex`、`sections/families_*.tex` 小节标题。
 - 负责人决定把 12 月各周任务压缩到本周密集完成；后续会话依次做扩展、数据集与模态、核对与发布。
+
+## 2026-12-03 · 12 月第 2 次会话 · maintainer（扩展，第八冲刺）
+
+- D-086：新增 79 个类、133 个具体范式，总计 387 类 / 602 具体范式（目标 D 达成）。规格在 `curation/work/sprint8/paradigms/batch_*.py`，由 `build.py` 生成。
+- 书目核实 133 条（OpenAlex 为主，Crossref 3 条）：129 确认、4 更正；记入 `sources_check.csv` 与 notes。
+- 16 个既有类补标记物（D-061）；注册表、文献线索、候选表更新；网站数据重生成。
+- 校验：validate 0 问题；lint --strict 0；check_siblings 0 duplicate、56 to review（新增兄弟带来 21 对待复核，第 4 次会话逐条核对时处理）。
+- 待定：标记物申请 8 条（第七冲刺 7 + 本次 1）；`proposals.csv` 5 条。
