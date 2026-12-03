@@ -34,9 +34,9 @@ protocol:
   paradigm_timing: continuous
   feedback: continuous
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: closed-loop on/off DBS triggered by subthalamic beta power (R1128;
-    origin not established). No sibling protocol yet; continuously amplitude-scaled versions are proposed in split_log only
-    if a lead is found.
+    Standard configuration (earliest published): closed-loop on/off DBS triggered by subthalamic beta power (R1128; origin
+    not established). No sibling protocol yet; continuously amplitude-scaled versions are proposed in split_log only if a
+    lead is found.
 first_source:
   citation: >-
     Little S, Pogosyan A, Neal S, Zrinzo L, Hariz M, Foltynie T, Limousin P, Brown P. Controlling Parkinson's disease with

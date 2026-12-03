@@ -40,10 +40,10 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: cued overt unilateral hand or finger movement contrasted with
-    rest, sensorimotor ERD/ERS (class origin R0928). Siblings: -002 individual finger movements (criterion 1), -003 walking
-    (criteria 1, 3), -004 paced finger tapping blocks (criteria 2, 3), -005 single upper-limb multi-joint movements (criterion
-    1).
+    Standard configuration (earliest published): cued overt unilateral hand or finger movement contrasted with rest,
+    sensorimotor ERD/ERS (class origin R0928). Siblings: -002 individual finger movements (criterion 1), -003 walking
+    (criteria 1, 3), -004 paced finger tapping blocks (criteria 2, 3), -005 single upper-limb multi-joint movements
+    (criterion 1).
 first_source:
   citation: >-
     Szurhaj W, Labyt E, Bourriez JL, Cassim F, Defebvre L, Hauser JJ, Guieu JD, Derambure P. Event-related variations in the

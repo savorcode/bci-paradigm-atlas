@@ -30,7 +30,7 @@ protocol:
   cue: shape-singleton search display with an optional colour-singleton distractor
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：形状单例搜索，部分试次出现颜色单例干扰物。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：形状单例搜索，部分试次出现颜色单例干扰物。本类暂无其他具体范式。
 first_source:
   citation: Theeuwes J. Perceptual selectivity for color and form. Percept Psychophys. 1992;51(6):599-606.
   doi: 10.3758/BF03211656

@@ -32,7 +32,7 @@ protocol:
   cue: tactile stimuli to left and right hands, attend one side to detect infrequent targets
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：左右手触觉刺激，注意一侧检测低频靶。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：左右手触觉刺激，注意一侧检测低频靶。本类暂无其他具体范式。
 first_source:
   citation: Desmedt JE, Robertson D. Differential enhancement of early and late components of the cerebral somatosensory evoked
     potentials during forced-paced cognitive tasks in man. J Physiol. 1977;271(3):761-782.

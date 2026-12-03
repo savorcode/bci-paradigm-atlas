@@ -49,9 +49,8 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    标准配置（最早发表，即 first_source）：运动皮层上 10 min 随机噪声电流，刺激前后以单脉冲 TMS 读出兴奋性（Terney et al. 2008，MEP 读出，D-031）。
-    Standard configuration (earliest published): 10-min random-noise current over motor cortex with pre/post single-pulse
-    read-out (Terney et al. 2008). No sibling protocol yet.
+    Standard configuration (earliest published): 10-min random-noise current over motor cortex with single-pulse TMS
+    read-out of excitability before and after (Terney et al. 2008, MEP read-out, D-031). No sibling protocol yet.
 first_source:
   citation: >-
     Terney D, Chaieb L, Moliadze V, Antal A, Paulus W. Increasing human brain excitability by transcranial high-frequency

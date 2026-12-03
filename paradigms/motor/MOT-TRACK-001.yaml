@@ -34,8 +34,8 @@ protocol:
   paradigm_timing: continuous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: continuous following of a moving target with the hand, kinematics
-    decoded offline (open loop). Sibling: -002 online closed-loop decoding with decoded-cursor feedback (criterion 4).
+    Standard configuration (earliest published): continuous following of a moving target with the hand, kinematics decoded
+    offline (open loop). Sibling: -002 online closed-loop decoding with decoded-cursor feedback (criterion 4).
 first_source:
   citation: >-
     Bradberry TJ, Gentili RJ, Contreras-Vidal JL. Decoding three-dimensional hand kinematics from electroencephalographic

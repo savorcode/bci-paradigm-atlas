@@ -39,8 +39,8 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: imagery of simple learned patterns compared with perception,
-    PET and rTMS of area 17 (Kosslyn et al. 1999). Sibling: -002 category-specific imagery of faces vs places (criterion 1).
+    Standard configuration (earliest published): imagery of simple learned patterns compared with perception, PET and rTMS
+    of area 17 (Kosslyn et al. 1999). Sibling: -002 category-specific imagery of faces vs places (criterion 1).
 first_source:
   citation: >-
     Kosslyn SM, Pascual-Leone A, Felician O, Camposano S, Keenan JP, Thompson WL, Ganis G, Sukel KE, Alpert NM. The role of

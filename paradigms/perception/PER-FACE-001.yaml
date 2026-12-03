@@ -34,10 +34,10 @@ protocol:
   - faces
   - non-face objects or scrambled images
   cue: photographs of faces vs other object categories
-  stimulus_coding: fMRI 组块定位器与 ERP 事件相关设计目前作为同一配置记录，待第二遍核对。
+  stimulus_coding: The fMRI block localiser and the ERP event-related design are recorded as one configuration for now; to be checked in the second pass.
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：面孔与非面孔物体图像逐一呈现的事件相关设计（ERP）。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：面孔与非面孔物体图像逐一呈现的事件相关设计（ERP）。本类暂无其他具体范式。
 first_source:
   citation: Bentin S, Allison T, Puce A, Perez E, McCarthy G. Electrophysiological studies of face perception in humans. J
     Cogn Neurosci. 1996;8(6):551-565.

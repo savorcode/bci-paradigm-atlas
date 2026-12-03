@@ -37,8 +37,8 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: passive observation of hand actions vs control stimuli (R0995,
-    MEP readout; first neural recording R0845). Observation combined with imagery is not split (no lead).
+    Standard configuration (earliest published): passive observation of hand actions vs control stimuli (R0995, MEP readout;
+    first neural recording R0845). Observation combined with imagery is not split (no lead).
 first_source:
   citation: >-
     Fadiga L, Fogassi L, Pavesi G, Rizzolatti G. Motor facilitation during action observation: a magnetic stimulation study.

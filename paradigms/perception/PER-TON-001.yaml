@@ -29,7 +29,7 @@ protocol:
   stimulus_coding: phase-encoded frequency progression
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：纯音/窄带声按频率递进呈现。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：纯音/窄带声按频率递进呈现。本类暂无其他具体范式。
 first_source:
   citation: Talavage TM, Sereno MI, Melcher JR, Ledden PJ, Rosen BR, Dale AM. Tonotopic organization in human auditory cortex
     revealed by progressions of frequency sensitivity. J Neurophysiol. 2004;91(3):1282-1296.

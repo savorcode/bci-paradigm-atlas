@@ -48,13 +48,7 @@ first_source:
   verified: false
 interop:
   bids_task: spatialwm
-notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_corsi_block_tapping.html. Leads: R0023, R0028, R0136,
-  R0339, R0631 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). R0023 (Milner 1971) chosen as
-  origin of the Corsi block-tapping procedure (R0028 Corsi 1972 is the thesis). The marker MK.CDA applies to lateralized EEG
-  versions of spatial working memory tasks. Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard
-  configuration). Narrowed to Corsi block tapping; MK.CDA belongs to lateralised spatial delayed-response versions, which
-  have no lead yet (split_log: 提议), so it is removed from this file but kept at class level. bibliography corrected (Crossref,
-  2026-10-05)'
+notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_corsi_block_tapping.html. Leads: R0023, R0028, R0136, R0339, R0631 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). R0023 (Milner 1971) chosen as origin of the Corsi block-tapping procedure (R0028 Corsi 1972 is the thesis). The marker MK.CDA applies to lateralized EEG versions of spatial working memory tasks. Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). Narrowed to Corsi block tapping; MK.CDA belongs to lateralised spatial delayed-response versions, which have no lead yet (split_log: proposed), so it is removed from this file but kept at class level. bibliography corrected (Crossref, 2026-10-05)'
 status: draft
 contributors:
 - curator_d

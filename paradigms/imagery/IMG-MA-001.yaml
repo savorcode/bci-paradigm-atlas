@@ -35,10 +35,10 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Canonical configuration / 标准配置（公认）: silent calculation contrasted with a baseline task (two classes), cue-paced trials, no
-    feedback - the configuration used by BNCI2015_004-style and fNIRS mental-arithmetic BCIs. Sibling: -002 five-class mental-task
-    set (criterion 1). Keirn & Aunon 1990 (R0842) is the class-origin candidate only; whatever task set it contained does not
-    change the meaning of -001 (D-062, D-063).
+    Canonical configuration: silent calculation contrasted with a baseline task (two classes), cue-paced trials, no feedback
+    - the configuration used by BNCI2015_004-style and fNIRS mental-arithmetic BCIs. Sibling: -002 five-class mental-task
+    set (criterion 1). Keirn & Aunon 1990 (R0842) is the class-origin candidate only; whatever task set it contained does
+    not change the meaning of -001 (D-062, D-063).
 first_source:
   citation: A new mode of EEG based communication.
   verified: false

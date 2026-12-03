@@ -35,7 +35,7 @@ protocol:
   cue: five-tone sequences, one sequence type frequent within each block
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：五音序列，组块内某一序列类型高频，局部 × 全局 2×2 条件。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：五音序列，组块内某一序列类型高频，局部 × 全局 2×2 条件。本类暂无其他具体范式。
 first_source:
   citation: Bekinschtein TA, Dehaene S, Rohaut B, Tadel F, Cohen L, Naccache L. Neural signature of the conscious processing
     of auditory regularities. Proc Natl Acad Sci U S A. 2009;106(5):1672-1677.

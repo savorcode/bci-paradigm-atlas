@@ -37,8 +37,8 @@ protocol:
   paradigm_timing: continuous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: rhythmic bimanual in-phase vs anti-phase movement with metronome
-    frequency scaling (Kelso 1984). No sibling protocol in this class yet.
+    Standard configuration (earliest published): rhythmic bimanual in-phase vs anti-phase movement with metronome frequency
+    scaling (Kelso 1984). No sibling protocol in this class yet.
 first_source:
   citation: >-
     Kelso JA. Phase transitions and critical behavior in human bimanual coordination. American Journal of Physiology-Regulatory,

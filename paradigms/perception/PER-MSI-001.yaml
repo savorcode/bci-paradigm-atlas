@@ -34,7 +34,7 @@ protocol:
   - incongruent audiovisual speech (McGurk)
   - auditory-only speech
   cue: audiovisual syllables with congruent or incongruent lip movements
-  stimulus_coding: 简单刺激（纯音 + 闪光）的加性模型配置拆为 PER-MSI-002（准则 1;2）。
+  stimulus_coding: Additive-model configuration with simple stimuli (tone + flash) split off as PER-MSI-002 (criteria 1;2).
   paradigm_timing: synchronous
   feedback: none
   distinguishing: 标准配置（最早发表，即 first_source）：视听音节，口型与语音一致或不一致（McGurk）。同类其他具体范式：PER-MSI-002（区别见各自 distinguishing；维护者 sprint

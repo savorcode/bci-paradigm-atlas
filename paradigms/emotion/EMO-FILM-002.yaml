@@ -51,10 +51,7 @@ variants:
     pmid: '24552785'
     year: 2014
     verified: false
-  note: 'Former EMO-FILM-001 variant from merged EMO-MUS-001 (D-018). Kept here provisionally; audio-only music is a stimulus-type
-    change (criterion 2) and should become its own number once an origin paper is identified (split_log, status 提议). R0862,
-    R1079 are reviews. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex, 2026-10-05): doi, author, year,
-    volume, issue, pages added.'
+  note: 'Former EMO-FILM-001 variant from merged EMO-MUS-001 (D-018). Kept here provisionally; audio-only music is a stimulus-type change (criterion 2) and should become its own number once an origin paper is identified (split_log, status proposed). R0862, R1079 are reviews. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex, 2026-10-05): doi, author, year, volume, issue, pages added.'
 datasets:
 - name: 'DEAP: a database for emotion analysis using physiological signals'
   url: https://www.eecs.qmul.ac.uk/mmv/datasets/deap/

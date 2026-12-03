@@ -33,8 +33,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: unpredictable whole-body balance perturbations, perturbation-evoked
-    N1 and theta (R1122; origin not established). No sibling protocol yet.
+    Standard configuration (earliest published): unpredictable whole-body balance perturbations, perturbation-evoked N1 and
+    theta (R1122; origin not established). No sibling protocol yet.
 first_source:
   citation: >-
     Varghese JP, Marlin A, Beyer KB, Staines WR, Mochizuki G, McIlroy WE. Frequency characteristics of cortical activity associated

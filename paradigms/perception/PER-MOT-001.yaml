@@ -30,7 +30,7 @@ protocol:
   cue: identical moving objects, a subset briefly highlighted as targets
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：若干相同物体运动，追踪事先高亮的靶子，负荷水平为条件。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：若干相同物体运动，追踪事先高亮的靶子，负荷水平为条件。本类暂无其他具体范式。
 first_source:
   citation: 'Pylyshyn, Z. W., & Storm, R. W. Tracking multiple independent targets: Evidence for a parallel tracking mechanism.
     Spatial Vision, 3(3), 179–197. 1988.'

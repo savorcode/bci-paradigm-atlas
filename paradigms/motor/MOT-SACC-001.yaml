@@ -35,9 +35,9 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: immediate visually guided (pro)saccades from central fixation
-    (class placeholder origin R0001, weak_origin, D-031). Sibling: -002 memory-guided saccades to a remembered location after
-    a delay (criteria 2, 3).
+    Standard configuration (earliest published): immediate visually guided (pro)saccades from central fixation (class
+    placeholder origin R0001, weak_origin, D-031). Sibling: -002 memory-guided saccades to a remembered location after a
+    delay (criteria 2, 3).
 first_source:
   citation: Javal, É. Essai sur la physiologie de la lecture. Annales d'oculistique. 1878.
   year: 1878

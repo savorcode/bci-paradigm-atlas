@@ -39,8 +39,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: TUS of S1 delivered with median-nerve stimulation, SEP readout
-    (Legon et al. 2014). Sibling proposed in split_log: TUS alone with fMRI readout (criterion 2; no checked lead).
+    Standard configuration (earliest published): TUS of S1 delivered with median-nerve stimulation, SEP readout (Legon et
+    al. 2014). Sibling proposed in split_log: TUS alone with fMRI readout (criterion 2; no checked lead).
 first_source:
   citation: >-
     Legon W, Sato T, Opitz A, Mueller JK, Barbour A, Williams A, Tyler WJ. Transcranial focused ultrasound modulates the activity

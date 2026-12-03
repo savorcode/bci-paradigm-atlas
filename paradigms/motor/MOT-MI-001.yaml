@@ -53,10 +53,10 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: left- vs right-hand kinaesthetic imagery, visual cue, cue-paced
-    trials, no feedback (Pfurtscheller & Neuper 1997). Siblings differ by class set (-002 four classes, -003 upper-limb multi-joint,
-    -004 feet vs rest, -006 right hand vs feet, -008 three classes, -010 both hands vs both feet, -011 eleven upper-limb tasks),
-    feedback (-005, -007) or trial structure (-009 asynchronous).
+    Standard configuration (earliest published): left- vs right-hand kinaesthetic imagery, visual cue, cue-paced trials, no
+    feedback (Pfurtscheller & Neuper 1997). Siblings differ by class set (-002 four classes, -003 upper-limb multi-joint,
+    -004 feet vs rest, -006 right hand vs feet, -008 three classes, -010 both hands vs both feet, -011 eleven upper-limb
+    tasks), feedback (-005, -007) or trial structure (-009 asynchronous).
 first_source:
   citation: >-
     Pfurtscheller G, Neuper C. Motor imagery activates primary sensorimotor area in humans. Neurosci Lett. 1997;239(2-3):65-68.

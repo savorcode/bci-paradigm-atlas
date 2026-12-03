@@ -38,8 +38,9 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: explicitly known finger-opposition sequence practised over sessions,
-    trained vs untrained sequence blocks (Karni et al. 1998). No sibling protocol yet; overlap with MOT-SRT pending (decisions.md).
+    Standard configuration (earliest published): explicitly known finger-opposition sequence practised over sessions,
+    trained vs untrained sequence blocks (Karni et al. 1998). No sibling protocol yet; overlap with MOT-SRT pending
+    (decisions.md).
 first_source:
   citation: >-
     Karni A, Meyer G, Rey-Hipolito C, Jezzard P, Adams MM, Turner R, Ungerleider LG. The acquisition of skilled motor performance:

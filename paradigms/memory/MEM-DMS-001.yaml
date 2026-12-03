@@ -46,13 +46,7 @@ first_source:
   verified: false
 interop:
   bids_task: dms
-notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_delayed_match_to_sample.html. Leads: R0025, R0134, R0228,
-  R0632, R0665, R0745, R0754 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). R0025 (Fuster &
-  Alexander 1971) is a single-unit study in macaques; the human EEG/MEG implementation is a later adaptation. A human-recording
-  origin paper has not been identified yet. The non-match-to-sample version is listed as an alias; no separate lead. Sprint
-  2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). Narrowed to the match-to-sample
-  rule; the delayed non-match-to-sample configuration has no human lead yet (split_log: 提议). bibliography corrected (Crossref,
-  2026-10-05)'
+notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_delayed_match_to_sample.html. Leads: R0025, R0134, R0228, R0632, R0665, R0745, R0754 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). R0025 (Fuster & Alexander 1971) is a single-unit study in macaques; the human EEG/MEG implementation is a later adaptation. A human-recording origin paper has not been identified yet. The non-match-to-sample version is listed as an alias; no separate lead. Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). Narrowed to the match-to-sample rule; the delayed non-match-to-sample configuration has no human lead yet (split_log: proposed). bibliography corrected (Crossref, 2026-10-05)'
 status: draft
 contributors:
 - curator_d

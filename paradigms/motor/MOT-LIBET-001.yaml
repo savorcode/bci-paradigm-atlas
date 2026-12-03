@@ -34,8 +34,8 @@ protocol:
   paradigm_timing: asynchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: spontaneous self-paced movements with clock-position reports
-    of intention (W) or movement (M) time (Libet et al. 1983). No sibling protocol yet.
+    Standard configuration (earliest published): spontaneous self-paced movements with clock-position reports of intention
+    (W) or movement (M) time (Libet et al. 1983). No sibling protocol yet.
 first_source:
   citation: >-
     Libet B, Gleason CA, Wright EW, Pearl DK. Time of conscious intention to act in relation to onset of cerebral activity

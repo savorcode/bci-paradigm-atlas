@@ -34,8 +34,8 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: binaural mastoid GVS vs control stimulation in fMRI blocks (Bense
-    et al. 2001). No sibling protocol yet.
+    Standard configuration (earliest published): binaural mastoid GVS vs control stimulation in fMRI blocks (Bense et al.
+    2001). No sibling protocol yet.
 first_source:
   citation: >-
     Bense S, Stephan T, Yousry TA, Brandt T, Dieterich M. Multisensory cortical signal increases and decreases during vestibular

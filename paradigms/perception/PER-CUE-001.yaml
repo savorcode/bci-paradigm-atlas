@@ -32,7 +32,7 @@ protocol:
   - invalid
   - neutral
   cue: central symbolic cue (arrow) predicting the target location (endogenous)
-  stimulus_coding: 外周闪光线索（外源性）拆为 PER-CUE-002（准则 2）。
+  stimulus_coding: Peripheral flash cue (exogenous) split off as PER-CUE-002 (criterion 2).
   paradigm_timing: synchronous
   feedback: none
   distinguishing: 标准配置（最早发表，即 first_source）：中央符号（箭头）线索，有效/无效/中性三种条件（内源性线索）。同类其他具体范式：PER-CUE-002（区别见各自 distinguishing；维护者 sprint

@@ -29,7 +29,7 @@ protocol:
   cue: RSVP stream containing two targets (T1, T2) at varying lags
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：RSVP 流中两个靶，T1–T2 间隔（lag）为参数，按 T2 报告与否分类。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：RSVP 流中两个靶，T1–T2 间隔（lag）为参数，按 T2 报告与否分类。本类暂无其他具体范式。
 first_source:
   citation: 'Raymond, J. E., Shapiro, K. L., & Arnell, K. M. Temporary suppression of visual processing in an RSVP task: An
     attentional blink? Journal of Experimental Psychology: Human Perception and Performance. 1992.'

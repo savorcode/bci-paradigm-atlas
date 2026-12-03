@@ -23,10 +23,10 @@ protocol:
   classes:
   - spatial-frequency sweep
   cue: pattern reversing at a fixed rate swept through spatial frequencies within one trial
-  stimulus_coding: 对比度扫描在 split_log 中提议。
+  stimulus_coding: Contrast sweep is proposed in split_log.
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：固定翻转率的图形在单试次内扫描空间频率。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：固定翻转率的图形在单试次内扫描空间频率。本类暂无其他具体范式。
 first_source:
   citation: 'TBD: no origin source identified yet (see curation/work/pkg_A/status.csv)'
   verified: false

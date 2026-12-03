@@ -29,7 +29,7 @@ protocol:
   cue: two versions of a scene alternating with a brief blank (flicker paradigm)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：两版场景以空屏间隔交替（闪烁范式），报告是否有变化。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：两版场景以空屏间隔交替（闪烁范式），报告是否有变化。本类暂无其他具体范式。
 first_source:
   citation: 'Rensink RA, O''Regan JK, Clark JJ. To see or not to see: the need for attention to perceive changes in scenes.
     Psychol Sci. 1997;8(5):368-373.'

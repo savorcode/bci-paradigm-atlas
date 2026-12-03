@@ -35,7 +35,7 @@ protocol:
   - standard tone
   - deviant tone
   cue: tone sequence with infrequent deviants in one physical feature, sounds ignored
-  stimulus_coding: 语音对比 MMN 拆为 PER-MMN-002（准则 2），多特征范式拆为 PER-MMN-003（准则 1）。
+  stimulus_coding: Speech-contrast MMN split off as PER-MMN-002 (criterion 2); multi-feature paradigm split off as PER-MMN-003 (criterion 1).
   paradigm_timing: synchronous
   feedback: none
   distinguishing: 标准配置（最早发表，即 first_source）：被动 oddball：纯音序列中单一物理特征的低频偏差，被试忽略声音。同类其他具体范式：PER-MMN-002、PER-MMN-003（区别见各自 distinguishing；维护者

@@ -37,9 +37,9 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: imagined vowel articulation classified offline from scalp EEG
-    with common spatial patterns (DaSalla et al. 2009). Siblings: -002 imagined command words (criterion 1), -003 phoneme
-    and word set with interleaved overt speech (criteria 1, 2).
+    Standard configuration (earliest published): imagined vowel articulation classified offline from scalp EEG with common
+    spatial patterns (DaSalla et al. 2009). Siblings: -002 imagined command words (criterion 1), -003 phoneme and word set
+    with interleaved overt speech (criteria 1, 2).
 first_source:
   citation: >-
     DaSalla CS, Kambara H, Sato M, Koike Y. Single-trial classification of vowel speech imagery using common spatial patterns.

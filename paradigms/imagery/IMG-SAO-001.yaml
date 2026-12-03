@@ -34,8 +34,8 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: selective attention to one of two simultaneously vibrated wrists
-    (Yao et al. 2013). Sibling: -002 attentional orientation to a body part without stimulation (criterion 2).
+    Standard configuration (earliest published): selective attention to one of two simultaneously vibrated wrists (Yao et
+    al. 2013). Sibling: -002 attentional orientation to a body part without stimulation (criterion 2).
 first_source:
   citation: >-
     Yao L, Meng J, Zhang D, Sheng X, Zhu X. Selective sensation based brain-computer interface via mechanical vibrotactile

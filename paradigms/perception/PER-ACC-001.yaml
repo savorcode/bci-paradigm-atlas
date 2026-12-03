@@ -27,10 +27,10 @@ protocol:
   classes:
   - acoustic change within an ongoing sound
   cue: sound containing a change (frequency, intensity or vowel transition) in every trial
-  stimulus_coding: D-041 若并入 PER-AEP，按 D-057 在 PER-AEP 下取新序号。本类暂无其他具体范式（no sibling protocol yet）。
+  stimulus_coding: If D-041 merges this class into PER-AEP, the paradigm takes a new serial number under PER-AEP (D-057). No sibling protocol yet.
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：每个试次的持续声音中都含一次声学变化，无 oddball 结构。本类暂无其他具体范式（no sibling protocol yet）。
+  distinguishing: 标准配置（最早发表，即 first_source）：每个试次的持续声音中都含一次声学变化，无 oddball 结构。本类暂无其他具体范式。
 first_source:
   citation: Ostroff JM, Martin BA, Boothroyd A. Cortical evoked response to acoustic change within a syllable. Ear Hear. 1998;19(4):290-297.
   doi: 10.1097/00003446-199808000-00004

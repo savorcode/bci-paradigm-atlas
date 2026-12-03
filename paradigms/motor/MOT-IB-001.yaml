@@ -37,9 +37,9 @@ protocol:
   paradigm_timing: asynchronous
   feedback: none
   distinguishing: >-
-    Standard configuration (earliest published) / 标准配置（最早发表）: self-timed key press followed by a tone, time judgements with
-    a Libet clock, operant vs baseline conditions (Haggard et al. 2002). Interval-estimation versions are not yet split (no
-    lead checked).
+    Standard configuration (earliest published): self-timed key press followed by a tone, time judgements with a Libet
+    clock, operant vs baseline conditions (Haggard et al. 2002). Interval-estimation versions are not yet split (no lead
+    checked).
 first_source:
   citation: >-
     Haggard, P., Clark, S., & Kalogeras, J. Voluntary action and conscious awareness. Nature Neuroscience, 5(4), 382-385.
