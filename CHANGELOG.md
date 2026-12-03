@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Added / 新增
+
+- 2026-12-03 · Bilingual README refresh with the SavorCode logo, a one-pass animated map of 469 active protocols, a P300 matrix speller example and a diagram tracing a dataset through to the evidence. The introduction describes the atlas’s contribution and the current closed-source status of Paradigm Factory.
+  中英文首页更新：加入思维刻度标识、469 个有效具体范式的单次播放封面动图、P300 行列拼写器示例及数据关系图，说明图谱的首创范围及范式工厂目前闭源。
 - Sprint 8 (D-086): 79 new paradigm classes and 133 new concrete paradigms (79 class standard configurations, 9 second configurations, 45 siblings in existing classes), from the sprint 7 gap list and a per-family comparison with standard task inventories; totals 387 classes and 602 concrete paradigms. Every first source has a DOI checked against OpenAlex/Crossref (129 confirmed, 4 corrected). 16 existing classes gained the markers of their new siblings (D-061).
   第八冲刺（D-086）：新增 79 个范式类与 133 个具体范式（79 个类标准配置、9 个新类内第二配置、45 个既有类兄弟配置），来自第七冲刺缺口清单与逐族对照常用任务清单；总计 387 个类、602 个具体范式。全部 first_source 有 DOI 并经 OpenAlex/Crossref 核对（129 条确认、4 条更正）。16 个既有类按 D-061 补充兄弟所用标记物。
 - Language rules (D-081) and `scripts/lint_language.py`: fields with `en`/`zh` keys are written separately per language; every other free-text field is English only. The script reports mixed values (MIX, error; also run in CI) and values in the wrong language (LANG, warning; error with `--strict`). 126 values fixed (bilingual labels removed from `protocol.distinguishing`, Chinese remarks in `stimulus_coding` and status words in `notes` rewritten in English): MIX 0; the 301 Chinese `distinguishing` values were then translated into English, so `--strict` reports 0 and CI runs it in strict mode.
