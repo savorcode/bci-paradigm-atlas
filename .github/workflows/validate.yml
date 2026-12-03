@@ -22,6 +22,8 @@ jobs:
         run: pip install -r scripts/requirements.txt
       - name: Validate schema and cross-references
         run: python scripts/validate.py
+      - name: Check language (no mixed values, D-081)
+        run: python scripts/lint_language.py
       - name: Build graph
         run: python scripts/build_graph.py
       - name: Check website catalog is up to date
