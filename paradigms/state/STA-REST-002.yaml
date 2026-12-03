@@ -14,6 +14,7 @@ bci_category:
 recording_modality:
 - EEG
 - MEG
+- fMRI
 stimulus_modality:
 - resting_state
 markers:
@@ -43,6 +44,158 @@ first_source:
 datasets:
 - name: 'MPI LEMON: A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old
     adults'
+- name: Rodrigues2017 (MOABB)
+  url: https://doi.org/10.5281/zenodo.2348892
+  identifier: moabb:Rodrigues2017
+  subjects: 19
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: eyes-closed vs eyes-open resting EEG
+- name: MPI-Leipzig_Mind-Brain-Body (OpenNeuro ds000221)
+  url: https://openneuro.org/datasets/ds000221
+  identifier: openneuro:ds000221
+  subjects: 318
+  recording_modality:
+  - fMRI
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: MPI-Leipzig Mind-Brain-Body (LEMON) resting state
+- name: UC San Diego Resting State EEG Data from Patients with Parkinson's Disease (OpenNeuro ds002778)
+  url: https://openneuro.org/datasets/ds002778
+  identifier: openneuro:ds002778
+  subjects: 31
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: UCSD resting EEG in Parkinson's disease
+- name: 'EEG: Depression rest (OpenNeuro ds003478)'
+  url: https://openneuro.org/datasets/ds003478
+  identifier: openneuro:ds003478
+  subjects: 122
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: resting EEG in depression
+- name: SRM Resting-state EEG (OpenNeuro ds003775)
+  url: https://openneuro.org/datasets/ds003775
+  identifier: openneuro:ds003775
+  subjects: 111
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: SRM resting-state EEG
+- name: 'EEG: First Episode Psychosis vs. Control Resting Task 1 (OpenNeuro ds003944)'
+  url: https://openneuro.org/datasets/ds003944
+  identifier: openneuro:ds003944
+  subjects: 82
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: first-episode psychosis resting EEG (task 1)
+- name: A test-retest resting and cognitive state EEG dataset (OpenNeuro ds004148)
+  url: https://openneuro.org/datasets/ds004148
+  identifier: openneuro:ds004148
+  subjects: 60
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: test-retest resting and cognitive state EEG
+- name: Large Spanish EEG (OpenNeuro ds004279)
+  url: https://openneuro.org/datasets/ds004279
+  identifier: openneuro:ds004279
+  subjects: 56
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: large Spanish resting EEG
+- name: 'A dataset of EEG recordings from: Alzheimer''s disease, Frontotemporal dementia and Heal... (OpenNeuro ds004504)'
+  url: https://openneuro.org/datasets/ds004504
+  identifier: openneuro:ds004504
+  subjects: 88
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: resting EEG in Alzheimer's disease, FTD and controls
+- name: 223 By BP (OpenNeuro ds005280)
+  url: https://openneuro.org/datasets/ds005280
+  identifier: openneuro:ds005280
+  subjects: 223
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: resting EEG (223 by BrainProducts)
+- name: 142 by Biosemi (OpenNeuro ds005292)
+  url: https://openneuro.org/datasets/ds005292
+  identifier: openneuro:ds005292
+  subjects: 142
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: resting EEG (142 by Biosemi)
+- name: EEG Resting-state Microstates Correlates of Executive Functions (OpenNeuro ds005305)
+  url: https://openneuro.org/datasets/ds005305
+  identifier: openneuro:ds005305
+  subjects: 165
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: resting microstates and executive functions (165)
+- name: Resting-state EEG data before and after cognitive activity across the adult lifespan an... (OpenNeuro ds005385)
+  url: https://openneuro.org/datasets/ds005385
+  identifier: openneuro:ds005385
+  subjects: 608
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: resting EEG before and after cognitive activity (608)
+- name: Resting state EEG with closed eyes and open eyes in females from 60 to 80 years old (OpenNeuro ds005420)
+  url: https://openneuro.org/datasets/ds005420
+  identifier: openneuro:ds005420
+  subjects: 37
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: eyes-closed/open rest in women aged 60-80
+- name: Healthy Brain Network (HBN) EEG - Release 1 (OpenNeuro ds005505)
+  url: https://openneuro.org/datasets/ds005505
+  identifier: openneuro:ds005505
+  subjects: 136
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: Healthy Brain Network EEG release 1 (rest and tasks)
 notes: 'Lead refs: R0362 [further_reference;method] (provisional first_source: alpha blocking on eye opening goes back to
   Berger 1929, which is not in leads), R0935 [method], R1046 [method]. LEMON moved here from STA-REST-001 on the assumption
   that its resting EEG alternates eyes-closed and eyes-open blocks (to be checked). New concrete paradigm (curator_e, sprint

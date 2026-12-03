@@ -16,12 +16,15 @@ signature:
   latency_ms: ~40-80
   polarity: positive
   topography: vertex (Cz)
+  window_ms: 40-80
+  electrodes:
+  - Cz
+  - FCz
 description:
   en: Reduction of the vertex P50 to the second of two identical clicks presented about 500 ms apart, expressed as the S2/S1
     amplitude ratio and used as an index of sensory gating.
   zh: 约 500 ms 间隔呈现两个相同短声时，第二个短声诱发的顶部 P50 减小，以 S2/S1 波幅比表示，作为感觉门控指标。
-notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking.
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): S2/S1 amplitude ratio in a paired-click design.'
 status: draft
 contributors:
 - curator_a

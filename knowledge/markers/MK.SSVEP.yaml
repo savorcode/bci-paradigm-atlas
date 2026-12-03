@@ -15,6 +15,16 @@ recording_modality:
 signature:
   frequency_hz: stimulation frequency and harmonics
   topography: occipital
+  window_ms: stimulation epoch
+  electrodes:
+  - Oz
+  - O1
+  - O2
+  - POz
+  - PO3
+  - PO4
+  - PO7
+  - PO8
 description:
   en: Periodic response of visual cortex at the frequency of a flickering or pattern-reversing stimulus and its harmonics.
     Amplitude is modulated by selective attention to the stimulus.

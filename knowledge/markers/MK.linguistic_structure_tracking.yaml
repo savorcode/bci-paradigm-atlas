@@ -14,6 +14,13 @@ recording_modality:
 - ECoG
 signature:
   frequency_hz: at the presentation rates of linguistic units (syllables, words, phrases, sentences)
+  window_ms: stimulation epoch
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
+  - T7
+  - T8
 description:
   en: Neural responses whose spectral peaks occur at the rates of abstract linguistic units, such as words, phrases or sentences,
     when these units are presented isochronously without acoustic boundary cues. The peaks emerge only when the listener can
@@ -74,10 +81,7 @@ indexes:
     doi: 10.1016/j.cortex.2017.02.004
     year: 2017
     verified: false
-notes: 'First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
-  checking; generators and indexes will be added in the second pass. Sprint 5 (2026-10-14, curator H): generators and indexes
-  curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified: false
-  pending full-text check.'
+notes: 'First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source checking; generators and indexes will be added in the second pass. Sprint 5 (2026-10-14, curator H): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at linguistic-unit rates.'
 status: draft
 contributors:
 - maintainer

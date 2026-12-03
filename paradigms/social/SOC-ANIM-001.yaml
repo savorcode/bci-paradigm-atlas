@@ -42,6 +42,17 @@ first_source:
   pmid: '10944414'
   year: 2000
   verified: false
+datasets:
+- name: 'fMRI dataset: Violations of psychological and physical expectations in human adult brains (OpenNeuro ds004934)'
+  url: https://openneuro.org/datasets/ds004934
+  identifier: openneuro:ds004934
+  subjects: 47
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: violations of psychological and physical expectations
 interop:
   bids_task: animations
 notes: 'Sources found by curator_e (curation/work/pkg_E/search_log.md): S17 = https://iris.unipv.it/handle/11571/1511996;

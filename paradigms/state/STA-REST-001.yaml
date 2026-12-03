@@ -48,6 +48,77 @@ first_source:
   verified: false
 datasets:
 - name: A resting-state EEG dataset for sleep deprivation
+- name: Cattan2019_PHMD (MOABB)
+  url: https://doi.org/10.5281/zenodo.2617084
+  identifier: moabb:Cattan2019_PHMD
+  subjects: 12
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: resting EEG with and without a head-mounted display
+- name: CRYPTO and PROVIDE EEG Baseline Data (OpenNeuro ds002181)
+  url: https://openneuro.org/datasets/ds002181
+  identifier: openneuro:ds002181
+  subjects: 226
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: CRYPTO and PROVIDE EEG baseline rest
+- name: Resting state with closed eyes for patients with depression and healthy participants (OpenNeuro ds002748)
+  url: https://openneuro.org/datasets/ds002748
+  identifier: openneuro:ds002748
+  subjects: 72
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: eyes-closed rest in depression and controls
+- name: AOMIC-PIOP1 (OpenNeuro ds002785)
+  url: https://openneuro.org/datasets/ds002785
+  identifier: openneuro:ds002785
+  subjects: 216
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: AOMIC-PIOP1 (rest and tasks incl. emotion matching, working memory)
+- name: AOMIC-PIOP2 (OpenNeuro ds002790)
+  url: https://openneuro.org/datasets/ds002790
+  identifier: openneuro:ds002790
+  subjects: 226
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: AOMIC-PIOP2 (rest and tasks)
+- name: Dataset containing resting EEG for a sample of 103 normal infants in the first year of... (OpenNeuro ds004577)
+  url: https://openneuro.org/datasets/ds004577
+  identifier: openneuro:ds004577
+  subjects: 103
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: resting EEG in infants
+- name: Rest eyes open (OpenNeuro ds004584)
+  url: https://openneuro.org/datasets/ds004584
+  identifier: openneuro:ds004584
+  subjects: 149
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: rest eyes open (149 participants)
 interop:
   bids_task: rest
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_rest.html. Lead refs (curation/literature.csv): R0124

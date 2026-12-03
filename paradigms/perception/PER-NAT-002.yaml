@@ -11,6 +11,8 @@ bci_category:
 - none
 recording_modality:
 - fMRI
+- EEG
+- MEG
 stimulus_modality:
 - visual
 markers:
@@ -38,6 +40,74 @@ first_source:
   doi: 10.1038/nature06713
   year: 2008
   verified: false
+datasets:
+- name: Visual image reconstruction (OpenNeuro ds000255)
+  url: https://openneuro.org/datasets/ds000255
+  identifier: openneuro:ds000255
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: visual image reconstruction from fMRI
+- name: Generic Object Decoding (fMRI on ImageNet) (OpenNeuro ds001246)
+  url: https://openneuro.org/datasets/ds001246
+  identifier: openneuro:ds001246
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Generic Object Decoding (ImageNet images)
+- name: BOLD5000 (OpenNeuro ds001499)
+  url: https://openneuro.org/datasets/ds001499
+  identifier: openneuro:ds001499
+  subjects: 4
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'BOLD5000: 5000 natural images'
+- name: Deep Image Reconstruction (OpenNeuro ds001506)
+  url: https://openneuro.org/datasets/ds001506
+  identifier: openneuro:ds001506
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Deep Image Reconstruction (natural images and imagery)
+- name: THINGS-fMRI (OpenNeuro ds004192)
+  url: https://openneuro.org/datasets/ds004192
+  identifier: openneuro:ds004192
+  subjects: 3
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: THINGS-fMRI
+- name: NOD-MEG (OpenNeuro ds005810)
+  url: https://openneuro.org/datasets/ds005810
+  identifier: openneuro:ds005810
+  subjects: 31
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: NOD-MEG natural object images
+- name: NOD-EEG (OpenNeuro ds005811)
+  url: https://openneuro.org/datasets/ds005811
+  identifier: openneuro:ds005811
+  subjects: 19
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: NOD-EEG natural object images
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

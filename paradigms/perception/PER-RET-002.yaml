@@ -39,6 +39,17 @@ first_source:
   doi: 10.1016/j.neuroimage.2007.09.034
   year: 2008
   verified: false
+datasets:
+- name: NYU Retinotopy Dataset (OpenNeuro ds003787)
+  url: https://openneuro.org/datasets/ds003787
+  identifier: openneuro:ds003787
+  subjects: 44
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: NYU retinotopy (pRF)
 interop:
   bids_task: retinotopy
 notes: 'Lead: web search S2A30 [=R1281] (several later pRF studies in the results, e.g. log-warped stimulus 2024, motion-defined

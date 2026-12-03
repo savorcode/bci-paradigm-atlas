@@ -12,6 +12,7 @@ bci_category:
 - none
 recording_modality:
 - fMRI
+- EEG
 stimulus_modality:
 - visual
 markers:
@@ -40,6 +41,17 @@ first_source:
   doi: 10.1093/cercor/bhs261
   year: 2013
   verified: false
+datasets:
+- name: Sustained Attention Task (gradCPT) Dataset using simultaneous EEG-fMRI and DTI (OpenNeuro ds006040)
+  url: https://openneuro.org/datasets/ds006040
+  identifier: openneuro:ds006040
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: gradCPT with simultaneous EEG-fMRI
 interop:
   bids_task: gradcpt
 notes: 'Leads used: R0575 (literature.csv; authors truncated there as ''Esterman, M., Noonan, S. K., Rosenberg, ...'' - remaining

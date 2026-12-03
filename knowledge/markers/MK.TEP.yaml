@@ -12,6 +12,13 @@ recording_modality:
 signature:
   latency_ms: sequence of peaks over ~0-300 (e.g. N15, P30, N45, P60, N100, P180 for motor cortex)
   topography: maximal near the stimulated site, then spreading
+  window_ms: 0-300
+  electrodes:
+  - C3
+  - C4
+  - FC1
+  - FC2
+  - Cz
 description:
   en: EEG response time-locked to a single TMS pulse, consisting of a sequence of positive and negative deflections that start
     near the stimulated site and spread to connected regions. Its amplitude and spread index cortical reactivity and effective
@@ -72,10 +79,7 @@ indexes:
     doi: 10.1126/science.1117256
     year: 2005
     verified: false
-notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Must be separated
-  from auditory and somatosensory responses to the TMS click and scalp sensation. Generators and indexes to be added in the
-  second pass. Sprint 6 (2026-10-16, curator I): generators and indexes curated; every DOI checked against its Crossref or
-  OpenAlex record (see curation/work/sprint6/markers_I/); verified: false pending full-text check.'
+notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Must be separated from auditory and somatosensory responses to the TMS click and scalp sensation. Generators and indexes to be added in the second pass. Sprint 6 (2026-10-16, curator I): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_I/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): for motor-cortex stimulation; otherwise electrodes near the coil.'
 status: draft
 contributors:
 - maintainer

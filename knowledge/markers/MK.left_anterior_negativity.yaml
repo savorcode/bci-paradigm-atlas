@@ -13,6 +13,12 @@ signature:
   latency_ms: 300-500 (early variant 100-300)
   polarity: negative
   topography: left anterior
+  window_ms: 300-500
+  electrodes:
+  - F7
+  - F3
+  - FT7
+  - FC5
 description:
   en: >-
     Negative ERP deflection over left anterior sites elicited by morphosyntactic violations such as agreement errors,
@@ -20,7 +26,8 @@ description:
   zh: 由一致性错误等形态句法违例在左前部电极诱发的负向 ERP 成分，常出现在 P600 之前。短语结构违例中报告过更早出现的变体（ELAN）。
 notes: >-
   First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
-  checking; generators and indexes will be added in the second pass.
+  checking; generators and indexes will be added in the second pass. Scalp read-out window and electrodes (D-088,
+  2026-12-03): early variant 100-300 ms.
 status: draft
 contributors:
 - maintainer

@@ -242,3 +242,12 @@
 - 16 个既有类补标记物（D-061）；注册表、文献线索、候选表更新；网站数据重生成。
 - 校验：validate 0 问题；lint --strict 0；check_siblings 0 duplicate、56 to review（新增兄弟带来 21 对待复核，第 4 次会话逐条核对时处理）。
 - 待定：标记物申请 8 条（第七冲刺 7 + 本次 1）；`proposals.csv` 5 条。
+
+## 2026-12-03 · 12 月第 3 次会话 · maintainer（规模与模态，第九冲刺）
+
+- D-087：数据集条目新增 `sessions / recording_modality / channels / source / retrieved / match / note`，匹配分 `config / related / subset / check / duplicate`。MOABB 1.7.2 枚举 160 个数据集逐一对照（73 行）；OpenNeuro 读取 ds000001–ds006400 自述文件（1477 个），人工筛选 403 行；PhysioNet 3 个。共写入 474 条到 198 个具体范式；有数据集的具体范式 60 → 231（38.4%，目标 60% 未达，负责人同意以尽量搜集为准）。新建 `curation/registry/datasets.csv`（536 个）。
+- 28 个范式按 `config` 数据集补记录模态（`modality_extensions.csv`）；MOT-TRACK-001 既有条目名更正为 BNCI2025_002。
+- D-088：`marker.schema.json` 新增 `signature.window_ms / electrodes`；97 个 EEG/MEG 标记物填典型读出（`eeg_readout.csv`）；18 个 EEG 范式与 17 个类补头皮标记物；其余 23 个逐条列理由，写入工厂对接回复（项目文档 `范式工厂/攻关/回复_图谱补信息_1203.md`）；新提 1 条标记物申请（想象期 α/β 抑制），待定申请共 9 条。
+- 覆盖报告新增第 9 节（`coverage_sprint9.md`）；注册表四表刷新（`update_registry.py`）；网站数据重生成。
+- 校验：validate 0 问题；lint --strict 0。
+- 待定：OpenNeuro `config` 判定未核事件文件、`interop.bids_task` 未填，列入会话 4 核对清单；PhysioNet/BNCI 其余项目未逐一处理。

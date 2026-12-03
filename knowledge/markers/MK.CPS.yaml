@@ -12,6 +12,12 @@ recording_modality:
 signature:
   polarity: positive
   topography: centro-parietal
+  window_ms: 300-700
+  electrodes:
+  - Cz
+  - CPz
+  - Pz
+  latency_ms: 300-700
 description:
   en: Positive ERP shift time-locked to prosodic phrase boundaries in spoken sentences, and reported for comma-marked boundaries
     in reading. It is interpreted as reflecting the closure of a prosodic phrase.
@@ -71,10 +77,7 @@ indexes:
     doi: 10.1038/5757
     year: 1999
     verified: false
-notes: 'First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
-  checking; generators and indexes will be added in the second pass. New marker requested by package D (see curation/work/pkg_D/marker_requests.csv).
-  Sprint 5 (2026-10-14, curator H): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record
-  (see curation/work/sprint5/markers_H/); verified: false pending full-text check.'
+notes: 'First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source checking; generators and indexes will be added in the second pass. New marker requested by package D (see curation/work/pkg_D/marker_requests.csv). Sprint 5 (2026-10-14, curator H): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): relative to prosodic boundary offset.'
 status: draft
 contributors:
 - curator_d

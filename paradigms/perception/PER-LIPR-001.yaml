@@ -41,6 +41,17 @@ first_source:
   doi: 10.1126/science.276.5312.593
   year: 1997
   verified: false
+datasets:
+- name: Visual and audiovisual speech perception associated with increased functional connectiv... (OpenNeuro ds003717)
+  url: https://openneuro.org/datasets/ds003717
+  identifier: openneuro:ds003717
+  subjects: 60
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: visual and audiovisual speech perception
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

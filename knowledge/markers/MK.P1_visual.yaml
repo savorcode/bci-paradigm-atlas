@@ -15,6 +15,13 @@ signature:
   latency_ms: ~80-130
   polarity: positive
   topography: lateral occipital
+  window_ms: 80-130
+  electrodes:
+  - O1
+  - O2
+  - Oz
+  - PO7
+  - PO8
 description:
   en: First major positive component of the transient visual ERP over lateral occipital sites; it is enhanced for stimuli
     at attended locations.

@@ -40,6 +40,17 @@ first_source:
   doi: 10.1037/a0023885
   year: 2011
   verified: false
+datasets:
+- name: EEG/ERP data from a Python Reading Task (OpenNeuro ds004771)
+  url: https://openneuro.org/datasets/ds004771
+  identifier: openneuro:ds004771
+  subjects: 61
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: Python code reading EEG/ERP
 interop:
   bids_task: naturalreading
 notes: 'Leads: R0033, R0048, R0255, R0311, DN10 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv).

@@ -19,6 +19,7 @@ stimulus_modality:
 markers:
 - MK.BOLD_striatum_reward
 - MK.BOLD_dACC
+- MK.FRN
 description:
   en: Participants rate items such as faces, are then shown a group rating that agrees or conflicts with theirs, and later
     re-rate the items. Conflict with the group elicits a prediction-error-like response, with increased posterior medial frontal
@@ -43,10 +44,7 @@ first_source:
   verified: false
 interop:
   bids_task: conformity
-notes: 'Sources found by curator_e (curation/work/pkg_E/search_log.md): S15 = https://repub.eur.nl/pub/15056. New candidate
-  (curator_e). EEG (FRN) studies of conformity not surfaced. First-pass skeleton (curator_e, 2026-10-03); all sources unverified.
-  Sprint 2 (curator_e, 2026-10-03): protocol block added per D-057; see curation/work/pkg_E/sprint2/split_log.csv. Sprint
-  3 (curator_d, 2026-10-05): bibliography confirmed (OpenAlex, 2026-10-05).'
+notes: 'Sources found by curator_e (curation/work/pkg_E/search_log.md): S15 = https://repub.eur.nl/pub/15056. New candidate (curator_e). EEG (FRN) studies of conformity not surfaced. First-pass skeleton (curator_e, 2026-10-03); all sources unverified. Sprint 2 (curator_e, 2026-10-03): protocol block added per D-057; see curation/work/pkg_E/sprint2/split_log.csv. Sprint 3 (curator_d, 2026-10-05): bibliography confirmed (OpenAlex, 2026-10-05). Scalp EEG marker added (D-088, 2026-12-03): MK.FRN - conflict with the group opinion elicits a feedback-related negativity.'
 status: draft
 contributors:
 - curator_e

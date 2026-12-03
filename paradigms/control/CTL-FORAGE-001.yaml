@@ -40,6 +40,16 @@ first_source:
   doi: 10.1126/science.1216930
   year: 2012
   verified: false
+datasets:
+- name: Foraging in competitive and hazardous environments (OpenNeuro ds003484)
+  url: https://openneuro.org/datasets/ds003484
+  identifier: openneuro:ds003484
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: foraging in competitive and hazardous environments
 interop:
   bids_task: foraging
 notes: 'Leads used: S_KOLLING2012 (search: https://www.psy.ox.ac.uk/people/matthew-rushworth/publication_modal/322703). first_source

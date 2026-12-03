@@ -52,6 +52,47 @@ first_source:
   pmid: '16778890'
   year: 2006
   verified: false
+datasets:
+- name: 'EEG: Three armed bandit gambling task (OpenNeuro ds003458)'
+  url: https://openneuro.org/datasets/ds003458
+  identifier: openneuro:ds003458
+  subjects: 23
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: three-armed bandit gambling task
+- name: 'EEG: Alcohol imagery reinforcement learning task with light and heavy drinker participants (OpenNeuro ds004515)'
+  url: https://openneuro.org/datasets/ds004515
+  identifier: openneuro:ds004515
+  subjects: 54
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: alcohol imagery reinforcement learning
+- name: 'EEG: RL Task (3-Armed Bandit) with alcohol cues in hazardous drinkers and ctls (OpenNeuro ds004595)'
+  url: https://openneuro.org/datasets/ds004595
+  identifier: openneuro:ds004595
+  subjects: 53
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: three-armed bandit with alcohol cues
+- name: 'EEG: RL Task (3-Armed Bandit) with alcohol cues in hazardous drinkers and ctls (OpenNeuro ds005907)'
+  url: https://openneuro.org/datasets/ds005907
+  identifier: openneuro:ds005907
+  subjects: 53
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: three-armed bandit with alcohol cues (replication)
 interop:
   bids_task: bandit
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_multi_armed_bandit.html. Leads used: R0338; R0781; R0737.

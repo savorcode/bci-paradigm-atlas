@@ -13,6 +13,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - gustatory
 markers:
@@ -35,6 +36,27 @@ first_source:
   doi: 10.1016/0168-5597(85)90055-3
   year: 1985
   verified: false
+datasets:
+- name: Taste Quality Representation in the Human Brain (OpenNeuro ds002995)
+  url: https://openneuro.org/datasets/ds002995
+  identifier: openneuro:ds002995
+  subjects: 21
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: taste quality representation
+- name: 'Tasting Pictures: Viewing Images of Foods Evokes Taste-Quality-Specific Activity in Gus... (OpenNeuro ds003340)'
+  url: https://openneuro.org/datasets/ds003340
+  identifier: openneuro:ds003340
+  subjects: 20
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: viewing food images evokes taste-quality activity
 interop:
   bids_task: gustatory
 notes: 'Leads used: search SA13a, search SA13b, search SA13c. first_source: no origin source identified in this pass (blocker,

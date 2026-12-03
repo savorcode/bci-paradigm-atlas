@@ -48,6 +48,67 @@ first_source:
   pmid: '15528409'
   year: 2004
   verified: false
+datasets:
+- name: 'EEG: Probabilistic Selection and Depression (OpenNeuro ds003474)'
+  url: https://openneuro.org/datasets/ds003474
+  identifier: openneuro:ds003474
+  subjects: 122
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: probabilistic selection task in depression
+- name: 'EEG: Probabilistic Learning with Affective Feedback: Exp #2 (OpenNeuro ds003753)'
+  url: https://openneuro.org/datasets/ds003753
+  identifier: openneuro:ds003753
+  subjects: 25
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: probabilistic learning with affective feedback (exp 2)
+- name: 'EEG: Probabilistic Learning with Affective Feedback: Exp #1 (OpenNeuro ds003822)'
+  url: https://openneuro.org/datasets/ds003822
+  identifier: openneuro:ds003822
+  subjects: 25
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: probabilistic learning with affective feedback (exp 1)
+- name: 'EEG: Amphetamine trials 5CCPT and Probabilistic Learning (OpenNeuro ds003987)'
+  url: https://openneuro.org/datasets/ds003987
+  identifier: openneuro:ds003987
+  subjects: 23
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: 'amphetamine trials: 5CCPT and probabilistic learning'
+- name: 'EEG: Probabilistic Selection Task (PST) + PST with Cabergoline Challenge (OpenNeuro ds004532)'
+  url: https://openneuro.org/datasets/ds004532
+  identifier: openneuro:ds004532
+  subjects: 110
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: probabilistic selection task with cabergoline
+- name: 'MEG: Major Depression & Probabilistic Learning Task (OpenNeuro ds005356)'
+  url: https://openneuro.org/datasets/ds005356
+  identifier: openneuro:ds005356
+  subjects: 85
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: probabilistic learning in major depression (MEG)
 interop:
   bids_task: probselection
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_probabilistic_selection.html. Leads used: R0272; R0463;

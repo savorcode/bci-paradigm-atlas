@@ -13,6 +13,12 @@ signature:
   latency_ms: 600-1500 (sustained)
   polarity: more positive for old than for new items
   topography: right frontal
+  window_ms: 600-1500
+  electrodes:
+  - F4
+  - F8
+  - FC4
+  - F6
 description:
   en: >-
     Late, sustained ERP effect over right frontal sites in recognition tests, prominent when source or contextual

@@ -13,6 +13,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - resting_state
 markers:
@@ -42,6 +43,89 @@ first_source:
     Academy of Sleep Medicine. 2007.'
   year: 2007
   verified: false
+datasets:
+- name: Simultaneous EEG and fMRI signals during sleep from humans (OpenNeuro ds003768)
+  url: https://openneuro.org/datasets/ds003768
+  identifier: openneuro:ds003768
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: simultaneous EEG-fMRI during sleep
+- name: HUP iEEG Epilepsy Dataset (OpenNeuro ds004100)
+  url: https://openneuro.org/datasets/ds004100
+  identifier: openneuro:ds004100
+  subjects: 58
+  recording_modality:
+  - sEEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: HUP iEEG epilepsy dataset
+- name: Ear-EEG Sleep Monitoring 2017 (EESM17) (OpenNeuro ds004348)
+  url: https://openneuro.org/datasets/ds004348
+  identifier: openneuro:ds004348
+  subjects: 9
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: ear-EEG sleep monitoring 2017
+- name: AMRI 16-N-0031 sleep1 (OpenNeuro ds005127)
+  url: https://openneuro.org/datasets/ds005127
+  identifier: openneuro:ds005127
+  subjects: 16
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: AMRI sleep 1
+- name: Ear-EEG Sleep Monitoring 2019 (EESM19) (OpenNeuro ds005185)
+  url: https://openneuro.org/datasets/ds005185
+  identifier: openneuro:ds005185
+  subjects: 20
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: ear-EEG sleep monitoring 2019
+- name: Surrey cEEGrid sleep data set (OpenNeuro ds005207)
+  url: https://openneuro.org/datasets/ds005207
+  identifier: openneuro:ds005207
+  subjects: 20
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: cEEGrid sleep
+- name: The Bitbrain Open Access Sleep (BOAS) dataset (OpenNeuro ds005555)
+  url: https://openneuro.org/datasets/ds005555
+  identifier: openneuro:ds005555
+  subjects: 128
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Bitbrain Open Access Sleep
+- name: Sleep-EDF Database Expanded (PhysioNet sleep-edfx 1.0.0)
+  url: https://doi.org/10.13026/C2X676
+  identifier: physionet:sleep-edfx
+  recording_modality:
+  - EEG
+  channels: 2
+  source: PhysioNet project page
+  retrieved: '2026-12-03'
+  match: config
+  note: 197 whole-night polysomnograms (153 Sleep Cassette, 44 Sleep Telemetry) with manually scored hypnograms; EEG Fpz-Cz
+    and Pz-Oz plus EOG and chin EMG
 notes: 'Source: sprint-2 S2-09 [=R1337] (https://sleepreviewmag.com/sleep-diagnostics/in-lab-tests/polysomnography/coming-to-consensus/)
   for the citation and the differences from R&K. Lead refs: R0890, R0891, R0892 (automatic staging; which scheme each uses
   not checked). Sleep-EDF stays with STA-SLP-001 (R&K labels). New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057);

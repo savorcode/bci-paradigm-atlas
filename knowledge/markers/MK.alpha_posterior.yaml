@@ -15,6 +15,17 @@ recording_modality:
 signature:
   frequency_hz: 8-13
   topography: parieto-occipital
+  window_ms: epoch of interest
+  electrodes:
+  - O1
+  - O2
+  - Oz
+  - PO3
+  - PO4
+  - POz
+  - P3
+  - P4
+  - Pz
 description:
   en: Power of 8-13 Hz oscillations over parieto-occipital cortex. It is high during eyes-closed rest and decreases with visual
     input and visual or attentional engagement, while it can increase during internally directed tasks such as imagery or

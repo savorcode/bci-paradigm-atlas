@@ -43,6 +43,27 @@ first_source:
   pmid: '15269116'
   year: 2004
   verified: false
+datasets:
+- name: CCEP ECoG dataset across age 4-51 (OpenNeuro ds004080)
+  url: https://openneuro.org/datasets/ds004080
+  identifier: openneuro:ds004080
+  subjects: 74
+  recording_modality:
+  - ECoG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: CCEP ECoG across age 4-51
+- name: IEEG CCEP Recording (OpenNeuro ds006254)
+  url: https://openneuro.org/datasets/ds006254
+  identifier: openneuro:ds006254
+  subjects: 30
+  recording_modality:
+  - sEEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: iEEG CCEP recording
 interop:
   bids_task: ccep
 notes: >-

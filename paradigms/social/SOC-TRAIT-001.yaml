@@ -41,6 +41,17 @@ first_source:
   doi: 10.1038/nn816
   year: 2002
   verified: false
+datasets:
+- name: Neural representations of others' traits predict social decisions (OpenNeuro ds004128)
+  url: https://openneuro.org/datasets/ds004128
+  identifier: openneuro:ds004128
+  subjects: 32
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: others' traits predict social decisions
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

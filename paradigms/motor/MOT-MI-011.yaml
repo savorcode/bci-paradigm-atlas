@@ -41,6 +41,17 @@ first_source:
 datasets:
 - name: Jeong2020 multimodal dataset (25 subjects, 60-channel EEG, 7 EMG, 4 EOG, 3 sessions)
   subjects: 25
+- name: BCIComp2020UpperLimb (MOABB)
+  url: https://doi.org/10.3389/fnhum.2022.898300
+  identifier: moabb:BCIComp2020UpperLimb
+  subjects: 15
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: subset
+  note: three grasp-imagery classes (cylindrical/spherical/lumbrical) from the same group's upper-limb protocol
 interop:
   bids_task: motorimagery
 notes: >-

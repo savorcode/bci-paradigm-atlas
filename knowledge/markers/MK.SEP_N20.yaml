@@ -15,14 +15,17 @@ signature:
   latency_ms: ~20
   polarity: negative (scalp, over contralateral parietal)
   topography: contralateral centro-parietal (CP3/CP4), primary somatosensory cortex
+  window_ms: 15-25
+  electrodes:
+  - CP3
+  - CP4
+  - C3
+  - C4
 description:
   en: Earliest cortical component of the somatosensory evoked potential to electrical median-nerve stimulation at the wrist,
     a negativity at about 20 ms over the contralateral parietal scalp that reflects activation of primary somatosensory cortex.
   zh: 腕部正中神经电刺激所诱发体感诱发电位中最早的皮层成分，约 20 ms 时出现在对侧顶区头皮的负波，反映初级体感皮层的激活。
-notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators
-  and indexes to be added in the second pass. Sprint 5 (2026-10-14, curator F): generators and indexes curated; every DOI
-  checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_F/); verified: false pending full-text
-  check.'
+notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators and indexes to be added in the second pass. Sprint 5 (2026-10-14, curator F): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_F/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral to the stimulated median nerve, referenced to Fz.'
 generators:
 - region: BR.S1
   evidence: A

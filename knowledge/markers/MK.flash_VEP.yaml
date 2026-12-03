@@ -13,6 +13,11 @@ recording_modality:
 signature:
   latency_ms: ~30-200 (sequence of components)
   topography: occipital
+  window_ms: 30-200
+  electrodes:
+  - Oz
+  - O1
+  - O2
 description:
   en: Series of occipital positive and negative waves evoked by diffuse light flashes, more variable between individuals than
     the pattern-reversal VEP.

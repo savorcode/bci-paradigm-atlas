@@ -14,6 +14,12 @@ signature:
   latency_ms: ~200-300
   polarity: negative
   topography: posterior (parieto-occipital / occipito-temporal)
+  window_ms: 200-300
+  electrodes:
+  - PO7
+  - PO8
+  - O1
+  - O2
 description:
   en: Negative component around 200-300 ms over posterior sites associated with visual classification and attention to stimulus
     features, distinct from the fronto-central N2 linked to conflict and inhibition.

@@ -40,6 +40,18 @@ first_source:
   pmid: '15585584'
   year: 2004
   verified: false
+datasets:
+- name: Stieger2021 (MOABB)
+  url: https://doi.org/10.1038/s41597-021-00883-1
+  identifier: moabb:Stieger2021
+  subjects: 62
+  sessions: 11
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: one- and two-dimensional cursor control by left/right/both-hands MI over 11 sessions
 interop:
   bids_task: cursor
 notes: >-

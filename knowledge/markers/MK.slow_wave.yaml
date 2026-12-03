@@ -14,6 +14,13 @@ signature:
   frequency_hz: slow oscillation below 1; delta 1-4
   polarity: high-amplitude biphasic waves
   topography: frontal maximum
+  window_ms: epoch of interest
+  electrodes:
+  - Fz
+  - F3
+  - F4
+  - Cz
+  - FCz
 description:
   en: High-amplitude low-frequency EEG waves that dominate deep non-REM sleep and also appear under general anaesthesia, reflecting
     alternating cortical up- and down-states. Slow-wave activity indexes sleep depth and homeostatic sleep pressure, and slow

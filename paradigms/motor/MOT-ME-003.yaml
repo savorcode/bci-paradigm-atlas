@@ -38,6 +38,77 @@ first_source:
   doi: 10.1152/jn.00105.2010
   year: 2010
   verified: false
+datasets:
+- name: Audiocue walking study (OpenNeuro ds001971)
+  url: https://openneuro.org/datasets/ds001971
+  identifier: openneuro:ds001971
+  subjects: 20
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: audio-cued walking
+- name: free walking study (OpenNeuro ds003039)
+  url: https://openneuro.org/datasets/ds003039
+  identifier: openneuro:ds003039
+  subjects: 19
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: free walking study (mobile EEG)
+- name: BCIT Auditory Cueing (OpenNeuro ds004105)
+  url: https://openneuro.org/datasets/ds004105
+  identifier: openneuro:ds004105
+  subjects: 17
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: BCIT auditory cueing (mobile)
+- name: EEG and motion capture data set for a full-body/joystick rotation task (OpenNeuro ds004460)
+  url: https://openneuro.org/datasets/ds004460
+  identifier: openneuro:ds004460
+  subjects: 20
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: full-body/joystick rotation with motion capture
+- name: Mobile EEG split-belt walking study (OpenNeuro ds004475)
+  url: https://openneuro.org/datasets/ds004475
+  identifier: openneuro:ds004475
+  subjects: 30
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: mobile EEG split-belt walking
+- name: Mind in Motion Young Adults Walking Over Uneven Terrain (OpenNeuro ds004625)
+  url: https://openneuro.org/datasets/ds004625
+  identifier: openneuro:ds004625
+  subjects: 32
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'Mind in Motion: walking over uneven terrain (young adults)'
+- name: Mind in Motion Older Adults Walking Over Uneven Terrain (OpenNeuro ds006095)
+  url: https://openneuro.org/datasets/ds006095
+  identifier: openneuro:ds006095
+  subjects: 71
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'Mind in Motion: walking over uneven terrain (older adults)'
 interop:
   bids_task: walking
 notes: 'Lead: R0955 (topical overview of lower-limb BCI tasks). Converted from the MOT-ME-001 variant ''Overground / treadmill

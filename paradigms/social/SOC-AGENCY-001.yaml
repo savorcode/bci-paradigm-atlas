@@ -44,6 +44,17 @@ first_source:
   doi: 10.1006/nimg.2001.1009
   year: 2002
   verified: false
+datasets:
+- name: Illusion of Agency over Electrically-Actuated Movements (OpenNeuro ds004561)
+  url: https://openneuro.org/datasets/ds004561
+  identifier: openneuro:ds004561
+  subjects: 23
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: illusion of agency over electrically actuated movements
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

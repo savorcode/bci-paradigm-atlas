@@ -44,6 +44,17 @@ first_source:
   doi: 10.1093/cercor/9.7.697
   year: 1999
   verified: false
+datasets:
+- name: Song Familiarity (OpenNeuro ds005876)
+  url: https://openneuro.org/datasets/ds005876
+  identifier: openneuro:ds005876
+  subjects: 29
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: song familiarity
 interop:
   bids_task: auditoryimagery
 notes: >-

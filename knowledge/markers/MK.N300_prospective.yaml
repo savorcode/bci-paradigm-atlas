@@ -13,6 +13,13 @@ signature:
   latency_ms: 300-500
   polarity: negative
   topography: occipito-parietal
+  window_ms: 300-500
+  electrodes:
+  - O1
+  - O2
+  - PO7
+  - PO8
+  - Pz
 description:
   en: >-
     Negative ERP deflection over occipito-parietal sites elicited by prospective-memory cues compared with ongoing-task

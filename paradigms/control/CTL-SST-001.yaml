@@ -47,6 +47,37 @@ first_source:
   doi: 10.1037/0033-295x.91.3.295
   year: 1984
   verified: false
+datasets:
+- name: Stop-signal task with spoken & manual responses (OpenNeuro ds000007)
+  url: https://openneuro.org/datasets/ds000007
+  identifier: openneuro:ds000007
+  subjects: 20
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: stop-signal task with spoken and manual responses
+- name: Stop-signal task with unconditional and conditional stopping (OpenNeuro ds000008)
+  url: https://openneuro.org/datasets/ds000008
+  identifier: openneuro:ds000008
+  subjects: 14
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: stop-signal with unconditional and conditional stopping
+- name: Effect of obesity on inhibitory control in preadolescents during stop-signal task. An e... (OpenNeuro ds004151)
+  url: https://openneuro.org/datasets/ds004151
+  identifier: openneuro:ds004151
+  subjects: 57
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: stop-signal task in preadolescents
 interop:
   bids_task: stopsignal
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_stop_signal.html. Leads used: R0067; R0418; R0756; R0915.

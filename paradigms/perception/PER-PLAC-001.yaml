@@ -44,6 +44,27 @@ first_source:
   doi: 10.1126/science.1093065
   year: 2004
   verified: false
+datasets:
+- name: Paingen_placebo (OpenNeuro ds004746)
+  url: https://openneuro.org/datasets/ds004746
+  identifier: openneuro:ds004746
+  subjects: 397
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Paingen placebo (397 participants)
+- name: Expectation effects on pain and visual perception (OpenNeuro ds005413)
+  url: https://openneuro.org/datasets/ds005413
+  identifier: openneuro:ds005413
+  subjects: 45
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: expectation effects on pain and visual perception
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

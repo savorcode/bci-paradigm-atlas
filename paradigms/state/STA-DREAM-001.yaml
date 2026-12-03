@@ -40,6 +40,17 @@ first_source:
   pmid: '28394322'
   year: 2017
   verified: false
+datasets:
+- name: A repeated awakening study exploring the capacity of complexity measures to capture dre... (OpenNeuro ds005620)
+  url: https://openneuro.org/datasets/ds005620
+  identifier: openneuro:ds005620
+  subjects: 21
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: repeated awakening study
 interop:
   bids_task: dream
 notes: 'Sources found by curator_e (curation/work/pkg_E/search_log.md): S20 = https://archive-ouverte.unige.ch/unige:96505.

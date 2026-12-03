@@ -15,6 +15,7 @@ bci_category:
 recording_modality:
 - ECoG
 - fMRI
+- EEG
 stimulus_modality:
 - visual
 - motor_execution
@@ -44,6 +45,57 @@ first_source:
   pmid: '11739824'
   year: 2001
   verified: false
+datasets:
+- name: Forced Picture Naming Task (OpenNeuro ds004554)
+  url: https://openneuro.org/datasets/ds004554
+  identifier: openneuro:ds004554
+  subjects: 16
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: forced picture naming
+- name: Auditory naming task with questions that begin or end with a wh-interrogative (OpenNeuro ds005007)
+  url: https://openneuro.org/datasets/ds005007
+  identifier: openneuro:ds005007
+  subjects: 40
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: auditory naming with wh-questions
+- name: Auditory naming (OpenNeuro ds005545)
+  url: https://openneuro.org/datasets/ds005545
+  identifier: openneuro:ds005545
+  subjects: 106
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: auditory naming (106)
+- name: Picture naming (OpenNeuro ds006233)
+  url: https://openneuro.org/datasets/ds006233
+  identifier: openneuro:ds006233
+  subjects: 108
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: picture naming (108)
+- name: Auditory naming (OpenNeuro ds006234)
+  url: https://openneuro.org/datasets/ds006234
+  identifier: openneuro:ds006234
+  subjects: 119
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: auditory naming (119)
 interop:
   bids_task: picturenaming
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_picture_naming.html. Leads: R0173, R0294, R0370, R0521,

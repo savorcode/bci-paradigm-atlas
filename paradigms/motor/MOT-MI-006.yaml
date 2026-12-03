@@ -42,6 +42,17 @@ datasets:
 - name: BNCI2003_004 (MOABB; 118 channels; right hand vs feet)
   url: https://moabb.neurotechx.com/docs/dataset_summary.html
   subjects: 5
+- name: AlexMI (MOABB)
+  url: https://doi.org/10.5281/zenodo.806022
+  identifier: moabb:AlexMI
+  subjects: 8
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: right hand vs feet cue-based MI without feedback, plus a rest class
 interop:
   bids_task: motorimagery
 notes: 'Lead: WF-B2-01 (MOABB dataset summary: BNCI2003_004, 5 subjects, 118 channels, 2 classes right_hand/feet, visual cue).

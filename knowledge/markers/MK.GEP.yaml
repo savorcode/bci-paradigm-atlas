@@ -10,6 +10,12 @@ aliases:
 type: erp_component
 recording_modality:
 - EEG
+signature:
+  window_ms: 100-800
+  electrodes:
+  - Cz
+  - Pz
+  latency_ms: 100-800
 description:
   en: Event-related potential to the onset of a taste stimulus delivered without tactile or thermal cues, with long latencies.
   zh: 在无触觉或温度线索的条件下，对味觉刺激起始产生的长潜伏期事件相关电位。
@@ -55,9 +61,7 @@ indexes:
     doi: 10.1016/j.cub.2015.01.057
     year: 2015
     verified: false
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. New marker requested by package A (curation/work/pkg_A/marker_requests.csv);
-  not yet in curation/registry/markers.csv. Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked
-  against its Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): P1 about 150 ms and N1/P2 up to about 800 ms after taste onset.'
 status: draft
 contributors:
 - curator_a

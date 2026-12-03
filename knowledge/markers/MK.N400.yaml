@@ -14,6 +14,13 @@ signature:
   latency_ms: 250-500 (peak around 400)
   polarity: negative
   topography: centro-parietal maximum
+  window_ms: 250-500
+  electrodes:
+  - Cz
+  - CPz
+  - Pz
+  - C3
+  - C4
 description:
   en: Negative-going ERP deflection elicited by meaningful or potentially meaningful stimuli such as words, pictures and gestures.
     Its amplitude is reduced when the stimulus is expected or semantically related to the preceding context and increased

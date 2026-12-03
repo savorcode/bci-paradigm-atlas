@@ -26,6 +26,7 @@ stimulus_modality:
 markers:
 - MK.hippocampal_theta
 - MK.BOLD_hippocampus
+- MK.frontal_midline_theta
 description:
   en: Participants learn a virtual town from a first-person view and then navigate to target locations, either finding new
     routes (wayfinding) or following well-learned routes; spatial-memory performance and navigation accuracy are measured.
@@ -53,15 +54,30 @@ first_source:
   pmid: '9572740'
   year: 1998
   verified: false
+datasets:
+- name: Route Learning (OpenNeuro ds000217)
+  url: https://openneuro.org/datasets/ds000217
+  identifier: openneuro:ds000217
+  subjects: 41
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: route learning in a virtual environment
+- name: Spatial Navigation Memory of Object Locations (OpenNeuro ds005522)
+  url: https://openneuro.org/datasets/ds005522
+  identifier: openneuro:ds005522
+  subjects: 58
+  recording_modality:
+  - sEEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: spatial navigation memory of object locations
 interop:
   bids_task: navigation
-notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_virtual_morris_water_maze.html ; https://www.hedtags.org/hed-task/tasks/hedtsk_virtual_radial_arm_maze.html.
-  Leads: R0037, R0065, R0164, R0265, R0289, R0315, R0366, R0393, R0580, R0654, R0698, R0704, R0722, R0748 (R#### = curation/literature.csv;
-  DN## = curation/work/pkg_D/new_leads.csv). R0164 (Maguire et al. 1998) chosen as the earliest human neuroimaging virtual-navigation
-  study among the leads; R0065 (Morris 1984) and R0037 (Olton & Samuelson 1976) are the rodent maze procedures that the virtual
-  water maze and radial-arm maze adapt. Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard
-  configuration). Narrowed to virtual-town navigation; the virtual radial arm maze moved to MEM-NAV-002 and the virtual water
-  maze to MEM-NAV-003. Sibling concrete paradigms: MEM-NAV-002, MEM-NAV-003. bibliography corrected (OpenAlex, 2026-10-05)'
+notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_virtual_morris_water_maze.html ; https://www.hedtags.org/hed-task/tasks/hedtsk_virtual_radial_arm_maze.html. Leads: R0037, R0065, R0164, R0265, R0289, R0315, R0366, R0393, R0580, R0654, R0698, R0704, R0722, R0748 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). R0164 (Maguire et al. 1998) chosen as the earliest human neuroimaging virtual-navigation study among the leads; R0065 (Morris 1984) and R0037 (Olton & Samuelson 1976) are the rodent maze procedures that the virtual water maze and radial-arm maze adapt. Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). Narrowed to virtual-town navigation; the virtual radial arm maze moved to MEM-NAV-002 and the virtual water maze to MEM-NAV-003. Sibling concrete paradigms: MEM-NAV-002, MEM-NAV-003. bibliography corrected (OpenAlex, 2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.frontal_midline_theta - frontal midline theta during virtual navigation in scalp EEG.'
 status: draft
 contributors:
 - curator_d

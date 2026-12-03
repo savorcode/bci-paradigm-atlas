@@ -44,6 +44,49 @@ first_source:
   doi: 10.1016/0013-4694(72)90028-4
   year: 1972
   verified: false
+datasets:
+- name: 'A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMR... (OpenNeuro ds002336)'
+  url: https://openneuro.org/datasets/ds002336
+  identifier: openneuro:ds002336
+  subjects: 10
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: simultaneous EEG-fMRI neurofeedback (XP1)
+- name: 'A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMR... (OpenNeuro ds002338)'
+  url: https://openneuro.org/datasets/ds002338
+  identifier: openneuro:ds002338
+  subjects: 23
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: simultaneous EEG-fMRI neurofeedback (XP2)
+- name: Executive Functionning Study for Assessing the Effect of Neurofeedback (OpenNeuro ds004350)
+  url: https://openneuro.org/datasets/ds004350
+  identifier: openneuro:ds004350
+  subjects: 24
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: executive function assessment of neurofeedback
+- name: The role of superstition of cognitive control during neurofeedback training - part 1 (OpenNeuro ds004556)
+  url: https://openneuro.org/datasets/ds004556
+  identifier: openneuro:ds004556
+  subjects: 53
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: neurofeedback training part 1
 interop:
   bids_task: neurofeedback
 notes: 'Lead refs (curation/literature.csv): R0936 [review], R0940 [review], R0977 [review], R1011 [review], R1028 [method].

@@ -23,6 +23,7 @@ stimulus_modality:
 - auditory
 markers:
 - MK.BOLD_motor_network
+- MK.SMR_ERD
 description:
   en: >-
     Participants tap a finger at a rate set by a visual or auditory pacing stimulus in blocks alternating with rest, as a
@@ -47,13 +48,35 @@ first_source:
   pmid: '10978692'
   year: 2000
   verified: false
+datasets:
+- name: A test-retest fMRI dataset for motor, language and spatial attention functions. (OpenNeuro ds000114)
+  url: https://openneuro.org/datasets/ds000114
+  identifier: openneuro:ds000114
+  subjects: 10
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: finger tapping run of the test-retest battery
+- name: Electrical_Thermal_FingerTapping_2015 (OpenNeuro ds005776)
+  url: https://openneuro.org/datasets/ds005776
+  identifier: openneuro:ds005776
+  subjects: 11
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: electrical, thermal and finger-tapping stimulation
 interop:
   bids_task: fingertapping
 notes: >-
-  HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_finger_tapping.html. Leads: R0189 (first_source), R0145, R0280,
-  R0405 (ALE meta-analysis of tapping variations). Converted from the MOT-ME-001 variant 'Paced finger tapping' (seed/curator
-  variant listed in D-057). Visual vs auditory pacing is kept as a parameter (same pacing scheme). R0145 (1997) predates R0189
-  but is a timing study; origin of the localizer not established. bibliography corrected (Crossref, 2026-10-05)
+  HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_finger_tapping.html. Leads: R0189 (first_source), R0145,
+  R0280, R0405 (ALE meta-analysis of tapping variations). Converted from the MOT-ME-001 variant 'Paced finger tapping'
+  (seed/curator variant listed in D-057). Visual vs auditory pacing is kept as a parameter (same pacing scheme). R0145
+  (1997) predates R0189 but is a timing study; origin of the localizer not established. bibliography corrected (Crossref,
+  2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.SMR_ERD - sensorimotor ERD during paced tapping.
 status: draft
 contributors:
 - curator_b

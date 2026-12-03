@@ -12,6 +12,13 @@ type: erp_component
 recording_modality:
 - EEG
 - MEG
+signature:
+  window_ms: 50-250
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
+  latency_ms: 50-250
 description:
   en: Evoked activity at the time an expected stimulus would have occurred but is omitted, taken as a neural signature of
     sensory prediction because no physical input is present.
@@ -63,9 +70,7 @@ indexes:
     doi: 10.1523/JNEUROSCI.5821-12.2013
     year: 2013
     verified: false
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Sprint 5 (2026-10-14, curator H): generators
-  and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified:
-  false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Sprint 5 (2026-10-14, curator H): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): relative to the expected stimulus onset.'
 status: draft
 contributors:
 - curator_a

@@ -17,6 +17,14 @@ signature:
   latency_ms: phase estimated in the ~0-300 ms before stimulus onset
   frequency_hz: ~7-13 (one audiovisual study reports ~13)
   topography: parieto-occipital / occipital
+  window_ms: -300-0
+  electrodes:
+  - O1
+  - O2
+  - Oz
+  - POz
+  - PO3
+  - PO4
 description:
   en: Phase of the ongoing alpha-band rhythm at, or shortly before, stimulus onset that predicts the perceptual outcome of
     the trial. Whether two brief stimuli are seen as simultaneous or as two separate events, and whether a near-threshold
@@ -93,10 +101,7 @@ indexes:
     doi: 10.1523/JNEUROSCI.1161-11.2011
     year: 2011
     verified: false
-notes: 'Sprint 7 (2026-10-17, curator_m): new marker approved under D-079, requested by PER-TIME-001 and PER-TIME-002. Distinct
-  from MK.alpha_posterior, which indexes alpha power. Signature values are approximate ranges across the cited studies.
-  Every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint7/markers_new/); verified: false pending
-  full-text check.'
+notes: 'Sprint 7 (2026-10-17, curator_m): new marker approved under D-079, requested by PER-TIME-001 and PER-TIME-002. Distinct from MK.alpha_posterior, which indexes alpha power. Signature values are approximate ranges across the cited studies. Every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint7/markers_new/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): phase before stimulus onset.'
 status: draft
 contributors:
 - curator_m

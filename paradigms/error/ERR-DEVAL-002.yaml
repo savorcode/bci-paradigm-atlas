@@ -42,6 +42,17 @@ first_source:
   doi: 10.1111/j.1460-9568.2009.06796.x
   year: 2009
   verified: false
+datasets:
+- name: 'Characterizing habit learning in the human brain at the individual and group levels: a... (OpenNeuro ds004299)'
+  url: https://openneuro.org/datasets/ds004299
+  identifier: openneuro:ds004299
+  subjects: 123
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: habit learning in the human brain
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

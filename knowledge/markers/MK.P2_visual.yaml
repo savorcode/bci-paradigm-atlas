@@ -13,6 +13,11 @@ signature:
   latency_ms: 150-250
   polarity: positive
   topography: fronto-central / anterior
+  window_ms: 150-250
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
 description:
   en: Positive visual ERP component following the N1 that is modulated by attention to stimulus features. In social paradigms
     it differs for faces of different social groups and for threat-related targets.

@@ -46,6 +46,17 @@ first_source:
   doi: 10.1016/0010-0285(87)90002-8
   year: 1987
   verified: false
+datasets:
+- name: ASRT (alternating serial reaction time) (OpenNeuro ds003401)
+  url: https://openneuro.org/datasets/ds003401
+  identifier: openneuro:ds003401
+  subjects: 35
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: alternating serial reaction time task
 interop:
   bids_task: srt
 notes: >-

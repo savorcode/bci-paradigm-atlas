@@ -46,6 +46,127 @@ first_source:
   doi: 10.1109/86.847819
   year: 2000
   verified: false
+datasets:
+- name: GuttmannFlury2025_SSVEP (MOABB)
+  url: https://doi.org/10.1038/s41597-025-04861-9
+  identifier: moabb:GuttmannFlury2025_SSVEP
+  subjects: 31
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: four-frequency SSVEP (10-13 Hz)
+- name: Han2024Fatigue (MOABB)
+  url: https://doi.org/10.1109/TNSRE.2024.3380635
+  identifier: moabb:Han2024Fatigue
+  subjects: 24
+  sessions: 2
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: frequency-coded SSVEP recorded across fatigue sessions
+- name: Kim2025BetaRange (MOABB)
+  url: https://doi.org/10.1038/s41597-025-06032-2
+  identifier: moabb:Kim2025BetaRange
+  subjects: 40
+  sessions: 6
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: frequency-coded SSVEP with beta-range (14-21 Hz) stimulation, 6 sessions
+- name: Lee2019_SSVEP (MOABB)
+  url: https://doi.org/10.5524/100542
+  identifier: moabb:Lee2019_SSVEP
+  subjects: 54
+  sessions: 2
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: four-target frequency-coded SSVEP (OpenBMI)
+- name: Lee2021Mobile_SSVEP (MOABB)
+  url: https://doi.org/10.1038/s41597-021-01094-4
+  identifier: moabb:Lee2021Mobile_SSVEP
+  subjects: 23
+  sessions: 4
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: three-frequency SSVEP recorded while standing and walking (ambulatory)
+- name: MAMEM1 (MOABB)
+  url: https://doi.org/10.48550/arXiv.1602.00904
+  identifier: moabb:MAMEM1
+  subjects: 11
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: five-frequency SSVEP, 256-channel EGI
+- name: MAMEM2 (MOABB)
+  url: https://doi.org/10.48550/arXiv.1602.00904
+  identifier: moabb:MAMEM2
+  subjects: 11
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: five-frequency SSVEP, 256-channel EGI, second protocol
+- name: MAMEM3 (MOABB)
+  url: https://doi.org/10.48550/arXiv.1602.00904
+  identifier: moabb:MAMEM3
+  subjects: 11
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: five-frequency SSVEP, 14-channel Emotiv
+- name: Schrag2026Pediatric (MOABB)
+  url: https://doi.org/10.21203/rs.3.rs-9347306/v1
+  identifier: moabb:Schrag2026Pediatric
+  subjects: 47
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: four-frequency SSVEP in children
+- name: Dong2023 (MOABB)
+  url: https://doi.org/10.26599/BSA.2023.9050020
+  identifier: moabb:Dong2023
+  subjects: 59
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: frequency-coded SSVEP with many frequencies, 59 participants
+- name: 8-Channel SSVEP EEG Dataset with Artifact Trials (OpenNeuro ds004745)
+  url: https://openneuro.org/datasets/ds004745
+  identifier: openneuro:ds004745
+  subjects: 6
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: 8-channel SSVEP with artefact trials
 interop:
   bids_task: ssvep
 notes: 'Former variant "SSVEP-based BCI" of SSR-SSVEP-001 (seed), split under D-057. Leads: R0398 (Wang et al. 2008 VEP-BCI

@@ -15,6 +15,7 @@ bci_category:
 recording_modality:
 - EEG
 - MEG
+- fMRI
 stimulus_modality:
 - visual
 - auditory
@@ -46,6 +47,47 @@ first_source:
   pmid: '5939936'
   year: 1966
   verified: false
+datasets:
+- name: 'EEG: verbal working memory (OpenNeuro ds003565)'
+  url: https://openneuro.org/datasets/ds003565
+  identifier: openneuro:ds003565
+  subjects: 156
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: verbal working memory (Sternberg-type) EEG
+- name: VerbalWorkingMemory (OpenNeuro ds003655)
+  url: https://openneuro.org/datasets/ds003655
+  identifier: openneuro:ds003655
+  subjects: 156
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: verbal working memory
+- name: Sternberg Working Memory (OpenNeuro ds004117)
+  url: https://openneuro.org/datasets/ds004117
+  identifier: openneuro:ds004117
+  subjects: 23
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Sternberg working memory
+- name: STERNBERG DIFFICULT (OpenNeuro ds005095)
+  url: https://openneuro.org/datasets/ds005095
+  identifier: openneuro:ds005095
+  subjects: 48
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: Sternberg difficult
 interop:
   bids_task: sternberg
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_sternberg_item_recognition.html. Leads: R0014, R0018,

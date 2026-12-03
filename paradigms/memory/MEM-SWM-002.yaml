@@ -18,6 +18,7 @@ stimulus_modality:
 markers:
 - MK.BOLD_oculomotor
 - MK.BOLD_dlPFC
+- MK.alpha_lateralization
 description:
   en: >-
     A peripheral target is flashed, its location is held in memory across a delay while fixating, and a saccade is then made
@@ -45,7 +46,8 @@ first_source:
   year: 1996
   verified: false
 notes: >-
-  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03). Scalp EEG marker added (D-088,
+  2026-12-03): MK.alpha_lateralization - alpha lateralisation during the delay indexes the remembered location.
 status: draft
 contributors:
 - maintainer

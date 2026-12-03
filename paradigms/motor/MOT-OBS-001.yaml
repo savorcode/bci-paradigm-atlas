@@ -47,6 +47,17 @@ first_source:
   pmid: '7666169'
   year: 1995
   verified: false
+datasets:
+- name: Mirror Neuron Study (OpenNeuro ds005935)
+  url: https://openneuro.org/datasets/ds005935
+  identifier: openneuro:ds005935
+  subjects: 21
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: mirror neuron study (action observation)
 interop:
   bids_task: actionobservation
 notes: >-

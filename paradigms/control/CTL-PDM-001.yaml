@@ -47,6 +47,37 @@ first_source:
   pmid: '1464765'
   year: 1992
   verified: false
+datasets:
+- name: 'Meta-rdk: Raw EEG data (OpenNeuro ds004367)'
+  url: https://openneuro.org/datasets/ds004367
+  identifier: openneuro:ds004367
+  subjects: 40
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: meta-RDK random-dot motion with confidence
+- name: Discrimination-Estimation Task (OpenNeuro ds005381)
+  url: https://openneuro.org/datasets/ds005381
+  identifier: openneuro:ds005381
+  subjects: 50
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: discrimination-estimation task
+- name: MetaRDK (OpenNeuro ds006253)
+  url: https://openneuro.org/datasets/ds006253
+  identifier: openneuro:ds006253
+  subjects: 22
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: meta-RDK
 interop:
   bids_task: dotmotion
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_random_dot_kinematogram.html. Leads used: R0102; R0384;

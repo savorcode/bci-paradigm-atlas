@@ -19,6 +19,11 @@ signature:
   latency_ms: 200-350 after feedback onset
   polarity: more negative for losses / negative feedback than for gains
   topography: fronto-central
+  window_ms: 200-350
+  electrodes:
+  - FCz
+  - Fz
+  - Cz
 description:
   en: Feedback-locked deflection that is more negative after losses or negative performance feedback than after gains or positive
     feedback; the difference is equivalently described as a reward positivity for gains. It is sensitive to outcome valence
@@ -106,11 +111,7 @@ indexes:
     doi: 10.1126/science.1066893
     year: 2002
     verified: false
-notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes
-  not yet written. Used by (registry): ERR-ADAPT-001, ERR-BANDIT-001, ERR-GAM-001, ERR-PRL-001, ERR-PSEL-001, ERR-TE-001,
-  ERR-INST-001, ERR-TS-001, CTL-IGT-001, CTL-BART-001, EMO-MID-001, SOC-TRUST-001, SOC-UG-001. Sprint 4 (2026-10-12, curator_c):
-  generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/);
-  verified: false pending full-text check.'
+notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes not yet written. Used by (registry): ERR-ADAPT-001, ERR-BANDIT-001, ERR-GAM-001, ERR-PRL-001, ERR-PSEL-001, ERR-TE-001, ERR-INST-001, ERR-TS-001, CTL-IGT-001, CTL-BART-001, EMO-MID-001, SOC-TRUST-001, SOC-UG-001. Sprint 4 (2026-10-12, curator_c): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): after feedback onset.'
 status: draft
 contributors:
 - maintainer

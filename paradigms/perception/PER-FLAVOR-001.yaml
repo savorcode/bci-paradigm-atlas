@@ -43,6 +43,37 @@ first_source:
   doi: 10.1152/jn.00050.2004
   year: 2004
   verified: false
+datasets:
+- name: Flavour Pleasantness (Oral Nutritional Supplements) (OpenNeuro ds000218)
+  url: https://openneuro.org/datasets/ds000218
+  identifier: openneuro:ds000218
+  subjects: 19
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: flavour pleasantness of oral nutritional supplements
+- name: Flavour Pleasantness (Regular Products) (OpenNeuro ds000219)
+  url: https://openneuro.org/datasets/ds000219
+  identifier: openneuro:ds000219
+  subjects: 21
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: flavour pleasantness of regular products
+- name: Integration of sweet taste and metabolism determines carbohydrate reward - study 1 (OpenNeuro ds000229)
+  url: https://openneuro.org/datasets/ds000229
+  identifier: openneuro:ds000229
+  subjects: 15
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: sweet taste and metabolism (carbohydrate reward)
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

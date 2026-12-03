@@ -38,6 +38,17 @@ first_source:
   doi: 10.1093/mind/os-12.45.75
   year: 1887
   verified: false
+datasets:
+- name: EEG, pupillometry, ECG and photoplethysmography, and behavioral data in the digit span... (OpenNeuro ds003838)
+  url: https://openneuro.org/datasets/ds003838
+  identifier: openneuro:ds003838
+  subjects: 86
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: digit span with EEG, pupillometry and ECG
 interop:
   bids_task: digitspan
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_digit_span.html. Leads: R0004, R0076, R0505, DN05, DN06,

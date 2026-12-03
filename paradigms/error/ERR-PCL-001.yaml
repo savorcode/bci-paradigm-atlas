@@ -41,6 +41,27 @@ first_source:
   pmid: '10467589'
   year: 1994
   verified: false
+datasets:
+- name: Classification learning (OpenNeuro ds000002)
+  url: https://openneuro.org/datasets/ds000002
+  identifier: openneuro:ds000002
+  subjects: 17
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: probabilistic classification (weather prediction) learning
+- name: Classification learning and tone-counting (OpenNeuro ds000011)
+  url: https://openneuro.org/datasets/ds000011
+  identifier: openneuro:ds000011
+  subjects: 14
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: classification learning with concurrent tone counting
 interop:
   bids_task: weatherprediction
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_probabilistic_classification_learning.html. Leads used:

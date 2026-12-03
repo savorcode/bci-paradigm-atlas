@@ -46,6 +46,27 @@ first_source:
   doi: 10.1006/game.1995.1027
   year: 1995
   verified: false
+datasets:
+- name: Collaborations and deceptions in strategic interactions revealed by hyperscanning fMRI (OpenNeuro ds004103)
+  url: https://openneuro.org/datasets/ds004103
+  identifier: openneuro:ds004103
+  subjects: 66
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: collaboration and deception hyperscanning
+- name: Avatar task (OpenNeuro ds005733)
+  url: https://openneuro.org/datasets/ds005733
+  identifier: openneuro:ds005733
+  subjects: 33
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: avatar task
 interop:
   bids_task: trustgame
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_prisoners_dilemma.html ; https://www.hedtags.org/hed-task/tasks/hedtsk_trust_game.html.

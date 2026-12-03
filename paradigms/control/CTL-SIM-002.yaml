@@ -11,6 +11,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - visual
 markers:
@@ -38,6 +39,36 @@ first_source:
   citation: 'TBD: origin of the visual Simon task not identified; HED task catalog lists it as the standard variant without
     a reference'
   verified: false
+datasets:
+- name: Simon task (OpenNeuro ds000101)
+  url: https://openneuro.org/datasets/ds000101
+  identifier: openneuro:ds000101
+  subjects: 21
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: visual Simon task
+- name: Human MEG recordings during sequential conflict task (OpenNeuro ds002908)
+  url: https://openneuro.org/datasets/ds002908
+  identifier: openneuro:ds002908
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: sequential conflict task MEG
+- name: Simon-conflict Task. (OpenNeuro ds004580)
+  url: https://openneuro.org/datasets/ds004580
+  identifier: openneuro:ds004580
+  subjects: 147
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Simon conflict task (147 participants)
 interop:
   bids_task: simon
 notes: 'Leads used: HED Simon task page (fetched in sprint 2); R0516 review. first_source TBD (D-032). Sprint 2 (D-057, curator_c,

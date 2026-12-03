@@ -41,6 +41,27 @@ first_source:
   doi: 10.1016/S0960-9822(03)00052-6
   year: 2003
   verified: false
+datasets:
+- name: 'A geometric shape regularity effect in the human brain: fMRI dataset (OpenNeuro ds006010)'
+  url: https://openneuro.org/datasets/ds006010
+  identifier: openneuro:ds006010
+  subjects: 42
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: geometric shape regularity fMRI
+- name: 'A geometric shape regularity effect in the human brain: MEG dataset (OpenNeuro ds006012)'
+  url: https://openneuro.org/datasets/ds006012
+  identifier: openneuro:ds006012
+  subjects: 21
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: geometric shape regularity MEG
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

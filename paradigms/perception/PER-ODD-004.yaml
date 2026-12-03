@@ -48,6 +48,46 @@ first_source:
   verified: false
 datasets:
 - name: EEG Study data of Rapid Serial Visual Presentation (RSVP) in ESS format (NITRC)
+- name: EEG recordings for 200 object images presented in RSVP sequences at 5Hz or 20Hz (OpenNeuro ds004018)
+  url: https://openneuro.org/datasets/ds004018
+  identifier: openneuro:ds004018
+  subjects: 16
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: 200 object images in RSVP at 5 and 20 Hz
+- name: EEG-attention-rsvp-exp1 (OpenNeuro ds004816)
+  url: https://openneuro.org/datasets/ds004816
+  identifier: openneuro:ds004816
+  subjects: 15
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: attention RSVP experiment 1
+- name: EEG-attention-rsvp-exp2 (OpenNeuro ds004817)
+  url: https://openneuro.org/datasets/ds004817
+  identifier: openneuro:ds004817
+  subjects: 20
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: attention RSVP experiment 2
+- name: TMNRED, A Chinese Language EEG Dataset for Fuzzy Semantic Target Identification in Natu... (OpenNeuro ds005383)
+  url: https://openneuro.org/datasets/ds005383
+  identifier: openneuro:ds005383
+  subjects: 30
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: TMNRED Chinese semantic target identification RSVP
 interop:
   bids_task: rsvp
 notes: Former variant "Rapid serial visual presentation (RSVP) target detection" of PER-ODD-001 (merged candidate PER-RSVP-001,

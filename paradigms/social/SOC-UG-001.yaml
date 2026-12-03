@@ -40,6 +40,17 @@ first_source:
   doi: 10.1016/0167-2681(82)90011-7
   year: 1982
   verified: false
+datasets:
+- name: Fribourg Ultimatum Game in Schizophrenia Study (OpenNeuro ds004000)
+  url: https://openneuro.org/datasets/ds004000
+  identifier: openneuro:ds004000
+  subjects: 43
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: ultimatum game in schizophrenia
 interop:
   bids_task: ultimatum
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_ultimatum_game.html. Lead refs (curation/literature.csv):

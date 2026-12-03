@@ -47,6 +47,27 @@ first_source:
   pmid: '13664879'
   year: 1959
   verified: false
+datasets:
+- name: Visual imagery and false memory for pictures (OpenNeuro ds000203)
+  url: https://openneuro.org/datasets/ds000203
+  identifier: openneuro:ds000203
+  subjects: 26
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: visual imagery and false memory for pictures
+- name: DRM False Memory (OpenNeuro ds002731)
+  url: https://openneuro.org/datasets/ds002731
+  identifier: openneuro:ds002731
+  subjects: 67
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: DRM false memory
 interop:
   bids_task: drm
 notes: 'Leads: R0006, R0122, R0200 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). Deese 1959

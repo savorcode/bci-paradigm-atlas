@@ -18,6 +18,7 @@ stimulus_modality:
 - visual
 markers:
 - MK.HbO_prefrontal
+- MK.frontal_alpha_asymmetry
 description:
   en: 'In the scanner, participants solve mental arithmetic problems in three conditions: rest, a control condition without
     time limits, and an experimental condition whose difficulty and time limit are adapted to keep accuracy low, with correct/incorrect/timeout
@@ -41,11 +42,7 @@ first_source:
     Journal of Psychiatry and Neuroscience 30(5):319-325. 2005.'
   year: 2005
   verified: false
-notes: 'Source: sprint-2 S2-03 [=R1331] (https://www.jpn.ca/content/30/5/319.full.pdf), which gives the three conditions,
-  the 20-45 % accuracy target and the feedback displays. EEG listed because MIST is used with EEG in later studies (not checked;
-  remove at review if unsupported). Marker MK.HbO_prefrontal kept from the class; MIST-specific markers to be checked. New
-  concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): bibliography
-  confirmed (OpenAlex, 2026-10-05).'
+notes: 'Source: sprint-2 S2-03 [=R1331] (https://www.jpn.ca/content/30/5/319.full.pdf), which gives the three conditions, the 20-45 % accuracy target and the feedback displays. EEG listed because MIST is used with EEG in later studies (not checked; remove at review if unsupported). Marker MK.HbO_prefrontal kept from the class; MIST-specific markers to be checked. New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): bibliography confirmed (OpenAlex, 2026-10-05). Scalp EEG marker added (D-088, 2026-12-03): MK.frontal_alpha_asymmetry - frontal alpha asymmetry shifts under the stress condition.'
 status: draft
 contributors:
 - curator_e

@@ -14,6 +14,11 @@ signature:
   frequency_hz: < 1
   polarity: negative (increased cortical excitability) or positive
   topography: vertex (Cz) maximum
+  window_ms: 500-5000
+  electrodes:
+  - Cz
+  - FCz
+  - CPz
 description:
   en: Slow shifts of the cortical DC potential lasting from hundreds of milliseconds to seconds; negative shifts reflect increased
     and positive shifts decreased cortical excitability. People can learn to regulate them with feedback, which was used in
@@ -68,10 +73,7 @@ indexes:
     doi: 10.1038/18581
     year: 1999
     verified: false
-notes: 'Signature values are textbook-level characteristics entered in the first pass and await source checking. Related negative
-  slow waves (MK.CNV, MK.MRCP) are separate registry entries. Sprint 6 (2026-10-16, curator I): generators and indexes curated;
-  every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_I/); verified: false pending
-  full-text check.'
+notes: 'Signature values are textbook-level characteristics entered in the first pass and await source checking. Related negative slow waves (MK.CNV, MK.MRCP) are separate registry entries. Sprint 6 (2026-10-16, curator I): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_I/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): DC-coupled or long time-constant recording; window follows the feedback interval.'
 status: draft
 contributors:
 - maintainer

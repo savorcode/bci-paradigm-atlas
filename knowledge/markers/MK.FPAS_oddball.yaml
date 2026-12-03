@@ -11,6 +11,13 @@ recording_modality:
 - EEG
 signature:
   frequency_hz: oddball frequency and harmonics
+  window_ms: stimulation epoch
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
+  - T7
+  - T8
 description:
   en: Response at the periodic oddball frequency in fast periodic auditory stimulation, distinct from the base-rate response;
     it indicates discrimination of the oddball sound category.
@@ -55,10 +62,7 @@ indexes:
     doi: 10.1523/ENEURO.0471-20.2021
     year: 2021
     verified: false
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv.
-  Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record
-  (see curation/work/sprint6/markers_K/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at the oddball frequency.'
 status: draft
 contributors:
 - curator_a

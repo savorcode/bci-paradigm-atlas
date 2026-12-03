@@ -16,14 +16,15 @@ signature:
   latency_ms: 1-10
   polarity: vertex-positive peaks (I-V)
   topography: vertex referenced to mastoid/earlobe
+  window_ms: 1-10
+  electrodes:
+  - Cz
 description:
   en: Series of small far-field waves within about 10 ms after a click or tone burst, labelled I to V, generated sequentially
     along the auditory nerve and brainstem auditory pathway. Wave latencies and inter-peak intervals are used in hearing screening
     and neurodiagnosis.
   zh: 短声或短纯音后约 10 ms 内出现的一系列远场小波（I–V 波），依次由听神经和脑干听觉通路产生。各波潜伏期及波间期用于听力筛查和神经诊断。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 6 (2026-10-16, curator J): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint6/markers_J/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 6 (2026-10-16, curator J): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_J/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): vertex referenced to ipsilateral mastoid or earlobe.'
 generators:
 - region: BR.auditory_brainstem
   evidence: B

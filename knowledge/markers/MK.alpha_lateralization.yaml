@@ -13,13 +13,21 @@ recording_modality:
 signature:
   frequency_hz: 8-13
   topography: parieto-occipital, contralateral vs ipsilateral to attended side
+  window_ms: cue-target interval
+  electrodes:
+  - PO7
+  - PO8
+  - PO3
+  - PO4
+  - O1
+  - O2
+  - P7
+  - P8
 description:
   en: Relative decrease of posterior alpha power over the hemisphere contralateral to the attended hemifield (or memorised
     item) and relative increase ipsilaterally, during anticipatory covert attention or retro-cueing.
   zh: 在预期性隐蔽注意或回溯线索期间，被注意视野（或被记忆项目）对侧半球后部 α 功率相对降低、同侧半球相对升高。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 5 (2026-10-14, curator F): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint5/markers_F/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 5 (2026-10-14, curator F): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_F/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral minus ipsilateral.'
 generators:
 - region: BR.visual_cortex
   evidence: B

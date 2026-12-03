@@ -43,6 +43,27 @@ first_source:
   pmid: '8943209'
   year: 1996
   verified: false
+datasets:
+- name: ABSeqfMRI (OpenNeuro ds004482)
+  url: https://openneuro.org/datasets/ds004482
+  identifier: openneuro:ds004482
+  subjects: 23
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: ABSeq sequence learning fMRI
+- name: ABSeqMEG (OpenNeuro ds004483)
+  url: https://openneuro.org/datasets/ds004483
+  identifier: openneuro:ds004483
+  subjects: 14
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: ABSeq sequence learning MEG
 interop:
   bids_task: statisticallearning
 notes: 'Leads: DN33, DN34 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). New candidate (curator_d).

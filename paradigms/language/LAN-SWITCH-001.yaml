@@ -45,6 +45,17 @@ first_source:
   doi: 10.1006/jmla.1998.2602
   year: 1999
   verified: false
+datasets:
+- name: An fMRI dataset for investigating language control and cognitive control in bilinguals (OpenNeuro ds005455)
+  url: https://openneuro.org/datasets/ds005455
+  identifier: openneuro:ds005455
+  subjects: 77
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: language control in bilinguals
 interop:
   bids_task: languageswitching
 notes: 'Leads: DN27, DN28 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). New candidate (curator_d).

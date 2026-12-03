@@ -9,14 +9,21 @@ aliases:
 type: erp_component
 recording_modality:
 - EEG
+signature:
+  window_ms: 1-100
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
+  - C3
+  - C4
+  latency_ms: 1-100
 description:
   en: Cortical potential recorded with scalp EEG (or cortical electrodes) time-locked to single pulses or low-frequency trains
     of deep brain stimulation. Its components vary with the stimulated target and contact and are studied as indicators of
     the pathways activated by stimulation.
   zh: 以头皮脑电（或皮层电极）记录、与深部脑刺激单脉冲或低频串锁时的皮层电位。其成分随刺激靶点与触点而变化，用作刺激所激活通路的指标。
-notes: 'No dedicated lead yet (STM-DBSEP-001 blocker); signature not filled. Generators and indexes to be added in the second
-  pass. Sprint 6 (2026-10-16, curator J): generators and indexes curated; every DOI checked against its Crossref or OpenAlex
-  record (see curation/work/sprint6/markers_J/); verified: false pending full-text check.'
+notes: 'No dedicated lead yet (STM-DBSEP-001 blocker); signature not filled. Generators and indexes to be added in the second pass. Sprint 6 (2026-10-16, curator J): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_J/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): ipsilateral to the stimulated hemisphere.'
 generators:
 - region: BR.M1
   evidence: B

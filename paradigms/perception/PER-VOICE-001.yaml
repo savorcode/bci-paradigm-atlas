@@ -37,6 +37,25 @@ first_source:
 datasets:
 - name: Human Voice Areas (Edinburgh Imaging image databank)
   url: https://clinical-sciences.ed.ac.uk/edinburgh-imaging/research/analysis-and-processing/image-databanks/human-voice-areas
+- name: 'The human Voice Areas: spatial organisation and inter-individual variability in tempora... (OpenNeuro ds000158)'
+  url: https://openneuro.org/datasets/ds000158
+  identifier: openneuro:ds000158
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: voice areas localiser (voice vs non-voice sounds)
+- name: InterTVA. A multimodal MRI dataset for the study of inter-individual differences in voi... (OpenNeuro ds001771)
+  url: https://openneuro.org/datasets/ds001771
+  identifier: openneuro:ds001771
+  subjects: 40
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: InterTVA voice localiser
 interop:
   bids_task: voicelocalizer
 notes: 'Leads used: search SA20a, search SA20b. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).

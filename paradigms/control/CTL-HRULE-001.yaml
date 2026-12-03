@@ -41,6 +41,27 @@ first_source:
   doi: 10.1016/j.neuron.2010.03.025
   year: 2010
   verified: false
+datasets:
+- name: Concrete Permuted Rule Operations (OpenNeuro ds003701)
+  url: https://openneuro.org/datasets/ds003701
+  identifier: openneuro:ds003701
+  subjects: 105
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: concrete permuted rule operations
+- name: rule learning (OpenNeuro ds005980)
+  url: https://openneuro.org/datasets/ds005980
+  identifier: openneuro:ds005980
+  subjects: 24
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: rule learning
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

@@ -16,6 +16,11 @@ signature:
   latency_ms: ~150-250
   polarity: positive
   topography: fronto-central (vertex)
+  window_ms: 150-250
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
 description:
   en: Positive component of the long-latency auditory evoked potential following the N1, with a fronto-central distribution;
     it is modulated by training and by emotional prosody.

@@ -42,6 +42,36 @@ first_source:
   doi: 10.1901/jeab.1991.55-233
   year: 1991
   verified: false
+datasets:
+- name: The generality of self-control (OpenNeuro ds000009)
+  url: https://openneuro.org/datasets/ds000009
+  identifier: openneuro:ds000009
+  subjects: 24
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: 'generality of self-control battery: includes a discounting task'
+- name: Social Decision-Making Intertemporal Choice Task Dataset (OpenNeuro ds001882)
+  url: https://openneuro.org/datasets/ds001882
+  identifier: openneuro:ds001882
+  subjects: 20
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: social decision-making intertemporal choice task
+- name: Delay Discounting Bidding (OpenNeuro ds002989)
+  url: https://openneuro.org/datasets/ds002989
+  identifier: openneuro:ds002989
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: delay discounting bidding
 interop:
   bids_task: delaydiscounting
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_delay_discounting.html. Leads used: S_RACHLIN1991 (search:

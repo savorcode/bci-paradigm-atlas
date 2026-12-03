@@ -46,6 +46,17 @@ datasets:
 - name: PhysioNet EEG Motor Movement/Imagery Dataset (eegmmidb), fists/feet imagery runs
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.PhysionetMI.html
   subjects: 109
+- name: Weibo2014 (MOABB)
+  url: https://doi.org/10.1371/journal.pone.0114853
+  identifier: moabb:Weibo2014
+  subjects: 10
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: simple and compound limb MI (hands, feet and hand-foot combinations)
 interop:
   bids_task: motorimagery
 notes: >-

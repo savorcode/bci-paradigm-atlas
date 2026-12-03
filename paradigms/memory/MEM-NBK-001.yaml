@@ -51,6 +51,17 @@ first_source:
   pmid: '13539317'
   year: 1958
   verified: false
+datasets:
+- name: HD-EEGtask(Dataset 1) (OpenNeuro ds003420)
+  url: https://openneuro.org/datasets/ds003420
+  identifier: openneuro:ds003420
+  subjects: 23
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: HD-EEG task dataset 1
 interop:
   bids_task: nback
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_n_back.html. Leads: R0154, R0319, R0486, R0503, R0562,

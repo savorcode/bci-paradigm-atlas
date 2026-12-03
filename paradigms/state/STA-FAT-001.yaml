@@ -66,6 +66,17 @@ variants:
     displays 50 ms, ISI 1000-1500 ms, 160 displays per block, 50 blocks (3 h) without pauses, analysed in four 45-min intervals;
     17 participants. Theta and lower-alpha power increased with time on task (lower alpha correlated with aversion ratings),
     N1 amplitude decreased and the N2b relevance effect disappeared (from the authors'' PDF).'
+datasets:
+- name: Fatigue Characterization of EEG under Mixed Reality Stereo Vision (OpenNeuro ds005416)
+  url: https://openneuro.org/datasets/ds005416
+  identifier: openneuro:ds005416
+  subjects: 23
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: fatigue under mixed-reality stereo vision
 interop:
   bids_task: fatigue
 notes: 'Sources: Lorist et al. 2000 (first_source; earliest ERP study of time-on-task mental fatigue retrieved: continuous

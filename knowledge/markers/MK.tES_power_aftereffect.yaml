@@ -11,14 +11,18 @@ recording_modality:
 - EEG
 signature:
   frequency_hz: stimulated band (e.g. alpha for alpha-tACS)
+  window_ms: post-stimulation rest
+  electrodes:
+  - Cz
+  - Pz
+  - Oz
+  - F3
+  - F4
 description:
   en: Change in EEG band power (typically an increase in the stimulated band for tACS, or polarity-dependent changes for tDCS)
     measured after transcranial electrical stimulation relative to pre-stimulation or sham.
   zh: 经颅电刺激后相对于刺激前或伪刺激测得的脑电频段功率改变（tACS 通常为刺激频段功率升高，tDCS 为依极性而定的变化）。
-notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators
-  and indexes to be added in the second pass. Sprint 6 (2026-10-16, curator J): generators and indexes curated; every DOI
-  checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_J/); verified: false pending full-text
-  check.'
+notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators and indexes to be added in the second pass. Sprint 6 (2026-10-16, curator J): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_J/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): electrodes near the stimulated site.'
 generators:
 - region: BR.visual_cortex
   evidence: C

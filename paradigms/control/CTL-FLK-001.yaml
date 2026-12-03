@@ -46,6 +46,17 @@ first_source:
   doi: 10.3758/bf03203267
   year: 1974
   verified: false
+datasets:
+- name: Expectation of Conflict Stimuli (OpenNeuro ds005571)
+  url: https://openneuro.org/datasets/ds005571
+  identifier: openneuro:ds005571
+  subjects: 29
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: expectation of conflict stimuli
 interop:
   bids_task: flanker
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_eriksen_flanker.html. Leads used: R0030; R0103; R0204;

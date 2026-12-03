@@ -16,6 +16,12 @@ signature:
   latency_ms: ~130-200
   polarity: negative
   topography: lateral occipito-temporal, often right-lateralised
+  window_ms: 130-200
+  electrodes:
+  - P7
+  - P8
+  - PO7
+  - PO8
 description:
   en: Negative occipito-temporal component peaking about 170 ms after stimulus onset, larger for faces (and to a lesser extent
     bodies) than for other object categories.

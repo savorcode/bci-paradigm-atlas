@@ -17,6 +17,11 @@ signature:
   latency_ms: ~80-120
   polarity: negative
   topography: fronto-central (vertex)
+  window_ms: 80-120
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
 description:
   en: Obligatory negative component of the long-latency auditory evoked potential around 100 ms, generated largely in auditory
     cortex; it is enhanced by selective attention and reduced for self-generated sounds.

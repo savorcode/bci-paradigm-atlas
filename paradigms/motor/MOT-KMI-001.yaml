@@ -61,6 +61,18 @@ variants:
     verified: false
   note: Different effector (hand clench) and speeds; mu/beta ERD was related to the imagined speed. Kept as a parameter
     variant because the class set (movement speeds of one effector) and cue-paced structure are the same; full text not read.
+datasets:
+- name: BNCI2025_001 (MOABB)
+  url: https://doi.org/10.1088/1741-2552/ada0ea
+  identifier: moabb:BNCI2025_001
+  subjects: 20
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: imagined reaching with speed (slow/fast) crossed with direction and distance; the speed factor matches the class
 interop:
   bids_task: speedimagery
 notes: '[curator_b sprint 7, 2026-10-17] New class from the sprint 7 gap list (rank 5; found through the review by Tai et

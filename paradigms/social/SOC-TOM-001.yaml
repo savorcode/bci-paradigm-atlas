@@ -54,6 +54,17 @@ variants:
     verified: false
   note: 'Same story structure with dolls; parameter-level (D-057). Lead R0068. Sprint 3 (curator_d, 2026-10-05): bibliography
     corrected (OpenAlex, 2026-10-05): volume, issue, pages added.'
+datasets:
+- name: Social cognitive tasks (animate movement task, moral judgment task, false belief task) (OpenNeuro ds000109)
+  url: https://openneuro.org/datasets/ds000109
+  identifier: openneuro:ds000109
+  subjects: 48
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: false belief task (with moral judgement and animate movement tasks)
 interop:
   bids_task: tom
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_false_belief.html. Lead refs (curation/literature.csv):

@@ -42,6 +42,17 @@ first_source:
   doi: 10.3389/fnhum.2015.00155
   year: 2015
   verified: false
+datasets:
+- name: Continuous Feedback Processing (OpenNeuro ds004262)
+  url: https://openneuro.org/datasets/ds004262
+  identifier: openneuro:ds004262
+  subjects: 21
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: continuous feedback processing
 interop:
   bids_task: errpcontinuous
 notes: 'Leads used: R1308 (10 subjects; execution vs outcome errors; severity manipulated without significant EEG difference);

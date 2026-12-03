@@ -14,6 +14,13 @@ signature:
   latency_ms: 500-900
   polarity: positive
   topography: centro-parietal maximum
+  window_ms: 500-900
+  electrodes:
+  - Pz
+  - CPz
+  - P3
+  - P4
+  - Cz
 description:
   en: Late positive ERP deflection elicited by syntactic violations, syntactically complex or temporarily ambiguous structures,
     and some semantic-thematic anomalies. It is commonly interpreted as reflecting reanalysis or integration difficulty during

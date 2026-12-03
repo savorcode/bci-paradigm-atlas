@@ -14,6 +14,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - visual
 markers:
@@ -45,6 +46,26 @@ first_source:
 datasets:
 - name: Nassar, Bruckner & Frank 2019 behavioural and EEG data (Dryad)
   url: https://doi.org/10.5061/dryad.570pf8n
+- name: Functionally dissociable influences on learning rate in a dynamic environment (OpenNeuro ds003772)
+  url: https://openneuro.org/datasets/ds003772
+  identifier: openneuro:ds003772
+  subjects: 32
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: learning rate in a dynamic environment (change-point)
+- name: Prediction Error (OpenNeuro ds003846)
+  url: https://openneuro.org/datasets/ds003846
+  identifier: openneuro:ds003846
+  subjects: 19
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: prediction error
 interop:
   bids_task: predictiveinference
 notes: 'Leads used: S_NASSAR2010 (search: https://pmc.ncbi.nlm.nih.gov/articles/PMC2945906); S_NASSAR2019 (search: https://ski.clps.brown.edu/papers/NassarP3_eLife.pdf).

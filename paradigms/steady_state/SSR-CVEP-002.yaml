@@ -53,6 +53,17 @@ datasets:
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.Thielen2015.html
   identifier: Thielen2015
   subjects: 12
+- name: Thielen2021 (MOABB)
+  url: https://doi.org/10.34973/9txv-z787
+  identifier: moabb:Thielen2021
+  subjects: 30
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Gold-code c-VEP speller used for zero-training decoding, 30 participants
 interop:
   bids_task: cvep
 notes: 'Lead: MOABB dataset page Thielen2015 (S2A27 [=R1279]): modulated Gold codes, 36 classes (6 x 6), 4.2 s trials (4 code

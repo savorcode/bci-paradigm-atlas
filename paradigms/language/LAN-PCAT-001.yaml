@@ -19,6 +19,7 @@ stimulus_modality:
 - auditory
 markers:
 - MK.high_gamma
+- MK.MMN
 description:
   en: Participants hear syllables drawn from an acoustic continuum between two phonemes (for example /ba/-/da/-/ga/) and identify
     each token. Population activity in the superior temporal gyrus, measured as high-gamma responses, reflects the perceived
@@ -45,11 +46,7 @@ first_source:
   verified: false
 interop:
   bids_task: phonemecategorization
-notes: 'Leads: DN43, DN44 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). New candidate (curator_d).
-  Possible overlap with the speech-sound MMN variant of PER-MMN-001 (D-017); kept separate because the marker (STG high-gamma
-  population encoding) and the active identification task differ. DN43 (title/PMID only). Leads: DN43, DN44. Sprint 2 (D-057,
-  curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). bibliography corrected (OpenAlex,
-  2026-10-05)'
+notes: 'Leads: DN43, DN44 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). New candidate (curator_d). Possible overlap with the speech-sound MMN variant of PER-MMN-001 (D-017); kept separate because the marker (STG high-gamma population encoding) and the active identification task differ. DN43 (title/PMID only). Leads: DN43, DN44. Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). bibliography corrected (OpenAlex, 2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.MMN - across-category phoneme changes elicit a larger MMN than within-category changes.'
 status: draft
 contributors:
 - curator_d

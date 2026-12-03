@@ -48,6 +48,17 @@ first_source:
   doi: 10.1001/archpsyc.1996.01830120037008
   year: 1996
   verified: false
+datasets:
+- name: 'EEG: DPX Cog Ctl Task in Acute Mild TBI (OpenNeuro ds005114)'
+  url: https://openneuro.org/datasets/ds005114
+  identifier: openneuro:ds005114
+  subjects: 91
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: DPX (AX-CPT variant) in mild TBI
 interop:
   bids_task: axcpt
 notes: 'Leads used: R1316 (abstract: ''a new variant of the Continuous Performance Test designed specifically to elicit deficits

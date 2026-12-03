@@ -37,6 +37,17 @@ protocol:
 first_source:
   citation: 'TBD: origin of voluntary task switching not identified; HED task catalog lists the variant without a reference'
   verified: false
+datasets:
+- name: Voluntary Task Switching Reward (OpenNeuro ds001619)
+  url: https://openneuro.org/datasets/ds001619
+  identifier: openneuro:ds001619
+  subjects: 19
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: voluntary task switching with reward
 interop:
   bids_task: voluntarytaskswitch
 notes: 'Leads used: HED task-switching page (fetched in sprint 2). first_source TBD (D-032; memory candidate Arrington & Logan

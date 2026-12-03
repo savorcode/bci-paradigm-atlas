@@ -4057,6 +4057,7 @@ terms:
     zh: 被试聆听取自两个音位之间声学连续体的音节（如 /ba/-/da/-/ga/），并识别每个刺激。以高 γ 响应测得的颞上回群体活动反映的是被知觉到的音位范畴，而非线性变化的声学参数，与范畴知觉相对应。
   markers:
   - MK.high_gamma
+  - MK.MMN
   first_source:
     citation: Chang EF, Rieger JW, Johnson K, Berger MS, Barbaro NM, Knight RT. Categorical speech representation in human
       superior temporal gyrus. Nature Neuroscience. 2010;13(11):1428-1432.
@@ -4116,6 +4117,7 @@ terms:
   markers:
   - MK.high_gamma
   - MK.BOLD_language_network
+  - MK.N400
   first_source:
     citation: Crone NE, Hao L, Hart J, Boatman DF, Lesser RP, Irizarry RA, Gordon B. Electrocorticographic gamma activity
       during word production in spoken and sign language. Neurology. 2001;57(11):2045-2053.
@@ -4892,6 +4894,7 @@ terms:
   markers:
   - MK.hippocampal_theta
   - MK.BOLD_hippocampus
+  - MK.frontal_midline_theta
   first_source:
     citation: 'Maguire EA, Burgess N, Donnett JG, Frackowiak RSJ, Frith CD, O''Keefe J. Knowing Where and Getting There: A
       Human Navigation Network. Science. 1998;280(5365):921-924.'
@@ -5013,6 +5016,7 @@ terms:
   markers:
   - MK.hippocampal_theta
   - MK.BOLD_hippocampus
+  - MK.Dm
   first_source:
     citation: 'TBD: no origin source identified yet (see curation/work/pkg_D/status.csv)'
     verified: false
@@ -5315,6 +5319,7 @@ terms:
     zh: 被试在不同编码指令下判断人格形容词，例如该词是否描述自己、是否描述他人或是否具有某种字形特征，随后进行意外记忆测试。与他人参照或语义判断相比，自我参照判断带来更好的记忆，并更强地激活内侧前额叶。
   markers:
   - MK.BOLD_mPFC
+  - MK.LPP
   first_source:
     citation: Rogers TB, Kuiper NA, Kirker WS. Self-reference and the encoding of personal information. Journal of Personality
       and Social Psychology. 1977;35(9):677-688.
@@ -5347,6 +5352,7 @@ terms:
   - MK.BOLD_frontoparietal
   - MK.BOLD_dlPFC
   - MK.BOLD_oculomotor
+  - MK.alpha_lateralization
   first_source:
     citation: Milner B. Interhemispheric differences in the localization of psychological processes in man. British Medical
       Bulletin. 1971;27(3):272-277.
@@ -5398,10 +5404,10 @@ terms:
   - odour TMR
   - olfactory memory reactivation
   - odor cueing during slow-wave sleep
-  notes: 'migrated from schema-0.1 file MEM-TMR-001; sprint 2 (D-057): description, markers, first_source, aliases updated from
-    curation/work/pkg_D/sprint2/class_updates.yaml. D-062 (2026-10-05): class origin = Rasch et al. 2007 (R1327, odour context
-    reactivation), taken from MEM-TMR-002, the earliest bibliographically identifiable configuration; MEM-TMR-001 (Rudoy 2009)
-    remains the canonical configuration and keeps its number. bibliography corrected (OpenAlex, 2026-10-05)'
+  notes: 'migrated from schema-0.1 file MEM-TMR-001; sprint 2 (D-057): description, markers, first_source, aliases updated
+    from curation/work/pkg_D/sprint2/class_updates.yaml. D-062 (2026-10-05): class origin = Rasch et al. 2007 (R1327, odour
+    context reactivation), taken from MEM-TMR-002, the earliest bibliographically identifiable configuration; MEM-TMR-001
+    (Rudoy 2009) remains the canonical configuration and keeps its number. bibliography corrected (OpenAlex, 2026-10-05)'
   status: draft
   contributors:
   - maintainer
@@ -5746,6 +5752,7 @@ terms:
   markers:
   - MK.BOLD_amygdala
   - MK.frontal_midline_theta
+  - MK.LPP
   first_source:
     citation: 'LaBar KS, Gatenby JC, Gore JC, LeDoux JE, Phelps EA. Human amygdala activation during conditioned fear acquisition
       and extinction: a mixed-trial fMRI study. Neuron. 1998;20(5):937-945.'
@@ -5878,6 +5885,7 @@ terms:
   markers:
   - MK.BOLD_striatum_reward
   - MK.FRN
+  - MK.P3b
   first_source:
     citation: Knutson B, Westdorp A, Kaiser E, Hommer D. FMRI visualization of brain activity during a monetary incentive
       delay task. NeuroImage. 2000;12(1):20-27.
@@ -5984,9 +5992,9 @@ terms:
   - Montreal Imaging Stress Task
   - TSST
   - Trier Social Stress Test
-  notes: 'migrated from schema-0.1 file EMO-STRESS-001. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex, 2026-10-05):
-    doi added. Class source is that of EMO-STRESS-001. [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled,
-    record confirmed via OpenAlex.'
+  notes: 'migrated from schema-0.1 file EMO-STRESS-001. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex,
+    2026-10-05): doi added. Class source is that of EMO-STRESS-001. [maintainer sprint 3, 2026-10-07, D-073] origin candidate
+    recalled, record confirmed via OpenAlex.'
   status: draft
   contributors:
   - maintainer
@@ -6853,6 +6861,7 @@ terms:
     zh: 被试观看一个缺失一格的几何图案矩阵，依据其中的关系规则选出能补全矩阵的图块。解答矩阵问题激活 fMRI 中的外侧额顶网络，且随需要整合的关系数量增加而增强。
   markers:
   - MK.BOLD_frontoparietal
+  - MK.frontal_midline_theta
   first_source:
     citation: 'Penrose LS, Raven JC. A New Series of Perceptual Tests: Preliminary Communication. British Journal of Medical
       Psychology. 1936;16(2):97-104.'
@@ -7667,6 +7676,7 @@ terms:
   markers:
   - MK.BOLD_striatum_reward
   - MK.BOLD_dACC
+  - MK.FRN
   first_source:
     citation: Klucharev V, Hytönen K, Rijpkema M, Smidts A, Fernandez G. Reinforcement Learning Signal Predicts Social Conformity.
       Neuron 61(1):140-151. 2009.
@@ -7678,8 +7688,8 @@ terms:
   - social conformity paradigm
   - group opinion conflict
   - Asch-type conformity
-  notes: 'migrated from schema-0.1 file SOC-CONF-001. Sprint 3 (curator_d, 2026-10-05): bibliography confirmed (OpenAlex, 2026-10-05).
-    Class source is that of SOC-CONF-001.'
+  notes: 'migrated from schema-0.1 file SOC-CONF-001. Sprint 3 (curator_d, 2026-10-05): bibliography confirmed (OpenAlex,
+    2026-10-05). Class source is that of SOC-CONF-001.'
   status: draft
   contributors:
   - maintainer

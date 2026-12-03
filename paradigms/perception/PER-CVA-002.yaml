@@ -43,6 +43,17 @@ first_source:
   doi: 10.1016/j.jneumeth.2009.01.016
   year: 2009
   verified: false
+datasets:
+- name: Real-time EEG feedback on alpha power lateralization leads to behavioral improvements i... (OpenNeuro ds002034)
+  url: https://openneuro.org/datasets/ds002034
+  identifier: openneuro:ds002034
+  subjects: 14
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: real-time EEG feedback on alpha power lateralisation
 interop:
   bids_task: covertattention
 notes: 'Lead: R0937 (Jensen & Mazaheri 2010, Front Hum Neurosci 4:186; read in S2A24): "The modulation of the posterior alpha

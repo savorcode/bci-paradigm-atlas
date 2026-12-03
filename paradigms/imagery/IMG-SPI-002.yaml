@@ -13,6 +13,7 @@ bci_category:
 - active
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - mental_imagery
 - visual
@@ -40,6 +41,78 @@ first_source:
 datasets:
 - name: Thinking out loud, an open-access EEG-based BCI dataset for inner speech recognition
   subjects: 10
+- name: Pressel2016 (MOABB)
+  url: https://doi.org/10.1117/12.2255697
+  identifier: moabb:Pressel2016
+  subjects: 15
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: imagined Spanish vowels and command words (arriba/abajo/adelante/...)
+- name: Inner Speech (OpenNeuro ds003626)
+  url: https://openneuro.org/datasets/ds003626
+  identifier: openneuro:ds003626
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: inner speech EEG
+- name: Bimodal dataset on Inner speech (OpenNeuro ds004196)
+  url: https://openneuro.org/datasets/ds004196
+  identifier: openneuro:ds004196
+  subjects: 4
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: bimodal inner speech dataset
+- name: Simultaneous EEG and fNIRS recordings for semantic decoding of imagined animals and tools (OpenNeuro ds004514)
+  url: https://openneuro.org/datasets/ds004514
+  identifier: openneuro:ds004514
+  subjects: 12
+  recording_modality:
+  - EEG
+  - fNIRS
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: semantic decoding of imagined animals and tools
+- name: EEG recordings for semantic decoding of imagined animals and tools during auditory imag... (OpenNeuro ds004517)
+  url: https://openneuro.org/datasets/ds004517
+  identifier: openneuro:ds004517
+  subjects: 7
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: imagined animals and tools during auditory imagery
+- name: 'ArEEG: Arabic Inner Speech EEG dataset (OpenNeuro ds005262)'
+  url: https://openneuro.org/datasets/ds005262
+  identifier: openneuro:ds005262
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: ArEEG Arabic inner speech
+- name: Synchronous EEG and fMRI dataset on inner speech (OpenNeuro ds006033)
+  url: https://openneuro.org/datasets/ds006033
+  identifier: openneuro:ds006033
+  subjects: 3
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: synchronous EEG-fMRI inner speech
 interop:
   bids_task: innerspeech
 notes: >-

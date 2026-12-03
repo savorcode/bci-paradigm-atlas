@@ -13,6 +13,14 @@ recording_modality:
 signature:
   frequency_hz: motion reversal frequency and harmonics
   topography: occipital / occipito-parietal
+  window_ms: stimulation epoch
+  electrodes:
+  - Oz
+  - O1
+  - O2
+  - POz
+  - PO3
+  - PO4
 description:
   en: Steady-state response of motion-sensitive visual cortex to periodic motion stimuli (oscillating, expanding-contracting
     or moving patterns) at the motion frequency, obtained with little luminance flicker.

@@ -75,6 +75,27 @@ variants:
   note: Turn-taking studied in one participant answering recorded quiz questions, with the answer either available early
     or only at the end of the question; EEG locks to the point where the answer can be planned. Not a hyperscanning design;
     may warrant its own serial number (criteria 1;3) once its protocol is checked.
+datasets:
+- name: Brain activity during reciprocal social interaction investigated using conversational r... (OpenNeuro ds001740)
+  url: https://openneuro.org/datasets/ds001740
+  identifier: openneuro:ds001740
+  subjects: 27
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: reciprocal social interaction with conversational hyperscanning
+- name: Natural Dialogue fMRI Dataset (OpenNeuro ds004669)
+  url: https://openneuro.org/datasets/ds004669
+  identifier: openneuro:ds004669
+  subjects: 8
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: natural dialogue fMRI
 interop:
   bids_task: dialogue
 notes: 'Sources: Jiang et al. 2012 (first_source; 10 pairs, ETG-4000 fNIRS, 20 channels over left frontal, temporal and

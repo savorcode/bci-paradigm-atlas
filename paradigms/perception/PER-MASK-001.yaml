@@ -44,6 +44,17 @@ first_source:
   pmid: '17896866'
   year: 2007
   verified: false
+datasets:
+- name: 'EEG data during three near-threshold visual detection tasks: a no-cue task, a noninform... (OpenNeuro ds006171)'
+  url: https://openneuro.org/datasets/ds006171
+  identifier: openneuro:ds006171
+  subjects: 55
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: near-threshold visual detection tasks
 interop:
   bids_task: masking
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_visual_masking.html. Leads used: R0359, R0254, R0277,

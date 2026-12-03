@@ -43,6 +43,26 @@ first_source:
   pmid: '3277066'
   year: 1988
   verified: false
+datasets:
+- name: A test-retest fMRI dataset for motor, language and spatial attention functions. (OpenNeuro ds000114)
+  url: https://openneuro.org/datasets/ds000114
+  identifier: openneuro:ds000114
+  subjects: 10
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: 'test-retest battery: covert verb generation, finger tapping, line bisection'
+- name: BOLD Verb Generation (OpenNeuro ds003145)
+  url: https://openneuro.org/datasets/ds003145
+  identifier: openneuro:ds003145
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: BOLD verb generation
 interop:
   bids_task: verbgeneration
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_verb_generation.html. Leads: R0082, R0117, R0150, R0350,

@@ -14,6 +14,11 @@ signature:
   latency_ms: ~150-250
   polarity: negative
   topography: fronto-central
+  window_ms: 150-250
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
 description:
   en: Negative difference wave elicited when a complex sound is heard as two concurrent auditory objects (for example with
     a mistuned harmonic), present also when the sounds are ignored.

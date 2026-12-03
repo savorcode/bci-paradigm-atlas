@@ -42,6 +42,17 @@ first_source:
   doi: 10.1016/j.neulet.2014.06.017
   year: 2014
   verified: false
+datasets:
+- name: Perturbed beam-walking task (OpenNeuro ds003739)
+  url: https://openneuro.org/datasets/ds003739
+  identifier: openneuro:ds003739
+  subjects: 30
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: perturbed beam walking
 interop:
   bids_task: balanceperturbation
 notes: >-

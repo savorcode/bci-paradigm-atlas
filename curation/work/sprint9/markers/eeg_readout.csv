@@ -1,0 +1,101 @@
+marker_id,window_ms,electrodes,note
+MK.ABR,1-10,Cz,vertex referenced to ipsilateral mastoid or earlobe
+MK.ASSR,stimulation epoch,Fz;FCz;Cz,spectral estimate over the whole modulated-sound epoch
+MK.AV_interaction_ERP,40-200,Oz;O1;O2;PO7;PO8;Cz,audiovisual minus sum of unimodal responses
+MK.CDA,300-1000,P7;P8;PO7;PO8;O1;O2,contralateral minus ipsilateral during retention
+MK.CNV,last 500 ms before S2,Cz;FCz;Fz,late CNV; the S1-S2 interval sets the absolute window
+MK.CPS,300-700,Cz;CPz;Pz,relative to prosodic boundary offset
+MK.DBS_cortical_EP,1-100,Fz;FCz;Cz;C3;C4,ipsilateral to the stimulated hemisphere
+MK.DMN_connectivity,,,"haemodynamic connectivity; no scalp window or electrodes"
+MK.Dm,400-800,Fz;Cz;Pz,subsequent-memory difference at encoding
+MK.EPN,200-300,PO7;PO8;O1;O2;P7;P8,
+MK.ERAN,150-250,Fz;F3;F4;FC3;FC4,
+MK.ErrP,200-500,FCz;Cz;Fz,after erroneous feedback
+MK.FFR,stimulus duration,Cz,vertex referenced to earlobes; spectral estimate at the fundamental
+MK.FN400,300-500,Fz;FC1;FC2;F3;F4,
+MK.FPAS_oddball,stimulation epoch,Fz;FCz;Cz;T7;T8,spectral estimate at the oddball frequency
+MK.FPVS_oddball,stimulation epoch,PO8;P8;PO7;P7;O1;O2,spectral estimate at the oddball frequency
+MK.FRN,200-350,FCz;Fz;Cz,after feedback onset
+MK.FRP,50-250,Oz;O1;O2;POz,relative to fixation onset
+MK.GEP,100-800,Cz;Pz,P1 about 150 ms and N1/P2 up to about 800 ms after taste onset
+MK.HEP,200-600,Fz;FCz;Cz;F3;F4,relative to the R-peak
+MK.ISC,,,"between-participant correlation of continuous responses; no fixed window or electrodes"
+MK.LEP,150-400,Cz;FCz,N2 about 200-260 ms and P2 about 300-400 ms
+MK.LRP,-800-0,C3;C4,response-locked; stimulus-locked analyses use 200-600 ms
+MK.LPP,300-1000,Pz;CPz;Cz;P3;P4,sustained; often extended to stimulus offset
+MK.MLR,10-80,Cz;FCz,
+MK.MMN,100-250,Fz;FCz;Cz,deviant minus standard; polarity reversal at mastoids
+MK.N140_somatosensory,120-160,FCz;Cz;C3;C4,
+MK.N170,130-200,P7;P8;PO7;PO8,
+MK.N1_auditory,80-120,Fz;FCz;Cz,
+MK.N1_visual,150-200,PO7;PO8;O1;O2;P7;P8,
+MK.N2_frontocentral,200-350,FCz;Fz;Cz,
+MK.N2_posterior,200-300,PO7;PO8;O1;O2,
+MK.N300_prospective,300-500,O1;O2;PO7;PO8;Pz,
+MK.N400,250-500,Cz;CPz;Pz;C3;C4,
+MK.N450,350-500,FCz;Cz;Fz,
+MK.NoGo_P3,300-500,FCz;Cz;Fz,after NoGo or stop-signal onset
+MK.OERP,300-800,Cz;Pz;CPz,olfactory N1 about 300-400 ms and P2 up to about 800 ms
+MK.ORN,150-250,Fz;FCz;Cz,
+MK.P1_visual,80-130,O1;O2;Oz;PO7;PO8,
+MK.P2_auditory,150-250,Fz;FCz;Cz,
+MK.P2_visual,150-250,Fz;FCz;Cz,
+MK.P2p_numerical_distance,200-300,P4;P8;PO8;Pz,
+MK.P3a,250-350,Fz;FCz;Cz,
+MK.P3b,300-600,Pz;CPz;Cz;P3;P4,
+MK.P600,500-900,Pz;CPz;P3;P4;Cz,
+MK.Pe,200-500,Pz;CPz;Cz,response-locked
+MK.RREP,50-400,Cz;C3;C4;Pz,P1 about 50 ms to P3 about 300-400 ms after occlusion
+MK.SPN,250-1000,O1;O2;PO7;PO8;Oz,sustained
+MK.SSEP_beat,stimulation epoch,Fz;FCz;Cz,spectral estimate at beat and metre frequencies
+MK.SSEP_nociceptive,stimulation epoch,Cz;FCz;C3;C4,spectral estimate at the stimulation frequency
+MK.SSMVEP,stimulation epoch,Oz;O1;O2;POz;PO3;PO4,
+MK.SSSEP,stimulation epoch,CP3;CP4;C3;C4;P3;P4,contralateral to the stimulated side
+MK.SSVEP,stimulation epoch,Oz;O1;O2;POz;PO3;PO4;PO7;PO8,
+MK.TEP,0-300,C3;C4;FC1;FC2;Cz,for motor-cortex stimulation; otherwise electrodes near the coil
+MK.VAN,150-300,PO7;PO8;P7;P8;O1;O2,
+MK.affective_band_power,stimulus epoch,Fp1;Fp2;F3;F4;F7;F8;P3;P4;T7;T8,band power over the stimulus period
+MK.alpha_lateralization,cue-target interval,PO7;PO8;PO3;PO4;O1;O2;P7;P8,contralateral minus ipsilateral
+MK.alpha_posterior,epoch of interest,O1;O2;Oz;PO3;PO4;POz;P3;P4;Pz,
+MK.auditory_spatial_ERP,100-250,Fz;FCz;Cz,
+MK.cVEP,code period,Oz;O1;O2;POz;PO3;PO4;PO7;PO8,template matching over one or more code cycles
+MK.corticokinematic_coherence,movement epoch,C3;C4;CP3;CP4,contralateral to the moving limb
+MK.corticomuscular_coherence,contraction epoch,C3;C4;FC3;FC4;CP3;CP4,contralateral to the contracting muscle
+MK.flash_VEP,30-200,Oz;O1;O2,
+MK.frontal_alpha_anesthesia,epoch of interest,Fz;F3;F4;Fp1;Fp2,
+MK.gamma_power,epoch of interest,Cz;FCz;Pz;Oz;F3;F4,site depends on the task; widespread estimate by default
+MK.interbrain_synchrony,,,"between-brain measure; electrodes follow the paired recordings"
+MK.interhemispheric_coherence,epoch of interest,C3;C4,
+MK.intermodulation,stimulation epoch,Oz;O1;O2;POz,spectral estimate at intermodulation frequencies
+MK.left_anterior_negativity,300-500,F7;F3;FT7;FC5,early variant 100-300 ms
+MK.linguistic_structure_tracking,stimulation epoch,Fz;FCz;Cz;T7;T8,spectral estimate at linguistic-unit rates
+MK.low_freq_kinematics,movement epoch,C3;C4;Cz;CP3;CP4;P3;P4,
+MK.mVEP,150-250,PO7;PO8;O1;O2;P7;P8,
+MK.oERN,200-300,FCz;Fz;Cz,after the observed error
+MK.omission_response,50-250,Fz;FCz;Cz,relative to the expected stimulus onset
+MK.oscillatory_entrainment,stimulation epoch,Oz;O1;O2;Cz;C3;C4,electrodes over the stimulated system (visual or motor)
+MK.parietal_old_new,500-800,P3;Pz;P4;CP3;CPz,
+MK.presaccadic_potential,-200-0,Cz;Pz;CPz;P3;P4,relative to saccade onset
+MK.prestimulus_alpha_phase,-300-0,O1;O2;Oz;POz;PO3;PO4,phase before stimulus onset
+MK.rIFG_beta,0-500,F8;FC6;F4;FT8,after the stop signal
+MK.right_frontal_old_new,600-1500,F4;F8;FC4;F6,
+MK.sleep_spindle,epoch of interest,C3;C4;Cz;F3;F4,
+MK.slow_wave,epoch of interest,Fz;F3;F4;Cz;FCz,
+MK.speech_envelope_tracking,stimulation epoch,Fz;FCz;Cz;T7;T8;C3;C4,
+MK.switch_positivity,300-600,Pz;CPz;P3;P4,after the task cue
+MK.tES_power_aftereffect,post-stimulation rest,Cz;Pz;Oz;F3;F4,electrodes near the stimulated site
+MK.theta_drowsiness,epoch of interest,Cz;Fz;Pz;C3;C4,
+MK.vMMN,150-350,O1;O2;PO7;PO8;Oz,
+MK.CPP,200-800,Pz;CPz;P1;P2,"build-up from ~200 ms after evidence onset to the response; response-locked window -300-0 ms"
+MK.ERN,0-100,FCz;Fz;Cz,"response-locked; peak 50-100 ms after an erroneous response"
+MK.MRCP,-2000-0,Cz;C1;C2;C3;C4,"movement-locked; readiness potential from -2000 ms, lateralised negative slope from -500 ms"
+MK.N2pc,180-300,PO7;PO8;P7;P8,"contralateral minus ipsilateral difference"
+MK.P100_PRVEP,80-130,Oz;O1;O2,"pattern-reversal VEP, referenced to Fz"
+MK.P50_gating,40-80,Cz;FCz,"S2/S1 amplitude ratio in a paired-click design"
+MK.Pd,100-300,PO7;PO8,"contralateral minus ipsilateral positivity to a distractor"
+MK.SCP,500-5000,Cz;FCz;CPz,"DC-coupled or long time-constant recording; window follows the feedback interval"
+MK.SEP_N20,15-25,CP3;CP4;C3;C4,"contralateral to the stimulated median nerve, referenced to Fz"
+MK.SMR_ERD,500-4000,C3;C4;Cz;FC3;FC4;CP3;CP4,"mu 8-13 Hz and beta 15-30 Hz power decrease relative to a pre-cue baseline, from ~0.5 s after the cue; beta rebound after task end"
+MK.frontal_alpha_asymmetry,0-60000,F4;F3;F8;F7,"8-13 Hz power, ln(right) - ln(left) over epochs of 1-2 s across resting or stimulation blocks"
+MK.frontal_midline_theta,200-2000,Fz;FCz;AFz,"4-8 Hz power increase during task engagement; window follows the task interval"
+MK.perturbation_N1,100-200,Cz;FCz,"locked to perturbation onset"

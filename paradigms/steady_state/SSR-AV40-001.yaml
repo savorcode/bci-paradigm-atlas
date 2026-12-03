@@ -43,6 +43,27 @@ first_source:
   doi: 10.1002/trc2.12178
   year: 2021
   verified: false
+datasets:
+- name: Multisensory Gamma Entrainment (OpenNeuro ds003805)
+  url: https://openneuro.org/datasets/ds003805
+  identifier: openneuro:ds003805
+  subjects: 1
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: multisensory gamma entrainment
+- name: MultisensoryFlickerHealthyYoungAdults_AllSubjectsRawData (OpenNeuro ds006222)
+  url: https://openneuro.org/datasets/ds006222
+  identifier: openneuro:ds006222
+  subjects: 69
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: multisensory flicker in healthy young adults
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

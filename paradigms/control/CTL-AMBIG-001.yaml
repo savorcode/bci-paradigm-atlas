@@ -41,6 +41,47 @@ first_source:
   doi: 10.1126/science.1115327
   year: 2005
   verified: false
+datasets:
+- name: Neuroanatomical correlates of approach-avoidance conflict (fMRI) (OpenNeuro ds001814)
+  url: https://openneuro.org/datasets/ds001814
+  identifier: openneuro:ds001814
+  subjects: 36
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: approach-avoidance conflict
+- name: Social Decision-Making Risky Choice Task Dataset (OpenNeuro ds001883)
+  url: https://openneuro.org/datasets/ds001883
+  identifier: openneuro:ds001883
+  subjects: 21
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: social decision-making risky choice task
+- name: Probability Decision-making Task with ambiguity (OpenNeuro ds004917)
+  url: https://openneuro.org/datasets/ds004917
+  identifier: openneuro:ds004917
+  subjects: 53
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: probability decision making with ambiguity
+- name: 'Skewed Gambling Task: Deconstructing neural predictors of risky choice (OpenNeuro ds006105)'
+  url: https://openneuro.org/datasets/ds006105
+  identifier: openneuro:ds006105
+  subjects: 75
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: skewed gambling task
 interop:
   bids_task: ambiguity
 notes: 'Leads used: S_HSU2005 (search: https://neuroecon.berkeley.edu/papers/papers_files/Hsu_Science_2005.html). first_source

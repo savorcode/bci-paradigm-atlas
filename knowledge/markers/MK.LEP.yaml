@@ -13,6 +13,11 @@ recording_modality:
 signature:
   polarity: vertex negative (N2) followed by positive (P2)
   topography: vertex maximum for N2-P2
+  window_ms: 150-400
+  electrodes:
+  - Cz
+  - FCz
+  latency_ms: 150-400
 description:
   en: Evoked potentials to brief radiant heat pulses that selectively activate skin nociceptors, dominated by a vertex negative-positive
     N2-P2 complex preceded by a smaller lateralised N1.
@@ -98,9 +103,7 @@ indexes:
     year: 2009
     verified: false
   note: Same group; consistent findings across experiments and modalities.
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): N2 about 200-260 ms and P2 about 300-400 ms.'
 status: draft
 contributors:
 - curator_a

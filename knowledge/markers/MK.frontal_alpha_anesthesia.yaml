@@ -12,6 +12,13 @@ recording_modality:
 signature:
   frequency_hz: 8-12
   topography: frontal (shift of alpha power from occipital to frontal sites)
+  window_ms: epoch of interest
+  electrodes:
+  - Fz
+  - F3
+  - F4
+  - Fp1
+  - Fp2
 description:
   en: Coherent frontal alpha oscillations that appear as GABAergic anaesthetics such as propofol induce unconsciousness, while
     occipital alpha decreases. The pattern reverses on emergence.

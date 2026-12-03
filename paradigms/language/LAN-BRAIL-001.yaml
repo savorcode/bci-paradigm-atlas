@@ -42,6 +42,27 @@ first_source:
   doi: 10.1038/380526a0
   year: 1996
   verified: false
+datasets:
+- name: Braille letters - EEG (OpenNeuro ds004951)
+  url: https://openneuro.org/datasets/ds004951
+  identifier: openneuro:ds004951
+  subjects: 11
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: Braille letters EEG
+- name: Braille letters - fMRI (OpenNeuro ds004956)
+  url: https://openneuro.org/datasets/ds004956
+  identifier: openneuro:ds004956
+  subjects: 15
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: Braille letters fMRI
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

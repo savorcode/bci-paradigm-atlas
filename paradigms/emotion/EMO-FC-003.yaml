@@ -41,6 +41,17 @@ first_source:
   pmid: '15363399'
   year: 2004
   verified: false
+datasets:
+- name: Mental Imagery-based Fear Extinction (OpenNeuro ds004407)
+  url: https://openneuro.org/datasets/ds004407
+  identifier: openneuro:ds004407
+  subjects: 28
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: mental imagery-based fear extinction
 notes: 'Lead refs: R0276 [key_reference] (provisional first_source: earliest lead in literature.csv with a separate-day extinction
   test, origin not confirmed), R0933 [method] (frontomedial theta during extinction recall, EEG), R0413 [key_reference]. MK.frontal_midline_theta
   (pkg B owner) used for R0933. New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint

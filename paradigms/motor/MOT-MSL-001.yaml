@@ -49,6 +49,27 @@ first_source:
   pmid: '9448252'
   year: 1998
   verified: false
+datasets:
+- name: Motor sequence learning (OpenNeuro ds002776)
+  url: https://openneuro.org/datasets/ds002776
+  identifier: openneuro:ds002776
+  subjects: 26
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: motor sequence learning
+- name: Finger sequence planning (OpenNeuro ds003684)
+  url: https://openneuro.org/datasets/ds003684
+  identifier: openneuro:ds003684
+  subjects: 22
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: finger sequence planning
 interop:
   bids_task: motorsequence
 notes: >-

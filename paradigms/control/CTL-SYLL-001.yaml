@@ -40,6 +40,37 @@ first_source:
   doi: 10.1006/nimg.2000.0636
   year: 2000
   verified: false
+datasets:
+- name: Brain Development of Deductive Reasoning (OpenNeuro ds002886)
+  url: https://openneuro.org/datasets/ds002886
+  identifier: openneuro:ds002886
+  subjects: 56
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: deductive reasoning development
+- name: Brain Correlates of Deductive Reasoning in Adults (OpenNeuro ds003076)
+  url: https://openneuro.org/datasets/ds003076
+  identifier: openneuro:ds003076
+  subjects: 17
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: deductive reasoning in adults
+- name: Logical reasoning study (OpenNeuro ds003483)
+  url: https://openneuro.org/datasets/ds003483
+  identifier: openneuro:ds003483
+  subjects: 21
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: logical reasoning
 interop:
   bids_task: syllogism
 notes: 'Leads used: S_GOEL2000 (search: https://montilab.psych.ucla.edu/wp-content/uploads/sites/49/2015/11/Monti_etal_07_Deductive_Inference_NeuroImage_withAppendix.pdf);

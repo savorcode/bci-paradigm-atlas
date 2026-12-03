@@ -44,6 +44,128 @@ first_source:
   pmid: '15016991'
   year: 2004
   verified: false
+datasets:
+- name: Forrest Gump (OpenNeuro ds000113)
+  url: https://openneuro.org/datasets/ds000113
+  identifier: openneuro:ds000113
+  subjects: 37
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Forrest Gump audio-movie (studyforrest)
+- name: MRI data of 3-12 year old children and adults during viewing of a short animated film (OpenNeuro ds000228)
+  url: https://openneuro.org/datasets/ds000228
+  identifier: openneuro:ds000228
+  subjects: 155
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: children and adults viewing a short animated film
+- name: Neural responses to naturalistic clips of behaving animals in two different task contexts (OpenNeuro ds000233)
+  url: https://openneuro.org/datasets/ds000233
+  identifier: openneuro:ds000233
+  subjects: 12
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: naturalistic clips of behaving animals
+- name: Naturalistic Neuroimaging Database (OpenNeuro ds002837)
+  url: https://openneuro.org/datasets/ds002837
+  identifier: openneuro:ds002837
+  subjects: 86
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Naturalistic Neuroimaging Database (full-length films)
+- name: An fMRI dataset in response to "The Grand Budapest Hotel", a socially-rich, naturalisti... (OpenNeuro ds003017)
+  url: https://openneuro.org/datasets/ds003017
+  identifier: openneuro:ds003017
+  subjects: 25
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: The Grand Budapest Hotel naturalistic viewing
+- name: Behavioral, physiological, and neural signatures of surprise during naturalistic sports... (OpenNeuro ds003338)
+  url: https://openneuro.org/datasets/ds003338
+  identifier: openneuro:ds003338
+  subjects: 20
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: surprise during naturalistic sports viewing
+- name: ForrestGump-MEG (OpenNeuro ds003633)
+  url: https://openneuro.org/datasets/ds003633
+  identifier: openneuro:ds003633
+  subjects: 12
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: ForrestGump-MEG
+- name: Open multimodal iEEG-fMRI dataset from naturalistic stimulation with a short audiovisua... (OpenNeuro ds003688)
+  url: https://openneuro.org/datasets/ds003688
+  identifier: openneuro:ds003688
+  subjects: 63
+  recording_modality:
+  - fMRI
+  - ECoG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: iEEG-fMRI naturalistic audiovisual film
+- name: Music Genre fMRI Dataset (OpenNeuro ds003720)
+  url: https://openneuro.org/datasets/ds003720
+  identifier: openneuro:ds003720
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: music genre fMRI
+- name: A large-scale fMRI dataset for human action recognition (OpenNeuro ds004488)
+  url: https://openneuro.org/datasets/ds004488
+  identifier: openneuro:ds004488
+  subjects: 30
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: human action recognition videos
+- name: Modeling short visual events through the BOLD Moments video fMRI dataset and metadata. (OpenNeuro ds005165)
+  url: https://openneuro.org/datasets/ds005165
+  identifier: openneuro:ds005165
+  subjects: 10
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: BOLD Moments short videos
+- name: Naturalistic fMRI and MEG recordings during viewing of a reality TV show (OpenNeuro ds005346)
+  url: https://openneuro.org/datasets/ds005346
+  identifier: openneuro:ds005346
+  subjects: 60
+  recording_modality:
+  - fMRI
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: reality TV show viewing
 interop:
   bids_task: movie
 notes: 'Leads used: R0323, R0410, R0441, R0511, R0780, R0824. first_source found by search in this sprint (SA46), not from

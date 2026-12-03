@@ -12,6 +12,14 @@ recording_modality:
 - MEG
 signature:
   frequency_hz: 30-100
+  window_ms: epoch of interest
+  electrodes:
+  - Cz
+  - FCz
+  - Pz
+  - Oz
+  - F3
+  - F4
 description:
   en: >-
     Power in the gamma frequency band measured non-invasively with EEG or MEG, typically as induced activity relative
@@ -20,7 +28,8 @@ description:
   zh: 用 EEG 或 MEG 无创测得的 γ 频段功率，通常以相对基线的诱发活动表示。在工作记忆任务中，延迟期 γ 功率随记忆内容和负荷而增加；与颅内高 γ 活动（MK.high_gamma）相区分。
 notes: >-
   First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
-  checking; generators and indexes will be added in the second pass.
+  checking; generators and indexes will be added in the second pass. Scalp read-out window and electrodes (D-088,
+  2026-12-03): site depends on the task; widespread estimate by default.
 status: draft
 contributors:
 - maintainer

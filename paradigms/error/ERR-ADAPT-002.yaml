@@ -11,6 +11,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - visual
 - motor_execution
@@ -41,6 +42,17 @@ first_source:
   doi: 10.1101/262576
   year: 2018
   verified: false
+datasets:
+- name: Visuomotor Rotation Learning and Reward-based motor learning (OpenNeuro ds005598)
+  url: https://openneuro.org/datasets/ds005598
+  identifier: openneuro:ds005598
+  subjects: 46
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: reward-based motor learning in the same dataset
 interop:
   bids_task: rewardreach
 notes: 'Leads used: R1001 (reward learning task with binary feedback contrasted with a visuomotor rotation task; FRN in reward

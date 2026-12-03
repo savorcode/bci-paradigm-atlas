@@ -13,6 +13,13 @@ signature:
   latency_ms: 300-500
   polarity: more positive for old than for new items (reduced negativity)
   topography: mid-frontal
+  window_ms: 300-500
+  electrodes:
+  - Fz
+  - FC1
+  - FC2
+  - F3
+  - F4
 description:
   en: Recognition-memory ERP effect in which studied items elicit a less negative frontal deflection than new items. It is
     commonly associated with familiarity-based recognition, although a relation to conceptual priming has also been proposed.

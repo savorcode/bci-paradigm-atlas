@@ -45,6 +45,27 @@ first_source:
   pmid: '10875899'
   year: 2000
   verified: false
+datasets:
+- name: Monetary Incentive Delay task (OpenNeuro ds003858)
+  url: https://openneuro.org/datasets/ds003858
+  identifier: openneuro:ds003858
+  subjects: 12
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: monetary incentive delay task
+- name: Monetary Incentive Delay task - structural and functional images of 37 men; study of as... (OpenNeuro ds005479)
+  url: https://openneuro.org/datasets/ds005479
+  identifier: openneuro:ds005479
+  subjects: 37
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: monetary incentive delay task (37 men)
 interop:
   bids_task: mid
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_monetary_incentive_delay.html ; https://www.hedtags.org/hed-task/tasks/hedtsk_social_incentive_delay.html

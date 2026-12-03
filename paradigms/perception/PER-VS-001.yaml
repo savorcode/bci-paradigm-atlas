@@ -16,6 +16,7 @@ bci_category:
 recording_modality:
 - EEG
 - MEG
+- fMRI
 stimulus_modality:
 - visual
 markers:
@@ -40,6 +41,28 @@ first_source:
   pmid: '7351125'
   year: 1980
   verified: false
+datasets:
+- name: ErpCore2021_N2pc (MOABB)
+  url: https://doi.org/10.1016/j.neuroimage.2020.117465
+  identifier: moabb:ErpCore2021_N2pc
+  subjects: 40
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: ERP CORE simple visual search (N2pc)
+- name: Target processing in overt serial visual search involves the dorsal attention network:... (OpenNeuro ds003470)
+  url: https://openneuro.org/datasets/ds003470
+  identifier: openneuro:ds003470
+  subjects: 22
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: overt serial visual search
 interop:
   bids_task: visualsearch
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_visual_search.html. Leads used: R0047, R0167, R0178,

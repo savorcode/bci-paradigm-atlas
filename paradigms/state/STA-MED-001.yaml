@@ -13,6 +13,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - cognitive_task
 - resting_state
@@ -40,6 +41,47 @@ first_source:
   doi: 10.1111/j.1440-1819.1966.tb02646.x
   year: 1966
   verified: false
+datasets:
+- name: EEG meditation study (OpenNeuro ds001787)
+  url: https://openneuro.org/datasets/ds001787
+  identifier: openneuro:ds001787
+  subjects: 24
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: EEG meditation study
+- name: 'The Effect of Buddhism Derived Loving Kindness Meditation on Modulating EEG: Long-term... (OpenNeuro ds003816)'
+  url: https://openneuro.org/datasets/ds003816
+  identifier: openneuro:ds003816
+  subjects: 37
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: loving-kindness meditation EEG
+- name: Meditation vs thinking task (OpenNeuro ds003969)
+  url: https://openneuro.org/datasets/ds003969
+  identifier: openneuro:ds003969
+  subjects: 98
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: meditation vs thinking task
+- name: MBSR (OpenNeuro ds005016)
+  url: https://openneuro.org/datasets/ds005016
+  identifier: openneuro:ds005016
+  subjects: 147
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: MBSR
 interop:
   bids_task: meditation
 notes: 'Lead refs (curation/literature.csv): R0368 [other], R0369 [other]. Sources found by curator_e (curation/work/pkg_E/search_log.md):

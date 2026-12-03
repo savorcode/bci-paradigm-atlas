@@ -42,6 +42,27 @@ first_source:
   pmid: '23426266'
   year: 2013
   verified: false
+datasets:
+- name: 'Speech disfluencies: Neurophysiological aspect in normal population (OpenNeuro ds003469)'
+  url: https://openneuro.org/datasets/ds003469
+  identifier: openneuro:ds003469
+  subjects: 81
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: speech disfluencies
+- name: EEG dataset for speech decoding (OpenNeuro ds006104)
+  url: https://openneuro.org/datasets/ds006104
+  identifier: openneuro:ds006104
+  subjects: 24
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: speech decoding EEG
 interop:
   bids_task: speechproduction
 notes: 'Leads: R0838, R0839, R0850, R0857, R0941, R1013 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv).

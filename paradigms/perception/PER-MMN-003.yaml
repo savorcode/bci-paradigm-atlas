@@ -53,6 +53,26 @@ first_source:
   pmid: '14706481'
   year: 2004
   verified: false
+datasets:
+- name: Magnetoencephalographic (MEG) Pitch and Duration Mismatch Negativity (MMN) in First-Epi... (OpenNeuro ds004837)
+  url: https://openneuro.org/datasets/ds004837
+  identifier: openneuro:ds004837
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: pitch and duration MMN in first-episode psychosis
+- name: Auditory oddball comparison (Optimum-1, Learning-oddball, and the local–global paradigm) (OpenNeuro ds005429)
+  url: https://openneuro.org/datasets/ds005429
+  identifier: openneuro:ds005429
+  subjects: 15
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Optimum-1, learning oddball and local-global comparison
 interop:
   bids_task: mmn
 notes: 'Lead: web search S2A18 [=R1275], QxMD record of PubMed 14706481 (S2A19): title, journal and date read; abstract mentions

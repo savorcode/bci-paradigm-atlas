@@ -15,6 +15,7 @@ bci_category:
 recording_modality:
 - other
 - EEG
+- fMRI
 stimulus_modality:
 - electrical_stimulation
 markers:
@@ -45,6 +46,17 @@ first_source:
   doi: 10.1002/ana.25234
   year: 2018
   verified: false
+datasets:
+- name: 'Human es-fMRI Resource: Concurrent deep-brain stimulation and whole-brain functional MRI (OpenNeuro ds002799)'
+  url: https://openneuro.org/datasets/ds002799
+  identifier: openneuro:ds002799
+  subjects: 26
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: concurrent deep-brain stimulation and whole-brain fMRI (es-fMRI)
 interop:
   bids_task: dbsep
 notes: >-

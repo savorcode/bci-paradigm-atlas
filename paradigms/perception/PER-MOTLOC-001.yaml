@@ -12,6 +12,7 @@ bci_category:
 recording_modality:
 - PET
 - fMRI
+- MEG
 stimulus_modality:
 - visual
 markers:
@@ -40,6 +41,17 @@ first_source:
   doi: 10.1523/JNEUROSCI.11-03-00641.1991
   year: 1991
   verified: false
+datasets:
+- name: NeuroSpin hMT+ Localizer DATA (MEG & aMRI) (OpenNeuro ds003392)
+  url: https://openneuro.org/datasets/ds003392
+  identifier: openneuro:ds003392
+  subjects: 12
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: hMT+ localiser (MEG)
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

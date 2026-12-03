@@ -14,6 +14,11 @@ recording_modality:
 signature:
   frequency_hz: 4-8
   topography: frontal midline (Fz), medial frontal cortex
+  window_ms: 200-2000
+  electrodes:
+  - Fz
+  - FCz
+  - AFz
 description:
   en: Increase of 4-8 Hz power over frontal midline sites during sustained mental effort, such as mental arithmetic, working
     memory load and cognitive control.
@@ -117,10 +122,7 @@ indexes:
     year: 1999
     verified: false
   note: Both studies from one group.
-notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Distinct from
-  MK.theta_drowsiness (D-028). Generators and indexes to be added in the second pass. Sprint 4 (2026-10-12, curator_c): generators
-  and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified:
-  false pending full-text check.'
+notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Distinct from MK.theta_drowsiness (D-028). Generators and indexes to be added in the second pass. Sprint 4 (2026-10-12, curator_c): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): 4-8 Hz power increase during task engagement; window follows the task interval.'
 status: draft
 contributors:
 - maintainer

@@ -40,6 +40,27 @@ first_source:
   doi: 10.1038/nn1728
   year: 2006
   verified: false
+datasets:
+- name: An fMRI Dataset on Social Reward Processing and Decision Making in Younger and Older Ad... (OpenNeuro ds003745)
+  url: https://openneuro.org/datasets/ds003745
+  identifier: openneuro:ds003745
+  subjects: 50
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: social reward processing and decision making across age
+- name: An fMRI dataset of social and nonsocial reward processing in young adults (OpenNeuro ds004920)
+  url: https://openneuro.org/datasets/ds004920
+  identifier: openneuro:ds004920
+  subjects: 59
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: social and non-social reward
 interop:
   bids_task: socialfeedback
 notes: 'Sources found by curator_e (curation/work/pkg_E/search_log.md): S16 = https://www.nature.com/articles/nn1728. New

@@ -15,6 +15,12 @@ signature:
   latency_ms: 300-600 after task cue
   polarity: positive
   topography: parietal / posterior
+  window_ms: 300-600
+  electrodes:
+  - Pz
+  - CPz
+  - P3
+  - P4
 description:
   en: Positive deflection that is larger after cues signalling a task switch than after cues signalling a task repetition.
     It is associated with advance reconfiguration of the task set.
@@ -58,10 +64,7 @@ indexes:
     year: 2010
     verified: false
   note: Nicholson 2005, Jamadar 2010; Karayanidis 2010 reviews consistent reports from several laboratories.
-notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes
-  not yet written. Used by (registry): CTL-SW-001. Sprint 5 (2026-10-14, curator G): generators and indexes curated; every
-  DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_G/); verified: false pending full-text
-  check.'
+notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes not yet written. Used by (registry): CTL-SW-001. Sprint 5 (2026-10-14, curator G): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_G/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): after the task cue.'
 status: draft
 contributors:
 - maintainer

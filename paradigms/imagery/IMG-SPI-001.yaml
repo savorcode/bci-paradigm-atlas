@@ -47,6 +47,18 @@ first_source:
   doi: 10.1016/j.neunet.2009.05.008
   year: 2009
   verified: false
+datasets:
+- name: Nguyen2017_V (MOABB)
+  url: https://doi.org/10.1088/1741-2552/aa8235
+  identifier: moabb:Nguyen2017_V
+  subjects: 8
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: imagined vowels /a/, /i/, /u/
 interop:
   bids_task: innerspeech
 notes: >-

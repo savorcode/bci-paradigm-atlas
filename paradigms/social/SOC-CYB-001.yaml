@@ -40,6 +40,17 @@ first_source:
   doi: 10.1037/0022-3514.79.5.748
   year: 2000
   verified: false
+datasets:
+- name: EUPD Cyberball (OpenNeuro ds000214)
+  url: https://openneuro.org/datasets/ds000214
+  identifier: openneuro:ds000214
+  subjects: 36
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Cyberball social exclusion
 interop:
   bids_task: cyberball
 notes: 'Sources found by curator_e (curation/work/pkg_E/search_log.md): S01 = https://pubmed.ncbi.nlm.nih.gov/14551436/; S01b

@@ -14,6 +14,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - visual
 markers:
@@ -45,6 +46,35 @@ first_source:
   pmid: '9384378'
   year: 1997
   verified: false
+datasets:
+- name: 'Visual working memory: Study one Task fMRI and Behavioural response (OpenNeuro ds001634)'
+  url: https://openneuro.org/datasets/ds001634
+  identifier: openneuro:ds001634
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: visual working memory study one
+- name: 'Visual working memory: Study two Task fMRI and Behavioural response (OpenNeuro ds001635)'
+  url: https://openneuro.org/datasets/ds001635
+  identifier: openneuro:ds001635
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: visual working memory study two
+- name: Color Change Detection Task (OpenNeuro ds005624)
+  url: https://openneuro.org/datasets/ds005624
+  identifier: openneuro:ds005624
+  subjects: 24
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: colour change detection
 interop:
   bids_task: changedetection
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_change_detection.html. Leads: R0151, R0215, R0282, R0591,

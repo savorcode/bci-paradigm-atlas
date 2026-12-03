@@ -46,6 +46,17 @@ first_source:
   pmid: '19672310'
   year: 2009
   verified: false
+datasets:
+- name: Neural Correlates of Effort-Based Valuation Under Risk (OpenNeuro ds003782)
+  url: https://openneuro.org/datasets/ds003782
+  identifier: openneuro:ds003782
+  subjects: 40
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: effort-based valuation under risk
 interop:
   bids_task: effort
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_effort_based_decision_making.html. Leads used: R0451;

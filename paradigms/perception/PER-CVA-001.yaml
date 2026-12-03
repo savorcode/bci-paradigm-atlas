@@ -39,6 +39,17 @@ first_source:
   doi: 10.1523/JNEUROSCI.0875-06.2006
   year: 2006
   verified: false
+datasets:
+- name: Spatial Attention Decoding using fNIRS During Complex Scene Analysis (OpenNeuro ds004830)
+  url: https://openneuro.org/datasets/ds004830
+  identifier: openneuro:ds004830
+  subjects: 12
+  recording_modality:
+  - fNIRS
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: spatial attention decoding with fNIRS
 interop:
   bids_task: covertattention
 notes: 'Leads used: R0343, R0937. first_source found by search in this sprint (SA48), not from the lead list. first_source

@@ -17,6 +17,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - naturalistic
 - visual
@@ -45,6 +46,47 @@ first_source:
   doi: 10.1080/02699939508408966
   year: 1995
   verified: false
+datasets:
+- name: Neural Processing of Emotional Musical and Nonmusical Stimuli in Depression (OpenNeuro ds000171)
+  url: https://openneuro.org/datasets/ds000171
+  identifier: openneuro:ds000171
+  subjects: 39
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: emotional musical and non-musical stimuli in depression
+- name: Dataset on Emotion with Naturalistic Stimuli (DENS) (OpenNeuro ds003751)
+  url: https://openneuro.org/datasets/ds003751
+  identifier: openneuro:ds003751
+  subjects: 55
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'DENS: emotion with naturalistic stimuli'
+- name: Emo-FilM (OpenNeuro ds004892)
+  url: https://openneuro.org/datasets/ds004892
+  identifier: openneuro:ds004892
+  subjects: 30
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Emo-FilM
+- name: 'EmoEEG-MC: A Multi-Context Emotional EEG Dataset for Cross-Context Emotion Decoding (OpenNeuro ds005540)'
+  url: https://openneuro.org/datasets/ds005540
+  identifier: openneuro:ds005540
+  subjects: 60
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: EmoEEG-MC multi-context emotional EEG
 interop:
   bids_task: emotionfilm
 notes: 'Lead refs (curation/literature.csv): R0853 [method], R0909 [review], R0918 [first_source_candidate], R1036 [method],
