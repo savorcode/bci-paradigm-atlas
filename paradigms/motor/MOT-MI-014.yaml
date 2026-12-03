@@ -11,6 +11,7 @@ bci_category:
 - active
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - mental_imagery
 - visual
@@ -43,6 +44,17 @@ first_source:
   doi: 10.1016/j.cogbrainres.2005.08.014
   year: 2005
   verified: false
+datasets:
+- name: 'The impact of handedness on the neural correlates during kinesthetic motor imagery: a F... (OpenNeuro ds003612)'
+  url: https://openneuro.org/datasets/ds003612
+  identifier: openneuro:ds003612
+  subjects: 50
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: kinesthetic motor imagery and handedness
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

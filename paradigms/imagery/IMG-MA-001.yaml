@@ -14,6 +14,7 @@ bci_category:
 recording_modality:
 - fNIRS
 - EEG
+- fMRI
 stimulus_modality:
 - cognitive_task
 - visual
@@ -46,6 +47,40 @@ datasets:
 - name: Colorado State Keirn & Aunon mental-task EEG data
 - name: >-
     Open Access Dataset for EEG plus NIRS Single-Trial Classification (TU Berlin hybrid EEG+NIRS, MI and MA)
+- name: Shin2017B (MOABB)
+  url: https://doi.org/10.1109/TNSRE.2016.2628057
+  identifier: moabb:Shin2017B
+  subjects: 29
+  sessions: 3
+  recording_modality:
+  - EEG
+  - fNIRS
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: mental subtraction vs rest with simultaneous EEG and fNIRS
+- name: 'fMRI: resting state and arithmetic task (OpenNeuro ds002422)'
+  url: https://openneuro.org/datasets/ds002422
+  identifier: openneuro:ds002422
+  subjects: 46
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: resting state and arithmetic task
+- name: EEG During Mental Arithmetic Tasks (PhysioNet eegmat 1.0.0)
+  url: https://doi.org/10.13026/C2JQ1P
+  identifier: physionet:eegmat
+  subjects: 36
+  sessions: 1
+  recording_modality:
+  - EEG
+  channels: 23
+  source: PhysioNet project page
+  retrieved: '2026-12-03'
+  match: config
+  note: rest followed by serial subtraction of a two-digit from a four-digit number; 23 channels, 10/20, linked-ear reference
 interop:
   bids_task: mentalarithmetic
 notes: >-

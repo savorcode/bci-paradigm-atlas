@@ -16,6 +16,15 @@ recording_modality:
 signature:
   frequency_hz: ~1-8 (delta-theta)
   topography: temporal / fronto-central
+  window_ms: stimulation epoch
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
+  - T7
+  - T8
+  - C3
+  - C4
 description:
   en: Low-frequency cortical activity whose time course follows the amplitude envelope of continuous speech, quantified with
     temporal response functions, stimulus reconstruction or coherence; tracking is stronger for the attended talker.

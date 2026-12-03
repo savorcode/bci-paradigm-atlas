@@ -59,6 +59,17 @@ datasets:
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.Nakanishi2015.html
   identifier: Nakanishi2015
   subjects: 9
+- name: Liu2022EldBETA (MOABB)
+  url: https://doi.org/10.1038/s41597-022-01372-9
+  identifier: moabb:Liu2022EldBETA
+  subjects: 100
+  sessions: 7
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: 9-target joint frequency-phase SSVEP in elderly participants
 variants:
 - name: 12-target JFPM layout (Nakanishi et al. 2015)
   source:

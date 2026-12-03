@@ -42,6 +42,17 @@ first_source:
   doi: 10.1073/pnas.0809667106
   year: 2009
   verified: false
+datasets:
+- name: Auditory oddball comparison (Optimum-1, Learning-oddball, and the local–global paradigm) (OpenNeuro ds005429)
+  url: https://openneuro.org/datasets/ds005429
+  identifier: openneuro:ds005429
+  subjects: 15
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: local-global paradigm in the same dataset
 interop:
   bids_task: localglobal
 notes: 'Leads used: R1006, R1032, R1024. R1006 gives the title of the origin candidate (a talk page); R1032 lists it among

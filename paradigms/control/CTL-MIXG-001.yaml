@@ -46,6 +46,16 @@ datasets:
   url: https://openfmri.org/dataset/ds000005
   identifier: ds000005
   subjects: 16
+- name: NARPS (OpenNeuro ds001734)
+  url: https://openneuro.org/datasets/ds001734
+  identifier: openneuro:ds001734
+  subjects: 108
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: NARPS mixed gambles (108 participants)
 interop:
   bids_task: mixedgambles
 notes: 'Leads used: S_TOM2007 (search: https://www.citedrive.com/en/discovery/the-neural-basis-of-loss-aversion-in-decision-making-under-risk/).

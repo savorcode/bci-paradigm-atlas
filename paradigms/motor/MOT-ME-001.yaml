@@ -55,6 +55,57 @@ datasets:
 - name: PhysioNet EEG Motor Movement/Imagery Dataset (eegmmidb), left/right fist execution runs
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.PhysionetMI.html
   subjects: 109
+- name: GuttmannFlury2025_ME (MOABB)
+  url: https://doi.org/10.1038/s41597-025-04861-9
+  identifier: moabb:GuttmannFlury2025_ME
+  subjects: 31
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand motor execution (multi-paradigm dataset)
+- name: Body Motor (OpenNeuro ds003972)
+  url: https://openneuro.org/datasets/ds003972
+  identifier: openneuro:ds003972
+  subjects: 8
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: body motor task
+- name: Large-scale fMRI dataset for the design of motor-based Brain-Computer Interfaces (OpenNeuro ds005366)
+  url: https://openneuro.org/datasets/ds005366
+  identifier: openneuro:ds005366
+  subjects: 155
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: large-scale fMRI for motor-based BCI design (155 participants)
+- name: CoSpine Database_motor_dataset (OpenNeuro ds005884)
+  url: https://openneuro.org/datasets/ds005884
+  identifier: openneuro:ds005884
+  subjects: 22
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: CoSpine motor dataset
+- name: FRESH Motor Dataset (OpenNeuro ds005963)
+  url: https://openneuro.org/datasets/ds005963
+  identifier: openneuro:ds005963
+  subjects: 10
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: FRESH motor dataset
 interop:
   bids_task: motor
 notes: >-

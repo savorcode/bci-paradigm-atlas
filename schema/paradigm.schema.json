@@ -229,6 +229,41 @@
           "subjects": {
             "type": "integer",
             "minimum": 0
+          },
+          "sessions": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Recording sessions per participant (D-087)."
+          },
+          "recording_modality": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Modalities in the dataset, from taxonomy/recording_modality.yaml (D-087)."
+          },
+          "channels": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Number of recording channels, when stated (D-087)."
+          },
+          "source": {
+            "type": "string",
+            "description": "Where the metadata was read: MOABB, OpenNeuro, PhysioNet, BNCI Horizon, Zenodo, publisher (D-087)."
+          },
+          "retrieved": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+            "description": "Date the metadata was read (D-087)."
+          },
+          "match": {
+            "type": "string",
+            "enum": ["config", "related", "subset", "check"],
+            "description": "How the dataset's task design relates to this paradigm: config = same configuration on the four numbering criteria (reference data); related = same class or neighbouring task, different configuration; subset / check = MOABB class subset or pending manual check (D-087)."
+          },
+          "note": {
+            "type": "string",
+            "description": "English note on how the dataset's design matches this configuration (D-087)."
           }
         }
       }

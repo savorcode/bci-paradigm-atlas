@@ -38,6 +38,16 @@ first_source:
   doi: 10.1126/science.155.3768.1436
   year: 1967
   verified: false
+datasets:
+- name: Auditory and Visual Rhythm Omission EEG (OpenNeuro ds002218)
+  url: https://openneuro.org/datasets/ds002218
+  identifier: openneuro:ds002218
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: auditory and visual rhythm omission EEG
 interop:
   bids_task: omission
 notes: 'Leads used: R0571, R0585, R0792. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).

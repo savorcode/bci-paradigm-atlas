@@ -44,6 +44,17 @@ first_source:
   doi: 10.1016/0013-4694(87)90124-6
   year: 1987
   verified: false
+datasets:
+- name: Essex EEG Movie Memory dataset (OpenNeuro ds006142)
+  url: https://openneuro.org/datasets/ds006142
+  identifier: openneuro:ds006142
+  subjects: 27
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: movie memory EEG
 interop:
   bids_task: subsequentmemory
 notes: 'Leads: R0229, DN04 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). Only lead R0229 (Paller

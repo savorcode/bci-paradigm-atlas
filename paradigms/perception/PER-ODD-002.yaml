@@ -46,6 +46,17 @@ first_source:
   doi: 10.1016/0013-4694(75)90263-1
   year: 1975
   verified: false
+datasets:
+- name: Brainstem fMRI signaling of surprise across different types of deviant stimuli (OpenNeuro ds004808)
+  url: https://openneuro.org/datasets/ds004808
+  identifier: openneuro:ds004808
+  subjects: 24
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: brainstem signalling of surprise to deviants
 interop:
   bids_task: oddball
 notes: 'Leads: R1022 (Wikipedia P3a, fetched in sprint 2, S2A10 [=R1272]: describes the three-stimulus oddball and gives the

@@ -87,6 +87,16 @@ datasets:
   url: https://openneuro.org/datasets/ds004902
   identifier: 10.18112/openneuro.ds004902.v1.0.4
   subjects: 71
+- name: 'The Stockholm Sleepy Brain Study: Effects of Sleep Deprivation on Cognitive and Emotion... (OpenNeuro ds000201)'
+  url: https://openneuro.org/datasets/ds000201
+  identifier: openneuro:ds000201
+  subjects: 86
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'Stockholm Sleepy Brain Study: sleep deprivation vs normal sleep'
 interop:
   bids_task: rest
 notes: 'Sources: Patrick & Gilbert 1896 (first_source; commonly cited as the first experimental study of sleep loss; content

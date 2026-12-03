@@ -20,6 +20,7 @@ stimulus_modality:
 markers:
 - MK.BOLD_oculomotor
 - MK.BOLD_frontoparietal
+- MK.presaccadic_potential
 description:
   en: >-
     While fixating centrally, the participant sees a peripheral target briefly, holds its location in memory during a delay
@@ -55,9 +56,10 @@ interop:
   bids_task: memorysaccade
 notes: >-
   Leads: WS-B2-06 [=R1299], WF-B2-22 (author PDF at cns.nyu.edu: task timing above). Animal origin (D-031 item 2): Gnadt &
-  Andersen 1988 Exp Brain Res 70:216-220 (macaque), cited in the source; earlier human studies probably exist, so first_source
-  is a placeholder for the human version. MK.BOLD_frontoparietal is owned by package A. bibliography corrected (OpenAlex,
-  2026-10-05)
+  Andersen 1988 Exp Brain Res 70:216-220 (macaque), cited in the source; earlier human studies probably exist, so
+  first_source is a placeholder for the human version. MK.BOLD_frontoparietal is owned by package A. bibliography corrected
+  (OpenAlex, 2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.presaccadic_potential - presaccadic potential before
+  the memory-guided saccade.
 status: draft
 contributors:
 - curator_b

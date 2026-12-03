@@ -38,6 +38,17 @@ first_source:
   doi: 10.1037/10020-000
   year: 1939
   verified: false
+datasets:
+- name: 'Effects of Forward and Backward Span Trainings on Working Memory: Evidence from a Rando... (OpenNeuro ds004166)'
+  url: https://openneuro.org/datasets/ds004166
+  identifier: openneuro:ds004166
+  subjects: 60
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: forward and backward span training
 notes: 'New configuration (sprint 2). Leads: R1197 (ERP-compatible digit span backward task, title and PMID only), R1196 (delta/theta
   oscillations during the digit span; direction not visible in the lead). D-043 still open. (R#### = curation/literature.csv;
   DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 1. first_source TBD resolved by bibliographic search

@@ -15,6 +15,7 @@ bci_category:
 recording_modality:
 - EEG
 - MEG
+- fMRI
 stimulus_modality:
 - cognitive_task
 markers:
@@ -41,6 +42,27 @@ first_source:
   pmid: '612350'
   year: 1977
   verified: false
+datasets:
+- name: 'Interoception during aging: The heartbeat detection task (OpenNeuro ds003763)'
+  url: https://openneuro.org/datasets/ds003763
+  identifier: openneuro:ds003763
+  subjects: 62
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: heartbeat detection task across aging
+- name: BrainBeats (OpenNeuro ds004213)
+  url: https://openneuro.org/datasets/ds004213
+  identifier: openneuro:ds004213
+  subjects: 5
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: BrainBeats heartbeat-evoked potentials
 interop:
   bids_task: heartbeat
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_heartbeat_detection.html. Leads used: R0041, R0052, R0647,

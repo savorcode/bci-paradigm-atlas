@@ -16,6 +16,11 @@ signature:
   latency_ms: 200-500 after erroneous feedback (multiphasic)
   polarity: negative-positive-negative sequence
   topography: fronto-central
+  window_ms: 200-500
+  electrodes:
+  - FCz
+  - Cz
+  - Fz
 description:
   en: Event-related potential elicited when an interface or machine produces an outcome that differs from what the user intended
     or expected, recorded time-locked to the erroneous feedback. It is the error signal most commonly decoded on single trials
@@ -72,10 +77,7 @@ indexes:
     doi: 10.3389/fnins.2014.00208
     year: 2014
     verified: false
-notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes
-  not yet written. Used by (registry): ERR-ERRP-001, ERR-OBS-001, ERR-ADAPT-001. Sprint 4 (2026-10-12, curator_c): generators
-  and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified:
-  false pending full-text check.'
+notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes not yet written. Used by (registry): ERR-ERRP-001, ERR-OBS-001, ERR-ADAPT-001. Sprint 4 (2026-10-12, curator_c): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): after erroneous feedback.'
 status: draft
 contributors:
 - maintainer

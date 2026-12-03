@@ -12,6 +12,11 @@ recording_modality:
 signature:
   polarity: negative (contralateral minus ipsilateral)
   topography: C3/C4 over motor cortex
+  window_ms: -800-0
+  electrodes:
+  - C3
+  - C4
+  latency_ms: -800-0
 description:
   en: Difference wave obtained by subtracting activity over the motor cortex ipsilateral to the responding hand from that
     over the contralateral motor cortex, averaged across hands. Its onset marks the start of hand-specific response preparation.
@@ -64,10 +69,7 @@ indexes:
     doi: 10.1037/0096-1523.16.1.164
     year: 1990
     verified: false
-notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators
-  and indexes to be added in the second pass. Sprint 4 (curator_b, 2026-10-12): generators and indexes curated; every DOI
-  checked against its OpenAlex/Crossref record (citation fields copied from the record); sources verified: false pending full-text
-  check.'
+notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators and indexes to be added in the second pass. Sprint 4 (curator_b, 2026-10-12): generators and indexes curated; every DOI checked against its OpenAlex/Crossref record (citation fields copied from the record); sources verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): response-locked; stimulus-locked analyses use 200-600 ms.'
 status: draft
 contributors:
 - maintainer

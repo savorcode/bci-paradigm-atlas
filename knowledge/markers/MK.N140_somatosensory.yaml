@@ -14,6 +14,12 @@ signature:
   latency_ms: ~120-160
   polarity: negative
   topography: bilateral fronto-central
+  window_ms: 120-160
+  electrodes:
+  - FCz
+  - Cz
+  - C3
+  - C4
 description:
   en: Negative component of the somatosensory ERP around 140 ms with a bilateral fronto-central distribution; it is enhanced
     for stimuli at the attended body location.

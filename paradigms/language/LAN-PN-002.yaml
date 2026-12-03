@@ -20,6 +20,7 @@ stimulus_modality:
 - motor_execution
 markers:
 - MK.BOLD_language_network
+- MK.N400
 description:
   en: Participants name pictures while ignoring a written or spoken distractor word that is semantically related, phonologically
     related or unrelated to the picture name, presented at different stimulus onset asynchronies. Semantically related distractors
@@ -48,12 +49,17 @@ first_source:
   doi: 10.2307/1128859
   year: 1975
   verified: false
-notes: 'Former variant of LAN-PN-001; its source (R1000, systematic review and meta-analysis) is not an origin (D-031 §1),
-  so first_source is TBD. Leads: R1000, R0173, R0782. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.)
-  Numbering criterion (D-057): 2;1. first_source TBD resolved by bibliographic search (OpenAlex, 2026-10-05; curator_c): candidate
-  origin found by bibliographic search; content unverified. Previous entry: "TBD: origin of the picture-word interference
-  paradigm not retrieved; R1000 is a 2024 systematic review" [maintainer sprint 3, 2026-10-07] bibliography confirmed (OpenAlex,
-  2026-10-05; origin candidate, content unverified).'
+datasets:
+- name: Picture-Word Interference Dataset (OpenNeuro ds005279)
+  url: https://openneuro.org/datasets/ds005279
+  identifier: openneuro:ds005279
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: picture-word interference
+notes: 'Former variant of LAN-PN-001; its source (R1000, systematic review and meta-analysis) is not an origin (D-031 §1), so first_source is TBD. Leads: R1000, R0173, R0782. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 2;1. first_source TBD resolved by bibliographic search (OpenAlex, 2026-10-05; curator_c): candidate origin found by bibliographic search; content unverified. Previous entry: "TBD: origin of the picture-word interference paradigm not retrieved; R1000 is a 2024 systematic review" [maintainer sprint 3, 2026-10-07] bibliography confirmed (OpenAlex, 2026-10-05; origin candidate, content unverified). Scalp EEG marker added (D-088, 2026-12-03): MK.N400 - semantic interference modulates the N400 window to the picture.'
 status: draft
 contributors:
 - curator_d

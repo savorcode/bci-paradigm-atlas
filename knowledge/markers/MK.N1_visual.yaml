@@ -14,6 +14,14 @@ signature:
   latency_ms: ~150-200
   polarity: negative
   topography: occipito-parietal / lateral occipital
+  window_ms: 150-200
+  electrodes:
+  - PO7
+  - PO8
+  - O1
+  - O2
+  - P7
+  - P8
 description:
   en: Negative visual ERP component following the P1 over occipito-parietal and occipito-temporal sites; it is enhanced for
     stimuli at attended locations.

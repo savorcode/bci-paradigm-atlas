@@ -55,6 +55,17 @@ first_source:
   doi: 10.1038/2151519a0
   year: 1967
   verified: false
+datasets:
+- name: Number comparison task (OpenNeuro ds004400)
+  url: https://openneuro.org/datasets/ds004400
+  identifier: openneuro:ds004400
+  subjects: 25
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: number comparison task
 interop:
   bids_task: numbercomparison
 notes: Moyer & Landauer 1967 (Crossref) is the origin of the numerical distance effect. Phase durations are typical values;

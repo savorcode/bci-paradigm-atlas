@@ -59,6 +59,17 @@ first_source:
   doi: 10.1161/01.STR.29.12.2641
   year: 1998
   verified: false
+datasets:
+- name: 'Cerebrovascular Reactivity: CO2 inhalation and resting state comparisons (OpenNeuro ds005418)'
+  url: https://openneuro.org/datasets/ds005418
+  identifier: openneuro:ds005418
+  subjects: 35
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'cerebrovascular reactivity: CO2 inhalation'
 interop:
   bids_task: breathhold
 notes: >-

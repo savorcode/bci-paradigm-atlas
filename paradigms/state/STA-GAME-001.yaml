@@ -54,6 +54,17 @@ first_source:
   doi: 10.1111/j.1528-1157.1999.tb00905.x
   year: 1999
   verified: false
+datasets:
+- name: Research data supporting 'EEG recording during playing MOBA game' (OpenNeuro ds005520)
+  url: https://openneuro.org/datasets/ds005520
+  identifier: openneuro:ds005520
+  subjects: 23
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: EEG during MOBA game play
 interop:
   bids_task: videogame
 notes: '[curator_e sprint 7, 2026-10-17] New class from the sprint 7 gap list (rank 19; Cognitive Atlas "video game"). Overlap

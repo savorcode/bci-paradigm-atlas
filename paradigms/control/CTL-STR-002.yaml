@@ -40,6 +40,16 @@ first_source:
   citation: 'TBD: origin of the single-trial computerised colour-word Stroop not identified; HED task catalog lists manual
     (button-press) Stroop as preferred in neuroimaging, without a reference'
   verified: false
+datasets:
+- name: Stroop Task (OpenNeuro ds000164)
+  url: https://openneuro.org/datasets/ds000164
+  identifier: openneuro:ds000164
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Stroop task
 interop:
   bids_task: stroop
 notes: 'Leads used: HED Stroop page (fetched in sprint 2); R0096. first_source TBD (D-032). N450 origin (Liotti et al. 2000,

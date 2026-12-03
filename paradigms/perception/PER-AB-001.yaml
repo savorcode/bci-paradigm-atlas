@@ -37,6 +37,17 @@ first_source:
   pmid: '1500880'
   year: 1992
   verified: false
+datasets:
+- name: EEG study of the attentional blink; before, during, and after transcranial Direct Curre... (OpenNeuro ds001810)
+  url: https://openneuro.org/datasets/ds001810
+  identifier: openneuro:ds001810
+  subjects: 47
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: attentional blink before, during and after tDCS
 interop:
   bids_task: attentionalblink
 notes: 'Leads used: R0101, R0904, R1092. D-011: RSVP target detection is a variant of PER-ODD-001; the attentional-blink aliases

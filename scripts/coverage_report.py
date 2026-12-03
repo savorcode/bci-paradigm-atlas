@@ -259,6 +259,46 @@ def main() -> None:
     L += table(["包", "具体范式", "TBD", "占比"], [[k, all_pk[k], tbd_pk.get(k, 0),
                                                f"{100 * tbd_pk.get(k, 0) / all_pk[k]:.1f}%"] for k in pk_keys]) + [""]
 
+    # 9. public datasets (D-087)
+    dsets = {pid: [x for x in (d.get("datasets") or []) if isinstance(x, dict)] for pid, d in ps.items()}
+    uniq: dict[str, dict] = {}
+    for pid, xs in dsets.items():
+        for x in xs:
+            uniq.setdefault(x.get("identifier") or x.get("name"), x)
+    with_ds = {pid for pid, xs in dsets.items() if xs}
+    L += ["## 9. 公开数据集（D-087）", "",
+          f"具体范式 {len(with_ds)} / {n}（{100 * len(with_ds) / n:.1f}%）至少挂有一个公开数据集；不同数据集 {len(uniq)} 个"
+          f"（按 identifier 去重）。`recording_modality`、`subjects` 取自数据集条目本身。", ""]
+    L += ["### 9.1 按族", ""] + table(["族", "具体范式", "有数据集", "占比", "数据集条目", "不同数据集"], [
+        [f, sum(1 for d in ps.values() if d["family"] == f),
+         sum(1 for pid in with_ds if ps[pid]["family"] == f),
+         f"{100 * sum(1 for pid in with_ds if ps[pid]['family'] == f) / max(1, sum(1 for d in ps.values() if d['family'] == f)):.0f}%",
+         sum(len(dsets[pid]) for pid in ps if ps[pid]["family"] == f),
+         len({x.get("identifier") or x.get("name") for pid in ps if ps[pid]["family"] == f for x in dsets[pid]})]
+        for f in fams]) + [""]
+    t, _ = cross("9.2 数据集记录模态 × 族（按数据集条目）", list(rec), fams,
+                 Counter((r, ps[pid]["family"]) for pid, xs in dsets.items() for x in xs for r in (x.get("recording_modality") or [])))
+    L += t
+
+    def sbin(v):
+        if not v:
+            return "（未填）"
+        for hi, lab in ((9, "1–9"), (19, "10–19"), (49, "20–49"), (99, "50–99"), (499, "100–499")):
+            if v <= hi:
+                return lab
+        return "≥500"
+    sb_keys = ["1–9", "10–19", "20–49", "50–99", "100–499", "≥500", "（未填）"]
+    sb = Counter(sbin(x.get("subjects")) for x in uniq.values())
+    L += ["### 9.3 样本规模分布（不同数据集，按被试数）", ""] + table(["被试数", "数据集数", "占比"], [
+        [k, sb.get(k, 0), f"{100 * sb.get(k, 0) / max(1, len(uniq)):.1f}%"] for k in sb_keys]) + [""]
+    sbf = Counter((ps[pid]["family"], sbin(x.get("subjects"))) for pid, xs in dsets.items() for x in xs)
+    L += ["### 9.4 族 × 样本规模（按数据集条目）", ""] + table(["族"] + sb_keys, [
+        [f] + [sbf.get((f, k), 0) or "·" for k in sb_keys] for f in fams]) + ["", "（· = 0）", ""]
+    src = Counter(str(x.get("source") or "（未填）").split(" ")[0] for x in uniq.values())
+    L += ["### 9.5 数据集来源（不同数据集）", ""] + table(["来源", "数据集数"], [[k, c] for k, c in src.most_common()]) + [""]
+    no_ds_fam = Counter(ps[pid]["family"] for pid in ps if pid not in with_ds)
+    L += ["没有数据集的具体范式数（按族）：" + "；".join(f"{f} {no_ds_fam[f]}" for f in fams if no_ds_fam[f]), ""]
+
     text = "\n".join(L).rstrip() + "\n"
     if args.out:
         out = ROOT / args.out

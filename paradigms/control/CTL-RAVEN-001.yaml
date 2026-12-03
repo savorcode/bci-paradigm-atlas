@@ -19,6 +19,7 @@ stimulus_modality:
 - visual
 markers:
 - MK.BOLD_frontoparietal
+- MK.frontal_midline_theta
 description:
   en: Participants view a matrix of geometric patterns with one cell missing and select the piece that completes it according
     to the underlying relational rules. Solving matrix problems engages a lateral frontoparietal network in fMRI, increasing
@@ -33,14 +34,20 @@ first_source:
   doi: 10.1111/j.2044-8341.1936.tb00690.x
   year: 1936
   verified: false
+datasets:
+- name: Individual Differences in Fluid Reasoning and RAPM-like Problem Solving (OpenNeuro ds003454)
+  url: https://openneuro.org/datasets/ds003454
+  identifier: openneuro:ds003454
+  subjects: 23
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: fluid reasoning and RAPM-like problems
 interop:
   bids_task: raven
-notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_ravens_progressive_matrices.html. Leads used: S_PENROSE1936
-  (search: https://en.wikipedia.org/wiki/Raven%27s_Progressive_Matrices); R0095; R0257; R0149. first_source lead: S_PENROSE1936.
-  D-023: included at P3 with MK.BOLD_frontoparietal. No origin among leads; first_source found by search (Penrose & Raven
-  1936 as cited on Wikipedia; first Progressive Matrices publication 1938 not bibliographically identified). Neural leads:
-  R0257, R0149; cognitive account: R0095. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057):
-  protocol added; single configuration, no split. bibliography corrected (Crossref, 2026-10-05)'
+notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_ravens_progressive_matrices.html. Leads used: S_PENROSE1936 (search: https://en.wikipedia.org/wiki/Raven%27s_Progressive_Matrices); R0095; R0257; R0149. first_source lead: S_PENROSE1936. D-023: included at P3 with MK.BOLD_frontoparietal. No origin among leads; first_source found by search (Penrose & Raven 1936 as cited on Wikipedia; first Progressive Matrices publication 1938 not bibliographically identified). Neural leads: R0257, R0149; cognitive account: R0095. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography corrected (Crossref, 2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.frontal_midline_theta - frontal theta power increases with matrix difficulty in scalp EEG.'
 status: draft
 contributors:
 - curator_c

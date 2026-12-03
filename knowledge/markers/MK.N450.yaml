@@ -14,6 +14,11 @@ signature:
   latency_ms: 350-500 after stimulus onset
   polarity: negative
   topography: fronto-central / centro-medial
+  window_ms: 350-500
+  electrodes:
+  - FCz
+  - Cz
+  - Fz
 description:
   en: Negative deflection that is larger for incongruent than for congruent Stroop stimuli, reflecting detection of interference
     between word meaning and ink colour. It is often followed by a sustained conflict-related slow potential.

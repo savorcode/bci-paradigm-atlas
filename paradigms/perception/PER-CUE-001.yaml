@@ -15,6 +15,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - visual
 markers:
@@ -42,6 +43,17 @@ first_source:
   pmid: '7367577'
   year: 1980
   verified: false
+datasets:
+- name: Incidental encoding task (Posner Cueing Paradigm) (OpenNeuro ds000110)
+  url: https://openneuro.org/datasets/ds000110
+  identifier: openneuro:ds000110
+  subjects: 18
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Posner cueing paradigm with incidental encoding
 interop:
   bids_task: posner
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_posner_spatial_cueing.html. Leads used: R0049, R0050,

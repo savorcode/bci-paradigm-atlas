@@ -40,6 +40,17 @@ first_source:
   doi: 10.1038/nn1198
   year: 2004
   verified: false
+datasets:
+- name: Age-related differences in auditory cortex activity during spoken word recognition (OpenNeuro ds002382)
+  url: https://openneuro.org/datasets/ds002382
+  identifier: openneuro:ds002382
+  subjects: 61
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: spoken word recognition across age
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

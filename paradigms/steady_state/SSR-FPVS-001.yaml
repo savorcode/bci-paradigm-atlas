@@ -39,6 +39,17 @@ first_source:
   doi: 10.1016/j.neuropsychologia.2013.10.022
   year: 2014
   verified: false
+datasets:
+- name: EEG frequency tagging reveals the integration of dissimilar observed actions (OpenNeuro ds005406)
+  url: https://openneuro.org/datasets/ds005406
+  identifier: openneuro:ds005406
+  subjects: 29
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: frequency tagging of observed actions
 interop:
   bids_task: fpvs
 notes: 'Leads used: R0814, R1014, search SA41/SA43. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).

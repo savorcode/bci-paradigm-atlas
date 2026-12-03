@@ -46,6 +46,17 @@ first_source:
   pmid: '3711438'
   year: 1986
   verified: false
+datasets:
+- name: Mood induction in MDD and healthy adolescents (OpenNeuro ds003568)
+  url: https://openneuro.org/datasets/ds003568
+  identifier: openneuro:ds003568
+  subjects: 51
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: mood induction in adolescents
 interop:
   bids_task: autobiographical
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_autobiographical_memory.html. Lead refs (curation/literature.csv):

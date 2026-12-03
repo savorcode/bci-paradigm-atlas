@@ -58,6 +58,17 @@
         },
         "topography": {
           "type": "string"
+        },
+        "window_ms": {
+          "type": "string",
+          "description": "Analysis window for scalp read-out: start-end in ms relative to the event (negative values before it) or a named epoch such as 'stimulation epoch' (D-088)."
+        },
+        "electrodes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Scalp electrodes (10-20 names) forming the read-out region of interest (D-088)."
         }
       }
     },

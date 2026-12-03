@@ -41,6 +41,37 @@ first_source:
   doi: 10.1038/33402
   year: 1998
   verified: false
+datasets:
+- name: Scene Perception (OpenNeuro ds000149)
+  url: https://openneuro.org/datasets/ds000149
+  identifier: openneuro:ds000149
+  subjects: 15
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: scene perception
+- name: Identifying and characterizing scene representations relevant for categorization behavior (OpenNeuro ds004693)
+  url: https://openneuro.org/datasets/ds004693
+  identifier: openneuro:ds004693
+  subjects: 30
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: scene representations for categorisation
+- name: Representation of navigational affordances and ego-motion in the occipital place area -... (OpenNeuro ds005783)
+  url: https://openneuro.org/datasets/ds005783
+  identifier: openneuro:ds005783
+  subjects: 16
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: navigational affordances in the occipital place area
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

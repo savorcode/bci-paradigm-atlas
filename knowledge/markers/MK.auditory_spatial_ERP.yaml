@@ -18,6 +18,11 @@ signature:
   latency_ms: ~100-250 (N1/P2 effects ~100-200; location MMN ~100-200 after change onset)
   polarity: N1 more negative and MMN negative with larger spatial separation or location change
   topography: fronto-central at the scalp; sources in posterior superior temporal gyrus / planum temporale
+  window_ms: 100-250
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
 description:
   en: Auditory cortical evoked responses whose amplitude depends on sound location. It covers (1) the N1/P2 to a sound whose
     amplitude recovers from adaptation as its location (or interaural time difference) differs more from the preceding

@@ -43,6 +43,17 @@ first_source:
   doi: 10.1093/cercor/bhk042
   year: 2007
   verified: false
+datasets:
+- name: IllusionGameEEG_data (OpenNeuro ds004587)
+  url: https://openneuro.org/datasets/ds004587
+  identifier: openneuro:ds004587
+  subjects: 103
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: IllusionGame EEG
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

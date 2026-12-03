@@ -42,6 +42,17 @@ first_source:
   doi: 10.1038/85201
   year: 2001
   verified: false
+datasets:
+- name: Haptic three-dimensional curved surface exploration fMRI dataset (OpenNeuro ds003466)
+  url: https://openneuro.org/datasets/ds003466
+  identifier: openneuro:ds003466
+  subjects: 21
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: haptic 3D curved surface exploration
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

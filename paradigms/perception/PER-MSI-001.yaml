@@ -44,6 +44,17 @@ first_source:
   pmid: '1012311'
   year: 1976
   verified: false
+datasets:
+- name: Neocortical and Hippocampal Theta Oscillations Track Audiovisual Integration and Replay... (OpenNeuro ds006334)
+  url: https://openneuro.org/datasets/ds006334
+  identifier: openneuro:ds006334
+  subjects: 30
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: theta oscillations track audiovisual integration
 interop:
   bids_task: audiovisual
 notes: 'Leads used: R0035, R0143, R0275, R0293, R0478, R0527. R0035 (McGurk & MacDonald 1976) is the behavioural origin of

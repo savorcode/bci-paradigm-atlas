@@ -42,6 +42,17 @@ first_source:
   doi: 10.1073/pnas.191355898
   year: 2001
   verified: false
+datasets:
+- name: Heart rate and insula activity increase in response to music in individuals with high i... (OpenNeuro ds004894)
+  url: https://openneuro.org/datasets/ds004894
+  identifier: openneuro:ds004894
+  subjects: 49
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: heart rate and insula response to music
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

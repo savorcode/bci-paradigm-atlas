@@ -19,6 +19,7 @@ stimulus_modality:
 - visual
 markers:
 - MK.BOLD_mPFC
+- MK.LPP
 description:
   en: Participants judge trait adjectives under different encoding instructions, for example whether the word describes themselves,
     describes another person, or has a particular structural property, and are later given a surprise memory test. Self-referential
@@ -47,10 +48,7 @@ first_source:
   verified: false
 interop:
   bids_task: selfreference
-notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_self_referential_encoding.html. Leads: R0042, R0053,
-  R0155, R0225, R0351, R0515, R0547 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). Sprint 2
-  (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). bibliography corrected (Crossref,
-  2026-10-05)'
+notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_self_referential_encoding.html. Leads: R0042, R0053, R0155, R0225, R0351, R0515, R0547 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). bibliography corrected (Crossref, 2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.LPP - self-referential words elicit a larger late positive potential.'
 status: draft
 contributors:
 - curator_d

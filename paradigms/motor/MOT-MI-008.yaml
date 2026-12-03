@@ -47,6 +47,28 @@ datasets:
 - name: Beetl2021_B (MOABB; left hand, right hand, feet)
   url: https://moabb.neurotechx.com/docs/dataset_summary.html
   subjects: 2
+- name: Schirrmeister2017 (MOABB)
+  url: https://doi.org/10.1002/hbm.23730
+  identifier: moabb:Schirrmeister2017
+  subjects: 14
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: left hand, right hand, feet and rest MI (High-Gamma Dataset)
+- name: Zhou2020 (MOABB)
+  url: https://doi.org/10.3389/fnhum.2021.701091
+  identifier: moabb:Zhou2020
+  subjects: 20
+  sessions: 7
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: left hand, right hand, feet and rest MI over 7 sessions
 interop:
   bids_task: motorimagery
 notes: >-

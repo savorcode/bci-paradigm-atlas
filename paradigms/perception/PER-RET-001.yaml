@@ -41,6 +41,37 @@ first_source:
   pmid: '8637882'
   year: 1996
   verified: false
+datasets:
+- name: ' (OpenNeuro ds003352)'
+  url: https://openneuro.org/datasets/ds003352
+  identifier: openneuro:ds003352
+  subjects: 18
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: spiral grating retinotopy
+- name: Stanford Child and Adult Checkerboard Retinotopy Dataset (OpenNeuro ds004440)
+  url: https://openneuro.org/datasets/ds004440
+  identifier: openneuro:ds004440
+  subjects: 48
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: checkerboard retinotopy in children and adults
+- name: CHN Retinotopic Mapping Dataset (OpenNeuro ds004698)
+  url: https://openneuro.org/datasets/ds004698
+  identifier: openneuro:ds004698
+  subjects: 12
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: CHN retinotopic mapping
 interop:
   bids_task: retinotopy
 notes: 'Leads used: R0009, R0240, R0334, R0490, R0507. first_source found by search in this sprint (SA38), not from the lead

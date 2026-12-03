@@ -14,6 +14,14 @@ signature:
   latency_ms: ~150-300
   polarity: negative
   topography: posterior (occipito-temporal)
+  window_ms: 150-300
+  electrodes:
+  - PO7
+  - PO8
+  - P7
+  - P8
+  - O1
+  - O2
 description:
   en: Posterior negativity in the difference between consciously perceived and unperceived visual stimuli, proposed as an
     early electrophysiological correlate of visual awareness.

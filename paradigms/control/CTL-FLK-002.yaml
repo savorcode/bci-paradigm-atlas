@@ -46,6 +46,66 @@ first_source:
 datasets:
 - name: 'ERP CORE (flankers paradigm: ERN and LRP)'
   url: https://doi.org/10.18115/D5JW4R
+- name: Flanker task (event-related) (OpenNeuro ds000102)
+  url: https://openneuro.org/datasets/ds000102
+  identifier: openneuro:ds000102
+  subjects: 26
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: event-related arrow flanker task
+- name: Registered Replication Report of ERN/Pe Psychometrics (OpenNeuro ds004602)
+  url: https://openneuro.org/datasets/ds004602
+  identifier: openneuro:ds004602
+  subjects: 182
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: registered replication of ERN/Pe psychometrics (flanker)
+- name: Registerd Report of ERN During Three Versions of a Flanker Task (OpenNeuro ds004883)
+  url: https://openneuro.org/datasets/ds004883
+  identifier: openneuro:ds004883
+  subjects: 172
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: ERN during three flanker versions (172 participants)
+- name: 'EEG: Flankers with varying luminance (OpenNeuro ds005113)'
+  url: https://openneuro.org/datasets/ds005113
+  identifier: openneuro:ds005113
+  subjects: 21
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: flankers with varying luminance
+- name: Flankers-NEAR (OpenNeuro ds005866)
+  url: https://openneuro.org/datasets/ds005866
+  identifier: openneuro:ds005866
+  subjects: 60
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: flankers NEAR (60)
+- name: Flankers-FAR (OpenNeuro ds005868)
+  url: https://openneuro.org/datasets/ds005868
+  identifier: openneuro:ds005868
+  subjects: 48
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: flankers FAR (48)
 interop:
   bids_task: flanker
 notes: 'Leads used: HED task page (variant list fetched in sprint 2); ERP CORE (https://erpinfo.org/erp-core: flankers paradigm

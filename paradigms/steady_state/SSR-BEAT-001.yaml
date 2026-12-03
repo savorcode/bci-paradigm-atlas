@@ -39,6 +39,17 @@ first_source:
   doi: 10.1523/JNEUROSCI.0411-11.2011
   year: 2011
   verified: false
+datasets:
+- name: A dataset recorded during development of a tempo-based brain-computer music interface (OpenNeuro ds002720)
+  url: https://openneuro.org/datasets/ds002720
+  identifier: openneuro:ds002720
+  subjects: 18
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: tempo-based brain-computer music interface development
 interop:
   bids_task: beat
 notes: 'Leads used: R0377, R0548, R0623, R0688. first_source found by search in this sprint (SA30/SA34), not from the lead

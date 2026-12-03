@@ -39,6 +39,17 @@ protocol:
 first_source:
   citation: guidelines for visual sensitive eeg testing. Canadian Journal of Neurological Sciences.
   verified: false
+datasets:
+- name: A complementary dataset of open-eyes EEG recordings in a photo-stimulation setting from... (OpenNeuro ds006036)
+  url: https://openneuro.org/datasets/ds006036
+  identifier: openneuro:ds006036
+  subjects: 88
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: open-eyes photic stimulation EEG (88)
 interop:
   bids_task: ssvep
 notes: 'Former variant of SSR-SSVEP-001 (merged candidate SSR-PD-001, D-002), split under D-057. Leads: R1090 (= first_source,

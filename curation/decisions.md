@@ -898,3 +898,29 @@
 - **标记物**：按 D-061 超集规则给 16 个既有类补充兄弟所用的标记物（`class_marker_updates.csv`）。PER-REGTR-001 的持续规律性响应没有注册表标记物，暂用 MK.MMN 并提申请；连同第七冲刺的 7 条申请一并待定，计划在会话 4 或 1 月统一处理。
 - **未收录**：只有外周读出（MEP、EMG、皮电）的任务按记录模态标准排除；无法确定最早人类记录来源的候选（非词复述、数字符号替换、Cambridge 赌博任务、其他药理挑战）和参数变体（情绪 Go/NoGo、工具定位）记入 `proposals.csv`。PER-TONIC-003 等第七冲刺提议继续挂起。
 - **影响**：`literature.csv` +128 条线索、`paradigm_literature.csv` +136 条关联、`candidates.csv` +79、注册表三表更新；网站数据重生成。论文中的数字将按 v0.2.0 重跑。不涉及纳入标准、核实规则和标识符。
+
+## 二十七、第九冲刺：公开数据集与头皮标记物读出（2026 年 12 月第 3 次会话）
+
+### D-087 具体范式挂接公开数据集的字段与匹配规则（草案，待负责人确认；已执行）
+> 状态：草案，待负责人确认；已执行（2026-12-03）。工作文件见 `curation/work/sprint9/datasets/`。
+- **问题**：12 月目标 E 要求给具体范式挂接公开数据集并建立数据集注册表；基线 60 个具体范式（71 条数据集条目）有数据集，条目只有 `name / url / identifier / subjects`，没有记录模态和来源，无法统计模态与样本规模。
+- **字段**：`datasets[]` 在 schema 0.2 内新增可选字段 `sessions`（每人会话数）、`recording_modality`（取 `taxonomy/recording_modality.yaml`）、`channels`、`source`（元数据来源及版本）、`retrieved`（取得日期）、`match`（匹配等级，见下）、`note`（任务设计与本范式的对应说明）。`identifier` 统一写 `<来源>:<来源内标识>`（`moabb:BNCI2014_001`、`openneuro:ds003061`、`physionet:eegmat`）。既有条目不改。
+- **匹配规则**：数据集按任务设计与具体范式比对，只看四条编号准则（D-057）：
+  1. `config`——数据集的任务配置与该具体范式一致（同类别集、提示/编码、试次结构、反馈），可作该范式的参考数据；
+  2. `related`——同一范式类但配置不同、或只是任务家族相近，挂接以便查找，不作参考数据；
+  3. `subset` / `check`——MOABB 条目中类别为子集或须人工复核的，保留标记；
+  4. `duplicate`——同一数据集已以别名挂在同一范式下，不再写入。
+  只有 `config` 条目的记录模态会补入该具体范式的 `recording_modality`（本次 28 个范式补入，见 `modality_extensions.csv`）；`related` 不改范式字段。
+- **来源与做法**：MOABB 1.7.2 枚举 160 个数据集，按 paradigm 类与事件名逐个对照（`moabb_matches.csv`，73 行：53 config、17 related、1 subset、1 check、1 duplicate）；OpenNeuro 读取 ds000001–ds006400 的 `dataset_description.json` / `participants.tsv` / `README`（1477 个数据集），按题名与说明人工筛选（`openneuro_matches.csv`，403 行：218 config、181 related、4 duplicate）；PhysioNet 核对 3 个项目页。元数据只取自数据集自述文件，不从论文转抄。
+- **结果**：新增 474 条数据集条目，挂到 198 个具体范式；有数据集的具体范式 60 → 231（38.4%），不同数据集 536 个。新建 `curation/registry/datasets.csv`（按 identifier 去重，列出引用它的范式），`concrete_paradigms.csv` 的 datasets 列同步。覆盖报告新增第 9 节（按族覆盖、数据集模态 × 族、样本规模分布、来源）。
+- **已知偏差**：OpenNeuro 的筛选只凭题名和说明，`config` 判定未逐一核对事件文件；BIDS 任务名（`interop.bids_task`）本次未填。两者在会话 4 的核对清单中标为"数据集条目待核"，不计入内容核实（D-084）。
+- **影响**：不涉及纳入标准、核实规则和标识符。MOT-TRACK-001 的一条既有条目名称由 BNCI2020_002 更正为 BNCI2025_002（MOABB 类名）。
+
+### D-088 EEG 标记物的头皮读出窗口与电极（草案，待负责人确认；已执行）
+> 状态：草案，待负责人确认；已执行（2026-12-03）。工作文件见 `curation/work/sprint9/markers/`。
+- **问题**：工厂对接需要每个 EEG 标记物的典型读出窗口与电极位置，注册表只有 `latency_ms` 与文字描述；另有 39 个记录模态含 EEG 的具体范式没有任何头皮标记物。
+- **做法**：
+  1. `marker.schema.json` 的 `signature` 新增可选字段 `window_ms`（字符串，如 `250-500`）和 `electrodes`（数组，10-20 位点）。97 个 EEG/MEG 标记物按教科书与综述常用值填写（`eeg_readout.csv`，100 行，3 个无头皮读出的留空），同时在 notes 追加来源与日期短语。数值是典型值，不是测得值；具体范式的窗口以其文献为准。
+  2. 给 18 个具体范式补充注册表已有的头皮标记物（`scalp_marker_additions.csv`），对应 17 个范式类按 D-061 同步（`class_marker_updates.csv`）。
+  3. 其余 23 个（含本次因 D-087 补入 EEG 模态的 LAN-PN-001、PER-NAT-002）不补：注册表没有对应的头皮标记物、或其 EEG 研究用的是无固定成分的宽带谱/多变量特征。逐条理由见工厂对接回复（项目文档 `范式工厂/攻关/回复_图谱补信息_1203.md`）；为意象类范式新提 1 条标记物申请（`markers/marker_requests.csv`）。
+- **影响**：不改标识符；`markers.csv` 与 `paradigm_markers.csv` 刷新。

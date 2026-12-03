@@ -12,6 +12,13 @@ recording_modality:
 signature:
   frequency_hz: 4-8
   topography: widespread, often central and posterior
+  window_ms: epoch of interest
+  electrodes:
+  - Cz
+  - Fz
+  - Pz
+  - C3
+  - C4
 description:
   en: Increase in theta-band power as alertness declines during prolonged monotonous tasks or sleep deprivation, often together
     with changes in alpha power. It is distinct from task-related frontal midline theta.

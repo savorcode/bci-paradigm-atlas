@@ -12,6 +12,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - electrical_stimulation
 - magnetic_stimulation
@@ -45,6 +46,18 @@ first_source:
   doi: 10.1093/brain/123.3.572
   year: 2000
   verified: false
+datasets:
+- name: TMS-EEG-MRI-fMRI-DWI data on paired associative stimulation and connectivity (Shirley R... (OpenNeuro ds004024)
+  url: https://openneuro.org/datasets/ds004024
+  identifier: openneuro:ds004024
+  subjects: 13
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: paired associative stimulation with TMS-EEG
 interop:
   bids_task: pas
 notes: >-

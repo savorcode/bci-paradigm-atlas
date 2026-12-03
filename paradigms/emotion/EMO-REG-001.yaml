@@ -42,6 +42,17 @@ first_source:
   pmid: '12495527'
   year: 2002
   verified: false
+datasets:
+- name: Prefrontal-Subcortical Pathways Mediating Successful Emotion Regulation (OpenNeuro ds000108)
+  url: https://openneuro.org/datasets/ds000108
+  identifier: openneuro:ds000108
+  subjects: 34
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: cognitive reappraisal of negative pictures
 interop:
   bids_task: emotionregulation
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_emotion_regulation.html. Lead refs (curation/literature.csv):

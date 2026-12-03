@@ -46,6 +46,18 @@ first_source:
   pmid: '685709'
   year: 1978
   verified: false
+datasets:
+- name: ErpCore2021_MMN (MOABB)
+  url: https://doi.org/10.1016/j.neuroimage.2020.117465
+  identifier: moabb:ErpCore2021_MMN
+  subjects: 40
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: ERP CORE passive auditory oddball (MMN)
 interop:
   bids_task: mmn
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_mismatch_negativity.html. Leads used: R0044, R0383, R0447,

@@ -43,6 +43,26 @@ first_source:
   pmid: '14976305'
   year: 2004
   verified: false
+datasets:
+- name: 'Vicarious touch: overlapping neural patterns between seeing and feeling touch (OpenNeuro ds004563)'
+  url: https://openneuro.org/datasets/ds004563
+  identifier: openneuro:ds004563
+  subjects: 40
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: vicarious touch
+- name: Empathic Pain Task (OpenNeuro ds006243)
+  url: https://openneuro.org/datasets/ds006243
+  identifier: openneuro:ds006243
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: empathic pain task
 interop:
   bids_task: painempathy
 notes: 'Lead refs (curation/literature.csv): R0919 [method], R0920 [first_source_candidate], R0982 [review], R0984 [review].

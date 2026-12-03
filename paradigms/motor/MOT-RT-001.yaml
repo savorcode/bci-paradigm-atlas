@@ -45,6 +45,17 @@ first_source:
   doi: 10.1037/0096-1523.14.3.331
   year: 1988
   verified: false
+datasets:
+- name: 'EEG, ECG and pupil data from young and older adults: rest and auditory cued reaction ti... (OpenNeuro ds003690)'
+  url: https://openneuro.org/datasets/ds003690
+  identifier: openneuro:ds003690
+  subjects: 75
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: auditory cued reaction time in young and older adults
 interop:
   bids_task: reactiontime
 notes: >-

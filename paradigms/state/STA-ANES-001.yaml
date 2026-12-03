@@ -13,6 +13,8 @@ bci_category:
 - passive
 recording_modality:
 - EEG
+- fMRI
+- fNIRS
 stimulus_modality:
 - pharmacological
 markers:
@@ -41,6 +43,38 @@ first_source:
   pmid: '7836975'
   year: 1994
   verified: false
+datasets:
+- name: Modeling an auditory stimulated brain under altered states of consciousness using the g... (OpenNeuro ds003171)
+  url: https://openneuro.org/datasets/ds003171
+  identifier: openneuro:ds003171
+  subjects: 17
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: auditory stimulation under altered states of consciousness
+- name: 'Corticothalamic communication under analgesia, sedation and gradual ischemia: a multimo... (OpenNeuro ds003380)'
+  url: https://openneuro.org/datasets/ds003380
+  identifier: openneuro:ds003380
+  subjects: 12
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: corticothalamic communication under analgesia and sedation
+- name: Multimodal EEG-fNIRS data from patients undergoing general anesthesia (OpenNeuro ds004541)
+  url: https://openneuro.org/datasets/ds004541
+  identifier: openneuro:ds004541
+  subjects: 8
+  recording_modality:
+  - EEG
+  - fNIRS
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: EEG-fNIRS during general anaesthesia
 interop:
   bids_task: anesthesia
 notes: 'Lead refs (curation/literature.csv): R0111 [first_source_candidate], R0141 [other], R0395 [other], R0487 [other],

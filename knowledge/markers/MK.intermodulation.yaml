@@ -13,12 +13,17 @@ recording_modality:
 - MEG
 signature:
   frequency_hz: n*f1 ± m*f2
+  window_ms: stimulation epoch
+  electrodes:
+  - Oz
+  - O1
+  - O2
+  - POz
 description:
   en: Steady-state responses at combinations of two or more tagging frequencies (for example f1+f2), which arise only from
     nonlinear neural interaction of the tagged inputs and therefore index their integration.
   zh: 两个或多个标记频率组合处（如 f1+f2）的稳态响应，只能来自被标记输入之间的非线性神经交互，因而反映其整合。
-notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv.
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at intermodulation frequencies.'
 status: draft
 contributors:
 - curator_a

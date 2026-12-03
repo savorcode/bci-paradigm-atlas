@@ -46,6 +46,17 @@ first_source:
   doi: 10.1038/nn.4186
   year: 2016
   verified: false
+datasets:
+- name: Frequency Tagging of Syntactic Structure or Lexical Properties (OpenNeuro ds003703)
+  url: https://openneuro.org/datasets/ds003703
+  identifier: openneuro:ds003703
+  subjects: 34
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: frequency tagging of syntactic structure
 interop:
   bids_task: hierlinguistic
 notes: 'Leads: R0216, R0321, R0381, R0419, DN08 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv).

@@ -73,6 +73,252 @@ datasets:
 - name: Cho2017 (MOABB; left/right hand MI)
   url: https://moabb.neurotechx.com/docs/dataset_summary.html
   subjects: 52
+- name: Brandl2020 (MOABB)
+  url: https://doi.org/10.3389/fnins.2020.566147
+  identifier: moabb:Brandl2020
+  subjects: 16
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI recorded under everyday distraction conditions
+- name: Chang2025 (MOABB)
+  url: https://doi.org/10.1038/s41597-025-06147-6
+  identifier: moabb:Chang2025
+  subjects: 28
+  sessions: 4
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: left/right hand MI with an additional both-hands class, 4 sessions
+- name: Dreyer2023 (MOABB)
+  url: https://doi.org/10.1038/s41597-023-02445-z
+  identifier: moabb:Dreyer2023
+  subjects: 87
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: calibration runs without feedback
+- name: GrosseWentrup2009 (MOABB)
+  url: https://doi.org/10.1109/TBME.2008.2009768
+  identifier: moabb:GrosseWentrup2009
+  subjects: 10
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI, 128 channels
+- name: GuttmannFlury2025_MI (MOABB)
+  url: https://doi.org/10.1038/s41597-025-04861-9
+  identifier: moabb:GuttmannFlury2025_MI
+  subjects: 31
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI (multi-paradigm dataset)
+- name: HefmiIch2025 (MOABB)
+  url: https://doi.org/10.1038/s41597-025-06100-7
+  identifier: moabb:HefmiIch2025
+  subjects: 37
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI, 3 sessions
+- name: Kaya2018 (MOABB)
+  url: https://doi.org/10.1038/sdata.2018.211
+  identifier: moabb:Kaya2018
+  subjects: 7
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI with a passive class (large multi-paradigm MI collection)
+- name: Kumar2024 (MOABB)
+  url: https://doi.org/10.1093/pnasnexus/pgae076
+  identifier: moabb:Kumar2024
+  subjects: 18
+  sessions: 6
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI over 6 sessions
+- name: Lee2019_MI (MOABB)
+  url: https://doi.org/10.5524/100542
+  identifier: moabb:Lee2019_MI
+  subjects: 54
+  sessions: 2
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI (OpenBMI)
+- name: Liu2024 (MOABB)
+  url: https://doi.org/10.1038/s41597-023-02787-8
+  identifier: moabb:Liu2024
+  subjects: 50
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI, 50 participants
+- name: Rozado2015 (MOABB)
+  url: https://doi.org/10.1371/journal.pone.0121262
+  identifier: moabb:Rozado2015
+  subjects: 30
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: left hand MI vs rest
+- name: Shin2017A (MOABB)
+  url: https://doi.org/10.1109/TNSRE.2016.2628057
+  identifier: moabb:Shin2017A
+  subjects: 29
+  sessions: 3
+  recording_modality:
+  - EEG
+  - fNIRS
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI with simultaneous EEG and fNIRS
+- name: Wang2026 (MOABB)
+  url: https://doi.org/10.1184/R1/32293995.v1
+  identifier: moabb:Wang2026
+  subjects: 39
+  sessions: 5
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: left/right/both hands and rest MI over 5 sessions
+- name: Yang2025 (MOABB)
+  url: https://doi.org/10.1038/s41597-025-04826-y
+  identifier: moabb:Yang2025
+  subjects: 51
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right hand MI, 51 participants, 3 sessions
+- name: Motor Imagery vs Rest - Low-Cost EEG system (OpenNeuro ds003722)
+  url: https://openneuro.org/datasets/ds003722
+  identifier: openneuro:ds003722
+  subjects: 10
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: motor imagery vs rest, low-cost EEG
+- name: Motor Imagery vs Rest - Low-Cost EEG System (OpenNeuro ds003810)
+  url: https://openneuro.org/datasets/ds003810
+  identifier: openneuro:ds003810
+  subjects: 10
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: motor imagery vs rest, low-cost EEG
+- name: Multimodal EEG and fNIRS Biosignal Acquisition during Motor Imagery Tasks in Patients w... (OpenNeuro ds004022)
+  url: https://openneuro.org/datasets/ds004022
+  identifier: openneuro:ds004022
+  subjects: 7
+  recording_modality:
+  - EEG
+  - fNIRS
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: EEG and fNIRS during motor imagery in patients
+- name: EEG Motor Movement/Imagery Dataset (OpenNeuro ds004362)
+  url: https://openneuro.org/datasets/ds004362
+  identifier: openneuro:ds004362
+  subjects: 109
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: EEG Motor Movement/Imagery (PhysioNet eegmmidb in BIDS)
+- name: The BMI-HDEEG dataset 1 (OpenNeuro ds004444)
+  url: https://openneuro.org/datasets/ds004444
+  identifier: openneuro:ds004444
+  subjects: 30
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: BMI-HDEEG dataset 1
+- name: The BMI-HDEEG dataset 2 (OpenNeuro ds004446)
+  url: https://openneuro.org/datasets/ds004446
+  identifier: openneuro:ds004446
+  subjects: 30
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: BMI-HDEEG dataset 2
+- name: The BMI-HDEEG dataset 3 (OpenNeuro ds004447)
+  url: https://openneuro.org/datasets/ds004447
+  identifier: openneuro:ds004447
+  subjects: 30
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: BMI-HDEEG dataset 3
+- name: The BMI-HDEEG dataset 4 (OpenNeuro ds004448)
+  url: https://openneuro.org/datasets/ds004448
+  identifier: openneuro:ds004448
+  subjects: 56
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: BMI-HDEEG dataset 4
+- name: TDCS Modulation of Visual Cortex in Motor Imagery (OpenNeuro ds006126)
+  url: https://openneuro.org/datasets/ds006126
+  identifier: openneuro:ds006126
+  subjects: 6
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: tDCS modulation of visual cortex in motor imagery
 variants:
 - name: "Hybrid: SSVEP + motor imagery (SSR-SSVEP-001)"
   source:

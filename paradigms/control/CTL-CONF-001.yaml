@@ -13,6 +13,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - visual
 markers:
@@ -41,6 +42,28 @@ first_source:
   doi: 10.1523/JNEUROSCI.0797-14.2015
   year: 2015
   verified: false
+datasets:
+- name: Disentangling the origins of confidence in speeded perceptual judgments through multimo... (OpenNeuro ds002158)
+  url: https://openneuro.org/datasets/ds002158
+  identifier: openneuro:ds002158
+  subjects: 20
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: confidence in speeded perceptual judgements (EEG-fMRI)
+- name: Simultaneous EEG-fMRI - Confidence in perceptual decisions (OpenNeuro ds002739)
+  url: https://openneuro.org/datasets/ds002739
+  identifier: openneuro:ds002739
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: simultaneous EEG-fMRI confidence in perceptual decisions
 interop:
   bids_task: confidence
 notes: 'Leads used: S_BOLDT2015 (search: https://www.psy.ox.ac.uk/people/nicholas-yeung/publication_modal/508513). first_source

@@ -42,6 +42,28 @@ datasets:
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.CastillosCVEP100.html
   identifier: CastillosCVEP100
   subjects: 12
+- name: MartinezCagigal2023Checker (MOABB)
+  url: https://doi.org/10.71569/7c67-v596
+  identifier: moabb:MartinezCagigal2023Checker
+  subjects: 16
+  sessions: 8
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: c-VEP with m-sequence circular shifts (checkerboard-type targets), 8 sessions
+- name: MartinezCagigal2023Pary (MOABB)
+  url: https://doi.org/10.71569/025s-eq10
+  identifier: moabb:MartinezCagigal2023Pary
+  subjects: 16
+  sessions: 5
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: c-VEP with p-ary m-sequences (multi-level codes)
 interop:
   bids_task: cvep
 notes: 'Leads used: R0844, R0866. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).

@@ -14,6 +14,12 @@ signature:
   latency_ms: builds up from ~200 ms after evidence onset and peaks near the response
   polarity: positive
   topography: centro-parietal (Pz)
+  window_ms: 200-800
+  electrodes:
+  - Pz
+  - CPz
+  - P1
+  - P2
 description:
   en: Positive potential that rises gradually during perceptual decisions at a rate proportional to the strength of sensory
     evidence and peaks around the time of the response, independent of stimulus modality and response hand. It is interpreted
@@ -79,10 +85,7 @@ indexes:
     year: 2019
     verified: false
   note: single study (Herding 2019).
-notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes
-  not yet written. Used by (registry): CTL-PDM-001. Sprint 5 (2026-10-14, curator G): generators and indexes curated; every
-  DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_G/); verified: false pending full-text
-  check.'
+notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes not yet written. Used by (registry): CTL-PDM-001. Sprint 5 (2026-10-14, curator G): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_G/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): build-up from ~200 ms after evidence onset to the response; response-locked window -300-0 ms.'
 status: draft
 contributors:
 - maintainer

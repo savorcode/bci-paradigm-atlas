@@ -41,6 +41,38 @@ first_source:
   doi: 10.1093/cercor/bht355
   year: 2015
   verified: false
+datasets:
+- name: Attended speaker paradigm (cEEGrid data) (OpenNeuro ds004015)
+  url: https://openneuro.org/datasets/ds004015
+  identifier: openneuro:ds004015
+  subjects: 36
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: attended speaker paradigm (cEEGrid)
+- name: Blink-Pause-Relation (Competing Speaker Paradigm) (OpenNeuro ds004369)
+  url: https://openneuro.org/datasets/ds004369
+  identifier: openneuro:ds004369
+  subjects: 41
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: competing speaker paradigm
+- name: 'Le Petit Prince (LPP) Multi-talker: Naturalistic 7T fMRI and EEG Dataset (OpenNeuro ds005345)'
+  url: https://openneuro.org/datasets/ds005345
+  identifier: openneuro:ds005345
+  subjects: 26
+  recording_modality:
+  - fMRI
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: Le Petit Prince multi-talker
 interop:
   bids_task: aad
 notes: 'Leads used: R0855, R0542, R0911, R0916. R0855 is the earliest single-trial EEG decoding study among the leads; the

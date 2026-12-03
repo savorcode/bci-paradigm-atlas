@@ -43,6 +43,66 @@ first_source:
   verified: false
 datasets:
 - name: Multi-channel EEG recordings during a sustained-attention driving task (figshare)
+- name: BCIT Calibration Driving (OpenNeuro ds004118)
+  url: https://openneuro.org/datasets/ds004118
+  identifier: openneuro:ds004118
+  subjects: 156
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: BCIT calibration driving
+- name: BCIT Baseline Driving (OpenNeuro ds004120)
+  url: https://openneuro.org/datasets/ds004120
+  identifier: openneuro:ds004120
+  subjects: 109
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: BCIT baseline driving
+- name: BCIT Speed Control (OpenNeuro ds004122)
+  url: https://openneuro.org/datasets/ds004122
+  identifier: openneuro:ds004122
+  subjects: 32
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: BCIT speed control driving
+- name: BCIT Traffic Complexity (OpenNeuro ds004123)
+  url: https://openneuro.org/datasets/ds004123
+  identifier: openneuro:ds004123
+  subjects: 29
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: BCIT traffic complexity driving
+- name: Driving with Autonomous Aids (OpenNeuro ds004657)
+  url: https://openneuro.org/datasets/ds004657
+  identifier: openneuro:ds004657
+  subjects: 24
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: driving with autonomous aids
+- name: An fNIRS dataset for driving risk cognition of passengers in highly automated driving s... (OpenNeuro ds004973)
+  url: https://openneuro.org/datasets/ds004973
+  identifier: openneuro:ds004973
+  subjects: 20
+  recording_modality:
+  - fNIRS
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: driving risk cognition in automated driving
 interop:
   bids_task: driving
 notes: 'Lead refs (curation/literature.csv): R0854 [method], R0907 [review]. Sources found by curator_e (curation/work/pkg_E/search_log.md):

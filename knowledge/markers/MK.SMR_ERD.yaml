@@ -16,6 +16,15 @@ recording_modality:
 signature:
   frequency_hz: mu 8-13; beta 13-30
   topography: contralateral sensorimotor cortex (C3/C4), somatotopic
+  window_ms: 500-4000
+  electrodes:
+  - C3
+  - C4
+  - Cz
+  - FC3
+  - FC4
+  - CP3
+  - CP4
 description:
   en: Event-related desynchronization (power decrease) of mu and beta rhythms over sensorimotor cortex during movement preparation,
     execution and imagery, followed by beta synchronization (rebound) after movement offset.
@@ -141,8 +150,7 @@ indexes:
     year: 1999
     verified: false
   note: Idling interpretation rests on reviews from one group.
-notes: 'Sprint 4 (curator_b, 2026-10-12): generators and indexes curated; every DOI checked against its OpenAlex/Crossref
-  record (citation fields copied from the record); sources verified: false pending full-text check.'
+notes: 'Sprint 4 (curator_b, 2026-10-12): generators and indexes curated; every DOI checked against its OpenAlex/Crossref record (citation fields copied from the record); sources verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): mu 8-13 Hz and beta 15-30 Hz power decrease relative to a pre-cue baseline, from ~0.5 s after the cue; beta rebound after task end.'
 status: draft
 contributors:
 - savorcode01

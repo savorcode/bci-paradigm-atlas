@@ -45,6 +45,27 @@ first_source:
   pmid: '5265228'
   year: 1970
   verified: false
+datasets:
+- name: 'Neurophysiological indicators of internal attention: An fMRI–eye-tracking coregistratio... (OpenNeuro ds003176)'
+  url: https://openneuro.org/datasets/ds003176
+  identifier: openneuro:ds003176
+  subjects: 34
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: internal attention with fMRI and eye tracking
+- name: BCIT Mind Wandering (OpenNeuro ds004121)
+  url: https://openneuro.org/datasets/ds004121
+  identifier: openneuro:ds004121
+  subjects: 21
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: BCIT mind wandering
 interop:
   bids_task: mindwandering
 notes: 'Lead refs (curation/literature.csv): R0020 [first_source_candidate], R0356 [other], R0364 [other], R0390 [other],

@@ -15,6 +15,13 @@ recording_modality:
 signature:
   latency_ms: ~200-600 after R-peak
   topography: fronto-central
+  window_ms: 200-600
+  electrodes:
+  - Fz
+  - FCz
+  - Cz
+  - F3
+  - F4
 description:
   en: Cortical potential time-locked to the R-peak of the electrocardiogram, reflecting cortical processing of cardiac afferent
     signals; its amplitude is modulated by attention to the heartbeat.
@@ -81,9 +88,7 @@ indexes:
     year: 2018
     verified: false
   note: Both studies involve the same senior author.
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 5 (2026-10-14, curator H): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 5 (2026-10-14, curator H): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): relative to the R-peak.'
 status: draft
 contributors:
 - curator_a

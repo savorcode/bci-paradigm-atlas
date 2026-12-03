@@ -16,6 +16,7 @@ recording_modality:
 - EEG
 - MEG
 - ECoG
+- fMRI
 stimulus_modality:
 - auditory
 - naturalistic
@@ -44,6 +45,130 @@ first_source:
   pmid: '17582338'
   year: 2007
   verified: false
+datasets:
+- name: L1_STORIES_SENTENCES (OpenNeuro ds002219)
+  url: https://openneuro.org/datasets/ds002219
+  identifier: openneuro:ds002219
+  subjects: 25
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: L1 stories and sentences
+- name: 'The Alice Dataset: fMRI Dataset to Study Natural Language Comprehension in the Brain (OpenNeuro ds002322)'
+  url: https://openneuro.org/datasets/ds002322
+  identifier: openneuro:ds002322
+  subjects: 26
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Alice in Wonderland natural language comprehension
+- name: Narratives (OpenNeuro ds002345)
+  url: https://openneuro.org/datasets/ds002345
+  identifier: openneuro:ds002345
+  subjects: 345
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'Narratives: spoken story listening (345 participants)'
+- name: An fMRI dataset during a passive natural language listening task (OpenNeuro ds003020)
+  url: https://openneuro.org/datasets/ds003020
+  identifier: openneuro:ds003020
+  subjects: 9
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: passive natural language listening
+- name: Neural Tracking to go (OpenNeuro ds003801)
+  url: https://openneuro.org/datasets/ds003801
+  identifier: openneuro:ds003801
+  subjects: 20
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: neural tracking of speech while walking
+- name: A synchronized multimodal neuroimaging dataset to study brain language processing (OpenNeuro ds004078)
+  url: https://openneuro.org/datasets/ds004078
+  identifier: openneuro:ds004078
+  subjects: 12
+  recording_modality:
+  - fMRI
+  - MEG
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: synchronised multimodal language processing
+- name: Listening task (OpenNeuro ds004285)
+  url: https://openneuro.org/datasets/ds004285
+  identifier: openneuro:ds004285
+  subjects: 78
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: listening task
+- name: EEG responses to continuous naturalistic speech (OpenNeuro ds004408)
+  url: https://openneuro.org/datasets/ds004408
+  identifier: openneuro:ds004408
+  subjects: 19
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: EEG responses to continuous naturalistic speech
+- name: sEEG Passive listening to natural speech (OpenNeuro ds004703)
+  url: https://openneuro.org/datasets/ds004703
+  identifier: openneuro:ds004703
+  subjects: 10
+  recording_modality:
+  - sEEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: sEEG passive listening to natural speech
+- name: 'Le Petit Prince Hong Kong: Naturalistic fMRI and EEG dataset from older Cantonese speakers (OpenNeuro ds004718)'
+  url: https://openneuro.org/datasets/ds004718
+  identifier: openneuro:ds004718
+  subjects: 52
+  recording_modality:
+  - fMRI
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Le Petit Prince Hong Kong (Cantonese)
+- name: 'ChineseEEG: A Chinese Linguistic Corpora EEG Dataset for Semantic Alignment and Neural... (OpenNeuro ds004952)'
+  url: https://openneuro.org/datasets/ds004952
+  identifier: openneuro:ds004952
+  subjects: 10
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: ChineseEEG linguistic corpus
+- name: The "Podcast" ECoG dataset (OpenNeuro ds005574)
+  url: https://openneuro.org/datasets/ds005574
+  identifier: openneuro:ds005574
+  subjects: 9
+  recording_modality:
+  - ECoG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: podcast listening ECoG
 interop:
   bids_task: naturalspeech
 notes: 'Leads: R0913, R0973, R1005, R1026, R1033 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv).

@@ -42,7 +42,7 @@ first_source:
   citation: The multi-attribute task battery for human operator workload and strategic behavior research (NASA NTRS 19920007912).
   verified: false
 datasets:
-- name: COG-BCI database (Zenodo)
+- name: COG-BCI database (Zenodo; MOABB Hinss2021)
 interop:
   bids_task: matb
 notes: 'Lead refs (curation/literature.csv): R0849 [first_source_candidate], R0976 [review], R1064 [first_source_candidate].

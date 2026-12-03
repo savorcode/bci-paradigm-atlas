@@ -57,6 +57,27 @@ datasets:
   url: https://www.eecs.qmul.ac.uk/mmv/datasets/deap/
   subjects: 32
 - name: 'AMIGOS: A Dataset for Affect, Personality and Mood Research on Individuals and Groups'
+- name: An EEG dataset recorded during affective music listening (OpenNeuro ds002721)
+  url: https://openneuro.org/datasets/ds002721
+  identifier: openneuro:ds002721
+  subjects: 31
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: affective music listening EEG
+- name: A dataset recording joint EEG-fMRI during affective music listening (OpenNeuro ds002725)
+  url: https://openneuro.org/datasets/ds002725
+  identifier: openneuro:ds002725
+  subjects: 21
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: joint EEG-fMRI during affective music listening
 notes: 'Sources: sprint-2 S2-01 [=R1329] (https://research.utwente.nl/en/publications/deap-a-database-for-emotion-analysis-using-physiological-signals/)
   for the citation; sprint-2 F01 (DEAP dataset page) for 32 participants, 40 one-minute music-video excerpts and the five
   rating scales. AMIGOS moved here from EMO-FILM-001 because it also uses dimensional self-ratings; its stimuli are film videos,

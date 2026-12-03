@@ -13,13 +13,21 @@ recording_modality:
 - EEG
 signature:
   topography: occipital
+  window_ms: code period
+  electrodes:
+  - Oz
+  - O1
+  - O2
+  - POz
+  - PO3
+  - PO4
+  - PO7
+  - PO8
 description:
   en: Visual evoked response to stimuli flickering according to a pseudorandom binary code; responses to different circular
     shifts of the code are distinguishable by template matching.
   zh: 对按伪随机二值编码闪烁刺激的视觉诱发响应；对编码不同循环移位的响应可通过模板匹配加以区分。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 5 (2026-10-14, curator F): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint5/markers_F/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 5 (2026-10-14, curator F): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_F/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): template matching over one or more code cycles.'
 generators:
 - region: BR.V1
   evidence: C

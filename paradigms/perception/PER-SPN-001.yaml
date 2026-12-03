@@ -37,6 +37,17 @@ first_source:
   doi: 10.1111/j.1469-8986.1987.tb00353.x
   year: 1987
   verified: false
+datasets:
+- name: 'Symmetry perception and affective responses: a combined EEG/EMG study (OpenNeuro ds004347)'
+  url: https://openneuro.org/datasets/ds004347
+  identifier: openneuro:ds004347
+  subjects: 24
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: symmetry perception EEG/EMG
 interop:
   bids_task: symmetry
 notes: 'Leads used: search SA14a. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).

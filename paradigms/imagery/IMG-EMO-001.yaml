@@ -44,6 +44,17 @@ first_source:
   doi: 10.1001/archpsyc.1996.01830050014003
   year: 1996
   verified: false
+datasets:
+- name: Imagined Emotion Study (OpenNeuro ds003004)
+  url: https://openneuro.org/datasets/ds003004
+  identifier: openneuro:ds003004
+  subjects: 34
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: imagined emotion study
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

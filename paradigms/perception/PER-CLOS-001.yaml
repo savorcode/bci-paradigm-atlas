@@ -42,6 +42,17 @@ first_source:
   doi: 10.1162/089892900562372
   year: 2000
   verified: false
+datasets:
+- name: Brain Network Mechanisms of Visual Shape Completion (OpenNeuro ds003404)
+  url: https://openneuro.org/datasets/ds003404
+  identifier: openneuro:ds003404
+  subjects: 20
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: visual shape completion
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

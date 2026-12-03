@@ -14,6 +14,14 @@ signature:
   latency_ms: from ~300 ms after memory array, sustained through retention
   polarity: negative (contralateral minus ipsilateral)
   topography: posterior parietal-occipital
+  window_ms: 300-1000
+  electrodes:
+  - P7
+  - P8
+  - PO7
+  - PO8
+  - O1
+  - O2
 description:
   en: Sustained negativity over posterior sites contralateral to the memorised or tracked hemifield during the retention or
     tracking interval. Its amplitude increases with the number of items held, up to individual capacity.
@@ -54,9 +62,7 @@ indexes:
     doi: 10.1038/nature04171
     year: 2005
     verified: false
-notes: 'First-pass skeleton by package A (2026-10-03). Signature values are textbook-level approximations and await source
-  checking. Sprint 4 (2026-10-12, curator_a): generators and indexes curated; every DOI checked against its Crossref or OpenAlex
-  record (see curation/work/sprint4/markers_A/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). Signature values are textbook-level approximations and await source checking. Sprint 4 (2026-10-12, curator_a): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_A/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral minus ipsilateral during retention.'
 status: draft
 contributors:
 - curator_a

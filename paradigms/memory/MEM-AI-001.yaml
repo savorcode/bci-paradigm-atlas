@@ -66,6 +66,17 @@ variants:
     verified: false
   note: Pairs shown once (3 s) in blocks of 12, test after each scan with 2AFC trials of 4 s; parameter values used for trial_structure
     above.
+datasets:
+- name: Category-specific Associative Inference in Memory Dataset (OpenNeuro ds006039)
+  url: https://openneuro.org/datasets/ds006039
+  identifier: openneuro:ds006039
+  subjects: 31
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: category-specific associative inference
 interop:
   bids_task: associativeinference
 notes: 'Preston et al. 2004 (Crossref) is the first source for the human task; Bunsey & Eichenbaum 1996 (OpenAlex record;

@@ -15,6 +15,11 @@ signature:
   latency_ms: 200-300 after the observed error
   polarity: negative
   topography: fronto-central
+  window_ms: 200-300
+  electrodes:
+  - FCz
+  - Fz
+  - Cz
 description:
   en: Negative deflection elicited in an observer when another agent, human or machine, commits an error. It resembles the
     ERN in topography but occurs later relative to the observed response.
@@ -55,10 +60,7 @@ indexes:
     year: 2014
     verified: false
   note: Review of observation/interaction ErrPs in BCI (Chavarriaga 2014); the distinction from MK.ErrP is not clear-cut.
-notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes
-  not yet written. Used by (registry): ERR-OBS-001. Sprint 4 (2026-10-12, curator_c): generators and indexes curated; every
-  DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified: false pending full-text
-  check.'
+notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes not yet written. Used by (registry): ERR-OBS-001. Sprint 4 (2026-10-12, curator_c): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): after the observed error.'
 status: draft
 contributors:
 - maintainer

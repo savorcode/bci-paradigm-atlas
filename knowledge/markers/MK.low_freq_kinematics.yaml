@@ -13,6 +13,15 @@ recording_modality:
 signature:
   frequency_hz: below ~2 Hz
   topography: sensorimotor and parietal
+  window_ms: movement epoch
+  electrodes:
+  - C3
+  - C4
+  - Cz
+  - CP3
+  - CP4
+  - P3
+  - P4
 description:
   en: Low-frequency (below about 2 Hz) EEG/ECoG amplitude fluctuations that covary with continuous limb position and velocity,
     allowing linear reconstruction of movement trajectories.

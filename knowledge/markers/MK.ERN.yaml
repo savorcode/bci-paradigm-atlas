@@ -16,6 +16,11 @@ signature:
   latency_ms: 0-100 after response onset
   polarity: negative
   topography: fronto-central (FCz) maximum
+  window_ms: 0-100
+  electrodes:
+  - FCz
+  - Fz
+  - Cz
 description:
   en: Response-locked negative deflection that peaks shortly after an erroneous response in speeded choice tasks, larger on
     error than on correct trials (where a smaller correct-response negativity is seen). Commonly elicited in flanker, Simon
@@ -80,10 +85,7 @@ indexes:
     year: 2004
     verified: false
   note: Computational account (Yeung 2004); competing with the reinforcement-learning account, hence C.
-notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes
-  not yet written. Used by (registry): CTL-FLK-001. Sprint 4 (2026-10-12, curator_c): generators and indexes curated; every
-  DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified: false pending full-text
-  check.'
+notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes not yet written. Used by (registry): CTL-FLK-001. Sprint 4 (2026-10-12, curator_c): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): response-locked; peak 50-100 ms after an erroneous response.'
 status: draft
 contributors:
 - maintainer

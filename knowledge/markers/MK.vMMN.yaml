@@ -14,6 +14,13 @@ signature:
   latency_ms: ~150-350
   polarity: negative
   topography: posterior (occipito-temporal)
+  window_ms: 150-350
+  electrodes:
+  - O1
+  - O2
+  - PO7
+  - PO8
+  - Oz
 description:
   en: Posterior negativity in the deviant-minus-standard difference wave elicited by infrequent visual deviants in an unattended
     stimulus sequence; considered the visual counterpart of the auditory MMN.

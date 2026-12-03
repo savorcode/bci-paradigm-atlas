@@ -40,6 +40,17 @@ first_source:
   doi: 10.1126/science.1094285
   year: 2004
   verified: false
+datasets:
+- name: Conditional Visual Associative Learning Task (OpenNeuro ds002149)
+  url: https://openneuro.org/datasets/ds002149
+  identifier: openneuro:ds002149
+  subjects: 20
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: conditional visual associative learning
 interop:
   bids_task: instrumental
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_instrumental_conditioning.html. Leads used: S_ODOHERTY2004

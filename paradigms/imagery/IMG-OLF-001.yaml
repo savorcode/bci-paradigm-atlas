@@ -42,6 +42,27 @@ first_source:
   doi: 10.1016/j.neuroimage.2004.09.035
   year: 2005
   verified: false
+datasets:
+- name: A common neural code for representing imagined and inferred tastes (OpenNeuro ds004312)
+  url: https://openneuro.org/datasets/ds004312
+  identifier: openneuro:ds004312
+  subjects: 20
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: imagined and inferred tastes
+- name: Odour-imagery ability is linked to food craving, intake, and adiposity change in humans (OpenNeuro ds004327)
+  url: https://openneuro.org/datasets/ds004327
+  identifier: openneuro:ds004327
+  subjects: 47
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: odour imagery ability
 interop:
   bids_task: olfactoryimagery
 notes: >-

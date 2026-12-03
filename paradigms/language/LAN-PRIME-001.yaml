@@ -48,6 +48,28 @@ first_source:
   pmid: '5134329'
   year: 1971
   verified: false
+datasets:
+- name: ErpCore2021_N400 (MOABB)
+  url: https://doi.org/10.1016/j.neuroimage.2020.117465
+  identifier: moabb:ErpCore2021_N400
+  subjects: 40
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: ERP CORE word-pair semantic priming (N400)
+- name: 'Neural associations between fingerspelling, print, and signs: An ERP priming study with... (OpenNeuro ds005565)'
+  url: https://openneuro.org/datasets/ds005565
+  identifier: openneuro:ds005565
+  subjects: 24
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: fingerspelling, print and sign priming
 interop:
   bids_task: semanticpriming
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_semantic_priming.html. Leads: R0022, R0032, R0084, R0247,

@@ -42,6 +42,17 @@ first_source:
   pmid: '5134329'
   year: 1971
   verified: false
+datasets:
+- name: Auditory single word recognition in MEG (OpenNeuro ds004276)
+  url: https://openneuro.org/datasets/ds004276
+  identifier: openneuro:ds004276
+  subjects: 19
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: auditory single-word recognition
 interop:
   bids_task: lexicaldecision
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_lexical_decision.html. Leads: R0022, R0043, R0242, R0268,

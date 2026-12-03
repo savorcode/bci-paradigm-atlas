@@ -14,13 +14,17 @@ signature:
   latency_ms: ~180-300
   polarity: negative (contralateral minus ipsilateral)
   topography: posterior, e.g. PO7/PO8
+  window_ms: 180-300
+  electrodes:
+  - PO7
+  - PO8
+  - P7
+  - P8
 description:
   en: Negativity over posterior sites contralateral to an attended item in a bilateral display, reflecting the allocation
     of spatial attention to that item.
   zh: 在双侧呈现的画面中，被注意项目对侧后部电极出现的负波，反映空间注意对该项目的分配。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 5 (2026-10-14, curator F): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint5/markers_F/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 5 (2026-10-14, curator F): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_F/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral minus ipsilateral difference.'
 generators:
 - region: BR.LOC
   evidence: C

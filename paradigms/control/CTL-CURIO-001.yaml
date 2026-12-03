@@ -43,6 +43,17 @@ first_source:
   doi: 10.1111/j.1467-9280.2009.02402.x
   year: 2009
   verified: false
+datasets:
+- name: Magic, Memory, and Curiosity (MMC) fMRI Dataset (OpenNeuro ds004182)
+  url: https://openneuro.org/datasets/ds004182
+  identifier: openneuro:ds004182
+  subjects: 51
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: Magic, Memory and Curiosity
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

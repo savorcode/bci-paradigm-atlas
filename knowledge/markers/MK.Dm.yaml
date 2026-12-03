@@ -15,6 +15,11 @@ signature:
   latency_ms: 400-800 after stimulus onset
   polarity: more positive for later-remembered items
   topography: centro-parietal or frontal, depending on encoding task
+  window_ms: 400-800
+  electrodes:
+  - Fz
+  - Cz
+  - Pz
 description:
   en: Difference in encoding-period ERPs between items that are later remembered and items that are later forgotten, with
     later-remembered items typically eliciting more positive waveforms. It is used to identify neural activity that predicts
@@ -67,10 +72,7 @@ indexes:
     year: 2002
     verified: false
   note: Paller 1987 first described the Dm; intracranial (Fernández 1999) and review evidence (Paller & Wagner 2002).
-notes: 'First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
-  checking; generators and indexes will be added in the second pass. Sprint 5 (2026-10-14, curator G): generators and indexes
-  curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_G/); verified: false
-  pending full-text check.'
+notes: 'First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source checking; generators and indexes will be added in the second pass. Sprint 5 (2026-10-14, curator G): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_G/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): subsequent-memory difference at encoding.'
 status: draft
 contributors:
 - maintainer

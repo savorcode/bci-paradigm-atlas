@@ -43,6 +43,17 @@ first_source:
   pmid: '9647445'
   year: 1998
   verified: false
+datasets:
+- name: Single-pulse TMS fMRI (OpenNeuro ds005498)
+  url: https://openneuro.org/datasets/ds005498
+  identifier: openneuro:ds005498
+  subjects: 152
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: single-pulse TMS-fMRI (152 participants)
 interop:
   bids_task: tmsfmri
 notes: >-

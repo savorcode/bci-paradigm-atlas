@@ -66,6 +66,27 @@ variants:
     verified: false
   note: Modern free-field protocol (azimuth and elevation, many loudspeaker positions, head-pointing response); same stimulus
     and response scheme.
+datasets:
+- name: Encoding of Sound Source Elevation in Human Cortex (OpenNeuro ds004256)
+  url: https://openneuro.org/datasets/ds004256
+  identifier: openneuro:ds004256
+  subjects: 53
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: sound source elevation encoding
+- name: Evoked responses to elevated sounds (OpenNeuro ds005131)
+  url: https://openneuro.org/datasets/ds005131
+  identifier: openneuro:ds005131
+  subjects: 58
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: evoked responses to elevated sounds
 interop:
   bids_task: soundlocalization
 notes: 'Rayleigh 1907 (Crossref) is the earliest retrieved record; it is partly theoretical, and the listening procedures

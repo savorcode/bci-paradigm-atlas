@@ -10,6 +10,15 @@ aliases:
 type: erp_component
 recording_modality:
 - EEG
+signature:
+  window_ms: -200-0
+  electrodes:
+  - Cz
+  - Pz
+  - CPz
+  - P3
+  - P4
+  latency_ms: -200-0
 description:
   en: Cortical potentials preceding saccade onset, obtained by averaging EEG time-locked to the onset of eye movements; they
     include slow negativities related to saccade preparation and a positivity shortly before the saccade.
@@ -47,10 +56,7 @@ indexes:
     verified: false
   note: Kurtzberg & Vaughan 1982 (self-initiated vs visually triggered saccades), Everling 1997 (pro- vs antisaccades), Richards
     2003. Ocular artefacts must be removed.
-notes: 'Must be separated from ocular and extraocular muscle artefacts (e.g. the saccadic spike potential). Signature not
-  filled pending sources. Generators and indexes to be added in the second pass. Sprint 5 (2026-10-14, curator G): generators
-  and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_G/); verified:
-  false pending full-text check.'
+notes: 'Must be separated from ocular and extraocular muscle artefacts (e.g. the saccadic spike potential). Signature not filled pending sources. Generators and indexes to be added in the second pass. Sprint 5 (2026-10-14, curator G): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_G/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): relative to saccade onset.'
 status: draft
 contributors:
 - maintainer

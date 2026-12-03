@@ -45,6 +45,28 @@ first_source:
   doi: 10.1002/hbm.10103
   year: 2003
   verified: false
+datasets:
+- name: Liu2025 (MOABB)
+  url: https://doi.org/10.1038/s41597-025-04618-4
+  identifier: moabb:Liu2025
+  subjects: 27
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: cued gait imagery vs rest in single EEG trials (the class origin is a PET block design)
+- name: EEG data offline and online during motor imagery for standing and sitting (OpenNeuro ds005342)
+  url: https://openneuro.org/datasets/ds005342
+  identifier: openneuro:ds005342
+  subjects: 32
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: motor imagery for standing and sitting, offline and online
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

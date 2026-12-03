@@ -15,6 +15,12 @@ signature:
   latency_ms: ~200-300 after number onset
   polarity: positive; amplitude modulated by numerical distance (or ratio) between the compared quantities
   topography: posterior parietal, often right-lateralized
+  window_ms: 200-300
+  electrodes:
+  - P4
+  - P8
+  - PO8
+  - Pz
 description:
   en: Positive deflection over posterior parietal electrodes around 200-300 ms after a number or numerosity is shown, whose
     amplitude depends on the numerical distance (for symbolic numbers) or ratio (for dot arrays) between the stimulus and

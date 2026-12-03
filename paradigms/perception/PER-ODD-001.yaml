@@ -62,6 +62,89 @@ variants:
     verified: false
   note: Cross-family hybrid marker (D-022), not a parameter variant. Asynchronous P300 selection in which an SSVEP elicited by
     the stimuli detects whether the user is in a control state; details beyond the title and bibliographic record were not read.
+datasets:
+- name: ErpCore2021_P3 (MOABB)
+  url: https://doi.org/10.1016/j.neuroimage.2020.117465
+  identifier: moabb:ErpCore2021_P3
+  subjects: 40
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: ERP CORE active visual oddball with letters (P3)
+- name: Auditory and Visual Oddball EEG-fMRI (OpenNeuro ds000116)
+  url: https://openneuro.org/datasets/ds000116
+  identifier: openneuro:ds000116
+  subjects: 17
+  recording_modality:
+  - EEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: auditory and visual oddball with simultaneous EEG-fMRI
+- name: Visual Oddball Task (256 channels) (OpenNeuro ds002578)
+  url: https://openneuro.org/datasets/ds002578
+  identifier: openneuro:ds002578
+  subjects: 2
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: visual oddball (256 channels)
+- name: EEG data from an auditory oddball task (OpenNeuro ds003061)
+  url: https://openneuro.org/datasets/ds003061
+  identifier: openneuro:ds003061
+  subjects: 13
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: auditory oddball EEG
+- name: 'Runabout: A mobile EEG study of auditory oddball processing in laboratory and real-worl... (OpenNeuro ds003620)'
+  url: https://openneuro.org/datasets/ds003620
+  identifier: openneuro:ds003620
+  subjects: 44
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'Runabout: mobile auditory oddball in lab and real world'
+- name: Cross-modal Oddball Task. (OpenNeuro ds004574)
+  url: https://openneuro.org/datasets/ds004574
+  identifier: openneuro:ds004574
+  subjects: 146
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: cross-modal oddball (146 participants)
+- name: The Nencki-Symfonia EEG/ERP dataset (OpenNeuro ds004621)
+  url: https://openneuro.org/datasets/ds004621
+  identifier: openneuro:ds004621
+  subjects: 42
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: Nencki-Symfonia EEG/ERP dataset (multiple tasks)
+- name: EEG Experiment measuring ERPs in VR (OpenNeuro ds005841)
+  url: https://openneuro.org/datasets/ds005841
+  identifier: openneuro:ds005841
+  subjects: 48
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: ERPs in virtual reality
 interop:
   bids_task: oddball
 notes: 'Origin attribution under review. Sutton et al. (1965) first reported the late positive component in relation to stimulus

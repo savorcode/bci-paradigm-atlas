@@ -18,6 +18,8 @@ stimulus_modality:
 - olfactory
 markers:
 - MK.BOLD_hippocampus
+- MK.slow_wave
+- MK.sleep_spindle
 description:
   en: An odour is present throughout a learning session, and the same odour (or an odourless control) is presented again during
     subsequent slow-wave sleep; memory for the whole learned material is tested after waking. Odour re-exposure during slow-wave
@@ -45,11 +47,7 @@ first_source:
   pmid: '17347444'
   year: 2007
   verified: false
-notes: 'New configuration (sprint 2). Lead R1327 (title, journal, year and PMID from the UKE research portal; authors not
-  shown on the fetched page, commonly attributed to Rasch and colleagues - not verified). This configuration was published
-  before MEM-TMR-001 (Rudoy et al. 2009); numbers are permanent, so -001 stays the item-specific auditory protocol and the
-  class origin is proposed for update in class_updates.yaml. Leads: R1327, R0798. (R#### = curation/literature.csv; DN## =
-  curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 1;2. bibliography corrected (OpenAlex, 2026-10-05)'
+notes: 'New configuration (sprint 2). Lead R1327 (title, journal, year and PMID from the UKE research portal; authors not shown on the fetched page, commonly attributed to Rasch and colleagues - not verified). This configuration was published before MEM-TMR-001 (Rudoy et al. 2009); numbers are permanent, so -001 stays the item-specific auditory protocol and the class origin is proposed for update in class_updates.yaml. Leads: R1327, R0798. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 1;2. bibliography corrected (OpenAlex, 2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.slow_wave; MK.sleep_spindle - odour cues during slow-wave sleep are indexed by slow oscillations and spindles.'
 status: draft
 contributors:
 - curator_d

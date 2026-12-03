@@ -60,6 +60,17 @@ variants:
     verified: false
   note: Same coherent versus incoherent discourse contrast analysed for beta-band power as well as the N400; parameter-level
     variation of the analysis, not of the task configuration.
+datasets:
+- name: Neural pattern change during encoding of a narrative predicts retrospective duration es... (OpenNeuro ds001554)
+  url: https://openneuro.org/datasets/ds001554
+  identifier: openneuro:ds001554
+  subjects: 23
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: narrative encoding and retrospective duration
 interop:
   bids_task: discourse
 notes: 'van Berkum et al. 1999 (Crossref record with abstract) is the standard reference and the earliest ERP study of discourse-dependent

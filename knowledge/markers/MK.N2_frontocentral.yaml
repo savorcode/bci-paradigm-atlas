@@ -16,6 +16,11 @@ signature:
   latency_ms: 200-350 after stimulus onset
   polarity: negative
   topography: fronto-central
+  window_ms: 200-350
+  electrodes:
+  - FCz
+  - Fz
+  - Cz
 description:
   en: Stimulus-locked negative component enhanced on trials requiring response conflict resolution or inhibition, such as
     incongruent flanker or Simon trials and NoGo trials. Distinguished from posterior N2 components related to visual attention.

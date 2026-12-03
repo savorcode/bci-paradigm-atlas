@@ -39,6 +39,56 @@ first_source:
   doi: 10.1113/jphysiol.1977.sp012025
   year: 1977
   verified: false
+datasets:
+- name: Somatosensory phase-encoded bilateral full-body light touch stimulation (OpenNeuro ds003089)
+  url: https://openneuro.org/datasets/ds003089
+  identifier: openneuro:ds003089
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: phase-encoded full-body light touch stimulation
+- name: Fast Event-Related Mapping of Population Fingertip Tuning Properties in Human Sensorimo... (OpenNeuro ds003990)
+  url: https://openneuro.org/datasets/ds003990
+  identifier: openneuro:ds003990
+  subjects: 6
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: fingertip tuning mapping in sensorimotor cortex
+- name: An fMRI dataset for whole-body somatotopic mapping in humans (OpenNeuro ds004044)
+  url: https://openneuro.org/datasets/ds004044
+  identifier: openneuro:ds004044
+  subjects: 62
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: whole-body somatotopic mapping
+- name: High-resolution CBV and BOLD in the human somatosensory cortex during finger stimulatio... (OpenNeuro ds005238)
+  url: https://openneuro.org/datasets/ds005238
+  identifier: openneuro:ds005238
+  subjects: 11
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: finger stimulation CBV/BOLD
+- name: A comprehensive EEG dataset for investigating visual touch perception (OpenNeuro ds005662)
+  url: https://openneuro.org/datasets/ds005662
+  identifier: openneuro:ds005662
+  subjects: 80
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: visual touch perception EEG
 interop:
   bids_task: tactileattention
 notes: 'Leads used: search SA31/SA35. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).

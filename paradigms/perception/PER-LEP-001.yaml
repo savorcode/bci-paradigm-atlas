@@ -36,6 +36,27 @@ first_source:
   pmid: '1763252'
   year: 1991
   verified: false
+datasets:
+- name: Laser-evoked potentials in the human spinal cord and cortex (OpenNeuro ds005307)
+  url: https://openneuro.org/datasets/ds005307
+  identifier: openneuro:ds005307
+  subjects: 7
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: laser-evoked potentials in spinal cord and cortex
+- name: Expectation effects on repetition suppression in nociception (OpenNeuro ds006374)
+  url: https://openneuro.org/datasets/ds006374
+  identifier: openneuro:ds006374
+  subjects: 36
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: expectation effects on repetition suppression in nociception
 interop:
   bids_task: lep
 notes: 'Leads used: R0097, R0249, R0250. R0097 (1991) is the only origin candidate among the leads; earlier laser-evoked potential

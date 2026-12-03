@@ -13,6 +13,13 @@ signature:
   latency_ms: 500-800
   polarity: more positive for old than for new items
   topography: left parietal maximum
+  window_ms: 500-800
+  electrodes:
+  - P3
+  - Pz
+  - P4
+  - CP3
+  - CPz
 description:
   en: Recognition-memory ERP effect in which correctly recognised old items elicit a more positive left-parietal deflection
     than correctly rejected new items. It is larger for responses accompanied by recollection of contextual details and is

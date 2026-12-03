@@ -44,6 +44,26 @@ first_source:
   pmid: '12040063'
   year: 2002
   verified: false
+datasets:
+- name: Classification learning and reversal (OpenNeuro ds000052)
+  url: https://openneuro.org/datasets/ds000052
+  identifier: openneuro:ds000052
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: classification learning and reversal
+- name: Reward gain and punishment avoidance reversal learning (OpenNeuro ds004295)
+  url: https://openneuro.org/datasets/ds004295
+  identifier: openneuro:ds004295
+  subjects: 26
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: reward gain and punishment avoidance reversal learning
 interop:
   bids_task: reversallearning
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_reversal_learning.html. Leads used: R0223; R0130; R0725.

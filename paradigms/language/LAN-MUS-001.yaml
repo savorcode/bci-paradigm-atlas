@@ -10,6 +10,7 @@ bci_category:
 recording_modality:
 - EEG
 - MEG
+- fMRI
 stimulus_modality:
 - auditory
 markers:
@@ -40,6 +41,26 @@ first_source:
   pmid: '9831740'
   year: 1998
   verified: false
+datasets:
+- name: Neural mechanisms of musical syntax and tonality, and the effect of musicianship (OpenNeuro ds002873)
+  url: https://openneuro.org/datasets/ds002873
+  identifier: openneuro:ds002873
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: musical syntax and tonality
+- name: 'EEG: Improvisation and Musical Structures (OpenNeuro ds003570)'
+  url: https://openneuro.org/datasets/ds003570
+  identifier: openneuro:ds003570
+  subjects: 40
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: improvisation and musical structures
 interop:
   bids_task: musicsyntax
 notes: 'Leads: R1030 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). R1030 (Processing syntactic

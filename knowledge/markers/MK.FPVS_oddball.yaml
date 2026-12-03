@@ -14,6 +14,14 @@ recording_modality:
 signature:
   frequency_hz: oddball frequency and harmonics (e.g. base/5)
   topography: occipito-temporal, often right-lateralised for faces
+  window_ms: stimulation epoch
+  electrodes:
+  - PO8
+  - P8
+  - PO7
+  - P7
+  - O1
+  - O2
 description:
   en: Response at the oddball presentation frequency and its harmonics in fast periodic visual stimulation, distinct from
     the base-frequency response; it is present only if the brain discriminates the oddball stimuli from the base stimuli.
@@ -98,9 +106,7 @@ indexes:
     doi: 10.1167/15.1.18
     year: 2015
     verified: false
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at the oddball frequency.'
 status: draft
 contributors:
 - curator_a

@@ -41,6 +41,27 @@ first_source:
   doi: 10.1097/00001756-199711100-00024
   year: 1997
   verified: false
+datasets:
+- name: Single-pulse open-loop TMS-EEG dataset (OpenNeuro ds002094)
+  url: https://openneuro.org/datasets/ds002094
+  identifier: openneuro:ds002094
+  subjects: 20
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: single-pulse open-loop TMS-EEG
+- name: Real-time personalized brain state-dependent TMS in healthy adults (OpenNeuro ds005779)
+  url: https://openneuro.org/datasets/ds005779
+  identifier: openneuro:ds005779
+  subjects: 19
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: brain-state-dependent TMS
 interop:
   bids_task: tmseeg
 notes: >-

@@ -49,6 +49,37 @@ first_source:
   pmid: '10102821'
   year: 1999
   verified: false
+datasets:
+- name: EEG Semantic Imagination and Perception Dataset (OpenNeuro ds004306)
+  url: https://openneuro.org/datasets/ds004306
+  identifier: openneuro:ds004306
+  subjects: 12
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: semantic imagination and perception EEG
+- name: PerceiveImagine (OpenNeuro ds005672)
+  url: https://openneuro.org/datasets/ds005672
+  identifier: openneuro:ds005672
+  subjects: 3
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: perceive and imagine
+- name: PerceiveImagine (OpenNeuro ds005697)
+  url: https://openneuro.org/datasets/ds005697
+  identifier: openneuro:ds005697
+  subjects: 50
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: perceive and imagine (50 participants)
 interop:
   bids_task: visualimagery
 notes: >-

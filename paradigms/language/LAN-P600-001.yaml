@@ -44,6 +44,17 @@ first_source:
   doi: 10.1080/01690969308407585
   year: 1993
   verified: false
+datasets:
+- name: Sentence semantic and syntactic violations (OpenNeuro ds005296)
+  url: https://openneuro.org/datasets/ds005296
+  identifier: openneuro:ds005296
+  subjects: 62
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: syntactic violations in the same dataset
 interop:
   bids_task: syntacticviolation
 notes: 'Leads: R0864, R0899, R0905, R0942, R1071 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv).

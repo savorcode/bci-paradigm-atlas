@@ -66,6 +66,39 @@ datasets:
 - name: Ofner2017 (BNCI Horizon 2020 upper-limb movement data; MOABB)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.Ofner2017.html
   subjects: 15
+- name: Ma2020 (MOABB)
+  url: https://doi.org/10.1038/s41597-020-0535-2
+  identifier: moabb:Ma2020
+  subjects: 25
+  sessions: 15
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: right hand vs right elbow MI over 15 sessions (two of the multi-joint classes)
+- name: Tavakolan2017 (MOABB)
+  url: https://doi.org/10.1371/journal.pone.0174161
+  identifier: moabb:Tavakolan2017
+  subjects: 12
+  sessions: 4
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: related
+  note: right hand vs right elbow MI vs rest
+- name: Yi2025 (MOABB)
+  url: https://doi.org/10.1038/s41597-025-05286-0
+  identifier: moabb:Yi2025
+  subjects: 18
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: upper-limb multi-joint MI (hand, wrist, elbow movements)
 interop:
   bids_task: motorimagery
 notes: >-

@@ -44,6 +44,17 @@ first_source:
   pmid: '9482939'
   year: 1998
   verified: false
+datasets:
+- name: Rhyme judgment (OpenNeuro ds000003)
+  url: https://openneuro.org/datasets/ds000003
+  identifier: openneuro:ds000003
+  subjects: 13
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: rhyme judgement
 interop:
   bids_task: phonologicalawareness
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_phonological_awareness.html. Leads: R0162, R0210, R0274,

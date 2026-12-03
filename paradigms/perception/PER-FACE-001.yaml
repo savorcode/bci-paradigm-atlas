@@ -48,6 +48,67 @@ datasets:
 - name: A multi-subject, multi-modal human neuroimaging dataset (Wakeman & Henson faces)
   identifier: ds000117
 - name: SPM multimodal faces dataset
+- name: ErpCore2021_N170 (MOABB)
+  url: https://doi.org/10.1016/j.neuroimage.2020.117465
+  identifier: moabb:ErpCore2021_N170
+  subjects: 40
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: ERP CORE faces vs cars (N170)
+- name: Adjudicating between face-coding models with individual-face fMRI responses (OpenNeuro ds000232)
+  url: https://openneuro.org/datasets/ds000232
+  identifier: openneuro:ds000232
+  subjects: 10
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: individual-face fMRI responses
+- name: Personally familiar faces (OpenNeuro ds001297)
+  url: https://openneuro.org/datasets/ds001297
+  identifier: openneuro:ds001297
+  subjects: 33
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: personally familiar faces
+- name: Face processing EEG dataset for EEGLAB (OpenNeuro ds002718)
+  url: https://openneuro.org/datasets/ds002718
+  identifier: openneuro:ds002718
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: face processing EEG (EEGLAB tutorial set)
+- name: Face processing MEEG dataset with HED annotation (OpenNeuro ds003645)
+  url: https://openneuro.org/datasets/ds003645
+  identifier: openneuro:ds003645
+  subjects: 18
+  recording_modality:
+  - MEG
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: face processing MEEG with HED annotation
+- name: illusory-face-eeg (OpenNeuro ds005642)
+  url: https://openneuro.org/datasets/ds005642
+  identifier: openneuro:ds005642
+  subjects: 21
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: illusory face EEG
 interop:
   bids_task: faces
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_face_processing.html. Leads used: R0917, R0932, R0153,

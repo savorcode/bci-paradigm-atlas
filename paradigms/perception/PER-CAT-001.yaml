@@ -39,6 +39,128 @@ first_source:
   citation: Ungerleider, L.G., Mishkin, M. Two cortical visual systems. Analysis of Visual Behavior (MIT Press). 1982.
   year: 1982
   verified: false
+datasets:
+- name: Kaneshiro2015 (MOABB)
+  url: https://doi.org/10.1371/journal.pone.0135697
+  identifier: moabb:Kaneshiro2015
+  subjects: 10
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: EEG to images of six object categories (human/animal faces and bodies, fruit, objects)
+- name: Visual object recognition (OpenNeuro ds000105)
+  url: https://openneuro.org/datasets/ds000105
+  identifier: openneuro:ds000105
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: visual object recognition (Haxby 2001 categories)
+- name: Word and object processing (OpenNeuro ds000107)
+  url: https://openneuro.org/datasets/ds000107
+  identifier: openneuro:ds000107
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: words and objects (one-back on four categories)
+- name: A Multimodal Neuroimaging Dataset to Study Spatiotemporal Dynamics of Visual Processing... (OpenNeuro ds002814)
+  url: https://openneuro.org/datasets/ds002814
+  identifier: openneuro:ds002814
+  subjects: 21
+  recording_modality:
+  - EEG
+  - MEG
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: multimodal dataset on visual object processing
+- name: Action-related object pairs - fMRI dataset (OpenNeuro ds003696)
+  url: https://openneuro.org/datasets/ds003696
+  identifier: openneuro:ds003696
+  subjects: 30
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: action-related object pairs
+- name: Human electroencephalography recordings from 50 subjects for 22,248 images from 1,854 o... (OpenNeuro ds003825)
+  url: https://openneuro.org/datasets/ds003825
+  identifier: openneuro:ds003825
+  subjects: 50
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'THINGS-EEG: 22,248 images from 1,854 concepts'
+- name: 'Capacity for movement is an organisational principle in object representations: EEG dat... (OpenNeuro ds003885)'
+  url: https://openneuro.org/datasets/ds003885
+  identifier: openneuro:ds003885
+  subjects: 24
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: 'object representations: capacity for movement (EEG)'
+- name: THINGS-MEG (OpenNeuro ds004212)
+  url: https://openneuro.org/datasets/ds004212
+  identifier: openneuro:ds004212
+  subjects: 4
+  recording_modality:
+  - MEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: THINGS-MEG
+- name: The spatiotemporal neural dynamics of object recognition for natural images and line dr... (OpenNeuro ds004330)
+  url: https://openneuro.org/datasets/ds004330
+  identifier: openneuro:ds004330
+  subjects: 30
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: object recognition for natural images and line drawings (EEG)
+- name: 200 Objects Infants EEG (OpenNeuro ds005106)
+  url: https://openneuro.org/datasets/ds005106
+  identifier: openneuro:ds005106
+  subjects: 42
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: 200 objects in infants
+- name: Object recognition in healthy aging (ORHA) - EEG (OpenNeuro ds005363)
+  url: https://openneuro.org/datasets/ds005363
+  identifier: openneuro:ds005363
+  subjects: 43
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: object recognition in healthy aging (EEG)
+- name: Object recognition in healthy aging (ORHA) - fMRI (OpenNeuro ds005374)
+  url: https://openneuro.org/datasets/ds005374
+  identifier: openneuro:ds005374
+  subjects: 43
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: object recognition in healthy aging (fMRI)
 interop:
   bids_task: objectcategories
 notes: 'Leads used: R0059, R0079, R0132, R0177, R0244. R0059 (two cortical visual systems, 1982) is the only lead marked as

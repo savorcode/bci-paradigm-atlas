@@ -12,6 +12,13 @@ recording_modality:
 - EEG
 signature:
   topography: early lambda response maximal over occipital sites
+  window_ms: 50-250
+  electrodes:
+  - Oz
+  - O1
+  - O2
+  - POz
+  latency_ms: 50-250
 description:
   en: EEG response time-locked to the onset of an eye fixation during free viewing or reading, analogous to a stimulus-locked
     ERP. It contains an early occipital lambda response related to the new visual input and later components, such as the
@@ -86,10 +93,7 @@ indexes:
     doi: 10.1167/13.3.17
     year: 2013
     verified: false
-notes: 'First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
-  checking; generators and indexes will be added in the second pass. Sprint 6 (2026-10-16, curator K): generators and indexes
-  curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false
-  pending full-text check.'
+notes: 'First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source checking; generators and indexes will be added in the second pass. Sprint 6 (2026-10-16, curator K): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_K/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): relative to fixation onset.'
 status: draft
 contributors:
 - maintainer

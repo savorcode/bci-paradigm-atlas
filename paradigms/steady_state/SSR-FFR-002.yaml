@@ -42,6 +42,37 @@ first_source:
   doi: 10.1016/j.clinph.2004.04.003
   year: 2004
   verified: false
+datasets:
+- name: Subcortical responses to music and speech are alike while cortical responses diverge (OpenNeuro ds004356)
+  url: https://openneuro.org/datasets/ds004356
+  identifier: openneuro:ds004356
+  subjects: 22
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: subcortical responses to music and speech
+- name: Fundamental frequency predominantly drives talker differences in auditory brainstem res... (OpenNeuro ds005340)
+  url: https://openneuro.org/datasets/ds005340
+  identifier: openneuro:ds005340
+  subjects: 15
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: talker differences in auditory brainstem responses
+- name: The effect of speech masking on the subcortical response to speech (OpenNeuro ds005408)
+  url: https://openneuro.org/datasets/ds005408
+  identifier: openneuro:ds005408
+  subjects: 25
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: speech masking and the subcortical response
 interop:
   bids_task: ffr
 notes: 'Leads: R0770 (Krizman & Kraus 2019 FFR tutorial), web search S2A20 [=R1276], Skoe E, Kraus N. Auditory brain stem response

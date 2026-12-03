@@ -45,9 +45,35 @@ first_source:
   year: 2009
   verified: false
 datasets:
-- name: BNCI2020_002 (MOABB; snakerun/freerun/eyerun visual targets)
-  url: https://moabb.neurotechx.com/docs/dataset_summary.html
-  subjects: 18
+- name: BNCI2025_002 (MOABB; snakerun/freerun/eyerun visual targets)
+  url: https://doi.org/10.1088/1741-2552/ac689f
+  identifier: moabb:BNCI2025_002
+  subjects: 10
+  sessions: 3
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Relabelled from BNCI2020_002 (which is a P300 dataset in MOABB 1.7) after checking the MOABB class list.
+- name: EEG data for paper titled - Precise cortical contributions to feedback sensorimotor con... (OpenNeuro ds004785)
+  url: https://openneuro.org/datasets/ds004785
+  identifier: openneuro:ds004785
+  subjects: 17
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: feedback sensorimotor control
+- name: Visuomotor_task (OpenNeuro ds005931)
+  url: https://openneuro.org/datasets/ds005931
+  identifier: openneuro:ds005931
+  subjects: 8
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: visuomotor task
 interop:
   bids_task: tracking
 notes: >-

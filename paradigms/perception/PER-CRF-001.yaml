@@ -37,6 +37,17 @@ first_source:
   doi: 10.1016/S0042-6989(98)00113-8
   year: 1999
   verified: false
+datasets:
+- name: Contrast Response Functions (OpenNeuro ds002522)
+  url: https://openneuro.org/datasets/ds002522
+  identifier: openneuro:ds002522
+  subjects: 48
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: contrast response functions
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

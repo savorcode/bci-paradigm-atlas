@@ -15,6 +15,10 @@ recording_modality:
 signature:
   latency_ms: ~10-80
   topography: vertex / fronto-central
+  window_ms: 10-80
+  electrodes:
+  - Cz
+  - FCz
 description:
   en: Auditory evoked waves between about 10 and 80 ms (Na, Pa, Nb, Pb) that follow the brainstem response and precede the
     N1, attributed to thalamo-cortical and primary auditory cortex activity.

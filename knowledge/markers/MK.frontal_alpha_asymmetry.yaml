@@ -12,6 +12,12 @@ recording_modality:
 signature:
   frequency_hz: 8-13
   topography: homologous frontal pairs (e.g. F4/F3), index ln(right) - ln(left) alpha power
+  window_ms: 0-60000
+  electrodes:
+  - F4
+  - F3
+  - F8
+  - F7
 description:
   en: Difference in alpha power between right and left frontal sites. Because alpha power is inversely related to cortical
     activity, relatively greater left frontal activity has been associated with approach motivation and positive affect, and
@@ -81,9 +87,7 @@ indexes:
     doi: 10.1111/1469-8986.3840685
     year: 2001
     verified: false
-notes: 'Signature values are textbook-level characteristics entered in the first pass and await source checking. Sprint 4
-  (2026-10-12, curator_d): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see
-  curation/work/sprint4/markers_D/); verified: false pending full-text check.'
+notes: 'Signature values are textbook-level characteristics entered in the first pass and await source checking. Sprint 4 (2026-10-12, curator_d): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_D/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): 8-13 Hz power, ln(right) - ln(left) over epochs of 1-2 s across resting or stimulation blocks.'
 status: draft
 contributors:
 - maintainer

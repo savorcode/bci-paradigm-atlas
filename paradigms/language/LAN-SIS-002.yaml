@@ -46,6 +46,17 @@ first_source:
   pmid: '12495520'
   year: 2002
   verified: false
+datasets:
+- name: Delayed Auditory Feedback EEG/EGG (OpenNeuro ds005403)
+  url: https://openneuro.org/datasets/ds005403
+  identifier: openneuro:ds005403
+  subjects: 32
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: delayed auditory feedback EEG/EGG
 notes: 'Split out of the LAN-SIS-001 description. Lead R1220 (Modulation of the auditory cortex during speech: an MEG study;
   title and PMID only) - the kind of alteration used there has to be checked. D-042: if ERR-AAF-001 (pitch-shift perturbation
   response) is merged into LAN-SIS, it will get LAN-SIS-003 (criterion 2: brief unpredictable pitch shifts, response-locked

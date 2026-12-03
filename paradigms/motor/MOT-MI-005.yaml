@@ -43,6 +43,39 @@ datasets:
 - name: BCI Competition IV, dataset 2b (smiley feedback sessions; BNCI2014_004)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2014_004.html
   subjects: 9
+- name: Dreyer2023 (MOABB)
+  url: https://doi.org/10.1038/s41597-023-02445-z
+  identifier: moabb:Dreyer2023
+  subjects: 87
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Graz-type left/right MI with online feedback runs after calibration (87 participants with profile data)
+- name: Forenzo2023 (MOABB)
+  url: https://doi.org/10.1109/TBME.2023.3298957
+  identifier: moabb:Forenzo2023
+  subjects: 25
+  sessions: 5
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: left/right MI for continuous cursor tracking, 5 sessions
+- name: Stieger2021 (MOABB)
+  url: https://doi.org/10.1038/s41597-021-00883-1
+  identifier: moabb:Stieger2021
+  subjects: 62
+  sessions: 11
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: MI with continuous cursor feedback (one-dimensional runs)
 interop:
   bids_task: motorimagery
 notes: 'Lead: WF-B2-05 [=R1293] (MOABB BNCI2014_004 page: 2-class left/right hand, arrow cue 1.25 s at t=2 s, imagery until

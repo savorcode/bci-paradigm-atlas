@@ -44,6 +44,17 @@ first_source:
   pmid: '19965421'
   year: 2009
   verified: false
+datasets:
+- name: Depotentiation of emotional reactivity using TMR during REM sleep (OpenNeuro ds005530)
+  url: https://openneuro.org/datasets/ds005530
+  identifier: openneuro:ds005530
+  subjects: 18
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: TMR during REM sleep
 interop:
   bids_task: tmr
 notes: 'Leads: R0443, R0798 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). Sensory cues during

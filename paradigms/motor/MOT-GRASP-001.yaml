@@ -23,6 +23,7 @@ stimulus_modality:
 markers:
 - MK.high_gamma
 - MK.motor_cortical_spiking
+- MK.SMR_ERD
 description:
   en: >-
     Participants grasp objects with different natural grasp types after a cue, and the grasp type is decoded offline from
@@ -47,14 +48,26 @@ first_source:
   pmid: '21763434'
   year: 2012
   verified: false
+datasets:
+- name: Spatial distribution of hand-grasp motor task activity in spinal cord functional magnet... (OpenNeuro ds004616)
+  url: https://openneuro.org/datasets/ds004616
+  identifier: openneuro:ds004616
+  subjects: 26
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: hand-grasp motor task activity in spinal cord fMRI
 interop:
   bids_task: grasp
 notes: >-
-  Leads: R0885, R0888, R0943. Task-sheet remark: dataset DOI inferred from URL sdata201447 (verify). R0885 is a research article,
-  not a review. ICMS sensory feedback (excluded STM-ICMS-001, D-009) may be mentioned as bidirectional-BCI background. Sprint
-  2 (D-057): narrowed to the ECoG grasp-type configuration. Hand gestures (R0943) moved to MOT-GRASP-002; reach-and-grasp
-  EEG (R0885, BNCI2020_001) is MOT-GRASP-003; WAY-EEG-GAL (grasp-and-lift) moved to MOT-GRASP-004. bibliography corrected
-  (OpenAlex, 2026-10-05)
+  Leads: R0885, R0888, R0943. Task-sheet remark: dataset DOI inferred from URL sdata201447 (verify). R0885 is a research
+  article, not a review. ICMS sensory feedback (excluded STM-ICMS-001, D-009) may be mentioned as bidirectional-BCI
+  background. Sprint 2 (D-057): narrowed to the ECoG grasp-type configuration. Hand gestures (R0943) moved to MOT-GRASP-002;
+  reach-and-grasp EEG (R0885, BNCI2020_001) is MOT-GRASP-003; WAY-EEG-GAL (grasp-and-lift) moved to MOT-GRASP-004.
+  bibliography corrected (OpenAlex, 2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.SMR_ERD - sensorimotor ERD
+  during grasp execution in scalp EEG.
 status: draft
 contributors:
 - curator_b

@@ -45,6 +45,17 @@ first_source:
   doi: 10.1371/journal.pone.0013766
   year: 2010
   verified: false
+datasets:
+- name: The effect of theta tACS on working memory (OpenNeuro ds005034)
+  url: https://openneuro.org/datasets/ds005034
+  identifier: openneuro:ds005034
+  subjects: 25
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: theta tACS on working memory
 interop:
   bids_task: tacs
 notes: >-

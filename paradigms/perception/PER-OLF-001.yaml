@@ -36,6 +36,17 @@ first_source:
   doi: 10.1016/0168-5597(88)90023-8
   year: 1988
   verified: false
+datasets:
+- name: Human Olfaction Without Apparent Olfactory Bulbs (OpenNeuro ds002185)
+  url: https://openneuro.org/datasets/ds002185
+  identifier: openneuro:ds002185
+  subjects: 22
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: olfaction without apparent olfactory bulbs
 interop:
   bids_task: olfactory
 notes: 'Leads used: R0046. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).

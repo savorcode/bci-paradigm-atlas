@@ -41,6 +41,17 @@ first_source:
   pmid: '22623915'
   year: 2012
   verified: false
+datasets:
+- name: Brain Dynamics During Flow Experiences (OpenNeuro ds003358)
+  url: https://openneuro.org/datasets/ds003358
+  identifier: openneuro:ds003358
+  subjects: 35
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: brain dynamics during flow experiences
 interop:
   bids_task: engagement
 notes: 'Sources found by curator_e (curation/work/pkg_E/search_log.md): S02 = https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2012.00112/full.

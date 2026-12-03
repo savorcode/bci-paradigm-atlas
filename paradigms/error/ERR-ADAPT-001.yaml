@@ -13,6 +13,7 @@ bci_category:
 - none
 recording_modality:
 - EEG
+- fMRI
 stimulus_modality:
 - visual
 - motor_execution
@@ -43,6 +44,37 @@ first_source:
   doi: 10.1523/jneurosci.20-23-08916.2000
   year: 2000
   verified: false
+datasets:
+- name: Visuomotor Rotation Adaptation Experiment (OpenNeuro ds004021)
+  url: https://openneuro.org/datasets/ds004021
+  identifier: openneuro:ds004021
+  subjects: 32
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: visuomotor rotation adaptation
+- name: MVPA for motor adaptation (OpenNeuro ds004562)
+  url: https://openneuro.org/datasets/ds004562
+  identifier: openneuro:ds004562
+  subjects: 23
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: MVPA for motor adaptation
+- name: Visuomotor Rotation Learning and Reward-based motor learning (OpenNeuro ds005598)
+  url: https://openneuro.org/datasets/ds005598
+  identifier: openneuro:ds005598
+  subjects: 46
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: visuomotor rotation learning
 interop:
   bids_task: visuomotorrotation
 notes: 'Leads used: R0194; R1001; R1009. first_source lead: R0194. R0194 (Krakauer et al. 2000) is the only origin-candidate

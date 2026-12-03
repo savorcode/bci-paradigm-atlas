@@ -45,6 +45,17 @@ first_source:
   doi: 10.1162/089892999563544
   year: 1999
   verified: false
+datasets:
+- name: Multisensory Correlation Detector (OpenNeuro ds003922)
+  url: https://openneuro.org/datasets/ds003922
+  identifier: openneuro:ds003922
+  subjects: 14
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: multisensory correlation detector
 interop:
   bids_task: audiovisual
 notes: 'Split from PER-MSI-001 under D-057 (its sprint-1 description covered both configurations). Leads: R0293 (Calvert,

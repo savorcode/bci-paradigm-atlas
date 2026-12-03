@@ -46,6 +46,17 @@ first_source:
   pmid: '11960895'
   year: 2002
   verified: false
+datasets:
+- name: A fMRI neuroimaging dataset of word reading with semantic and phonological localizers i... (OpenNeuro ds006239)
+  url: https://openneuro.org/datasets/ds006239
+  identifier: openneuro:ds006239
+  subjects: 89
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: word reading with semantic and phonological localisers
 interop:
   bids_task: vwfa
 notes: 'Leads: DN31, DN32 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). New candidate (curator_d).

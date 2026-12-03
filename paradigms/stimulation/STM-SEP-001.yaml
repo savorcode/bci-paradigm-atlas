@@ -44,6 +44,27 @@ first_source:
   doi: 10.1136/jnnp.10.3.134
   year: 1947
   verified: false
+datasets:
+- name: Intraoperative EEG dataset during medianus-tibialis stimulation with 8 different rates (OpenNeuro ds004381)
+  url: https://openneuro.org/datasets/ds004381
+  identifier: openneuro:ds004381
+  subjects: 18
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: intraoperative median/tibial nerve stimulation at 8 rates
+- name: Somatosensory evoked potentials in the human spinal cord to mixed nerve stimulation (OpenNeuro ds004388)
+  url: https://openneuro.org/datasets/ds004388
+  identifier: openneuro:ds004388
+  subjects: 40
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: spinal somatosensory evoked potentials to mixed nerve stimulation
 interop:
   bids_task: sep
 notes: >-

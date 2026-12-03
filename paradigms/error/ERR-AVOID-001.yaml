@@ -41,6 +41,17 @@ first_source:
   doi: 10.1371/journal.pbio.0040233
   year: 2006
   verified: false
+datasets:
+- name: Value generalization in human avoidance learning (OpenNeuro ds000249)
+  url: https://openneuro.org/datasets/ds000249
+  identifier: openneuro:ds000249
+  subjects: 26
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: value generalisation in human avoidance learning
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

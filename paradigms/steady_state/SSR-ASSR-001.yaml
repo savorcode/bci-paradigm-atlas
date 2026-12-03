@@ -39,6 +39,27 @@ first_source:
   doi: 10.1073/pnas.78.4.2643
   year: 1981
   verified: false
+datasets:
+- name: Auditory Gamma Entrainment (OpenNeuro ds003800)
+  url: https://openneuro.org/datasets/ds003800
+  identifier: openneuro:ds003800
+  subjects: 13
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: auditory gamma entrainment (40 Hz)
+- name: 40Hz Auditory Entrainment (OpenNeuro ds005048)
+  url: https://openneuro.org/datasets/ds005048
+  identifier: openneuro:ds005048
+  subjects: 35
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 40 Hz auditory entrainment
 interop:
   bids_task: assr
 notes: 'Leads used: R0833, R0872, R0897. R0833 gives the title of the origin candidate only (no authors/year in the lead).

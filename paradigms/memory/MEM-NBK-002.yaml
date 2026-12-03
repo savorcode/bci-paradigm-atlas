@@ -56,6 +56,46 @@ first_source:
 datasets:
 - name: Simultaneous acquisition of EEG and NIRS during cognitive tasks (Shin et al. 2018), dataset with n-back blocks
   identifier: doi:10.1038/sdata.2018.3
+- name: Working memory in healthy and schizophrenic individuals (OpenNeuro ds000115)
+  url: https://openneuro.org/datasets/ds000115
+  identifier: openneuro:ds000115
+  subjects: 99
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: letter n-back (0/1/2-back) in healthy and schizophrenia groups
+- name: Multi-Domain Task Battery (MDTB) (OpenNeuro ds002105)
+  url: https://openneuro.org/datasets/ds002105
+  identifier: openneuro:ds002105
+  subjects: 24
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: Multi-Domain Task Battery (many tasks incl. n-back)
+- name: Working Memory and Reward in Children with and without Attention Deficit Hyperactivity... (OpenNeuro ds002424)
+  url: https://openneuro.org/datasets/ds002424
+  identifier: openneuro:ds002424
+  subjects: 79
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: working memory and reward in children with and without ADHD
+- name: Working Memory and Reward in Adults (OpenNeuro ds002687)
+  url: https://openneuro.org/datasets/ds002687
+  identifier: openneuro:ds002687
+  subjects: 24
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: working memory and reward in adults
 notes: 'New configuration (sprint 2). Leads: R0319, R0154, R0486, R1325 (Shin et al. 2018 data descriptor, bibliographic data
   from the TU Berlin BibTeX file; the article page itself returned reCAPTCHA, so the load levels used in the dataset were
   not checked). Passive-BCI workload classification uses this protocol. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.)

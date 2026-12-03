@@ -13,6 +13,7 @@ bci_category:
 recording_modality:
 - EEG
 - MEG
+- fMRI
 stimulus_modality:
 - visual
 markers:
@@ -41,6 +42,16 @@ first_source:
   doi: 10.1126/science.146.3649.1325
   year: 1964
   verified: false
+datasets:
+- name: Rivalry_Tagging (OpenNeuro ds002001)
+  url: https://openneuro.org/datasets/ds002001
+  identifier: openneuro:ds002001
+  recording_modality:
+  - fMRI
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: frequency-tagged binocular rivalry
 interop:
   bids_task: rivalry
 notes: 'Split from PER-BR-001 under D-057 (its sprint-1 description covered both). Leads: R0346 (Tong 2006 review), R0239

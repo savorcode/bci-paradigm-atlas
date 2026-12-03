@@ -18,6 +18,7 @@ stimulus_modality:
 - electrical_stimulation
 markers:
 - MK.BOLD_amygdala
+- MK.LPP
 description:
   en: After differential conditioning, a set of generalization stimuli that vary stepwise in similarity between the CS+ and
     the CS- (for example rings of graded size) is presented, and responses are compared along the similarity gradient. Neural
@@ -41,10 +42,7 @@ first_source:
   pmid: '23748500'
   year: 2014
   verified: false
-notes: 'Former EMO-FC-001 variant. Lead refs: R1010 [first_source_candidate] (authors/year missing in literature.csv). The
-  example stimulus (rings of graded size) and the gradient description are to be checked against the original. New concrete
-  paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): bibliography
-  corrected (OpenAlex, 2026-10-05): doi, authors, year, volume, issue, pages added.'
+notes: 'Former EMO-FC-001 variant. Lead refs: R1010 [first_source_candidate] (authors/year missing in literature.csv). The example stimulus (rings of graded size) and the gradient description are to be checked against the original. New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex, 2026-10-05): doi, authors, year, volume, issue, pages added. Scalp EEG marker added (D-088, 2026-12-03): MK.LPP - LPP amplitude follows the generalisation gradient of CS similarity.'
 status: draft
 contributors:
 - curator_e

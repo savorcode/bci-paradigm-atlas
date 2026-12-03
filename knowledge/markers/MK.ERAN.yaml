@@ -13,6 +13,13 @@ signature:
   latency_ms: 150-250
   polarity: negative
   topography: frontal, often right-lateralised
+  window_ms: 150-250
+  electrodes:
+  - Fz
+  - F3
+  - F4
+  - FC3
+  - FC4
 description:
   en: Early negative ERP deflection elicited by music-syntactically irregular events, such as harmonically unexpected chords
     in a chord sequence, and also reported for violations of learned artificial grammars. It is interpreted as reflecting

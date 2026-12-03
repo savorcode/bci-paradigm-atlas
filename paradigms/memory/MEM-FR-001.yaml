@@ -47,6 +47,78 @@ first_source:
   doi: 10.1037/h0045106
   year: 1962
   verified: false
+datasets:
+- name: Penn Electrophysiology of Encoding and Retrieval Study (PEERS) (OpenNeuro ds004395)
+  url: https://openneuro.org/datasets/ds004395
+  identifier: openneuro:ds004395
+  subjects: 364
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: 'PEERS: delayed free recall (364 participants)'
+- name: Delayed Free Recall of Word Lists (OpenNeuro ds004789)
+  url: https://openneuro.org/datasets/ds004789
+  identifier: openneuro:ds004789
+  subjects: 280
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: delayed free recall of word lists (280 participants)
+- name: 'Categorized Free Recall: Delayed Free Recall of Word Lists Organized by Semantic Catego... (OpenNeuro ds004809)'
+  url: https://openneuro.org/datasets/ds004809
+  identifier: openneuro:ds004809
+  subjects: 258
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: categorised delayed free recall
+- name: 'pyFR: Delayed Free Recall of Word Lists, Preliminary Cognitive Electrophysiology Study (OpenNeuro ds004865)'
+  url: https://openneuro.org/datasets/ds004865
+  identifier: openneuro:ds004865
+  subjects: 49
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: pyFR delayed free recall
+- name: Free Recall of Word Lists with Repeated Items (OpenNeuro ds005411)
+  url: https://openneuro.org/datasets/ds005411
+  identifier: openneuro:ds005411
+  subjects: 48
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: free recall with repeated items
+- name: Free Recall with Open-Loop Stimulation at Encoding (OpenNeuro ds005489)
+  url: https://openneuro.org/datasets/ds005489
+  identifier: openneuro:ds005489
+  subjects: 38
+  recording_modality:
+  - EEG
+  - sEEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: free recall with open-loop stimulation
+- name: Free Recall with Closed-Loop Stimulation at Encoding (Encoding Classifier) (OpenNeuro ds005557)
+  url: https://openneuro.org/datasets/ds005557
+  identifier: openneuro:ds005557
+  subjects: 18
+  recording_modality:
+  - sEEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: related
+  note: free recall with closed-loop stimulation
 interop:
   bids_task: freerecall
 notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_free_recall.html ; https://www.hedtags.org/hed-task/tasks/hedtsk_rey_auditory_verbal_learning.html.

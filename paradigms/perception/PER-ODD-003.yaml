@@ -51,6 +51,202 @@ datasets:
   url: https://moabb.neurotechx.com/docs/dataset_summary.html
   identifier: BNCI2014_008
   subjects: 8
+- name: BI2012 (MOABB)
+  url: https://doi.org/10.5281/zenodo.2649006
+  identifier: moabb:BI2012
+  subjects: 25
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Brain Invaders P300 game, 6 x 6 grid with row/column flashing of aliens
+- name: BI2013a (MOABB)
+  url: https://doi.org/10.5281/zenodo.2669187
+  identifier: moabb:BI2013a
+  subjects: 24
+  sessions: 8
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Brain Invaders, 8 sessions (adaptive and non-adaptive)
+- name: BI2014a (MOABB)
+  url: https://doi.org/10.5281/zenodo.3266222
+  identifier: moabb:BI2014a
+  subjects: 64
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Brain Invaders, single session
+- name: BI2014b (MOABB)
+  url: https://doi.org/10.5281/zenodo.3267301
+  identifier: moabb:BI2014b
+  subjects: 38
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Brain Invaders, two players recorded simultaneously (pairs)
+- name: BI2015a (MOABB)
+  url: https://doi.org/10.5281/zenodo.3266929
+  identifier: moabb:BI2015a
+  subjects: 43
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Brain Invaders, three sessions with different flash durations
+- name: BI2015b (MOABB)
+  url: https://doi.org/10.5281/zenodo.3267307
+  identifier: moabb:BI2015b
+  subjects: 44
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Brain Invaders, two players in cooperative and competitive modes
+- name: BNCI2014_009 (MOABB)
+  url: https://doi.org/10.1088/1741-2560/11/3/035008
+  identifier: moabb:BNCI2014_009
+  subjects: 10
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: row/column P300 speller (Arico et al. 2014)
+- name: BNCI2015_003 (MOABB)
+  url: https://doi.org/10.1016/j.neulet.2009.06.045
+  identifier: moabb:BNCI2015_003
+  subjects: 10
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: row/column P300 speller (Guger et al. 2009)
+- name: GuttmannFlury2025_P300 (MOABB)
+  url: https://doi.org/10.1038/s41597-025-04861-9
+  identifier: moabb:GuttmannFlury2025_P300
+  subjects: 31
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: check
+  note: visual P300 paradigm of the multi-paradigm dataset; matrix layout to be checked
+- name: Huebner2017 (MOABB)
+  url: https://doi.org/10.1371/journal.pone.0175856
+  identifier: moabb:Huebner2017
+  subjects: 13
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: visual matrix speller used for unsupervised classifier learning
+- name: Huebner2018 (MOABB)
+  url: https://doi.org/10.1109/MCI.2018.2807039
+  identifier: moabb:Huebner2018
+  subjects: 12
+  sessions: 3
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: visual matrix speller, 3 sessions
+- name: Lee2019_ERP (MOABB)
+  url: https://doi.org/10.5524/100542
+  identifier: moabb:Lee2019_ERP
+  subjects: 54
+  sessions: 2
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: row/column P300 speller (OpenBMI)
+- name: Lee2021Mobile_ERP (MOABB)
+  url: https://doi.org/10.1038/s41597-021-01094-4
+  identifier: moabb:Lee2021Mobile_ERP
+  subjects: 24
+  sessions: 5
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: P300 speller recorded while standing and walking (ambulatory)
+- name: Cattan2019_VR (MOABB)
+  url: https://doi.org/10.5281/zenodo.2605204
+  identifier: moabb:Cattan2019_VR
+  subjects: 21
+  sessions: 1
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: Brain Invaders P300 game played on a screen and in virtual reality
+- name: Speier2017 (MOABB)
+  url: https://doi.org/10.1371/journal.pone.0175382
+  identifier: moabb:Speier2017
+  subjects: 10
+  sessions: 2
+  recording_modality:
+  - EEG
+  source: MOABB 1.7.2
+  retrieved: '2026-12-03'
+  match: config
+  note: row/column P300 speller with language-model decoding
+- name: Assesment of the visual stimuli properties in P300 paradigm (OpenNeuro ds003190)
+  url: https://openneuro.org/datasets/ds003190
+  identifier: openneuro:ds003190
+  subjects: 19
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: visual stimulus properties in a P300 speller
+- name: Comparing P300 Flashing paradigms in online typing with language models (OpenNeuro ds005028)
+  url: https://openneuro.org/datasets/ds005028
+  identifier: openneuro:ds005028
+  recording_modality:
+  - EEG
+  source: OpenNeuro dataset_description.json / participants.tsv
+  retrieved: '2026-12-03'
+  match: config
+  note: comparing P300 flashing paradigms in online typing
+- name: ERP-based Brain-Computer Interface recordings (PhysioNet erpbci 1.0.0)
+  url: https://doi.org/10.13026/C2101S
+  identifier: physionet:erpbci
+  subjects: 10
+  sessions: 20
+  recording_modality:
+  - EEG
+  channels: 64
+  source: PhysioNet project page
+  retrieved: '2026-12-03'
+  match: config
+  note: 6x6 matrix speller with row/column intensification; 64 EEG + 4 EOG channels at 2048 Hz; 20 recordings per participant
 interop:
   bids_task: p300speller
 notes: 'Former variant "P300 speller (row/column matrix)" of PER-ODD-001 (seed), split under D-057. Lead: R1052 (PubMed 2461285).

@@ -14,6 +14,14 @@ recording_modality:
 signature:
   frequency_hz: stimulation frequency (commonly 20-30)
   topography: centro-parietal, contralateral to stimulated side
+  window_ms: stimulation epoch
+  electrodes:
+  - CP3
+  - CP4
+  - C3
+  - C4
+  - P3
+  - P4
 description:
   en: Steady-state response of somatosensory cortex at the frequency of a vibrotactile stimulus; its amplitude increases when
     attention is directed to the stimulated site.
@@ -88,9 +96,7 @@ indexes:
     doi: 10.3389/fnhum.2015.00716
     year: 2016
     verified: false
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 6 (2026-10-16, curator I): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint6/markers_I/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 6 (2026-10-16, curator I): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint6/markers_I/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral to the stimulated side.'
 status: draft
 contributors:
 - curator_a
