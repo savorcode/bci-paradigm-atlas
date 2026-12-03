@@ -32,7 +32,7 @@ protocol:
   cue: avatar reach-to-grasp actions in immersive VR seen from first- or third-person perspective
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：被观察的刺激是 VR 中化身的伸手抓握动作（第一/第三人称视角），而不是 ERR-OBS-001 中他人在选择任务上的按键反应。
+  distinguishing: 'Criterion 2: the observed stimulus is an avatar''s reach-and-grasp movement in VR (first/third-person view) rather than another person''s key presses in a choice task as in ERR-OBS-001.'
 first_source:
   citation: Pavone et al. 2016, as cited in R0714 (Somon et al. 2017); full reference not seen
   year: 2016

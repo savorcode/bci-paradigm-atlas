@@ -50,7 +50,7 @@ protocol:
   stimulus_coding: unpredictable single events embedded in continuous car following
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：模拟器中紧跟前车驾驶，前车在不可预测时刻突然制动，比较制动反应前的脑电与正常驾驶时段（Haufe et al. 2011），开环检测，无脑电反馈。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): simulated driving close behind a lead car that brakes abruptly at unpredictable times, EEG before the braking response compared with normal driving periods (Haufe et al. 2011), open-loop detection, no EEG feedback.'
 first_source:
   citation: Haufe S, Treder MS, Gugler MF, Sagebaum M, Curio G, Blankertz B. EEG potentials predict upcoming emergency brakings
     during simulated driving. Journal of Neural Engineering. 2011;8(5):056001.

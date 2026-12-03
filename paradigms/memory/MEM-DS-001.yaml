@@ -32,7 +32,7 @@ protocol:
   cue: spoken or visually presented digit sequences of increasing length
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：顺背数字广度（Jacobs 1887, R1158）。与 -002（倒背，准则 1）区别。
+  distinguishing: 'Standard configuration (earliest published): forward digit span (Jacobs 1887, R1158). Differs from -002 (backward, criterion 1).'
 first_source:
   citation: Jacobs J. Experiments on "prehension". Mind. 1887;os-12(45):75-79.
   doi: 10.1093/mind/os-12.45.75

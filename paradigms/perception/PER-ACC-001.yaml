@@ -30,7 +30,7 @@ protocol:
   stimulus_coding: If D-041 merges this class into PER-AEP, the paradigm takes a new serial number under PER-AEP (D-057). No sibling protocol yet.
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：每个试次的持续声音中都含一次声学变化，无 oddball 结构。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): every trial''s continuous sound contains one acoustic change, no oddball structure. No sibling protocol yet.'
 first_source:
   citation: Ostroff JM, Martin BA, Boothroyd A. Cortical evoked response to acoustic change within a syllable. Ear Hear. 1998;19(4):290-297.
   doi: 10.1097/00003446-199808000-00004

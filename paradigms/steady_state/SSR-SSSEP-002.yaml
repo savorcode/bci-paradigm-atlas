@@ -34,7 +34,7 @@ protocol:
   stimulus_coding: frequency tagging of left and right stimulation sites
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;2：双侧并存、不同频率的振动刺激，条件为注意左/右；-001 为单一部位被动刺激。
+  distinguishing: 'Criteria 1;2: concurrent bilateral vibration at different frequencies, the condition being attend left/right; -001 is passive stimulation at a single site.'
 first_source:
   citation: Ahn S, Kim K, Jun SC. Steady-state somatosensory evoked potential for brain-computer interface-present and future.
     Front Hum Neurosci. 2016;9:716.

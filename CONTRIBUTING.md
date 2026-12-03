@@ -37,7 +37,7 @@ Decision D-081. Fields with `en` / `zh` keys (names, descriptions, vocabulary an
 
 ## Review
 
-New entries start as `draft`. A maintainer verifies each source against the original publication, records the check in `curation/verification/content_check.csv` (D-084), sets `verified: true` on the source, and changes the entry to `reviewed` once all sources are verified and a maintainer who is not a contributor of the entry has approved it.
+New entries start as `draft`. A maintainer verifies each source against the original publication, records the check in `curation/verification/content_check.csv` (D-084), sets `verified: true` on the source, and changes the entry to `reviewed` once all sources are verified and the project lead has approved it (D-085).
 
 ## Credit
 
@@ -82,7 +82,7 @@ All contributors are listed in the entries they contribute to. Authorship criter
 
 ## 审核
 
-新条目状态为 `draft`。维护者对照原始文献核实每条出处，记入 `curation/verification/content_check.csv`（D-084），标记 `verified: true`；全部出处核实、且有一位非该条目贡献者的维护者批准后，将条目改为 `reviewed`。
+新条目状态为 `draft`。维护者对照原始文献核实每条出处，记入 `curation/verification/content_check.csv`（D-084），标记 `verified: true`；全部出处核实、负责人批准后，将条目改为 `reviewed`（D-085）。
 
 ## 致谢与署名
 

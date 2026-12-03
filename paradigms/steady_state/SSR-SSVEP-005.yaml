@@ -41,7 +41,7 @@ protocol:
   stimulus_coding: joint frequency-phase modulation (JFPM)
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 2（编码方案）：联合频率–相位编码，取代 -002 的纯频率编码。目标个数（标准配置 40 字符；12 目标布局见 variants）为同质目标的参数，不构成准则 1（D-058）。
+  distinguishing: 'Criterion 2 (coding scheme): joint frequency-phase coding replaces the pure frequency coding of -002. The number of targets (40 characters in the standard configuration; 12-target layout in variants) is a parameter of homogeneous targets and does not constitute criterion 1 (D-058).'
 first_source:
   citation: Chen X, Wang Y, Nakanishi M, Gao X, Jung T-P, Gao S. High-speed spelling with a noninvasive brain-computer interface.
     Proc Natl Acad Sci U S A. 2015;112(44):E6058-E6067.

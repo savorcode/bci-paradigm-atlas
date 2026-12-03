@@ -37,7 +37,7 @@ protocol:
   stimulus_coding: phoneme-level decoding with a large-vocabulary language model
   paradigm_timing: continuous
   feedback: continuous
-  distinguishing: 准则 1;4：类别集由固定小词表（LAN-OVS-002）变为开放大词表的音素序列；输出在尝试说句的过程中连续更新（连续闭环反馈）。
+  distinguishing: 'Criteria 1;4: the class set changes from a fixed small vocabulary (LAN-OVS-002) to phoneme sequences of an open large vocabulary; the output updates continuously while the sentence is attempted (continuous closed-loop feedback).'
 first_source:
   citation: Willett FR, Kunz EM, Fan C, Avansino DT, Wilson GH, Choi EY, Kamdar FB, Glasser MF, Hochberg LR, Druckmann S,
     Shenoy KV, Henderson JM. A high-performance speech neuroprosthesis. Nature. 2023;620(7976):1031-1036.

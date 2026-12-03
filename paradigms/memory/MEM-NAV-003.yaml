@@ -38,7 +38,7 @@ protocol:
   cue: virtual circular arena with distal room cues
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;2：单一隐藏目标的开放场寻找（MEM-NAV-001 为城镇路线），含探测试次与可见平台控制；到达平台为离散反馈（准则 4）。
+  distinguishing: 'Criteria 1;2: open-field search for a single hidden goal (MEM-NAV-001 is town routes), with probe trials and visible-platform control; reaching the platform is discrete feedback (criterion 4).'
 first_source:
   citation: Astur RS, Ortiz ML, Sutherland RJ. A characterization of performance by men and women in a virtual Morris water
     task. Behavioural Brain Research. 1998;93(1-2):185-190.

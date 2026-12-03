@@ -35,7 +35,7 @@ protocol:
   - larger-later reward
   cue: pairs of monetary amounts with delays
   paradigm_timing: synchronous
-  distinguishing: 标准配置（最早发表线索）：反复在较小的即时奖赏与较大的延迟奖赏间选择以求无差异点（Rachlin et al. 1991，R1134）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published lead): repeated choices between a smaller immediate and a larger delayed reward to find indifference points (Rachlin et al. 1991, R1134). Only configuration in this package.'
 first_source:
   citation: Rachlin H, Raineri A, Cross D. Subjective Probability and Delay. Journal of the Experimental Analysis of Behavior.
     1991;55(2):233-244.

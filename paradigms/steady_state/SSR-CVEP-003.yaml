@@ -42,7 +42,7 @@ protocol:
   stimulus_coding: burst codes
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 2（编码方案）：稀疏突发码取代 -001 的 m 序列循环移位与 -002 的 Gold 码。幅度深度（100%/40%）为参数。
+  distinguishing: 'Criterion 2 (coding scheme): sparse burst codes replace the m-sequence circular shifts of -001 and the Gold codes of -002. Amplitude depth (100%/40%) is a parameter.'
 first_source:
   citation: 'Cabrera Castillos K, Ladouce S, Darmet L, Dehais F. Burst c-VEP based BCI: optimizing stimulus design for enhanced
     classification with minimal calibration data and improved user experience. NeuroImage. 2023;284:120446.'

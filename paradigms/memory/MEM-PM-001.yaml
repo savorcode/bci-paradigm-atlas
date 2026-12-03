@@ -38,7 +38,7 @@ protocol:
   cue: ongoing-task stimuli with embedded event cues (for example a target word)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：事件型前瞻记忆（Einstein & McDaniel 1990, R0092）。与 -002（时间型，以时间而非事件为线索，准则 2）区别。
+  distinguishing: 'Standard configuration (earliest published): event-based prospective memory (Einstein & McDaniel 1990, R0092). Differs from -002 (time-based, cued by time rather than an event, criterion 2).'
 first_source:
   citation: 'Einstein GO, McDaniel MA. Normal aging and prospective memory. Journal of Experimental Psychology: Learning,
     Memory, and Cognition. 1990;16(4):717-726.'

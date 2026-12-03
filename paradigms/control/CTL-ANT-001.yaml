@@ -42,7 +42,7 @@ protocol:
   cue: visual warning/spatial cues (asterisks) preceding a central arrow flanked by arrows or lines
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：4 种视觉线索 × 3 种 flanker 条件（classes 列出两个因素的水平），得出警觉、定向、执行控制三个分数（Fan et al. 2002，R0234）。
+  distinguishing: 'Standard configuration (earliest published): 4 visual cue types x 3 flanker conditions (classes list the levels of both factors), yielding alerting, orienting and executive-control scores (Fan et al. 2002, R0234).'
 first_source:
   citation: Fan J, McCandliss BD, Sommer T, Raz A, Posner MI. Testing the Efficiency and Independence of Attentional Networks.
     Journal of Cognitive Neuroscience. 2002;14(3):340-347.

@@ -48,7 +48,7 @@ protocol:
   stimulus_coding: fixation-locked epochs labelled by whether the fixation issued a command
   paradigm_timing: asynchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表，即 first_source）：仅用注视操作的电脑游戏中，比较用于发出指令的注视与自发注视的注视相关电位，自定步调，游戏步骤即离散反馈（Shishkin et al. 2016）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): in a computer game operated by gaze alone, fixation-related potentials of command-issuing gazes are compared with spontaneous gazes, self-paced, the game step is the discrete feedback (Shishkin et al. 2016).'
 first_source:
   citation: 'Shishkin SL, Nuzhdin YO, Svirin EP, Trofimov AG, Fedorova AA, Kozyrskiy BL, Velichkovsky BM. EEG negativity
     in fixations used for gaze-based control: toward converting intentions into actions with an eye-brain-computer interface.

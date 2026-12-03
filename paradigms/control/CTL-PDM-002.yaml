@@ -32,7 +32,7 @@ protocol:
   cue: continuous random-dot display with embedded, unannounced periods of coherent motion
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 准则 3：连续监视、目标出现没有试次起始标记（CTL-PDM-001 为按试次呈现的随机点运动）。
+  distinguishing: 'Criterion 3: continuous monitoring, targets appear without a trial-onset marker (CTL-PDM-001 presents random-dot motion trial by trial).'
 first_source:
   citation: Kelly SP, O'Connell RG. Internal and External Influences on the Rate of Sensory Evidence Accumulation in the Human
     Brain. The Journal of Neuroscience. 2013;33(50):19434-19441.

@@ -48,7 +48,7 @@ protocol:
   stimulus_coding: parity-to-hand mapping reversed between blocks; magnitude task-irrelevant
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 与 CTL-NUM-001 的区别：任务为奇偶判断（类别集为奇/偶，准则 1），反应手映射分组块互换；数量与任务无关，测量 SNARC 效应。源头：Dehaene、Bossini 与 Giraux 1993。
+  distinguishing: 'Difference from CTL-NUM-001: the task is parity judgement (class set odd/even, criterion 1) with the response-hand mapping reversed between blocks; magnitude is task-irrelevant and the SNARC effect is measured. Origin: Dehaene, Bossini & Giraux 1993.'
 first_source:
   citation: 'Dehaene S, Bossini S, Giraux P. The mental representation of parity and number magnitude. Journal of Experimental
     Psychology: General. 1993;122(3):371-396.'

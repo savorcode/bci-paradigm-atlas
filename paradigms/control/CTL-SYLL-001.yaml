@@ -33,7 +33,7 @@ protocol:
   - invalid conclusion
   cue: visually presented syllogisms with concrete, abstract or belief-laden content
   paradigm_timing: synchronous
-  distinguishing: 标准配置（最早发表线索）：判断三段论结论是否有效，内容具体/抽象/与信念相关（Goel et al. 2000，R1153）；内容类型是条件水平，不另给号。
+  distinguishing: 'Standard configuration (earliest published lead): judge whether a syllogism''s conclusion is valid, with concrete, abstract and belief-laden content (Goel et al. 2000, R1153); content type is a condition level, no separate number.'
 first_source:
   citation: Goel V, Buchel C, Frith C, Dolan RJ. Dissociation of Mechanisms Underlying Syllogistic Reasoning. NeuroImage.
     2000;12(5):504-514.

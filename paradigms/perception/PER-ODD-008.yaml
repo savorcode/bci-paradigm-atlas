@@ -33,7 +33,7 @@ protocol:
   stimulus_coding: spatial direction of sound source
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 2（刺激类型）：听觉空间方向编码取代 -003 的视觉矩阵闪烁。类别为扬声器方向（同质目标），扬声器个数为参数，不构成准则 1（D-058）。
+  distinguishing: 'Criterion 2 (stimulus type): auditory spatial direction coding replaces the visual matrix flashing of -003. Classes are loudspeaker directions (homogeneous targets); the number of loudspeakers is a parameter and does not constitute criterion 1 (D-058).'
 first_source:
   citation: Schreuder M, Rost T, Tangermann M. Listen, you are writing! Speeding up online spelling with a dynamic auditory
     BCI. Front Neurosci. 2011;5:112.

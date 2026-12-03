@@ -34,7 +34,7 @@ protocol:
   cue: memory array, then a location probe and a continuous response scale (colour wheel or orientation)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1：报告空间由“有/无变化”二择（MEM-CD-001）变为对被探测项目特征的连续复现；刺激与时序同 -001。
+  distinguishing: 'Criterion 1: the report space changes from the change/no-change choice (MEM-CD-001) to continuous reproduction of the probed item''s feature; stimuli and timing as in -001.'
 first_source:
   citation: 'Cohen-Dallal H, Markus O, Pertzov Y. Adaptive visual working memory: Expecting a delayed estimation task enhances
     visual working memory precision. Journal of Experimental Psychology: Human Perception and Performance. 2022;49(1):7-21.'

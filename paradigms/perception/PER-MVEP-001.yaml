@@ -30,8 +30,7 @@ protocol:
   stimulus_coding: Multi-target mVEP BCI split off as PER-MVEP-002 (criteria 1;4).
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：短暂运动起始刺激，被动观察（临床视觉检查）。同类其他具体范式：PER-MVEP-002（区别见各自 distinguishing；维护者 sprint 2
-    QA 更正）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): brief motion-onset stimuli, passive viewing (clinical visual examination). Other concrete paradigm of the class: PER-MVEP-002 (see its distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: Kuba M, Kubová Z. Visual evoked potentials specific for motion onset. Doc Ophthalmol. 1992;80(1):83-89.
   doi: 10.1007/BF00161234

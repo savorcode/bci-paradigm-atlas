@@ -45,8 +45,7 @@ protocol:
   cue: first-person virtual town with landmarks and target locations
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：虚拟城镇中的寻路/路线导航（Maguire et al. 1998, R0164；Hartley et al. 2003, R0265）。与 -002（虚拟放射臂迷宫，准则 1;2）、-003（虚拟
-    Morris 水迷宫，准则 1;2）区别。
+  distinguishing: 'Standard configuration (earliest published): wayfinding/route navigation in a virtual town (Maguire et al. 1998, R0164; Hartley et al. 2003, R0265). Differs from -002 (virtual radial-arm maze, criteria 1;2) and -003 (virtual Morris water maze, criteria 1;2).'
 first_source:
   citation: 'Maguire EA, Burgess N, Donnett JG, Frackowiak RSJ, Frith CD, O''Keefe J. Knowing Where and Getting There: A Human
     Navigation Network. Science. 1998;280(5365):921-924.'

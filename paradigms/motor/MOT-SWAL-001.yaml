@@ -49,7 +49,7 @@ protocol:
   stimulus_coding: swallow-rate blocks versus rest
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：视觉提示下以固定频率实际吞咽 5 ml 水，与静息扫描对比（Hamdy et al. 1999，H2 15O PET）。同类 MOT-SWAL-002 为吞咽运动想象，类别集与任务改变（准则 1、2）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): visually cued real swallowing of 5 ml of water at a fixed rate, contrasted with rest scans (Hamdy et al. 1999, H2 15O PET). Sibling MOT-SWAL-002 is swallowing motor imagery, with a changed class set and task (criteria 1, 2).'
 first_source:
   citation: Hamdy S, Rothwell JC, Brooks DJ, Bailey D, Aziz Q, Thompson DG. Identification of the cerebral loci processing
     human swallowing with H2 15O PET activation. Journal of Neurophysiology. 1999;81(4):1917-1926.

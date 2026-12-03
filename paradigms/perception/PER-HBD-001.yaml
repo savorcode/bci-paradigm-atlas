@@ -33,8 +33,7 @@ protocol:
   stimulus_coding: Silent heartbeat counting (Schandry counting version) split off as PER-HBD-002 (criterion 2).
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：心跳辨别：外部声音与心跳同步或延迟，被试判断是否同步。同类其他具体范式：PER-HBD-002（区别见各自 distinguishing；维护者 sprint
-    2 QA 更正）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): heartbeat discrimination, external sounds synchronous with or delayed from the heartbeat, the participant judges synchrony. Other concrete paradigm of the class: PER-HBD-002 (see its distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: Whitehead, W. E., Drescher, V. M., Heiman, P., & Blackwell, B. Relation of heart rate control to heartbeat perception.
     Biofeedback and Self-Regulation, 2(4), 371-392. 1977.

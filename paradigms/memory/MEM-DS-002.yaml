@@ -32,7 +32,7 @@ protocol:
   cue: spoken or visually presented digit sequences
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1：任务规则由按原顺序复述（MEM-DS-001）变为倒序复述。
+  distinguishing: 'Criterion 1: the task rule changes from repeating in the original order (MEM-DS-001) to repeating in reverse order.'
 first_source:
   citation: Wechsler D. The measurement of adult intelligence. 1939.
   doi: 10.1037/10020-000

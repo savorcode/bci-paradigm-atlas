@@ -36,7 +36,7 @@ protocol:
   cue: visual speeded choice stimuli (flanker-type arrays) followed by a post-response judgement of response accuracy
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：快速手动选择任务后，每次反应都作正确性判断，据此把错误分为觉察/未觉察（Scheffers & Coles 2000，R0195）。
+  distinguishing: 'Standard configuration (earliest published): after a speeded manual choice task every response is followed by an accuracy judgement, which sorts errors into aware and unaware (Scheffers & Coles 2000, R0195).'
 first_source:
   citation: 'Scheffers MK, Coles MGH. Performance monitoring in a confusing world: Error-related brain activity, judgments
     of response accuracy, and types of errors. Journal of Experimental Psychology: Human Perception and Performance. 2000;26(1):141-151.'

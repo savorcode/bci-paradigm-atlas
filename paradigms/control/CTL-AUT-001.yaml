@@ -32,7 +32,7 @@ protocol:
   - control task
   cue: name of an everyday object presented visually; covert generation of uses within a time limit
   paradigm_timing: synchronous
-  distinguishing: 标准配置（最早神经记录线索）：给出日常物品，限时生成新用途，与较低创造性要求的对照任务比较（Fink et al. 2009，R1151）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest neural-recording lead): an everyday object is given and novel uses are generated under a time limit, compared with a control task of lower creative demand (Fink et al. 2009, R1151). Only configuration in this package.'
 first_source:
   citation: 'Fink A, Grabner RH, Benedek M, Reishofer G, Hauswirth V, Fally M, Neuper C, Ebner F, Neubauer AC. The creative
     brain: Investigation of brain activity during creative problem solving by means of EEG and FMRI. Human Brain Mapping.

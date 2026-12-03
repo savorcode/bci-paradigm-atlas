@@ -35,7 +35,7 @@ protocol:
   cue: visually or auditorily presented nouns
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：给名词生成相关动词 vs 复述/朗读（Petersen et al. 1988, R0082）。本类只有这一配置（出声/默想为参数，临床组块设计待复核）。
+  distinguishing: 'Standard configuration (earliest published): generate a related verb for a noun vs repeat/read aloud (Petersen et al. 1988, R0082). Only configuration in the class (overt vs covert is a parameter; the clinical block design is to be re-checked).'
 first_source:
   citation: Petersen SE, Fox PT, Posner MI, Mintun M, Raichle ME. Positron emission tomographic studies of the cortical anatomy
     of single-word processing. Nature. 1988;331(6157):585-589.

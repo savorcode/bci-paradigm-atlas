@@ -45,7 +45,7 @@ protocol:
   stimulus_coding: standard-deviant alternation, five deviant types in one sequence
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1（条件集）：一个序列内 5 种偏差类型，取代 -001 的单一偏差类型。
+  distinguishing: 'Criterion 1 (condition set): 5 deviant types within one sequence replace the single deviant type of -001.'
 first_source:
   citation: 'Näätänen R, Pakarinen S, Rinne T, Takegata R. The mismatch negativity (MMN): towards the optimal paradigm. Clin
     Neurophysiol. 2004;115(1):140-144.'

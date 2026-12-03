@@ -33,7 +33,7 @@ protocol:
   stimulus_coding: frequency coding
   paradigm_timing: asynchronous
   feedback: discrete
-  distinguishing: 准则 3（试次结构）：异步、自定步调，需检测空闲/控制状态；-002、-007 为提示驱动的同步试次。
+  distinguishing: 'Criterion 3 (trial structure): asynchronous, self-paced, requiring detection of the idle/control state; -002 and -007 are cue-driven synchronous trials.'
 first_source:
   citation: 'Parini S, Maggi L, Turconi AC, Andreoni G. A robust and self-paced BCI system based on a four class SSVEP paradigm:
     algorithms and protocols for a high-transfer-rate direct brain communication. Comput Intell Neurosci. 2009;2009:864564.'

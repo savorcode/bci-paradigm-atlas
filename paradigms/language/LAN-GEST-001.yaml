@@ -37,7 +37,7 @@ protocol:
   cue: videos of a speaker producing speech with iconic hand gestures
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：言语—手势一致 vs 不一致视频（源头 TBD）。本类目前只有这一配置；手势—言语时间偏移为参数。
+  distinguishing: 'Standard configuration (earliest published): speech-gesture congruent vs incongruent videos (origin TBD). Only configuration in the class so far; the gesture-speech temporal offset is a parameter.'
 first_source:
   citation: Kelly SD, Kravitz C, Hopkins M. Neural correlates of bimodal speech and gesture comprehension. Brain and Language.
     2003;89(1):253-260.

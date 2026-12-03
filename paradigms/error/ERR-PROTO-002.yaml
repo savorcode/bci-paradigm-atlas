@@ -42,7 +42,7 @@ protocol:
   stimulus_coding: distortions of one prototype versus unrelated random patterns
   paradigm_timing: block
   feedback: none
-  distinguishing: '与 ERR-PROTO-001（标准配置：多范畴、逐试次反馈学习）相比，只有一个范畴，无反馈观看后作"是/否属于"判断（准则 1：类别集 A/非 A；准则 4：无反馈）；测试项按以成员为主和以非成员为主的组块交替（准则 3）。'
+  distinguishing: 'Compared with ERR-PROTO-001 (standard configuration: several categories, trial-by-trial feedback learning), there is a single category, viewed without feedback, followed by an A/not-A judgement (criterion 1: class set A/not-A; criterion 4: no feedback); test items alternate between member-dominant and non-member-dominant blocks (criterion 3).'
 first_source:
   citation: Reber PJ, Stark CEL, Squire LR. Cortical areas supporting category learning identified using functional MRI.
     Proc Natl Acad Sci U S A. 1998;95(2):747-750.

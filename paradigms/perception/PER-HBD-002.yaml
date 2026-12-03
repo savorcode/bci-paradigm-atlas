@@ -34,7 +34,7 @@ protocol:
   cue: start and stop signals only; no external stimulus during counting
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 2;3：无外部刺激的默数任务（以时段为单位的组块），取代 -001 由 R 波触发的外部刺激同步判断。
+  distinguishing: 'Criteria 2;3: a silent counting task without external stimuli (blocks of counting periods) replaces the R-wave-triggered external-stimulus synchrony judgement of -001.'
 first_source:
   citation: Schandry R. Heart beat perception and emotional experience. Psychophysiology. 1981.
   doi: 10.1111/j.1469-8986.1981.tb02486.x

@@ -38,7 +38,7 @@ protocol:
   cue: four abstract visual cues, each assigned to one action (go/no-go) × outcome valence (win/avoid loss) combination
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表线索）：4 个线索分别对应 动作（做/不做）× 结果效价（得奖/免罚），由概率反馈学习（S_GUITARTMASIP_GNG）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published lead): 4 cues map to action (go/no-go) x outcome valence (win/avoid loss), learned from probabilistic feedback (S_GUITARTMASIP_GNG). Only configuration in this package.'
 first_source:
   citation: 'Go and no-go learning in reward and punishment: Interactions between affect and effect.'
   verified: false

@@ -39,7 +39,7 @@ protocol:
   cue: auditory or visual lists of semantic associates of a non-presented critical lure
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：联想词表学习 + 回忆/再认测试（Deese 1959, R0006；Roediger & McDermott 1995, R0122）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): associative word lists learned, then recall/recognition test (Deese 1959, R0006; Roediger & McDermott 1995, R0122). Only configuration in the class.'
 first_source:
   citation: Deese J. On the prediction of occurrence of particular verbal intrusions in immediate recall. Journal of Experimental
     Psychology. 1959;58(1):17-22.

@@ -34,7 +34,7 @@ protocol:
   cue: combinations of cue cards, each probabilistically related to one of two outcomes
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：天气预报任务，卡片组合概率性地预测两种结果之一，每次预测后给反馈（Knowlton et al. 1994，R0118）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): weather prediction task, card combinations probabilistically predict one of two outcomes with feedback after each prediction (Knowlton et al. 1994, R0118). Only configuration in this package.'
 first_source:
   citation: Knowlton BJ, Squire LR, Gluck MA. Probabilistic classification learning in amnesia. Learning & Memory. 1994;1(2):106-120.
   doi: 10.1101/lm.1.2.106

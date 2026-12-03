@@ -38,8 +38,7 @@ protocol:
   cue: colour photographs of everyday objects
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：显式“旧/相似/新”三择判断（类源头 Kirwan & Stark 2007, R0373；标准化 MST 见 Stark et al. 2013, R0565，连续再认与学习—测试两阶段呈现作为参数范围，待核对）。与
-    -002（偶然编码、无记忆判断的重复抑制设计，准则 1）区别。
+  distinguishing: 'Standard configuration (earliest published): explicit old/similar/new three-choice judgement (class origin Kirwan & Stark 2007, R0373; standardised MST in Stark et al. 2013, R0565; continuous recognition vs study-test presentation treated as a parameter range, to be checked). Differs from -002 (incidental encoding, repetition-suppression design without memory judgement, criterion 1).'
 first_source:
   citation: 'Kirwan, C. B., & Stark, C. E. L. Overcoming interference: An fMRI investigation of pattern separation in the
     medial temporal lobe. Learning & Memory, 14(9), 625–633. 2007.'

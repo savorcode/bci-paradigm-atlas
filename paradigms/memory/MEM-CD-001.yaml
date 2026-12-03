@@ -38,8 +38,7 @@ protocol:
   cue: brief whole-display memory array of simple coloured squares or features, followed by a test array
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：全视野记忆阵列 + 测试阵列，二择一报告“有/无变化”，集合大小为参数（Luck & Vogel 1997, R0151）。与 -002（连续报告，准则 1）、-003（偏侧化箭头前线索，准则
-    2）区别。
+  distinguishing: 'Standard configuration (earliest published): full-field memory array + test array, two-alternative change/no-change report, set size as a parameter (Luck & Vogel 1997, R0151). Differs from -002 (continuous report, criterion 1) and -003 (lateralised arrow pre-cue, criterion 2).'
 first_source:
   citation: Luck SJ, Vogel EK. The capacity of visual working memory for features and conjunctions. Nature. 1997;390(6657):279-281.
   doi: 10.1038/36846

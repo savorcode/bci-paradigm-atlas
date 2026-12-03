@@ -29,7 +29,7 @@ protocol:
   cue: diffuse light flashes (goggles or through closed eyelids)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：弥散闪光刺激，被动观察。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): diffuse flash stimulation, passive viewing. No sibling protocol yet.'
 first_source:
   citation: Cigánek L. The EEG response (evoked potential) to light stimulus in man. Electroencephalogr Clin Neurophysiol.
     1961;13(2):165-172.

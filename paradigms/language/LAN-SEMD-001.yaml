@@ -35,7 +35,7 @@ protocol:
   cue: spoken animal names (semantic task) and tone sequences (control)
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表）：语义判断 vs 音调判断组块对比（R1168）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): semantic judgement vs tone judgement in a block contrast (R1168). Only configuration in the class.'
 first_source:
   citation: Binder JR, Rao SM, Hammeke TA, Frost JA, Bandettini PA, Jesmanowicz A, Hyde JS. Lateralized Human Brain Language
     Systems Demonstrated by Task Subtraction Functional Magnetic Resonance Imaging. Archives of Neurology. 1995;52(6):593-601.

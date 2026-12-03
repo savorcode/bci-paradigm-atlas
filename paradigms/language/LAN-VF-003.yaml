@@ -36,7 +36,7 @@ protocol:
   cue: spoken letter cues during the task period; repetition instruction during control periods
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 1：在流畅性生成（LAN-VF-001）前后加入控制期并以“任务 − 控制”对比为读出，条件集由单一生成条件变为生成与控制两类。
+  distinguishing: 'Criterion 1: control periods are added before and after fluency generation (LAN-VF-001) and the read-out is the task-minus-control contrast, so the condition set changes from a single generation condition to generation and control.'
 first_source:
   citation: Herrmann MJ, Ehlis AC, Fallgatter AJ. Frontal activation during a verbal-fluency task as measured by near-infrared
     spectroscopy. Brain Research Bulletin. 2003;61(1):51-56.

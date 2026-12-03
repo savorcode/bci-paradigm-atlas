@@ -38,7 +38,7 @@ protocol:
   cue: trait adjectives with an encoding question
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：自我/他人/结构判断编码 + 意外记忆测试（Rogers et al. 1977, R0042）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): self/other/structural judgement at encoding + surprise memory test (Rogers et al. 1977, R0042). Only configuration in the class.'
 first_source:
   citation: Rogers TB, Kuiper NA, Kirker WS. Self-reference and the encoding of personal information. Journal of Personality
     and Social Psychology. 1977;35(9):677-688.

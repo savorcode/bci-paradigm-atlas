@@ -35,7 +35,7 @@ protocol:
   stimulus_coding: forward/backward pattern masking of the prime
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：启动刺激由可见（LAN-PRIME-001）变为被图形掩蔽、几乎不可见的短暂呈现。
+  distinguishing: 'Criterion 2: the prime changes from visible (LAN-PRIME-001) to a brief, pattern-masked and barely visible presentation.'
 first_source:
   citation: 'Marcel AJ. Conscious and unconscious perception: Experiments on visual masking and word recognition. Cognitive
     Psychology. 1983;15(2):197-237.'

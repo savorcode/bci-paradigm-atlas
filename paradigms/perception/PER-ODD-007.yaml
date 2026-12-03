@@ -43,7 +43,7 @@ protocol:
   stimulus_coding: single-item flashing
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;2（相对 -003）：6 个图像指令而非字符矩阵，每次只闪烁单个项目而非整行/整列。
+  distinguishing: 'Criteria 1;2 (vs -003): 6 image commands instead of a character matrix, and only single items flash rather than whole rows/columns.'
 first_source:
   citation: Hoffmann U, Vesin J-M, Ebrahimi T, Diserens K. An efficient P300-based brain-computer interface for disabled subjects.
     J Neurosci Methods. 2008.

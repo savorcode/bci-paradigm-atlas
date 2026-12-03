@@ -32,7 +32,7 @@ protocol:
   stimulus_coding: rapid serial presentation of symbols at one location
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;4（相对 -004）：类别集为字母表（选择任务），逐字母离散反馈；准则 2（相对 -003）：中央 RSVP 而非矩阵行/列闪烁。
+  distinguishing: 'Criteria 1;4 (vs -004): the class set is the alphabet (selection task) with discrete feedback per letter; criterion 2 (vs -003): central RSVP instead of matrix row/column flashing.'
 first_source:
   citation: Acqualagna L, Blankertz B. Gaze-independent BCI-spelling using rapid serial visual presentation (RSVP). Clin Neurophysiol.
     2013;124(5):901-908.

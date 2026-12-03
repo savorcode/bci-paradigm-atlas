@@ -49,7 +49,7 @@ protocol:
   stimulus_coding: source position varied; response = perceived direction
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：自由场中不同方向的声音，被试报告感知方向（Rayleigh 1907）。耳机虚拟声源与基于空间声源的 P300 脑机接口（已有 PER-ODD-008）不在本文件。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): sounds from different directions in the free field, the participant reports the perceived direction (Rayleigh 1907). Headphone virtual sources and the P300 BCI based on spatial sound sources (already PER-ODD-008) are not in this file.'
 first_source:
   citation: Lord Rayleigh. XII. On our perception of sound direction. The London, Edinburgh, and Dublin Philosophical Magazine
     and Journal of Science. 1907;13(74):214-232.

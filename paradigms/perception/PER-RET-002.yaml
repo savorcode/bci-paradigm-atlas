@@ -33,7 +33,7 @@ protocol:
   stimulus_coding: model-based aperture sequence (pRF)
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 准则 2（编码方案）：基于模型拟合的孔径序列（含空白期），取代 -001 的相位编码行波；输出包含感受野大小。
+  distinguishing: 'Criterion 2 (coding scheme): model-fitted aperture sequences (with blank periods) replace the phase-encoded travelling wave of -001; the output includes receptive-field size.'
 first_source:
   citation: Dumoulin SO, Wandell BA. Population receptive field estimates in human visual cortex. NeuroImage. 2008;39(2):647-660.
   doi: 10.1016/j.neuroimage.2007.09.034

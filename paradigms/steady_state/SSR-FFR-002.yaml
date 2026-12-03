@@ -35,7 +35,7 @@ protocol:
   cue: repeated consonant-vowel syllable or other complex sound
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2（刺激类型）：语音音节/复杂声取代 -001 的纯音，分析起始响应与基频/谐波跟随。
+  distinguishing: 'Criterion 2 (stimulus type): speech syllables/complex sounds replace the pure tones of -001, analysing the onset response and the fundamental/harmonic following.'
 first_source:
   citation: Russo-Ponsaran NM, Nicol TG, Musacchia G, Kraus N. Brainstem responses to speech syllables. Clin Neurophysiol.
     2004;115(9):2021-2030.

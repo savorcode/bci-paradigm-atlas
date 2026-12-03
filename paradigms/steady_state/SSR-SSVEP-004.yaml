@@ -37,7 +37,7 @@ protocol:
   stimulus_coding: frequency tagging of concurrent stimuli
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1;2：多个并存刺激各带频率标记，条件为注意哪一个（隐蔽注意，注视中央）；与 -002 区别在于开环、无选择反馈且不注视目标（准则 4）。
+  distinguishing: 'Criteria 1;2: several concurrent frequency-tagged stimuli, the condition being which one is attended (covert attention, central fixation); differs from -002 in being open loop without selection feedback and without fixating the target (criterion 4).'
 first_source:
   citation: Morgan ST, Hansen JC, Hillyard SA. Selective attention to stimulus location modulates the steady-state visual
     evoked potential. Proc Natl Acad Sci U S A. 1996;93(10):4770.

@@ -39,7 +39,7 @@ protocol:
   stimulus_coding: frequency tagging of syllable, phrase and sentence rates
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表）：等时音节序列，频率标记音节/短语/句子速率（Ding et al. 2016, R1161）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): isochronous syllable sequences, frequency-tagged at the syllable, phrase and sentence rates (Ding et al. 2016, R1161). Only configuration in the class.'
 first_source:
   citation: Ding N, Melloni L, Zhang H, Tian X, Poeppel D. Cortical tracking of hierarchical linguistic structures in connected
     speech. Nature Neuroscience. 2016;19(1):158-164.

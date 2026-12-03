@@ -33,7 +33,7 @@ protocol:
   cue: cursor or device moving autonomously step by step towards a target, without user commands
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 3：试次中没有用户指令阶段，用户只监视自主运行的设备（ERR-ERRP-001 中错误是对用户离散指令的错误执行）。
+  distinguishing: 'Criterion 3: no user-command phase in the trial, the user only monitors a device that operates on its own (in ERR-ERRP-001 errors are wrong executions of the user''s discrete commands).'
 first_source:
   citation: Chavarriaga R, Millan JdR. Learning From EEG Error-Related Potentials in Noninvasive Brain-Computer Interfaces.
     IEEE Transactions on Neural Systems and Rehabilitation Engineering. 2010;18(4):381-388.

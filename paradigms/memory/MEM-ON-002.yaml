@@ -40,7 +40,7 @@ protocol:
   cue: studied and unstudied items intermixed at test
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1：报告类别由“旧/新”二类（MEM-ON-001）变为“记得/知道/新”三类。
+  distinguishing: 'Criterion 1: the report categories change from old/new (MEM-ON-001) to remember/know/new.'
 first_source:
   citation: Tulving E. Memory and consciousness. Canadian Psychology / Psychologie canadienne. 1985;26(1):1-12.
   doi: 10.1037/h0080017

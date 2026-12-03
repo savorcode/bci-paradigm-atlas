@@ -36,7 +36,7 @@ protocol:
   cue: peripheral visual target; antisaccade instruction; error signalling after each trial
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：刺激与反应换为反向眼跳（眼动反应、外周目标），错误为反射性前向扫视（ERR-AWARE-001 为手动选择任务）。
+  distinguishing: 'Criterion 2: stimulus and response become an antisaccade (eye-movement response, peripheral target) and errors are reflexive prosaccades (ERR-AWARE-001 is a manual choice task).'
 first_source:
   citation: 'Nieuwenhuis S, Ridderinkhof KR, Blom J, Band GPH, Kok A. Error-related brain potentials are differentially related
     to awareness of response errors: Evidence from an antisaccade task. Psychophysiology. 2001;38(5):752-760.'

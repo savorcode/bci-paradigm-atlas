@@ -59,8 +59,7 @@ protocol:
   stimulus_coding: block or event-related presentation of cue categories
   paradigm_timing: block
   feedback: none
-  distinguishing: '标准配置（最早发表，即 first_source）：物质使用者观看成瘾物质相关线索与中性线索并评定渴求，开环、无反馈（Grant et al. 1996，PET，可卡因线索）。同类其他具体范式：EMO-CREAC-002
-    在相同线索组块后给出渴求相关脑区活动的神经反馈（准则 4）。'
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): substance users view drug-related and neutral cues and rate craving, open loop, no feedback (Grant et al. 1996, PET, cocaine cues). Other concrete paradigm of the class: EMO-CREAC-002 gives neurofeedback of craving-related activity after the same cue blocks (criterion 4).'
 first_source:
   citation: 'Grant S, London ED, Newlin DB, Villemagne VL, Liu X, Contoreggi C, Phillips RL, Kimes AS, Margolin A. Activation
     of memory circuits during cue-elicited cocaine craving. Proc Natl Acad Sci U S A. 1996;93(21):12040-12045.'

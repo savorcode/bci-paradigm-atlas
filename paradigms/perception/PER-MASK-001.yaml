@@ -36,7 +36,7 @@ protocol:
   stimulus_coding: Metacontrast masking is proposed in split_log; no dedicated lead yet.
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：后向掩蔽，靶–掩蔽 SOA 围绕阈限变化，按看见/未看见分类。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): backward masking with the target-mask SOA varied around threshold, trials sorted as seen/unseen. No sibling protocol yet.'
 first_source:
   citation: Del Cul, A., Baillet, S., & Dehaene, S. Brain dynamics underlying the nonlinear threshold for access to consciousness.
     PLoS Biology. 2007.

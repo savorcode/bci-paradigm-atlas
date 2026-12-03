@@ -38,7 +38,7 @@ protocol:
   cue: four card decks with different gain/loss schedules
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：四副牌，两副短期高收益但长期亏损（Bechara et al. 1994，R0116）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): four decks, two of which give high short-term gains but long-term losses (Bechara et al. 1994, R0116). Only configuration in this package.'
 first_source:
   citation: Bechara A, Damasio AR, Damasio H, Anderson SW. Insensitivity to future consequences following damage to human
     prefrontal cortex. Cognition. 1994;50(1-3):7-15.

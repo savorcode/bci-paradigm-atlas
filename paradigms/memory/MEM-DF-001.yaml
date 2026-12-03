@@ -37,7 +37,7 @@ protocol:
   cue: study item followed by an item-specific remember or forget instruction
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：逐项给出记住/遗忘指示（item method；类源头 Bjork 1970, R0021，该文的指示方式待核对）。与 -002（list method，整列表后给指示，准则 3）区别。
+  distinguishing: 'Standard configuration (earliest published): remember/forget instruction given item by item (item method; class origin Bjork 1970, R0021, whose instruction method is to be checked). Differs from -002 (list method, instruction after the whole list, criterion 3).'
 first_source:
   citation: 'Bjork RA. Positive forgetting: The noninterference of Items intentionally forgotten. Journal of Verbal Learning
     and Verbal Behavior. 1970;9(3):255-268.'

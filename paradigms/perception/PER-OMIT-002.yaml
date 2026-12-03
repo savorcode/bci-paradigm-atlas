@@ -35,7 +35,7 @@ protocol:
   cue: self-paced button presses that trigger sounds; occasional omissions
   paradigm_timing: asynchronous
   feedback: none
-  distinguishing: 准则 2;3：声音由被试自己的按键触发（运动–听觉耦合），按键自定步调；-001 为外部定时的序列。
+  distinguishing: 'Criteria 2;3: sounds are triggered by the participant''s own key presses (motor-auditory coupling), self-paced; -001 is an externally timed sequence.'
 first_source:
   citation: 'SanMiguel I, Widmann A, Bendixen A, Trujillo-Barreto N, Schröger E. Hearing silences: human auditory processing
     relies on preactivation of sound-specific brain activity patterns. J Neurosci. 2013;33(20):8633-8639.'

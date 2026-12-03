@@ -38,7 +38,7 @@ protocol:
   cue: tones, flashes and their combination in random order
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1;2：条件集为 A、V、AV（加性模型），刺激为非言语简单刺激；-001 为一致/不一致视听语音。
+  distinguishing: 'Criteria 1;2: the condition set is A, V, AV (additive model) with simple non-speech stimuli; -001 is congruent/incongruent audiovisual speech.'
 first_source:
   citation: 'Giard MH, Peronnet F. Auditory-visual integration during multimodal object recognition in humans: a behavioral
     and electrophysiological study. J Cogn Neurosci. 1999;11(5):473-490.'

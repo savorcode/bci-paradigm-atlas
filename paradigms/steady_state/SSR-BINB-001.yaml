@@ -50,7 +50,9 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    标准配置（最早发表，即 first_source）：两耳分别呈现频率略有差异的纯音，听者听到只在中枢产生的拍（Oster 1973），以单耳拍或仅载波为对照。
+    Standard configuration (earliest published, i.e. first_source): pure tones of slightly different frequency to the two
+    ears, the listener hears a beat generated only centrally (Oster 1973), with monaural beats or the carrier alone as
+    control.
 first_source:
   citation: 'Oster G. Auditory beats in the brain. Scientific American. 1973;229(4):94-102.'
   doi: 10.1038/scientificamerican1073-94

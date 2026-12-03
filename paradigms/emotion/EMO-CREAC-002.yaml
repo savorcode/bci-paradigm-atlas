@@ -52,7 +52,7 @@ protocol:
   stimulus_coding: picture blocks; feedback value = percent signal change smoke minus rest in an individual ACC/mPFC ROI
   paradigm_timing: block
   feedback: discrete
-  distinguishing: '与 EMO-CREAC-001（标准配置：开环线索暴露）相比，每个线索组块后给出个体渴求相关脑区（前扣带回/内侧前额叶）活动的温度计反馈，被试据此主动降低渴求（准则 4：无反馈 → 离散反馈）。'
+  distinguishing: 'Compared with EMO-CREAC-001 (standard configuration: open-loop cue exposure), thermometer feedback of the individual''s craving-related activity (anterior cingulate / medial prefrontal) is given after each cue block and the participant actively lowers craving (criterion 4: no feedback -> discrete feedback).'
 first_source:
   citation: 'Li X, Hartwell KJ, Borckardt J, Prisciandaro JJ, Saladin ME, Morgan PS, Johnson KA, LeMatty T, Brady KT, George
     MS. Volitional reduction of anterior cingulate cortex activity produces decreased cue craving in smoking cessation: a

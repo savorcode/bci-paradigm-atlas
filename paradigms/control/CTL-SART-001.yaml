@@ -34,7 +34,7 @@ protocol:
   cue: single digits at a fixed rapid rate
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：对所有数字反应、对罕见目标数字抑制（Robertson et al. 1997，R0139）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): respond to every digit and withhold to the rare target digit (Robertson et al. 1997, R0139). Only configuration in this package.'
 first_source:
   citation: 'Robertson IH, Manly T, Andrade J, Baddeley BT, Yiend J. ''Oops!'': Performance correlates of everyday attentional
     failures in traumatic brain injured and normal subjects. Neuropsychologia. 1997;35(6):747-758.'

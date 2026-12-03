@@ -33,7 +33,7 @@ protocol:
   cue: visually cued words and sentences
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;4：类别集由音节（LAN-OVS-001）变为固定小词表中的词；实时解码并显示结果（离散闭环反馈）。
+  distinguishing: 'Criteria 1;4: the class set changes from syllables (LAN-OVS-001) to words of a fixed small vocabulary; decoded in real time with the result displayed (discrete closed-loop feedback).'
 first_source:
   citation: Moses DA, Metzger SL, Liu JR, Anumanchipalli GK, Makin JG, Sun PF, Chartier J, Dougherty ME, Liu PM, Abrams GM,
     Tu-Chan A, Ganguly K, Chang EF. Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria. New England

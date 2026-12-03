@@ -34,8 +34,7 @@ protocol:
   stimulus_coding: Frequency-tagged version split off as PER-BR-002 (criterion 2); an ambiguous-figure version is proposed in split_log.
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：双眼分视不同图像，被试连续按键报告当前主导知觉。同类其他具体范式：PER-BR-002（区别见各自 distinguishing；维护者 sprint 2
-    QA 更正）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): different images to the two eyes, the participant continuously reports the currently dominant percept by key press. Other concrete paradigm of the class: PER-BR-002 (see its distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: Wheatstone C. Contributions to the physiology of vision. Part the first. On some remarkable, and hitherto unobserved,
     phenomena of binocular vision. Philos Trans R Soc Lond. 1838;128:371-394.

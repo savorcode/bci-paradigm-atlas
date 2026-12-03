@@ -58,8 +58,7 @@ protocol:
   stimulus_coding: processing = equation verification; storage = words (original) or letters (automated)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 与 MEM-CSPAN-001 的区别：加工任务为算式核对而非朗读句子（准则 2）。源头：Turner 与 Engle 1989。自动化版（Unsworth 等 2005）暂记入 variants；其每组反馈可能构成准则
-    4，已在 proposals.csv 提请维护者决定是否另立序号。
+  distinguishing: 'Difference from MEM-CSPAN-001: the processing task is equation verification instead of reading sentences (criterion 2). Origin: Turner & Engle 1989. The automated version (Unsworth et al. 2005) is recorded as a variant for now; its per-set feedback may constitute criterion 4 and is listed in proposals.csv for the maintainer to decide on a separate number.'
 first_source:
   citation: Turner ML, Engle RW. Is working memory capacity task dependent? Journal of Memory and Language. 1989;28(2):127-154.
   doi: 10.1016/0749-596X(89)90040-5

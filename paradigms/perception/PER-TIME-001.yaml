@@ -52,7 +52,7 @@ protocol:
   stimulus_coding: SOA varied; response = order of the two stimuli
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：两个短暂刺激以可变 SOA 呈现，被试判断哪个先出现（二选一）。同类其他具体范式：PER-TIME-002 同时性判断（反应类别不同，准则 1）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): two brief stimuli at a variable SOA, the participant judges which came first (two-alternative). Other concrete paradigm of the class: PER-TIME-002 simultaneity judgement (different response classes, criterion 1).'
 first_source:
   citation: Hirsh IJ, Sherrick CE. Perceived order in different sense modalities. Journal of Experimental Psychology. 1961;62(5):423-432.
   doi: 10.1037/h0045283

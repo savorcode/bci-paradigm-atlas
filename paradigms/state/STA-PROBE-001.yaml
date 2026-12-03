@@ -45,7 +45,7 @@ protocol:
   stimulus_coding: two-tone oddball probe sequence
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：主任务分低、高难度组块，同时播放需忽略的双音 oddball 探测序列，比较探测音 ERP（Kramer, Trejo & Humphrey 1995）。同类 STA-PROBE-002 为单刺激探测（准则 2）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): the primary task in low- and high-difficulty blocks with a to-be-ignored two-tone oddball probe sequence played concurrently, comparing probe ERPs (Kramer, Trejo & Humphrey 1995). Sibling STA-PROBE-002 uses single-stimulus probes (criterion 2).'
 first_source:
   citation: Kramer AF, Trejo LJ, Humphrey D. Assessment of mental workload with task-irrelevant auditory probes. Biological
     Psychology. 1995;40(1-2):83-100.

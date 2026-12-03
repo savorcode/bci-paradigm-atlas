@@ -30,7 +30,7 @@ protocol:
   stimulus_coding: circularly shifted m-sequence
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表，即 first_source）：各目标使用同一 m 序列的循环移位编码，模板匹配，逐次选择反馈。Gold 码拆为 -002（准则 2），burst 码拆为 -003（准则 2）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): every target coded by a circular shift of the same m-sequence, template matching, discrete selection feedback per trial. Gold codes split off as -002 (criterion 2), burst codes as -003 (criterion 2).'
 first_source:
   citation: 'Sutter EE. The brain response interface: communication through visually-induced electrical brain responses. J
     Microcomput Appl. 1992;15(1):31-45.'

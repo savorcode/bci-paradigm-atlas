@@ -33,7 +33,7 @@ protocol:
   cue: observer watches another person's Go/NoGo stimuli and responses
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1、2：被观察的任务是 Go/NoGo，被观察的错误是抑制失败（误按），条件集含 Go/NoGo 两类刺激（ERR-OBS-001 观察的是选择任务中的选错）。
+  distinguishing: 'Criteria 1, 2: the observed task is Go/NoGo, observed errors are failed inhibitions (false presses), and the condition set includes Go and NoGo stimuli (ERR-OBS-001 observes wrong choices in a choice task).'
 first_source:
   citation: Bates et al. 2005, as cited in R0714 (Somon et al. 2017); full reference not seen
   year: 2005

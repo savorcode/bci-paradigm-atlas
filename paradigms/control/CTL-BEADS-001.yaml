@@ -48,7 +48,7 @@ protocol:
   stimulus_coding: bead sequence sampled from the true jar; jar ratio sets evidence strength
   paradigm_timing: asynchronous
   feedback: none
-  distinguishing: '标准配置（最早发表，即 first_source）：两个比例相反的罐子，逐颗呈现珠子，被试自定何时停止抽取并判定罐子（draws to decision，Huq et al. 1988）。'
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): two jars with opposite colour ratios, beads shown one at a time, the participant decides when to stop drawing and names the jar (draws to decision, Huq et al. 1988).'
 first_source:
   citation: Huq SF, Garety PA, Hemsley DR. Probabilistic judgements in deluded and non-deluded subjects. Q J Exp Psychol
     A. 1988;40(4):801-812.

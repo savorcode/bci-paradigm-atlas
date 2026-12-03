@@ -30,7 +30,7 @@ protocol:
   cue: hierarchical letters (large letter made of small letters), congruent or incongruent
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：层级字母刺激，分别判断整体或局部层级。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): hierarchical letter stimuli, judged at the global or the local level. No sibling protocol yet.'
 first_source:
   citation: 'Navon, D. Forest before trees: The precedence of global features in visual perception. Cognitive Psychology,
     9(3), 353–383. 1977.'

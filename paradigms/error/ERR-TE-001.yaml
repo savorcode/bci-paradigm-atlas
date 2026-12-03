@@ -35,7 +35,7 @@ protocol:
     an adaptive window
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：时间估计后给出正确/错误反馈，时间窗自适应调整（Miltner et al. 1997，R0146）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): correct/incorrect feedback after a time estimate, with an adaptive time window (Miltner et al. 1997, R0146). Only configuration in this package.'
 first_source:
   citation: 'Miltner WHR, Braun CH, Coles MGH. Event-Related Brain Potentials Following Incorrect Feedback in a Time-Estimation
     Task: Evidence for a "Generic" Neural System for Error Detection. Journal of Cognitive Neuroscience. 1997;9(6):788-798.'

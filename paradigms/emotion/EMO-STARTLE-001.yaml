@@ -56,7 +56,7 @@ protocol:
   stimulus_coding: picture valence (pleasant / neutral / unpleasant); probe on a subset of trials at varied latency
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：观看愉快、中性、不愉快图片，图片期间给出听觉白噪声惊跳探测刺激，以眨眼反射幅度为主要因变量（Vrana, Spence & Lang 1988）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): pleasant, neutral and unpleasant pictures with an acoustic white-noise startle probe during the picture, blink reflex amplitude as the main dependent variable (Vrana, Spence & Lang 1988).'
 first_source:
   citation: 'Vrana SR, Spence EL, Lang PJ. The startle probe response: A new measure of emotion? Journal of Abnormal Psychology.
     1988;97(4):487-491.'

@@ -40,7 +40,7 @@ protocol:
   cue: go stimulus followed on a minority of trials by a stop signal after a variable delay
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表线索）：少数试次在可变延迟后出现停止信号，按赛跑模型估计 SSRT（Logan & Cowan 1984，R0067）；延迟固定或阶梯追踪是参数。
+  distinguishing: 'Standard configuration (earliest published lead): a stop signal on a minority of trials after a variable delay, SSRT estimated with the race model (Logan & Cowan 1984, R0067); fixed delays vs staircase tracking is a parameter.'
 first_source:
   citation: 'Logan GD, Cowan WB. On the ability to inhibit thought and action: A theory of an act of control. Psychological
     Review. 1984;91(3):295-327.'

@@ -43,7 +43,9 @@ protocol:
   paradigm_timing: continuous
   feedback: none
   distinguishing: >-
-    准则 2：刺激类型由含插入偏差乐句的多声部 oddball（PER-MUSAT-001）变为不含偏差的连续复调音乐，读出由偏差锁时 ERP 变为对乐器音频包络的追踪（Cantisani et al. 2019, MAD-EEG）。
+    Criterion 2: the stimulus changes from a multi-voice oddball with inserted deviant phrases (PER-MUSAT-001) to continuous
+    polyphonic music without deviants, and the read-out from deviant-locked ERPs to tracking of the instrument's audio
+    envelope (Cantisani et al. 2019, MAD-EEG).
 first_source:
   citation: >-
     Cantisani G, Trégoat G, Essid S, Richard G. MAD-EEG: an EEG dataset for decoding auditory attention to a target instrument

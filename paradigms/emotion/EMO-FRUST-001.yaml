@@ -42,8 +42,7 @@ protocol:
   stimulus_coding: event-related outcome contrast within a monetary incentive task
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: '标准配置（最早发表，即 first_source）：金钱奖励任务中预期奖励被扣下（挫折）与奖励兑现的对比，事件相关、逐试次结果反馈（Abler et al. 2005）。同类其他具体范式：EMO-FRUST-002
-    以游戏中随机忽略玩家输入诱发挫折，组块设计、连续游戏画面（准则 2、3）。'
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): in a monetary reward task, withheld expected reward (frustration) contrasted with delivered reward, event-related, trial-by-trial outcome feedback (Abler et al. 2005). Other concrete paradigm of the class: EMO-FRUST-002 induces frustration by randomly ignoring the player''s input in a game, block design, continuous game display (criteria 2, 3).'
 first_source:
   citation: Abler B, Walter H, Erk S. Neural correlates of frustration. NeuroReport. 2005;16(7):669-672.
   doi: 10.1097/00001756-200505120-00003

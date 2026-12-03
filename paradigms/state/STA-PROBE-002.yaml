@@ -53,7 +53,7 @@ protocol:
   stimulus_coding: single-stimulus probe (no standard tones)
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 2：探测刺激为单一偶发纯音（单刺激范式），不同于 STA-PROBE-001 的双音 oddball 序列；准则 1：条件集为游戏难度四级（Allison & Polich 2008）。
+  distinguishing: 'Criterion 2: the probe is a single occasional pure tone (single-stimulus paradigm) rather than the two-tone oddball sequence of STA-PROBE-001; criterion 1: the condition set is four levels of game difficulty (Allison & Polich 2008).'
 first_source:
   citation: Allison BZ, Polich J. Workload assessment of computer gaming using a single-stimulus event-related potential
     paradigm. Biological Psychology. 2008;77(3):277-283.

@@ -38,7 +38,7 @@ protocol:
   cue: visually presented words and control stimuli
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表）：字词 vs 控制刺激（R1165）。本类只有这一配置（事件相关 vs 组块为参数，待复核）。
+  distinguishing: 'Standard configuration (earliest published): words vs control stimuli (R1165). Only configuration in the class (event-related vs block is a parameter, to be re-checked).'
 first_source:
   citation: Cohen L, Lehéricy S, Chochon F, Lemer C, Rivaud S, Dehaene S. Language-specific tuning of visual cortex? Functional
     properties of the Visual Word Form Area. Brain. 2002;125(5):1054-1069.

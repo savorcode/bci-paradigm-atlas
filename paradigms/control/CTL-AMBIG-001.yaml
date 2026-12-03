@@ -34,7 +34,7 @@ protocol:
   - ambiguity (unknown probabilities)
   cue: choice between a certain payoff and a gamble whose outcome probabilities are known or unknown
   paradigm_timing: synchronous
-  distinguishing: 标准配置（最早发表线索）：确定收益 vs 概率已知/未知的赌局（Hsu et al. 2005，R1152）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published lead): certain payoff vs gambles with known or unknown probabilities (Hsu et al. 2005, R1152). Only configuration in this package.'
 first_source:
   citation: Hsu M, Bhatt M, Adolphs R, Tranel D, Camerer CF. Neural Systems Responding to Degrees of Uncertainty in Human
     Decision-Making. Science. 2005;310(5754):1680-1683.

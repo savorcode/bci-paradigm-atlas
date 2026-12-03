@@ -47,7 +47,7 @@ protocol:
   stimulus_coding: naturalistic interactive game, compared with passive viewing and rest
   paradigm_timing: block
   feedback: continuous
-  distinguishing: 标准配置（最早发表，即 first_source）：玩电子游戏、观看他人游戏、睁眼静息三种组块对比，游戏本身提供连续视觉反馈（Pellouchoud et al. 1999）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): block contrast of playing a video game, watching someone else play and eyes-open rest, the game itself providing continuous visual feedback (Pellouchoud et al. 1999).'
 first_source:
   citation: 'Pellouchoud E, Smith ME, McEvoy L, Gevins A. Mental effort-related EEG modulation during video-game play: comparison
     between juvenile subjects with epilepsy and normal control subjects. Epilepsia. 1999;40(s4):38-43.'

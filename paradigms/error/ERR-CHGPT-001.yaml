@@ -34,7 +34,7 @@ protocol:
     whose mean shifts at unsignalled change points
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：结果分布的均值在无提示的变点处突变，只有变点一种生成条件（Nassar et al. 2010，R1138）。
+  distinguishing: 'Standard configuration (earliest published): the mean of the outcome distribution jumps at unsignalled change points, with change point as the only generative condition (Nassar et al. 2010, R1138).'
 first_source:
   citation: Nassar MR, Wilson RC, Heasly B, Gold JI. An Approximately Bayesian Delta-Rule Model Explains the Dynamics of Belief
     Updating in a Changing Environment. The Journal of Neuroscience. 2010;30(37):12366-12378.

@@ -844,7 +844,8 @@
   4. **构念中文释义的例外**（schema 0.3 前）：`knowledge/constructs.yaml` 的 `notes` 只放范式工厂读取的 `中文释义（<来源>）：<一句话>`，这句话按第 1 款 `zh` 的规则写；原来写在 `notes` 中的 Cognitive Atlas 对应说明移入新的可选字段 `cognitive_atlas_note`（英文）。schema 0.3 提议把中文释义改为结构化字段（如 `definition_zh`），工厂同步改读该字段后取消本例外。
   5. **检查**：`scripts/lint_language.py` 报两类问题：`MIX`（同一值内两种语言混写，任何时候都是错误）与 `LANG`（单一语言，但不是该字段规定的语言；默认为警告，`--strict` 时为错误）。12 月 31 日（v0.2.0）前须 `--strict` 为 0。
 - **理由**：`protocol` 其余字段、`notes` 和 schema 字段名都是英文，`distinguishing` 跟随同一块使用英文，便于国际读者与论文附表直接引用；中文读者看 `name.zh`、`description.zh`。双语前缀那种"一句两写"既不利于检查也容易两边不一致。
-- **执行**（2026-12-03，`apply_language_fixes.py`，逐条记录在 `changes.csv`，126 个值）：去掉 49 条 `distinguishing` 的中文前缀半句（R1）；从 44 条中文 `distinguishing` 和 4 条 `stimulus_coding` 删去英文旁注"（no sibling protocol yet）"（R2）；`notes` 与变体 `note` 中 10 处中文状态词改为英文（R3）；20 条 `stimulus_coding` 说明和 3 条中英重复的 `distinguishing`（STM-RTMS-001、STM-RTMS-002、STM-TRNS-001）改写为英文（M，见 `manual.csv`）。结果：`MIX` 0，`LANG` 301（全部是中文 `distinguishing`，清单见 `lang_backlog.csv`），待在第 4 周逐条核对（核对清单第 4 项）时译为英文。`validate.py` 0 问题；`check_siblings.py` 结果与改动前相同。
+- **执行一**（2026-12-03，`apply_language_fixes.py`，逐条记录在 `changes.csv`，126 个值）：去掉 49 条 `distinguishing` 的中文前缀半句（R1）；从 44 条中文 `distinguishing` 和 4 条 `stimulus_coding` 删去英文旁注"（no sibling protocol yet）"（R2）；`notes` 与变体 `note` 中 10 处中文状态词改为英文（R3）；20 条 `stimulus_coding` 说明和 3 条中英重复的 `distinguishing`（STM-RTMS-001、STM-RTMS-002、STM-TRNS-001）改写为英文（M，见 `manual.csv`）。结果：`MIX` 0，`LANG` 301（全部是中文 `distinguishing`，清单见 `lang_backlog.csv`）。`validate.py` 0 问题；`check_siblings.py` 结果与改动前相同。
+- **执行二**（2026-12-03，`en/apply_en.py`，`en/changes_en.csv`）：301 条中文 `distinguishing` 全部译为英文（引文、R 编号、准则编号与兄弟 ID 原样保留）。`lint_language.py --strict` 为 0，CI 改为 `--strict`。目标 B 完成。
 - **影响**：`CONTRIBUTING.md` 增加"语言"一节；`vocabulary.schema.json` 增加可选字段 `cognitive_atlas_note`（schema_version 仍为 0.2）。不涉及纳入标准、核实规则和标识符。
 
 ### D-082 IMG 族改名为"心理意象与心理任务"；分类轴统一列为 schema 0.3 提议（已确认（负责人裁定，2026-12-03））
@@ -856,19 +857,29 @@
   3. 其余 11 个族本月不改名；族定义随 schema 0.3 提议一并补齐。
 - **影响**：网站数据（`story-data.json`、`catalog.json`）已重新生成；历史报告（coverage_M1…v0.1.0、工作包任务单）保留旧名不改。论文与范式工厂中的族名需同步改为新名。
 
-### D-083 补齐构念中文释义（草案，待负责人确认；已执行）
-> 状态：草案，待负责人确认（释义措辞）；已执行（2026-12-03）。工作文件见 `curation/work/2026-12_w1/constructs/`。
+### D-083 补齐构念中文释义（已确认（负责人裁定，2026-12-03）；已执行）
+> 状态：已确认（负责人裁定，2026-12-03，释义措辞无异议）；已执行（2026-12-03）。工作文件见 `curation/work/2026-12_w1/constructs/`。
 - **内容**：按 10-28 交接（范式工厂会话 1025）补 `knowledge/constructs.yaml` 的中文释义。交接列出 56 个；本次核对发现另有 4 个构念同样没有释义（`CN.context_updating`、`CN.motor_imagery`、`CN.novelty_orienting`、`CN.sustained_visual_attention`），一并补上，共 60 个。95 个构念现在全部有释义。
 - **写法**：一句话，按英文 `definition` 意译，尽量不用其他专业词；格式 `中文释义（图谱）：……`（工厂原有 35 条为"（范式工厂）"，来源标注区分两者）。4 个构念原有的英文 Cognitive Atlas 说明移入 `cognitive_atlas_note`（D-081 第 4 款）。
 - **影响**：工厂按交接所述自动读取，无需改工厂代码。
 
-### D-084 内容核实的记录格式（定稿，待负责人确认）
-> 状态：草案，待负责人确认。不改 D-072 的核实规则，只规定怎么记录。
+### D-084 内容核实的记录格式（已确认（负责人裁定，2026-12-03））
+> 状态：已确认（负责人裁定，2026-12-03）。不改 D-072 的核实规则，只规定怎么记录。
 - **问题**：D-072 规定了内容核实的含义，但没有规定记录在哪里、写成什么样。12 月要对 144 个 BCI 用过的具体范式做内容核实并转为 `reviewed`，需要一个可复查、可由脚本检查的格式。
 - **决定**：
   1. 新增 `curation/verification/content_check.csv`，一行一次核实，只追加不改写，以日期最新的一行为准。列：`entity_type, entity_id, variant_name, source_doi, source_pmid, fulltext_access, fulltext_ref, locator, describes_task, match_classes, match_cue, match_timing, match_feedback, earliest, earlier_candidate, outcome, replaced_by, checker, approver, date, note`。四个 `match_*` 列对应编号四准则（D-057）。不保存全文，不摘抄原文。
   2. `outcome` 四种：`pass`（描述了该任务、四准则一致、检索后无更早来源）→ 出处 `verified: true`，notes（变体为 `note`）加 `content verified (<fulltext_access>, <date>)`；`fail_replace`（文献未描述该配置、准则不符或须换源）→ 旧条目作废、给新号，新条目从 draft 开始，不按原文改写已冻结条目的 `protocol`；`fail_disputed`（有分歧但不足以换源）→ `verified` 保持 false，notes 加 `content disputed (<date>): <说明>`；`blocked`（取不到全文）→ YAML 不变。`fulltext_access` 取 `PMC`、`publisher`、`library`、`author`、`preprint`、`archive`。
-  3. 转 `reviewed`：全部出处最新结论为 `pass`，且 `approver` 不是该条目的 contributor（方法说明 §6）。
+  3. 转 `reviewed`：全部出处最新结论为 `pass`，且有 `approver`（批准人的身份由 D-085 规定）。
   4. `scripts/verification_report.py` 新增第 7 节，检查 `verified: true`、最新结论与 notes 短语三者一致，`fail_replace` 的旧条目已作废，CSV 中的 DOI 与 YAML 一致，`reviewed` 条目有合格批准人；不一致数须为 0。
 - **理由**：一行一次、只追加，留下完整过程（含拿不到全文的尝试）；四准则逐项记录，使"关键参数与 protocol 一致"可复查；固定短语与 D-072 的书目短语同一写法，脚本可检查。
 - **影响**：`curation/verification/README.md` 新增"内容核实的记录格式"一节；`content_check.csv` 目前只有表头。schema 0.3 若采纳 D-072 第 5 款的 `source_check.content`，其日期取本表 `pass` 行的日期。
+
+### D-085 审核批准由负责人作出（已确认（负责人裁定，2026-12-03））
+> 状态：已确认（负责人裁定，2026-12-03）。
+- **问题**：方法说明 §6 要求条目改为 `reviewed` 前有"一位非贡献者本人的维护者"批准。项目目前只有一位维护者，也是负责人；12 月简报把"确定第二维护者"列为第 1 周任务。
+- **决定**：
+  1. 不设第二维护者。`reviewed` 的批准由**负责人**作出，`content_check.csv` 的 `approver` 列填 `lead`；条目的贡献者身份（curator_x、maintainer）不影响批准。
+  2. 方法说明 §6、`CONTRIBUTING.md`、`curation/verification/README.md` 与 `verification_report.py` 第 7 节相应修改；原规则的文字保留在方法说明中作为沿革。
+  3. 将来若有第二位维护者加入，可重新引入"非贡献者批准"，届时另立决策。
+- **理由**：单人项目下"非贡献者批准"无法满足，会使 `reviewed` 永远不可达；负责人批准是现实可行、且责任明确的替代。这是本月唯一改动的流程规则，由负责人明确提出。
+- **影响**：内容核实通过（D-084 `pass`）且负责人批准的条目即可改为 `reviewed`。

@@ -45,7 +45,9 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    标准配置（最早发表，即 first_source）：以机械叩击刺激皮肤并平均头皮体感诱发响应（Larsson & Prevec 1970）。同类其他具体范式：STM-TACEP-002（气流喷射/气压脉冲刺激，准则 2）。
+    Standard configuration (earliest published, i.e. first_source): mechanical taps to the skin with averaged scalp
+    somatosensory evoked responses (Larsson & Prevec 1970). Other concrete paradigm of the class: STM-TACEP-002
+    (air-puff/pneumatic pulse stimulation, criterion 2).
 first_source:
   citation: >-
     Larsson LE, Prevec TS. Somato-sensory response to mechanical stimulation as recorded in the human EEG.

@@ -57,7 +57,7 @@ protocol:
   stimulus_coding: tone pitch codes the row to report; cue delay varied
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：3×4 字母阵列短暂呈现，阵列后以高/中/低音提示报告某一行，与整体报告比较（Sperling 1960）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): a 3x4 letter array shown briefly, followed by a high/medium/low tone cueing which row to report, compared with whole report (Sperling 1960).'
 first_source:
   citation: 'Sperling G. The information available in brief visual presentations. Psychological Monographs: General and Applied.
     1960;74(11):1-29.'

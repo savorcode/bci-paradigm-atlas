@@ -94,7 +94,7 @@ Parameter changes alone (durations, ISI, number of trials, frequency values with
 
 ## 7. Status workflow
 
-`draft` → `reviewed` → (optionally) `deprecated`. An entry becomes `reviewed` when all of its sources are verified and at least one maintainer other than the contributor has approved it.
+`draft` → `reviewed` → (optionally) `deprecated`. An entry becomes `reviewed` when all of its sources are verified and the project lead has approved it (D-085; the earlier rule required a maintainer other than the contributor).
 
 ## 8. Versioning
 

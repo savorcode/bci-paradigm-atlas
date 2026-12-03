@@ -52,7 +52,7 @@ protocol:
   stimulus_coding: lexicality and word frequency
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：单个书面词与假词出声朗读，以声控键测命名潜伏期，比较词频与词汇性效应（Forster & Chambers 1973）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): single written words and pseudowords read aloud, naming latency measured with a voice key, comparing frequency and lexicality effects (Forster & Chambers 1973).'
 first_source:
   citation: Forster KI, Chambers SM. Lexical access and naming time. Journal of Verbal Learning and Verbal Behavior. 1973;12(6):627-635.
   doi: 10.1016/s0022-5371(73)80042-8

@@ -35,7 +35,7 @@ protocol:
   cue: abstract patterns or objects in spatial locations
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：联想对由词—词（MEM-PA-001）变为图案/物体—位置，测试为位置指认。
+  distinguishing: 'Criterion 2: the associated pairs change from word-word (MEM-PA-001) to pattern/object-location, and the test is location identification.'
 first_source:
   citation: Sahakian BJ, Morris RG, Evenden JL, Heald A, Levy R, Philpot M, Robbins TW. A comparative study of visuospatial
     memory and learning in Alzheimer-type dementia and Parkinson's disease. Brain. 1988;111(3):695-718.

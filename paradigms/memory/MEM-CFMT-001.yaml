@@ -39,7 +39,7 @@ protocol:
   cue: greyscale unfamiliar face photographs; learning views then three-alternative test displays
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：标准化测验（学习 + 三择一识别，含新视角与加噪阶段；Duchaine & Nakayama 2006, R0354）。本类目前只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): standardised test (learning + three-alternative recognition, with novel-view and noise stages; Duchaine & Nakayama 2006, R0354). Only configuration in the class so far.'
 first_source:
   citation: 'Duchaine, B., & Nakayama, K. The Cambridge Face Memory Test: Results for neurologically intact individuals and
     an investigation of its validity using inverted face stimuli and prosopagnosic participants. Neuropsychologia, 44(4),

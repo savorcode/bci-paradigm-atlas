@@ -38,7 +38,7 @@ protocol:
   cue: choice screen with reward magnitude and probability; effort is button pressing
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：EEfRT，按键努力程度不同的两选项在不同奖赏概率下选择（Treadway et al. 2009，R0451）。本包仅此一个配置；认知努力折扣（R0437、R0639）未拆分，待核对。
+  distinguishing: 'Standard configuration (earliest published): EEfRT, a choice between two options differing in button-press effort under varying reward probability (Treadway et al. 2009, R0451). Only configuration in this package; cognitive-effort discounting (R0437, R0639) has not been split off, to be checked.'
 first_source:
   citation: Treadway MT, Buckholtz JW, Schwartzman AN, Lambert WE, Zald DH. Worth the 'EEfRT'? The Effort Expenditure for
     Rewards Task as an Objective Measure of Motivation and Anhedonia. PLoS ONE. 2009;4(8):e6598.

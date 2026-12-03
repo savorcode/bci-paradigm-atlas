@@ -57,8 +57,10 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    标准配置（最早发表，即 first_source）：三件乐器的复调音乐短片（40 s），每件乐器各有标准与偏差乐句，视觉提示目标乐器，被试数目标偏差，离线解码被注意的乐器（Treder et al. 2014）。同类其他具体范式：PER-MUSAT-002
-    （无偏差的连续音乐，以刺激重建解码被注意乐器，准则 2）。
+    Standard configuration (earliest published, i.e. first_source): short polyphonic clips (40 s) of three instruments, each
+    with standard and deviant phrases, a visual cue indicates the target instrument, the participant counts target deviants,
+    and the attended instrument is decoded offline (Treder et al. 2014). Other concrete paradigm of the class: PER-MUSAT-002
+    (continuous music without deviants, attended instrument decoded by stimulus reconstruction, criterion 2).
 first_source:
   citation: >-
     Treder MS, Purwins H, Miklody D, Sturm I, Blankertz B. Decoding auditory attention to instruments in polyphonic music

@@ -41,7 +41,7 @@ protocol:
   cue: picture with a superimposed written (or simultaneous spoken) distractor word
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2（及 1）：刺激由单纯图片（LAN-PN-001）变为图片 + 干扰词，条件集按干扰词与目标名称的关系划分。
+  distinguishing: 'Criterion 2 (and 1): the stimulus changes from a bare picture (LAN-PN-001) to picture + distractor word, with the condition set defined by the relation between distractor and target name.'
 first_source:
   citation: Rosinski RR, Golinkoff RM, Kukish KS. Automatic Semantic Processing in a Picture-Word Interference Task. Child
     Development. 1975;46(1):247.

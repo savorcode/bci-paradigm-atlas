@@ -36,7 +36,7 @@ protocol:
   cue: pseudowords embedded in sentence contexts, pictures or definitions
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：语境中学习新词，再测其 N400 效应（源头 TBD）。本类目前只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): novel words learned in context, then tested for their N400 effect (origin TBD). Only configuration in the class so far.'
 first_source:
   citation: 'Perfetti CA, Wlotko EW, Hart LA. Word Learning and Individual Differences in Word Learning Reflected in Event-Related
     Potentials. Journal of Experimental Psychology: Learning, Memory, and Cognition. 2005;31(6):1281-1292.'

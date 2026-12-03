@@ -26,7 +26,7 @@ description:
   zh: 被试观看一个缺失一格的几何图案矩阵，依据其中的关系规则选出能补全矩阵的图块。解答矩阵问题激活 fMRI 中的外侧额顶网络，且随需要整合的关系数量增加而增强。
 protocol:
   cue: matrix of geometric patterns with one missing cell and response options
-  distinguishing: 标准配置（最早发表线索）：选择补全矩阵的图块（Penrose & Raven 1936，R1137）；神经影像中的计算机化版本只改呈现参数。
+  distinguishing: 'Standard configuration (earliest published lead): choose the piece that completes the matrix (Penrose & Raven 1936, R1137); computerised versions in neuroimaging change presentation parameters only.'
 first_source:
   citation: 'Penrose LS, Raven JC. A New Series of Perceptual Tests: Preliminary Communication. British Journal of Medical
     Psychology. 1936;16(2):97-104.'

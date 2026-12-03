@@ -38,7 +38,7 @@ protocol:
   cue: pictures or digits with a cue indicating the response language
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：线索指定语言的图片/数字命名（产出），重复 vs 切换（源头 TBD；R1211）。与 -002（接受性语言切换，准则 1;2）区别。
+  distinguishing: 'Standard configuration (earliest published): cued-language picture/digit naming (production), repeat vs switch (origin TBD; R1211). Differs from -002 (receptive language switching, criteria 1;2).'
 first_source:
   citation: 'Meuter RFI, Allport A. Bilingual Language Switching in Naming: Asymmetrical Costs of Language Selection. Journal
     of Memory and Language. 1999;40(1):25-40.'

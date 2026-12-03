@@ -40,7 +40,7 @@ protocol:
   cue: fixed visual stimulus pairs differing in reward probability during training; novel pairings without feedback at test
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：训练阶段 3 对固定刺激对的概率反馈学习，测试阶段新组合、无反馈（Frank et al. 2004，R0272）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest published): probabilistic feedback learning on 3 fixed stimulus pairs in training, novel pairings without feedback at test (Frank et al. 2004, R0272). Only configuration in this package.'
 first_source:
   citation: 'Frank MJ, Seeberger LC, O''Reilly RC. By Carrot or by Stick: Cognitive Reinforcement Learning in Parkinsonism.
     Science. 2004;306(5703):1940-1943.'

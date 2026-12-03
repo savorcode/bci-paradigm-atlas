@@ -40,7 +40,7 @@ protocol:
   cue: visible prime word followed by a target word
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：可见启动词 + 目标词（词汇判断或阅读；Meyer & Schvaneveldt 1971, R0022）。与 -002（掩蔽启动，准则 2）区别。
+  distinguishing: 'Standard configuration (earliest published): visible prime word + target word (lexical decision or reading; Meyer & Schvaneveldt 1971, R0022). Differs from -002 (masked priming, criterion 2).'
 first_source:
   citation: 'Meyer, D. E., & Schvaneveldt, R. W. Facilitation in recognizing pairs of words: Evidence of a dependence between
     retrieval operations. Journal of Experimental Psychology, 90(2), 227-234. 1971.'

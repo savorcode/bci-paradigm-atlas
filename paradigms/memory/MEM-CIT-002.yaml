@@ -37,7 +37,7 @@ protocol:
   stimulus_coding: dual-stimulus trials (probe/irrelevant followed by target/non-target)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 3（及 1）：试次结构由每试次一个刺激（MEM-CIT-001 三刺激协议）变为每试次两个刺激（先探测/无关、后靶/非靶），类别集相应改变。
+  distinguishing: 'Criterion 3 (and 1): the trial structure changes from one stimulus per trial (MEM-CIT-001 three-stimulus protocol) to two stimuli per trial (probe/irrelevant first, then target/non-target), with the class set changed accordingly.'
 first_source:
   citation: 'Rosenfeld JP, Labkovsky E, Winograd M, Lui MA, Vandenboom C, Chedid E. The Complex Trial Protocol (CTP): A new,
     countermeasure-resistant, accurate, P300-based method for detection of concealed information. Psychophysiology 45(6):906-919.

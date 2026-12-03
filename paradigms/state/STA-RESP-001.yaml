@@ -50,7 +50,9 @@ protocol:
   paradigm_timing: block
   feedback: none
   distinguishing: >-
-    标准配置（最早发表，即 first_source）：静息基线后标准化过度换气，再恢复，观察脑电慢波增多（Davis 1942）。同类其他具体范式：STA-RESP-002（屏气，记录血流动力学响应，准则 2）。
+    Standard configuration (earliest published, i.e. first_source): standardised hyperventilation after a resting baseline,
+    then recovery, observing the increase of EEG slow waves (Davis 1942). Other concrete paradigm of the class: STA-RESP-002
+    (breath holding with a haemodynamic read-out, criterion 2).
 first_source:
   citation: >-
     Davis H. Factors affecting changes produced in electroencephalogram by standardized hyperventilation. Archives of

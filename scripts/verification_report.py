@@ -15,7 +15,7 @@ the D-073 phrase for records fetched from a recalled DOI candidate.
 Section 7 checks content verification (D-084) against curation/verification/content_check.csv (append-only, one row
 per check; the latest row per source counts): `verified: true` <-> notes phrase `content verified (<access>, <date>)`
 <-> latest row outcome `pass`; `fail_disputed` <-> phrase `content disputed (<date>)`; `fail_replace` -> entity
-deprecated; row DOI = YAML source DOI; `reviewed` entries have an approver who is not a contributor.
+deprecated; row DOI = YAML source DOI; `reviewed` entries are approved by the project lead (approver `lead`, D-085).
 """
 
 from __future__ import annotations
@@ -142,8 +142,8 @@ def content_section(path: str, atlas) -> tuple[list[str], int]:
             r = latest.get(("concrete", pid, ""))
             if not r or r["outcome"] != "pass":
                 bad("status", ("concrete", pid, ""), "reviewed without a passed content check")
-            elif not r.get("approver") or r["approver"] in (d.get("contributors") or []):
-                bad("status", ("concrete", pid, ""), "reviewed without an approver who is not a contributor")
+            elif r.get("approver") != "lead":
+                bad("status", ("concrete", pid, ""), "reviewed without approval by the project lead (approver 'lead', D-085)")
 
     by_outcome = Counter(r["outcome"] for r in latest.values())
     lines = ["## 7. 内容核实一致性（D-084）", "",

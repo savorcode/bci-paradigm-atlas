@@ -32,7 +32,7 @@ protocol:
   cue: chord sequences or musical phrases
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：和弦序列中的和声规则/违例目标和弦（R1030，仅标题与 PMID）。本类目前只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): harmonically regular vs irregular target chords in chord sequences (R1030, title and PMID only). Only configuration in the class so far.'
 first_source:
   citation: 'Patel AD, Gibson E, Ratner J, Besson M, Holcomb PJ. Processing Syntactic Relations in Language and Music: An
     Event-Related Potential Study. Journal of Cognitive Neuroscience. 1998;10(6):717-733.'

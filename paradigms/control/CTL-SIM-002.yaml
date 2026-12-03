@@ -33,7 +33,7 @@ protocol:
   cue: coloured visual stimuli at lateral screen positions; colour-to-key mapping
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：刺激为左右视野中的彩色视觉刺激（CTL-SIM-001 为左右耳的听觉刺激）。
+  distinguishing: 'Criterion 2: stimuli are coloured visual stimuli in the left or right visual field (CTL-SIM-001 uses auditory stimuli to the left or right ear).'
 first_source:
   citation: 'TBD: origin of the visual Simon task not identified; HED task catalog lists it as the standard variant without
     a reference'

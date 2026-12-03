@@ -38,7 +38,7 @@ protocol:
   cue: central arrow flanked by arrows pointing in the same or opposite direction
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 2：刺激为箭头（方向判断），刺激–反应映射直接由箭头方向给出（CTL-FLK-001 为字母目标与干扰字母，映射需学习）。
+  distinguishing: 'Criterion 2: stimuli are arrows (direction judgement) and the stimulus-response mapping is given directly by arrow direction (CTL-FLK-001 uses target and flanker letters whose mapping must be learned).'
 first_source:
   citation: 'TBD: origin of the arrow flanker not identified; HED task catalog lists it as the standard variant without a
     reference'

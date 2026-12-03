@@ -29,7 +29,7 @@ protocol:
   cue: sequences of cue or action and outcome events with manipulated contingency, followed by causal or contingency judgements
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早行为学线索）：动作/线索与结果事件的统计关联被操纵，被试判断因果强度（Dickinson et al. 1984，R0066）。本包仅此一个配置。
+  distinguishing: 'Standard configuration (earliest behavioural lead): the statistical contingency between actions/cues and outcome events is manipulated and the participant judges causal strength (Dickinson et al. 1984, R0066). Only configuration in this package.'
 first_source:
   citation: 'Dickinson, A., Shanks, D., & Evenden, J. Judgement of act-outcome contingency: The role of selective attribution.
     Quarterly Journal of Experimental Psychology Section A, 36(1), 29-50. 1984.'

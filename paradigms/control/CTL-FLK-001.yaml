@@ -39,7 +39,7 @@ protocol:
   cue: central target letter flanked by noise letters assigned to the same or the other response
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：中央目标字母两侧为与其同反应或异反应的干扰字母（Eriksen & Eriksen 1974，R0030）。
+  distinguishing: 'Standard configuration (earliest published): a central target letter flanked by letters mapped to the same or the opposite response (Eriksen & Eriksen 1974, R0030).'
 first_source:
   citation: Eriksen BA, Eriksen CW. Effects of noise letters upon the identification of a target letter in a nonsearch task.
     Perception & Psychophysics. 1974;16(1):143-149.

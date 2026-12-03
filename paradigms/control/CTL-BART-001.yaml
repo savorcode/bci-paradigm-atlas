@@ -38,7 +38,7 @@ protocol:
   cue: virtual balloon inflated by key presses; money accrues per pump and is lost if the balloon bursts
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 标准配置（最早发表）：自定步调地充气或兑现，气球在随机爆点爆炸（Lejuez et al. 2002，R0224）；fMRI 版（ds000001）只改参数。
+  distinguishing: 'Standard configuration (earliest published): self-paced pumping or cashing out, with the balloon bursting at a random explosion point (Lejuez et al. 2002, R0224); the fMRI version (ds000001) changes parameters only.'
 first_source:
   citation: 'Lejuez CW, Read JP, Kahler CW, Richards JB, Ramsey SE, Stuart GL, Strong DR, Brown RA. Evaluation of a behavioral
     measure of risk taking: The Balloon Analogue Risk Task (BART). Journal of Experimental Psychology: Applied. 2002;8(2):75-84.'

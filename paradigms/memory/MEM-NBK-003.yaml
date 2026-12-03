@@ -42,7 +42,7 @@ protocol:
   stimulus_coding: two concurrent streams with independent n-back targets
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 准则 1;2：刺激由单一流（MEM-NBK-001）变为同时呈现的视觉空间流与听觉字母流，靶类别由一类变为视觉/听觉/双重/无四类。
+  distinguishing: 'Criteria 1;2: the stimulus changes from a single stream (MEM-NBK-001) to a simultaneous visuospatial stream and an auditory letter stream, and the target classes from one to four (visual/auditory/both/none).'
 first_source:
   citation: 'Jaeggi SM, Seewer R, Nirkko AC, Eckstein D, Schroth G, Groner R, Gutbrod K. Does excessive memory load attenuate
     activation in the prefrontal cortex? Load-dependent processing in single and dual tasks: functional magnetic resonance

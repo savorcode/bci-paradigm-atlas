@@ -37,7 +37,7 @@ protocol:
   cue: items encoded under an (often incidental) study task, followed by a later memory test
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：编码期活动按后续测试结果分类（Paller, Kutas & Mayes 1987, R1157）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): encoding activity sorted by later test outcome (Paller, Kutas & Mayes 1987, R1157). Only configuration in the class.'
 first_source:
   citation: Paller KA, Kutas M, Mayes AR. Neural correlates of encoding in an incidental learning paradigm. Electroencephalography
     and Clinical Neurophysiology. 1987;67(4):360-371.

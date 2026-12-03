@@ -46,7 +46,7 @@ protocol:
   stimulus_coding: instructed response (truth or lie) crossed with question
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: '标准配置（最早发表，即 first_source）：对自传性是/否问题按逐试次提示如实回答或说谎，无反馈（Spence et al. 2001，fMRI）。'
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): autobiographical yes/no questions answered truthfully or deceptively as cued on each trial, no feedback (Spence et al. 2001, fMRI).'
 first_source:
   citation: Spence SA, Farrow TFD, Herford AE, Wilkinson ID, Zheng Y, Woodruff PWR. Behavioural and functional anatomical
     correlates of deception in humans. NeuroReport. 2001;12(13):2849-2853.

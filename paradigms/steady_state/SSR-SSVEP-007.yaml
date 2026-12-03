@@ -43,7 +43,7 @@ protocol:
   stimulus_coding: frequency coding
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1（条件集）：在频率类之外加入明确的静息/非控制类；与 -008 不同，试次仍由提示驱动（同步）。
+  distinguishing: 'Criterion 1 (condition set): an explicit rest/no-control class is added to the frequency classes; unlike -008, trials remain cue-driven (synchronous).'
 first_source:
   citation: Kalunga EK, Chevallier S, Barthélemy Q, Djouani K, Monacelli E, Hamam Y. Online SSVEP-based BCI using Riemannian
     geometry. Neurocomputing. 2016;191:55-68.

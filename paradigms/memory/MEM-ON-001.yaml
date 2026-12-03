@@ -42,7 +42,7 @@ protocol:
   cue: studied and unstudied words or pictures intermixed at test
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：学习—测试，二择“旧/新”判断（类源头 Mandler 1980, R0051）。与 -002（记得/知道判断，准则 1，D-024）区别。
+  distinguishing: 'Standard configuration (earliest published): study-test with a two-alternative old/new judgement (class origin Mandler 1980, R0051). Differs from -002 (remember/know judgement, criterion 1, D-024).'
 first_source:
   citation: 'Mandler G. Recognizing: The judgment of previous occurrence. Psychological Review. 1980;87(3):252-271.'
   doi: 10.1037/0033-295x.87.3.252

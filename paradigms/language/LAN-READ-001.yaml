@@ -33,7 +33,7 @@ protocol:
   cue: sentences or texts read freely
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表）：自由阅读 + EEG/眼动同步，注视锁时（Dimigen et al. 2011, R1163）。本类只有这一配置。
+  distinguishing: 'Standard configuration (earliest published): free reading with co-registered EEG and eye tracking, fixation-locked analysis (Dimigen et al. 2011, R1163). Only configuration in the class.'
 first_source:
   citation: 'Dimigen O, Sommer W, Hohlfeld A, Jacobs AM, Kliegl R. Coregistration of eye movements and EEG in natural reading:
     Analyses and review. Journal of Experimental Psychology: General. 2011;140(4):552-572.'

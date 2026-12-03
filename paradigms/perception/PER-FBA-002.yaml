@@ -46,7 +46,9 @@ protocol:
   paradigm_timing: synchronous
   feedback: discrete
   distinguishing: >-
-    准则 4：由离线无反馈（PER-FBA-001）变为在线分类、逐试次给出结果的 BCI；另含准则 2：两个点面同时以颜色与旋转方向区分（Zhang et al. 2010）。
+    Criterion 4: from offline without feedback (PER-FBA-001) to an online BCI with classification and a result on every
+    trial; also criterion 2: the two dot surfaces are distinguished by colour and rotation direction at the same time (Zhang
+    et al. 2010).
 first_source:
   citation: >-
     Zhang D, Maye A, Gao X, Hong B, Engel AK, Gao S. An independent brain–computer interface using covert non-spatial visual

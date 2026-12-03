@@ -29,7 +29,7 @@ protocol:
   cue: brief taste pulses from a gustometer embedded in a constant rinsing flow
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：味觉仪在恒定冲洗流中给短味觉脉冲。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): a gustometer delivers brief taste pulses within a constant rinse flow. No sibling protocol yet.'
 first_source:
   citation: Kobal G. Gustatory evoked potentials in man. Electroencephalogr Clin Neurophysiol. 1985;62(6):449-454.
   doi: 10.1016/0168-5597(85)90055-3

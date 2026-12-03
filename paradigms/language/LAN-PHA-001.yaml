@@ -35,7 +35,7 @@ protocol:
   cue: visually presented word or letter pairs
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 标准配置（最早发表）：押韵判断（Shaywitz et al. 1998, R0162，最早神经影像线索，非任务源头）。音位删除等其他语音意识任务暂记为提议。
+  distinguishing: 'Standard configuration (earliest published): rhyme judgement (Shaywitz et al. 1998, R0162, earliest neuroimaging lead, not the task origin). Other phonological-awareness tasks such as phoneme deletion are recorded as proposals.'
 first_source:
   citation: Shaywitz SE, Shaywitz BA, Pugh KR, Fulbright RK, Constable RT, Mencl WE, Shankweiler DP, Liberman AM, Skudlarski
     P, Fletcher JM, Katz L, Marchione KE, Lacadie C, Gatenby C, Gore JC. Functional disruption in the organization of the

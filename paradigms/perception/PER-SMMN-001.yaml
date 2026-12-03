@@ -46,7 +46,9 @@ protocol:
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
-    标准配置（最早发表，即 first_source）：手指振动触觉刺激流中插入频率或部位不同的低频偏差，被试忽略刺激，记录体感失匹配响应（Kekoni et al. 1997）。
+    Standard configuration (earliest published, i.e. first_source): rare deviants differing in frequency or location
+    inserted into a stream of vibrotactile finger stimuli, the participant ignores the stimuli, and the somatosensory
+    mismatch response is recorded (Kekoni et al. 1997).
 first_source:
   citation: >-
     Kekoni J, Hämäläinen H, Saarinen M, Gröhn J, Reinikainen K, Lehtokoski A, Näätänen R. Rate effect and mismatch responses

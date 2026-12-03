@@ -39,7 +39,7 @@ protocol:
   stimulus_coding: row/column flashing
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 1;2;4：类别集为矩阵中的字符（选择任务而非二类计数），刺激编码为行/列闪烁，逐字符离散反馈；-001 为两刺激开环计数。
+  distinguishing: 'Criteria 1;2;4: the class set is the characters of a matrix (a selection task rather than two-class counting), stimulus coding is row/column flashing, with discrete feedback per character; -001 is two-stimulus open-loop counting.'
 first_source:
   citation: 'Farwell LA, Donchin E. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain
     potentials. Electroencephalogr Clin Neurophysiol. 1988;70(6):510-523.'

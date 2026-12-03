@@ -35,7 +35,7 @@ protocol:
   stimulus_coding: stepped flash frequency series
   paradigm_timing: block
   feedback: none
-  distinguishing: 准则 1;3：按频率阶梯的闪光串组块（睁/闭眼）构成条件集，组块式呈现，用于临床判读；-001 为单一调制光的研究性记录。
+  distinguishing: 'Criteria 1;3: blocks of flash trains stepping through frequencies (eyes open/closed) form the condition set, presented in blocks for clinical interpretation; -001 is a research recording with a single modulated light.'
 first_source:
   citation: guidelines for visual sensitive eeg testing. Canadian Journal of Neurological Sciences.
   verified: false

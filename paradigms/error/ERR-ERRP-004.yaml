@@ -35,7 +35,7 @@ protocol:
   cue: continuous cursor control in a video game; errors inserted at unpredictable times
   paradigm_timing: continuous
   feedback: continuous
-  distinguishing: 准则 3、4：连续控制、无试次划分，反馈连续（ERR-ERRP-001 为离散指令与离散反馈）；准则 1：区分执行错误与结果错误两类错误。
+  distinguishing: 'Criteria 3, 4: continuous control without trial segmentation and continuous feedback (ERR-ERRP-001 has discrete commands and discrete feedback); criterion 1: execution errors and outcome errors are distinguished as two error types.'
 first_source:
   citation: 'Spüler M, Niethammer C. Error-related potentials during continuous feedback: using EEG to detect errors of different
     type and severity. Frontiers in Human Neuroscience. 2015;9:155.'

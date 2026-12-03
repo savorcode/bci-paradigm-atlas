@@ -32,7 +32,7 @@ protocol:
   stimulus_coding: Condition sets such as face category vs face identity are proposed in split_log.
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：快速固定速率图像序列中按较慢周期插入 oddball 图像。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): oddball images inserted at a slower periodic rate into a fast fixed-rate image sequence. No sibling protocol yet.'
 first_source:
   citation: Liu-Shuang J, Norcia AM, Rossion B. An objective index of individual face discrimination in the right occipito-temporal
     cortex by means of fast periodic oddball stimulation. Neuropsychologia. 2014;52:57-72.

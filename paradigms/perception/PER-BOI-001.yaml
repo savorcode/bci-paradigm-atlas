@@ -36,7 +36,7 @@ protocol:
   cue: visuo-tactile stroking of a seen rubber hand and the hidden real hand
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：橡胶手与真手同步/异步触刷的组块对比。本类暂无其他具体范式。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): block contrast of synchronous vs asynchronous brushing of a rubber hand and the real hand. No sibling protocol yet.'
 first_source:
   citation: Botvinick, M., & Cohen, J. Rubber hands 'feel' touch that eyes see. Nature, 391(6669), 756. 1998.
   doi: 10.1038/35784

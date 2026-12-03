@@ -32,7 +32,7 @@ protocol:
   stimulus_coding: checkerboard flashing (rows/columns of two 6 x 6 sub-matrices)
   paradigm_timing: synchronous
   feedback: discrete
-  distinguishing: 准则 2（编码方案）：棋盘格分组闪烁，取代 -003 的物理行/列闪烁。矩阵规模（原始版本 8×9 共 72 项）为同质目标的参数，不构成准则 1（D-058）。
+  distinguishing: 'Criterion 2 (coding scheme): checkerboard group flashing replaces the physical row/column flashing of -003. Matrix size (8x9, 72 items in the original version) is a parameter of homogeneous targets and does not constitute criterion 1 (D-058).'
 first_source:
   citation: 'Townsend G, LaPallo BK, Boulay CB, Krusienski DJ, Frye GE, Hauser CK, Schwartz NE, Vaughan TM, Wolpaw JR, Sellers
     EW. A novel P300-based brain-computer interface stimulus presentation paradigm: moving beyond rows and columns. Clin Neurophysiol.

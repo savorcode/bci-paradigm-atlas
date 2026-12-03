@@ -57,7 +57,7 @@ protocol:
   stimulus_coding: 2 x 2 design, interaction (dialogue / monologue) x visual contact (face-to-face / back-to-back)
   paradigm_timing: block
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：熟识的二人自由对话，与独白及背对背条件形成 2×2 设计，各条件 10 分钟组块，fNIRS 同时记录左侧额颞顶区（Jiang et al. 2012）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): free dialogue between two acquainted people, in a 2x2 design with monologue and back-to-back conditions, 10-min blocks per condition, simultaneous fNIRS over left frontal-temporal-parietal areas (Jiang et al. 2012).'
 first_source:
   citation: Jiang J, Dai B, Peng D, Zhu C, Liu L, Lu C. Neural synchronization during face-to-face communication. Journal
     of Neuroscience. 2012;32(45):16064-16069.

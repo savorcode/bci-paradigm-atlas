@@ -32,7 +32,7 @@ protocol:
   stimulus_coding: phase-encoded (travelling wave)
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 标准配置（最早发表，即 first_source）：旋转楔形与扩张环，相位编码（行波）设计。群体感受野（pRF）模型配置拆为 PER-RET-002（准则 2）。
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): rotating wedge and expanding ring, phase-encoded (travelling-wave) design. The population receptive field (pRF) model configuration is split off as PER-RET-002 (criterion 2).'
 first_source:
   citation: DeYoe EA, Carman GJ, Bandettini P, Glickman S, Wieser J, Cox R, Miller D, Neitz J. Mapping striate and extrastriate
     visual areas in human cerebral cortex. Proceedings of the National Academy of Sciences of the United States of America.
