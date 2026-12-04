@@ -61,15 +61,12 @@ first_source:
     loads on a single hand: an online feasibility study. Journal of NeuroEngineering and Rehabilitation. 2017;14(1):93.'
   doi: 10.1186/s12984-017-0307-1
   year: 2017
-  verified: false
+  verified: true
 interop:
   bids_task: forceimagery
-notes: '[curator_b sprint 7, 2026-10-17] Second concrete paradigm of MOT-KMI. Protocol read from the full text of Wang et
-  al. 2017: 11 healthy participants; sessions 1-3 two-class (high vs low), session 4 relaxed trials, session 5 online three-class
-  (mean 70.9 %, chance 33.3 %); 60-channel EEG, multi-class CSP and linear SVM; EMG of the wrist extensor confirmed the
-  absence of contraction during imagery. The paper reviews earlier and conflicting evidence on force and ERD (Gwin & Ferris,
-  Nakayashiki et al., Chakarov et al.), which was not retrieved here. Wang et al. is not necessarily the earliest force-imagery
-  study; it is the earliest online force-imagery BCI found this sprint. bibliography confirmed (Crossref, 2026-10-17)'
-status: draft
+notes: '[curator_b sprint 7, 2026-10-17] Second concrete paradigm of MOT-KMI. Protocol read from the full text of Wang et al. 2017: 11 healthy participants; sessions 1-3 two-class (high vs low), session 4 relaxed trials, session 5 online three-class (mean 70.9 %, chance 33.3 %); 60-channel EEG, multi-class CSP and linear SVM; EMG of the wrist extensor confirmed the absence of contraction during imagery. The paper reviews earlier and conflicting evidence on force and ERD (Gwin & Ferris, Nakayashiki et al., Chakarov et al.), which was not retrieved here. Wang et al. is not necessarily the earliest force-imagery study; it is the earliest online force-imagery BCI found this sprint. bibliography confirmed (Crossref, 2026-10-17) content verified (publisher, 2026-12-03). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

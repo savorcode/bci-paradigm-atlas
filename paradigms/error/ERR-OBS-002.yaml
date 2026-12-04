@@ -35,14 +35,14 @@ protocol:
   feedback: none
   distinguishing: 'Criteria 1, 2: the observed task is Go/NoGo, observed errors are failed inhibitions (false presses), and the condition set includes Go and NoGo stimuli (ERR-OBS-001 observes wrong choices in a choice task).'
 first_source:
-  citation: Bates et al. 2005, as cited in R0714 (Somon et al. 2017); full reference not seen
+  citation: 'Bates AT, Patel TP, Liddle PF. External behavior monitoring mirrors internal behavior monitoring: error-related
+    negativity for observed errors. Journal of Psychophysiology. 2005;19(4):281-288.'
+  doi: 10.1027/0269-8803.19.4.281
   year: 2005
   verified: false
 interop:
   bids_task: observegonogo
-notes: 'Leads used: R0714 (Frontiers full text fetched in sprint 2). first_source and the second study (Koban et al. 2010)
-  seen only as citations in R0714; full references to be added by the maintainer (D-032). Sprint 2 (D-057, curator_c, 2026-10-03):
-  new concrete paradigm of class ERR-OBS; numbering criterion 1;2 relative to ERR-OBS-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1319 (literature.csv).'
+notes: 'Leads used: R0714 (Frontiers full text fetched in sprint 2). first_source and the second study (Koban et al. 2010) seen only as citations in R0714; full references to be added by the maintainer (D-032). Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-OBS; numbering criterion 1;2 relative to ERR-OBS-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1319 (literature.csv). bibliography corrected (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_c

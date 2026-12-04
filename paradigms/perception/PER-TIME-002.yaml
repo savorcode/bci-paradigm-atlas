@@ -58,12 +58,7 @@ first_source:
   verified: false
 interop:
   bids_task: simultaneity
-notes: Separate serial number because the response classes differ from TOJ (criterion 1). Stone et al. 2001 (Crossref) is
-  the earliest retrieved record using the audiovisual SJ task; the SJ method is older and the true origin was not retrieved.
-  SOA range and phase durations are typical values (Vroomen & Keetels 2010 review), not taken from Stone et al. Marker MK.prestimulus_alpha_phase
-  (added sprint 7, D-079; Ikumi et al. 2019 used the audiovisual SJ task) replaces the stand-in MK.AV_interaction_ERP,
-  for which no study linking it to SJ was retrieved. [curator_a sprint 6, 2026-10-16; marker updated curator_m sprint
-  7, 2026-10-17]
+notes: Separate serial number because the response classes differ from TOJ (criterion 1). Stone et al. 2001 (Crossref) is the earliest retrieved record using the audiovisual SJ task; the SJ method is older and the true origin was not retrieved. SOA range and phase durations are typical values (Vroomen & Keetels 2010 review), not taken from Stone et al. Marker MK.prestimulus_alpha_phase (added sprint 7, D-079; Ikumi et al. 2019 used the audiovisual SJ task) replaces the stand-in MK.AV_interaction_ERP, for which no study linking it to SJ was retrieved. [curator_a sprint 6, 2026-10-16; marker updated curator_m sprint 7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft
 contributors:
 - curator_a

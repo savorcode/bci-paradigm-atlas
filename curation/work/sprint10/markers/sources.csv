@@ -1,0 +1,16 @@
+marker_id,doi,record_api,result,date
+MK.stimulus_preceding_negativity,10.1016/0013-4694(88)90132-0,Crossref works/DOI,confirmed (Brunia & Damen 1988),2026-12-04
+MK.stimulus_preceding_negativity,10.1016/S0167-8760(01)00179-9,OpenAlex works?filter=doi,confirmed (Brunia & van Boxtel 2001),2026-12-04
+MK.stimulus_preceding_negativity,10.1007/BF01184839,OpenAlex works?filter=doi,confirmed (Böcker et al. 1994),2026-12-04
+MK.BOLD_somatosensory_cortex,10.1038/2870,OpenAlex works?filter=doi,confirmed (Blakemore et al. 1998),2026-12-04
+MK.BOLD_somatosensory_cortex,10.1093/cercor/11.5.463,OpenAlex works?filter=doi,confirmed (Ruben et al. 2001),2026-12-04
+MK.sMMN,10.1016/S0301-0511(97)05249-6,Crossref works/DOI,confirmed (Kekoni et al. 1997),2026-12-04
+MK.sMMN,10.1007/s00221-007-0958-4,OpenAlex works?filter=doi,confirmed (Akatsuka et al. 2007),2026-12-04
+MK.HV_slowing,10.1001/archneurpsyc.1942.02290040096005,OpenAlex works?filter=doi,confirmed (Davis & Wallace 1942),2026-12-04
+MK.HV_slowing,10.1016/j.brainres.2017.12.037,OpenAlex works?filter=doi,confirmed (Salvati & Beenhakker; OpenAlex year 2017 online; issue 2019),2026-12-04
+MK.BOLD_CVR,10.1161/01.STR.29.12.2641,OpenAlex works?filter=doi,confirmed (Kastrup et al. 1998),2026-12-04
+MK.BOLD_CVR,10.1016/j.neubiorev.2017.05.003,OpenAlex works?filter=doi,confirmed (Urback et al. 2017; title is 'a systematic review'),2026-12-04
+MK.parametric_prefrontal_beta,10.1523/JNEUROSCI.6041-09.2010,OpenAlex works?filter=doi,confirmed (Spitzer et al. 2010),2026-12-04
+MK.parametric_prefrontal_beta,10.3389/fnhum.2017.00576,OpenAlex works?filter=doi,confirmed (von Lautz et al. 2017),2026-12-04
+MK.sustained_regularity_response,10.1073/pnas.1508523113,OpenAlex works?filter=doi,confirmed (Barascud et al. 2016),2026-12-04
+MK.sustained_regularity_response,10.1098/rstb.2016.0105,OpenAlex works?filter=doi,confirmed (Southwell et al. 2017),2026-12-04

@@ -18,7 +18,7 @@ recording_modality:
 stimulus_modality:
 - somatosensory
 markers:
-- MK.MMN
+- MK.sMMN
 description:
   en: >-
     A stream of frequent standard vibrotactile stimuli is delivered to a finger, and infrequent deviants differ in
@@ -59,16 +59,16 @@ first_source:
 interop:
   bids_task: smmn
 notes: >-
-  [curator_a sprint 7, 2026-10-17] New class from the sprint 7 gap list (Cognitive Atlas trm_566db10532583). Placement:
-  kept as a separate class by the same rule that keeps PER-VMMN apart from PER-MMN (D-041: different sensory channel ->
-  different marker with a different generator -> different paradigm). If draft D-060 (modality change = criterion 2 within
-  a class) is confirmed and the maintainer prefers that reading, this file becomes a PER-MMN concrete paradigm
-  (proposals.csv). MK.MMN is used as the closest marker; a somatosensory MMN marker (MK.sMMN) is requested in
-  marker_requests.csv. Stimulus description from an abstract record in the CORE aggregator that matches this paper
-  (mechanical vibratory stimuli for the ERP recordings, deviants in site or vibration frequency); the match and the exact
-  stimulus parameters need a full-text check. Electrical
-  finger-stimulation variants (location deviants, used in MEG) are parameter-level here only if the marker is the same;
-  this is left to the maintainer. bibliography confirmed (Crossref, 2026-10-17).
+  [curator_a sprint 7, 2026-10-17] New class from the sprint 7 gap list (Cognitive Atlas trm_566db10532583). Placement: kept
+  as a separate class by the same rule that keeps PER-VMMN apart from PER-MMN (D-041: different sensory channel -> different
+  marker with a different generator -> different paradigm). If draft D-060 (modality change = criterion 2 within a class) is
+  confirmed and the maintainer prefers that reading, this file becomes a PER-MMN concrete paradigm (proposals.csv). MK.MMN
+  is used as the closest marker; a somatosensory MMN marker (MK.sMMN) is requested in marker_requests.csv. Stimulus
+  description from an abstract record in the CORE aggregator that matches this paper (mechanical vibratory stimuli for the
+  ERP recordings, deviants in site or vibration frequency); the match and the exact stimulus parameters need a full-text
+  check. Electrical finger-stimulation variants (location deviants, used in MEG) are parameter-level here only if the marker
+  is the same; this is left to the maintainer. bibliography confirmed (Crossref, 2026-10-17). Sprint 10 (2026-12-04, D-089):
+  temporary auditory MMN replaced by the somatosensory mismatch marker (D-041 rule).
 status: draft
 contributors:
 - curator_a

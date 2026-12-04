@@ -20,7 +20,7 @@ stimulus_modality:
 - motor_execution
 markers:
 - MK.FRP
-- MK.CNV
+- MK.stimulus_preceding_negativity
 description:
   en: Participants play a computer game using only their eyes, making moves by dwelling with the gaze on game elements, while EEG and gaze are recorded together. Fixation-related potentials of fixations used to issue a
     command (control-on) are compared with those of spontaneous fixations made while inspecting the screen (control-off);
@@ -58,18 +58,7 @@ first_source:
   verified: false
 interop:
   bids_task: gazeselection
-notes: '[curator_a sprint 7, 2026-10-17] New class from the sprint 7 gap list (rank 6). Overlap check: LAN-READ uses fixation-related
-  potentials for reading only; MOT-SACC records saccade-related activity, not command intention; no class covers intentional
-  versus spontaneous fixations. first_source: Shishkin et al. 2016, read from the publisher full text: 8 healthy participants,
-  13-channel classifier on 200-500 ms post-fixation segments; slow negative wave over parieto-occipital sites in control-on
-  fixations of every participant; specificity 0.90 and sensitivity 0.38 for first fixations. The authors describe the
-  wave as similar to, but not identical with, the stimulus-preceding negativity of feedback expectation. Markers: MK.FRP
-  (indexes intent selection); MK.CNV is the closest registry marker for the expectancy negativity, because MK.SPN in the
-  registry is the symmetry-related sustained posterior negativity, not the stimulus-preceding negativity (marker request
-  filed). Precursor: Zander et al. 2010 (Int J Hum Comput Interact, doi 10.1080/10447318.2011.535752) combined gaze pointing
-  with a separate BCI command for selection; that is a hybrid gaze-BCI (D-022) rather than detection of intention from
-  the fixation itself, so it is not taken as the origin. The game name and dwell threshold were not given in the text that
-  was read. bibliography confirmed (OpenAlex, 2026-10-17; Crossref request rate-limited)'
+notes: '[curator_a sprint 7, 2026-10-17] New class from the sprint 7 gap list (rank 6). Overlap check: LAN-READ uses fixation-related potentials for reading only; MOT-SACC records saccade-related activity, not command intention; no class covers intentional versus spontaneous fixations. first_source: Shishkin et al. 2016, read from the publisher full text: 8 healthy participants, 13-channel classifier on 200-500 ms post-fixation segments; slow negative wave over parieto-occipital sites in control-on fixations of every participant; specificity 0.90 and sensitivity 0.38 for first fixations. The authors describe the wave as similar to, but not identical with, the stimulus-preceding negativity of feedback expectation. Markers: MK.FRP (indexes intent selection); MK.CNV is the closest registry marker for the expectancy negativity, because MK.SPN in the registry is the symmetry-related sustained posterior negativity, not the stimulus-preceding negativity (marker request filed). Precursor: Zander et al. 2010 (Int J Hum Comput Interact, doi 10.1080/10447318.2011.535752) combined gaze pointing with a separate BCI command for selection; that is a hybrid gaze-BCI (D-022) rather than detection of intention from the fixation itself, so it is not taken as the origin. The game name and dwell threshold were not given in the text that was read. bibliography confirmed (OpenAlex, 2026-10-17; Crossref request rate-limited) content disputed (2026-12-03): earlier source candidate found, see content_check.csv. Sprint 10 (2026-12-04, D-089): temporary CNV replaced by the requested SPN marker (Shishkin et al. 2016 describe the pre-fixation negativity as SPN-like).'
 status: draft
 contributors:
 - curator_a

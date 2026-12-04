@@ -79,18 +79,7 @@ datasets:
   note: fatigue under mixed-reality stereo vision
 interop:
   bids_task: fatigue
-notes: 'Sources: Lorist et al. 2000 (first_source; earliest ERP study of time-on-task mental fatigue retrieved: continuous
-  task switching for about 2 h, decline of preparation and of ERP differences between repetition and switch trials; abstract
-  via the OpenAlex API); Boksem et al. 2005 (key reference and variant; protocol details from the authors'' PDF). Bibliographic
-  data from the Crossref API. Behavioural research on mental fatigue is much older; the origin of the time-on-task approach
-  is therefore not established and the first_source is the earliest EEG/ERP protocol found (D-031 practice). Numbering
-  decision: the defining manipulation is elapsed time on a demanding task; different carrier tasks are recorded as variants
-  rather than separate serial numbers, unless the maintainer decides otherwise. Markers: MK.frontal_midline_theta and MK.alpha_posterior
-  are used for the theta and lower-alpha increases reported by Boksem et al. 2005; MK.theta_drowsiness (sleepiness in monotonous
-  tasks) is related. Overlap checked: STA-DRV (monotonous driving drowsiness), STA-PVT (brief vigilance test), CTL-SART
-  and CTL-CPT (sustained attention tasks without a time-on-task contrast), STA-MATB (workload). None has the early-versus-late
-  time-on-task contrast as its defining manipulation. No public dataset verified in this sprint. [curator_e sprint 6,
-  2026-10-16]'
+notes: 'Sources: Lorist et al. 2000 (first_source; earliest ERP study of time-on-task mental fatigue retrieved: continuous task switching for about 2 h, decline of preparation and of ERP differences between repetition and switch trials; abstract via the OpenAlex API); Boksem et al. 2005 (key reference and variant; protocol details from the authors'' PDF). Bibliographic data from the Crossref API. Behavioural research on mental fatigue is much older; the origin of the time-on-task approach is therefore not established and the first_source is the earliest EEG/ERP protocol found (D-031 practice). Numbering decision: the defining manipulation is elapsed time on a demanding task; different carrier tasks are recorded as variants rather than separate serial numbers, unless the maintainer decides otherwise. Markers: MK.frontal_midline_theta and MK.alpha_posterior are used for the theta and lower-alpha increases reported by Boksem et al. 2005; MK.theta_drowsiness (sleepiness in monotonous tasks) is related. Overlap checked: STA-DRV (monotonous driving drowsiness), STA-PVT (brief vigilance test), CTL-SART and CTL-CPT (sustained attention tasks without a time-on-task contrast), STA-MATB (workload). None has the early-versus-late time-on-task contrast as its defining manipulation. No public dataset verified in this sprint. [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_e

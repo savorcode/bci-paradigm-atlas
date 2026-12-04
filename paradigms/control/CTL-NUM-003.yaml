@@ -71,11 +71,11 @@ notes: >-
   Dehaene 1996 (Crossref record; abstract: classification of numbers as larger or smaller than 5, 64 electrodes, stages of
   word and digit identification, magnitude comparison, response programming and error correction). The parietal distance
   effect latency is taken from the MK.P2p_numerical_distance record, which cites this paper; the stimulus timing and the
-  exact factor levels were not seen and are to be checked against the full text. MK.P2p_numerical_distance is not yet in
-  the CTL-NUM class markers (class update pending with the maintainer, as for CTL-NUM-001). The comparison-to-a-standard
-  task itself is older than this ERP study (behavioural work on comparison with a standard, not retrieved); the first_source
-  may move to that work. Moved from a variant of CTL-NUM-001 (D-079). No public dataset verified.
-  [curator_c sprint 7, 2026-10-17]
+  exact factor levels were not seen and are to be checked against the full text. MK.P2p_numerical_distance is not yet in the
+  CTL-NUM class markers (class update pending with the maintainer, as for CTL-NUM-001). The comparison-to-a-standard task
+  itself is older than this ERP study (behavioural work on comparison with a standard, not retrieved); the first_source may
+  move to that work. Moved from a variant of CTL-NUM-001 (D-079). No public dataset verified. [curator_c sprint 7,
+  2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft
 contributors:
 - curator_c

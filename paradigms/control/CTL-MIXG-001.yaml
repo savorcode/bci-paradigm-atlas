@@ -34,6 +34,7 @@ protocol:
   - reject gamble
   cue: 50/50 gambles combining independently varied potential gain and loss
   paradigm_timing: synchronous
+  feedback: none
   distinguishing: 'Standard configuration (earliest published): accept or reject 50/50 mixed gambles whose gains and losses vary independently (Tom et al. 2007, R1146). Only configuration in this package.'
 first_source:
   citation: Tom SM, Fox CR, Trepel C, Poldrack RA. The Neural Basis of Loss Aversion in Decision-Making Under Risk. Science.
@@ -58,10 +59,7 @@ datasets:
   note: NARPS mixed gambles (108 participants)
 interop:
   bids_task: mixedgambles
-notes: 'Leads used: S_TOM2007 (search: https://www.citedrive.com/en/discovery/the-neural-basis-of-loss-aversion-in-decision-making-under-risk/).
-  first_source lead: S_TOM2007. Author order taken from the OpenfMRI ds000005 page (listed there in reverse order); check
-  against the original. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added;
-  single configuration, no split. bibliography corrected (OpenAlex, 2026-10-05)'
+notes: 'Leads used: S_TOM2007 (search: https://www.citedrive.com/en/discovery/the-neural-basis-of-loss-aversion-in-decision-making-under-risk/). first_source lead: S_TOM2007. Author order taken from the OpenfMRI ds000005 page (listed there in reverse order); check against the original. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography corrected (OpenAlex, 2026-10-05) Checklist (2026-12-03): protocol.feedback filled from the description; gambles are not resolved during scanning (Tom et al. 2007).'
 status: draft
 contributors:
 - curator_c

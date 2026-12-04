@@ -1,6 +1,6 @@
 # BCI Paradigm Atlas
 
-![SavorCode BCI Paradigm Atlas. 469 concrete paradigms across 12 families connect to 133 neural markers.](docs/images/atlas-en.gif)
+![SavorCode BCI Paradigm Atlas. 602 concrete paradigms across 12 families connect to 140 neural markers.](docs/images/atlas-en.gif)
 
 **English** · [简体中文](README.zh-CN.md) · [Explore the atlas](https://atlas.mentiscale.com/) · [Browse protocols](paradigms/) · [Static cover](docs/images/atlas-en.png) · [GitHub](https://github.com/savorcode/bci-paradigm-atlas)
 
@@ -44,7 +44,7 @@ python scripts/build_graph.py
 
 | Version | Atlas coverage |
 |---|---|
-| In development | 469 active concrete paradigms across 12 families, linked to 133 neural markers. |
+| In development | 602 active concrete paradigms (387 classes) across 12 families, linked to 140 neural markers; 536 public datasets attached to 231 of them. |
 | v0.1.0 · 2026-10-08 | Protocols for all 404 active concrete paradigms, covering all 12 families. |
 | v0.0.1 · 2026-10-01 | First public atlas with three seed paradigms. |
 

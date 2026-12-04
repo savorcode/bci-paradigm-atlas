@@ -63,12 +63,13 @@ interop:
   bids_task: crowding
 notes: >-
   Chicherov et al. 2014 (Crossref record; abstract read in a literature index: vernier flanked by arrays of vertical lines,
-  equal-length flankers impair offset discrimination, longer flankers reduce crowding, P1 tracks flanker length, crowding
-  as N1 suppression after 180 ms, inverse solutions in higher visual areas including lateral occipital cortex). Whether an
+  equal-length flankers impair offset discrimination, longer flankers reduce crowding, P1 tracks flanker length, crowding as
+  N1 suppression after 180 ms, inverse solutions in higher visual areas including lateral occipital cortex). Whether an
   unflanked vernier condition and other flanker numbers were included, and the timing and eccentricity, were not seen and
   are to be checked against the full text. Moved from a variant of PER-CROWD-001 (D-079). The vernier-flanker grouping
-  configuration was introduced in earlier behavioural work by the same group; that work was not retrieved in this sprint
-  and may become the first_source. No public dataset verified. [curator_a sprint 7, 2026-10-17]
+  configuration was introduced in earlier behavioural work by the same group; that work was not retrieved in this sprint and
+  may become the first_source. No public dataset verified. [curator_a sprint 7, 2026-10-17] bibliography confirmed
+  (OpenAlex, 2026-12-03).
 status: draft
 contributors:
 - curator_a

@@ -37,10 +37,10 @@ protocol:
   feedback: continuous
   distinguishing: 'Criteria 3, 4: continuous control without trial segmentation and continuous feedback (ERR-ERRP-001 has discrete commands and discrete feedback); criterion 1: execution errors and outcome errors are distinguished as two error types.'
 first_source:
-  citation: 'Spüler M, Niethammer C. Error-related potentials during continuous feedback: using EEG to detect errors of different
-    type and severity. Frontiers in Human Neuroscience. 2015;9:155.'
-  doi: 10.3389/fnhum.2015.00155
-  year: 2015
+  citation: Milekovic T, Ball T, Schulze-Bonhage A, Aertsen A, Mehring C. Error-related electrocorticographic activity in
+    humans during continuous movements. Journal of Neural Engineering. 2012;9(2):026007.
+  doi: 10.1088/1741-2560/9/2/026007
+  year: 2012
   verified: false
 datasets:
 - name: Continuous Feedback Processing (OpenNeuro ds004262)
@@ -55,10 +55,7 @@ datasets:
   note: continuous feedback processing
 interop:
   bids_task: errpcontinuous
-notes: 'Leads used: R1308 (10 subjects; execution vs outcome errors; severity manipulated without significant EEG difference);
-  R1309 (title-only search hit https://bibliographie.uni-tuebingen.de/xmlui/handle/10900/76582). Please add both to literature.csv.
-  Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-ERRP; numbering criterion 3;4 relative to ERR-ERRP-001;
-  all sources unverified. bibliography corrected (Crossref, 2026-10-05)'
+notes: 'Leads used: R1308 (10 subjects; execution vs outcome errors; severity manipulated without significant EEG difference); R1309 (title-only search hit https://bibliographie.uni-tuebingen.de/xmlui/handle/10900/76582). Please add both to literature.csv. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-ERRP; numbering criterion 3;4 relative to ERR-ERRP-001; all sources unverified. bibliography corrected (Crossref, 2026-10-05) content disputed (2026-12-03): earlier source candidate found, see content_check.csv. first_source replaced (2026-12-04): Spüler M, Niethammer C 2015 (doi 10.3389/fnhum.2015.00155) -> Milekovic T, Ball T, Schulze-Bonhage A, Aertsen A, Mehring C 2012 (doi 10.1088/1741-2560/9/2/026007); the earlier paper describes the same configuration (D-090 in-place source upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04).'
 status: draft
 contributors:
 - curator_c

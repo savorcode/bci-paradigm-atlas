@@ -29,6 +29,10 @@ protocol:
   cue: sequences of cue or action and outcome events with manipulated contingency, followed by causal or contingency judgements
   paradigm_timing: synchronous
   feedback: discrete
+  classes:
+  - high contingency
+  - low contingency
+  - zero contingency
   distinguishing: 'Standard configuration (earliest behavioural lead): the statistical contingency between actions/cues and outcome events is manipulated and the participant judges causal strength (Dickinson et al. 1984, R0066). Only configuration in this package.'
 first_source:
   citation: 'Dickinson, A., Shanks, D., & Evenden, J. Judgement of act-outcome contingency: The role of selective attribution.
@@ -38,11 +42,7 @@ first_source:
   verified: false
 interop:
   bids_task: causallearning
-notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_causal_learning.html. Leads used: R0066; R0077; R0218.
-  first_source lead: R0066. First source is the earliest behavioural lead (R0066); no neuroimaging origin among leads. Marker
-  MK.BOLD_dlPFC is assigned by the registry and needs a supporting neural lead in pass 2. Review: R0218. Pass 1 skeleton (curator_c,
-  2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography confirmed
-  (OpenAlex, 2026-10-05)'
+notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_causal_learning.html. Leads used: R0066; R0077; R0218. first_source lead: R0066. First source is the earliest behavioural lead (R0066); no neuroimaging origin among leads. Marker MK.BOLD_dlPFC is assigned by the registry and needs a supporting neural lead in pass 2. Review: R0218. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography confirmed (OpenAlex, 2026-10-05) Checklist (2026-12-03): protocol.classes filled from the description; contingency levels are the conditions.'
 status: draft
 contributors:
 - curator_c

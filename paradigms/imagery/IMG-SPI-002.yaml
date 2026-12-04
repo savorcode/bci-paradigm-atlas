@@ -117,11 +117,13 @@ interop:
   bids_task: innerspeech
 notes: >-
   Leads: WS-B2-07 [=R1302], WF-B2-21 (sinc.unl.edu.ar bibliographic page), WF-B2-23 [=R1303] (Varshney & Khan 2022, Front
-  Signal Process, doi 10.3389/frsip.2022.760643, which lists Nieto et al. 2021 'four Spanish direction-based words, 10 subjects'
-  and Coretto et al. 2017 'six Spanish direction commands and five vowels'). Coretto et al. 2017 is earlier and probably the
-  origin of the command-word configuration (secondary citation only; to be checked). The four words are not listed on the
-  pages seen, so protocol.classes is left out until the paper is read. Scalp-EEG features of this protocol are not high-gamma;
-  marker kept at class level pending a marker review. bibliography corrected (OpenAlex, 2026-10-05)
+  Signal Process, doi 10.3389/frsip.2022.760643, which lists Nieto et al. 2021 'four Spanish direction-based words, 10
+  subjects' and Coretto et al. 2017 'six Spanish direction commands and five vowels'). Coretto et al. 2017 is earlier and
+  probably the origin of the command-word configuration (secondary citation only; to be checked). The four words are not
+  listed on the pages seen, so protocol.classes is left out until the paper is read. Scalp-EEG features of this protocol are
+  not high-gamma; marker kept at class level pending a marker review. bibliography corrected (OpenAlex, 2026-10-05) Content
+  check (2026-12-03): the four command words filled from the first source, Methods (D-068 item 2). content disputed
+  (2026-12-03): earlier source candidate found, see content_check.csv.
 status: draft
 contributors:
 - curator_b

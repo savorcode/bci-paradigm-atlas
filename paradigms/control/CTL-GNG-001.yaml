@@ -3,7 +3,7 @@ id: CTL-GNG-001
 class: CTL-GNG
 name:
   en: Go/NoGo task
-  zh: Go/NoGo
+  zh: Go/NoGo 任务
 aliases:
 - GNG
 - Go No-Go

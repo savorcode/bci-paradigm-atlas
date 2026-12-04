@@ -44,7 +44,7 @@ first_source:
     low-frequency EEG from persons with spinal cord injury. Scientific Reports. 2019;9(1):7134.
   doi: 10.1038/s41598-019-43594-9
   year: 2019
-  verified: false
+  verified: true
 datasets:
 - name: BNCI2019_001 (MOABB)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2019_001.html
@@ -54,7 +54,10 @@ interop:
 notes: >-
   Lead: WF-B2-10 [=R1294] (MOABB BNCI2019_001 page: 10 participants with cervical SCI, attempted movements, five classes,
   visual cue, 'movement icon displayed when movement detected' in the online paradigm). Offline sessions without feedback
-  are part of the same dataset (parameter). bibliography corrected (Crossref, 2026-10-05)
-status: draft
+  are part of the same dataset (parameter). bibliography corrected (Crossref, 2026-10-05) content verified (publisher,
+  2026-12-03). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

@@ -33,6 +33,7 @@ protocol:
   - invalid conclusion
   cue: visually presented syllogisms with concrete, abstract or belief-laden content
   paradigm_timing: synchronous
+  feedback: none
   distinguishing: 'Standard configuration (earliest published lead): judge whether a syllogism''s conclusion is valid, with concrete, abstract and belief-laden content (Goel et al. 2000, R1153); content type is a condition level, no separate number.'
 first_source:
   citation: Goel V, Buchel C, Frith C, Dolan RJ. Dissociation of Mechanisms Underlying Syllogistic Reasoning. NeuroImage.
@@ -73,11 +74,7 @@ datasets:
   note: logical reasoning
 interop:
   bids_task: syllogism
-notes: 'Leads used: S_GOEL2000 (search: https://montilab.psych.ucla.edu/wp-content/uploads/sites/49/2015/11/Monti_etal_07_Deductive_Inference_NeuroImage_withAppendix.pdf);
-  S_MONTI2007 (search: https://montilab.psych.ucla.edu/wp-content/uploads/sites/49/2015/11/Monti_etal_07_Deductive_Inference_NeuroImage_withAppendix.pdf).
-  first_source lead: S_GOEL2000. First-source lead seen as an entry in the reference list of S_MONTI2007, not on its own page.
-  Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration,
-  no split. bibliography corrected (Crossref, 2026-10-05)'
+notes: 'Leads used: S_GOEL2000 (search: https://montilab.psych.ucla.edu/wp-content/uploads/sites/49/2015/11/Monti_etal_07_Deductive_Inference_NeuroImage_withAppendix.pdf); S_MONTI2007 (search: https://montilab.psych.ucla.edu/wp-content/uploads/sites/49/2015/11/Monti_etal_07_Deductive_Inference_NeuroImage_withAppendix.pdf). first_source lead: S_GOEL2000. First-source lead seen as an entry in the reference list of S_MONTI2007, not on its own page. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography corrected (Crossref, 2026-10-05) Checklist (2026-12-03): protocol.feedback filled from the description; validity judgement without feedback.'
 status: draft
 contributors:
 - curator_c

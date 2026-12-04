@@ -35,15 +35,14 @@ protocol:
   feedback: discrete
   distinguishing: 'Criterion 3: no choice/response phase in the trial, the outcome is unrelated to the participant''s behaviour (ERR-GAM-001 has a choice before feedback).'
 first_source:
-  citation: Yeung et al. 2004, as cited in R0714 (Somon et al. 2017); full reference not seen
-  year: 2004
+  citation: Yeung N, Holroyd CB, Cohen JD. ERP correlates of feedback and reward processing in the presence and absence of
+    response choice. Cerebral Cortex. 2005;15(5):535-544.
+  doi: 10.1093/cercor/bhh153
+  year: 2005
   verified: false
 interop:
   bids_task: slotmachine
-notes: 'Leads used: R0714. Year given as cited in R0714; full references (Yeung et al.; Donkers et al. 2005) to be added by
-  the maintainer. Passive no-choice outcome viewing is close to observational FRN paradigms listed in R0714 (Yu & Zhou 2006)
-  - not split further. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-GAM; numbering criterion
-  3 relative to ERR-GAM-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1321 (literature.csv).'
+notes: 'Leads used: R0714. Year given as cited in R0714; full references (Yeung et al.; Donkers et al. 2005) to be added by the maintainer. Passive no-choice outcome viewing is close to observational FRN paradigms listed in R0714 (Yu & Zhou 2006) - not split further. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-GAM; numbering criterion 3 relative to ERR-GAM-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1321 (literature.csv). bibliography corrected (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_c

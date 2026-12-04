@@ -55,11 +55,7 @@ first_source:
   verified: false
 interop:
   bids_task: publicgoods
-notes: 'Sources: Fehr & Gächter 2000 (first_source; bibliographic data from the Crossref API). Group size, endowment and
-  number of rounds are not recorded here because they were not checked against the article. Numbered separately from SOC-PGG-001
-  under criterion 3 (an added decision stage changes the trial structure). Markers as for SOC-PGG-001, by analogy; the neural
-  literature on punishment decisions (also related to SOC-TPP third-party punishment) still has to be searched. [curator_e
-  sprint 6, 2026-10-16]'
+notes: 'Sources: Fehr & Gächter 2000 (first_source; bibliographic data from the Crossref API). Group size, endowment and number of rounds are not recorded here because they were not checked against the article. Numbered separately from SOC-PGG-001 under criterion 3 (an added decision stage changes the trial structure). Markers as for SOC-PGG-001, by analogy; the neural literature on punishment decisions (also related to SOC-TPP third-party punishment) still has to be searched. [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_e

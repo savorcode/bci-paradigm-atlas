@@ -25,6 +25,18 @@ description:
   zh: 被试在三天的记录中想象（并在另外的组块中执行）单侧上肢的 11 种不同动作任务，同时记录脑电、肌电和眼电。这一直观的大任务集面向单臂多自由度控制。
 protocol:
   n_classes: 11
+  classes:
+  - reach forward
+  - reach backward
+  - reach left
+  - reach right
+  - reach up
+  - reach down
+  - grasp a card
+  - grasp a ball
+  - grasp a cup
+  - wrist pronation
+  - wrist supination
   cue: visual cue
   paradigm_timing: synchronous
   feedback: none
@@ -37,7 +49,7 @@ first_source:
     tasks from single upper extremity during multiple recording sessions. GigaScience 9(10). 2020.
   doi: 10.1093/gigascience/giaa098
   year: 2020
-  verified: false
+  verified: true
 datasets:
 - name: Jeong2020 multimodal dataset (25 subjects, 60-channel EEG, 7 EMG, 4 EOG, 3 sessions)
   subjects: 25
@@ -55,10 +67,14 @@ datasets:
 interop:
   bids_task: motorimagery
 notes: >-
-  Leads: WS-B2-03 [=R1292] and WF-B2-18 (Korea University research portal: citation, 25 participants, real movement and motor
-  imagery, 82,500 trials; the 11 tasks are not enumerated on that page). The class list must be added from the paper before
-  merge; the cue type is assumed visual (check). This is the '11 classes' dataset of the D-057 example. bibliography confirmed
-  (OpenAlex, 2026-10-05)
-status: draft
+  Leads: WS-B2-03 [=R1292] and WF-B2-18 (Korea University research portal: citation, 25 participants, real movement and
+  motor imagery, 82,500 trials; the 11 tasks are not enumerated on that page). The class list must be added from the paper
+  before merge; the cue type is assumed visual (check). This is the '11 classes' dataset of the D-057 example. bibliography
+  confirmed (OpenAlex, 2026-10-05) content verified (publisher, 2026-12-04). Content check (2026-12-04): the eleven class
+  names filled from the first source (D-067 item 3 closed). Status reviewed (2026-12-04): content check passed and approved
+  by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

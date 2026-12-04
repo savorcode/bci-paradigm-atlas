@@ -57,9 +57,7 @@ first_source:
   verified: false
 interop:
   bids_task: snarc
-notes: 'Dehaene et al. 1993 (Crossref) introduced the SNARC effect with parity judgements. Phase durations are typical values.
-  MK.LRP is a provisional marker: response-hand effects of number magnitude are commonly measured with the lateralized readiness
-  potential, but no such study was retrieved in this sprint. No public dataset verified. [curator_c sprint 6, 2026-10-16]'
+notes: 'Dehaene et al. 1993 (Crossref) introduced the SNARC effect with parity judgements. Phase durations are typical values. MK.LRP is a provisional marker: response-hand effects of number magnitude are commonly measured with the lateralized readiness potential, but no such study was retrieved in this sprint. No public dataset verified. [curator_c sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_c

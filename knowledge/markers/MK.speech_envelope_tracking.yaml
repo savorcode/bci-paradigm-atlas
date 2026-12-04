@@ -8,6 +8,8 @@ aliases:
 - envelope entrainment
 - TRF-based tracking
 - cortical speech tracking
+- auditory envelope tracking (speech or music)
+- music envelope tracking
 type: oscillatory
 recording_modality:
 - EEG
@@ -117,9 +119,7 @@ indexes:
     verified: false
   note: Whether envelope tracking reflects true oscillatory entrainment or superimposed evoked responses is debated (Obleser
     and Kayser 2019).
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. Sprint 5 (2026-10-14, curator H): generators and indexes curated; every DOI checked against its
-  Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified: false pending full-text check.'
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Sprint 5 (2026-10-14, curator H): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint5/markers_H/); verified: false pending full-text check. Sprint 10 (2026-12-04, D-089): the sprint 7 request for a separate music-envelope marker was declined; this marker covers neural tracking of any continuous acoustic envelope, including a target instrument in polyphonic music (PER-MUSAT-002), and the aliases were extended accordingly.'
 status: draft
 contributors:
 - curator_a

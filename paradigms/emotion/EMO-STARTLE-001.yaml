@@ -76,17 +76,7 @@ variants:
     a later imagery period.
 interop:
   bids_task: affectivestartle
-notes: 'Sources: Vrana, Spence & Lang 1988 (first_source; introduced the startle probe as a measure of picture-evoked emotion);
-  Lang, Bradley & Cuthbert 1990 Psychological Review 97(3):377-395, doi:10.1037/0033-295x.97.3.377 (motivational priming
-  account of the valence effect; review); Blumenthal et al. 2005 Psychophysiology 42(1):1-15, doi:10.1111/j.1469-8986.2005.00271.x
-  (committee guidelines for startle eyeblink EMG; source of the typical probe parameters); Schupp et al. 1997 (probe P3;
-  supports MK.P3a). Bibliographic data from the Crossref API (Vrana 1988, Lang 1990) and the OpenAlex API (Blumenthal 2005,
-  Schupp 1997; Crossref requests failed). The primary dependent measure, the startle eyeblink (orbicularis oculi EMG), is
-  now represented by MK.startle_blink (added sprint 7, D-079; marker type peripheral_physiology); recording_modality ''other''
-  stands for that EMG. MK.P3a is kept for the probe-evoked P3 recorded in the EEG (Schupp et al. 1997). Durations in trial_structure
-  are typical values of the standard protocol, not yet checked against the 1988 paper. Related: EMO-IAPS-001 (same picture
-  sets without probe), EMO-THREAT-001 (instructed threat; startle-based threat-of-shock work is listed there as a gap).
-  [curator_e sprint 6, 2026-10-16; marker updated curator_m sprint 7, 2026-10-17]'
+notes: 'Sources: Vrana, Spence & Lang 1988 (first_source; introduced the startle probe as a measure of picture-evoked emotion); Lang, Bradley & Cuthbert 1990 Psychological Review 97(3):377-395, doi:10.1037/0033-295x.97.3.377 (motivational priming account of the valence effect; review); Blumenthal et al. 2005 Psychophysiology 42(1):1-15, doi:10.1111/j.1469-8986.2005.00271.x (committee guidelines for startle eyeblink EMG; source of the typical probe parameters); Schupp et al. 1997 (probe P3; supports MK.P3a). Bibliographic data from the Crossref API (Vrana 1988, Lang 1990) and the OpenAlex API (Blumenthal 2005, Schupp 1997; Crossref requests failed). The primary dependent measure, the startle eyeblink (orbicularis oculi EMG), is now represented by MK.startle_blink (added sprint 7, D-079; marker type peripheral_physiology); recording_modality ''other'' stands for that EMG. MK.P3a is kept for the probe-evoked P3 recorded in the EEG (Schupp et al. 1997). Durations in trial_structure are typical values of the standard protocol, not yet checked against the 1988 paper. Related: EMO-IAPS-001 (same picture sets without probe), EMO-THREAT-001 (instructed threat; startle-based threat-of-shock work is listed there as a gap). [curator_e sprint 6, 2026-10-16; marker updated curator_m sprint 7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_e

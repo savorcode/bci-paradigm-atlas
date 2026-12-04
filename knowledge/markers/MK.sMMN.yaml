@@ -1,0 +1,68 @@
+schema_version: '0.2'
+id: MK.sMMN
+name:
+  en: Somatosensory mismatch negativity
+  zh: 体感失匹配负波
+aliases:
+- sMMN
+- somatosensory mismatch response
+- somatosensory mismatch field (sMMF)
+type: erp_component
+recording_modality:
+- EEG
+- MEG
+signature:
+  latency_ms: ~100-250 after the deviant tactile stimulus
+  polarity: negative (deviant minus standard)
+  topography: contralateral fronto-central and temporal (secondary somatosensory cortex)
+  window_ms: 100-250
+  electrodes:
+  - C3
+  - C4
+  - FC3
+  - FC4
+  - F3
+  - F4
+description:
+  en: Mismatch response elicited by infrequent tactile deviants (site, intensity or frequency) within a sequence of standard
+    tactile stimuli, typically while the participant attends elsewhere; the somatosensory counterpart of the auditory MMN,
+    with generators in secondary somatosensory and frontal cortex.
+  zh: 在标准触觉刺激序列中，低频触觉偏差刺激（部位、强度或频率改变）诱发的失匹配响应，通常在被试注意他处时记录；是听觉 MMN 的体感对应物，发生源在次级体感皮层和额叶。
+generators:
+- region: BR.SII
+  evidence: C
+  relation: MEG source of the somatosensory mismatch field in the parietal operculum, scaling with deviant probability
+  sources:
+  - &id001
+    citation: Akatsuka K, Wasaka T, Nakata H, Kida T, Kakigi R. The effect of stimulus probability on the somatosensory mismatch
+      field. Experimental Brain Research. 2007;181(4):607-614.
+    doi: 10.1007/s00221-007-0958-4
+    year: 2007
+    verified: false
+  note: 'method: MEG source; single laboratory'
+indexes:
+- construct: CN.prediction_violation
+  evidence: B
+  relation: amplitude increases with the rarity of the deviant
+  sources:
+  - &id002
+    citation: 'Kekoni J, Hämäläinen H, Saarinen M, et al. Rate effect and mismatch responses in the somatosensory system:
+      ERP-recordings in humans. Biological Psychology. 1997;46(2):125-142.'
+    doi: 10.1016/S0301-0511(97)05249-6
+    year: 1997
+    verified: false
+  - *id001
+  note: two independent laboratories (EEG and MEG)
+- construct: CN.somatosensation
+  evidence: C
+  relation: elicited by changes in tactile features
+  sources:
+  - *id002
+  note: ''
+notes: 'Sprint 10 (2026-12-04, maintainer): new marker approved under D-089 from a sprint 7 request. Signature values are
+  typical values from the cited studies. Every DOI checked against its OpenAlex or Crossref record (curation/work/sprint10/markers/sources.csv);
+  verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-04) given in signature where
+  applicable.'
+status: draft
+contributors:
+- maintainer

@@ -1554,7 +1554,7 @@ terms:
     zh: 被试用注视操作界面，同时记录脑电；比较用于发出指令的注视与四处浏览时的自发注视。有意注视的注视相关电位出现缓慢的顶枕负波（类似期待波），据此可从脑电检测选择意图，解决注视界面的"点石成金"问题。
   markers:
   - MK.FRP
-  - MK.CNV
+  - MK.stimulus_preceding_negativity
   first_source:
     citation: 'Shishkin SL, Nuzhdin YO, Svirin EP, Trofimov AG, Fedorova AA, Kozyrskiy BL, Velichkovsky BM. EEG negativity
       in fixations used for gaze-based control: toward converting intentions into actions with an eye-brain-computer interface.
@@ -1754,7 +1754,7 @@ terms:
       auditory and visual MMN.
     zh: 在高频出现的标准触觉刺激（振动或电刺激）中插入在刺激部位、振动频率、时长或强度上不同的低频偏差刺激，被试忽略刺激。偏差刺激在体感区与额中央区约 100–250 ms 诱发失匹配响应，是听觉与视觉 MMN 的触觉对应物。
   markers:
-  - MK.MMN
+  - MK.sMMN
   first_source:
     citation: 'Kekoni J, Hämäläinen H, Saarinen M, Gröhn J, Reinikainen K, Lehtokoski A, Näätänen R. Rate effect and mismatch
       responses in the somatosensory system: ERP-recordings in humans. Biological Psychology. 1997;46(2):125-142.'
@@ -3052,7 +3052,7 @@ terms:
   first_source:
     citation: 'TBD: no origin source identified yet (see curation/work/pkg_A/status.csv)'
     verified: false
-  notes: migrated from schema-0.1 file SSR-SWEEP-001
+  notes: 'migrated from schema-0.1 file SSR-SWEEP-001 bibliography search (2026-12-03): origin still open.'
   status: draft
   contributors:
   - maintainer
@@ -3099,14 +3099,16 @@ terms:
   - MK.N1_auditory
   - MK.P2_auditory
   first_source:
-    citation: 'TBD: no origin source identified yet (see curation/work/pkg_C/status.csv)'
+    citation: 'Burnett TA, Senner JE, Larson CR. Voice F0 responses to pitch-shifted auditory feedback: a preliminary study. Journal of Voice. 1997;11(2):202-211.'
+    doi: 10.1016/s0892-1997(97)80079-3
+    year: 1997
     verified: false
   aliases:
   - Altered auditory feedback
   - AAF
   - Pitch-shift paradigm
   - Pitch perturbation
-  notes: migrated from schema-0.1 file ERR-AAF-001
+  notes: 'migrated from schema-0.1 file ERR-AAF-001 bibliography corrected (Crossref, 2026-12-03): TBD resolved, earliest seen.'
   status: draft
   contributors:
   - maintainer
@@ -3312,9 +3314,9 @@ terms:
   markers:
   - MK.ErrP
   first_source:
-    citation: Ferrez PW, Millán JdR. Error-Related EEG Potentials Generated during Simulated Brain-Computer Interaction. IEEE
-      Transactions on Biomedical Engineering 55(3). 2008.
+    citation: Ferrez PW, Millán JdR. Error-Related EEG Potentials Generated during Simulated Brain-Computer Interaction. IEEE Transactions on Biomedical Engineering 55(3). 2008.
     year: 2008
+    doi: 10.1109/TBME.2007.908083
     verified: false
   aliases:
   - Interaction ErrP
@@ -3322,7 +3324,7 @@ terms:
   - iErrP
   - Monitoring ErrP
   - Continuous ErrP
-  notes: 'migrated from schema-0.1 file ERR-ERRP-001; sprint 2 (D-057): description, aliases updated from curation/work/pkg_C/sprint2/class_updates.yaml'
+  notes: 'migrated from schema-0.1 file ERR-ERRP-001; sprint 2 (D-057): description, aliases updated from curation/work/pkg_C/sprint2/class_updates.yaml bibliography corrected (OpenAlex, 2026-12-03).'
   status: draft
   contributors:
   - maintainer
@@ -3341,10 +3343,10 @@ terms:
   - MK.FRN
   - MK.BOLD_striatum_reward
   first_source:
-    citation: Gehring WJ, Willoughby AR. The medial frontal cortex and the rapid processing of monetary gains and losses.
-      Science. 2002.
+    citation: Gehring WJ, Willoughby AR. The medial frontal cortex and the rapid processing of monetary gains and losses. Science. 2002.
     pmid: '11910116'
     year: 2002
+    doi: 10.1126/science.1066893
     verified: false
   aliases:
   - Doors task
@@ -3357,7 +3359,7 @@ terms:
   - Simple gambling task
   - Trial Feedback
   - Slot-machine task
-  notes: 'migrated from schema-0.1 file ERR-GAM-001; sprint 2 (D-057): description, aliases updated from curation/work/pkg_C/sprint2/class_updates.yaml'
+  notes: 'migrated from schema-0.1 file ERR-GAM-001; sprint 2 (D-057): description, aliases updated from curation/work/pkg_C/sprint2/class_updates.yaml bibliography corrected (OpenAlex, 2026-12-03).'
   status: draft
   contributors:
   - maintainer
@@ -3436,13 +3438,15 @@ terms:
   markers:
   - MK.frontal_midline_theta
   first_source:
-    citation: 'Go and no-go learning in reward and punishment: Interactions between affect and effect.'
+    citation: 'Guitart-Masip M, Huys QJM, Fuentemilla L, Dayan P, Duzel E, Dolan RJ. Go and no-go learning in reward and punishment: interactions between affect and effect. NeuroImage. 2012;62(1):154-166.'
+    doi: 10.1016/j.neuroimage.2012.04.024
+    year: 2012
     verified: false
   aliases:
   - Go/NoGo learning task
   - Pavlovian bias task
   - Go-to-win / NoGo-to-avoid task
-  notes: migrated from schema-0.1 file ERR-OGNG-001
+  notes: migrated from schema-0.1 file ERR-OGNG-001 bibliography corrected (OpenAlex, 2026-12-03).
   status: draft
   contributors:
   - maintainer
@@ -3516,15 +3520,15 @@ terms:
   markers:
   - MK.FRN
   first_source:
-    citation: 'Pizzagalli DA, Jahn AL, O''Shea JP. Toward an objective characterization of an anhedonic phenotype: a signal-detection
-      approach. Biological Psychiatry 57(3):319-327. 2005.'
+    citation: 'Pizzagalli DA, Jahn AL, O''Shea JP. Toward an objective characterization of an anhedonic phenotype: a signal-detection approach. Biological Psychiatry 57(3):319-327. 2005.'
     year: 2005
+    doi: 10.1016/j.biopsych.2004.11.026
     verified: false
   aliases:
   - PRT
   - Pizzagalli reward task
   - Signal-detection reward task
-  notes: migrated from schema-0.1 file ERR-PRT-001
+  notes: migrated from schema-0.1 file ERR-PRT-001 bibliography corrected (OpenAlex, 2026-12-03).
   status: draft
   contributors:
   - maintainer
@@ -5028,8 +5032,7 @@ terms:
   - Paired Associates Learning
   - object-location paired associates
   - visuospatial PAL
-  notes: 'migrated from schema-0.1 file MEM-PA-001; sprint 2 (D-057): aliases updated from curation/work/pkg_D/sprint2/class_updates.yaml.
-    first_source still TBD after bibliographic search (2026-10-05; curator_c): see MEM-PA-001'
+  notes: 'migrated from schema-0.1 file MEM-PA-001; sprint 2 (D-057): aliases updated from curation/work/pkg_D/sprint2/class_updates.yaml. first_source still TBD after bibliographic search (2026-10-05; curator_c): see MEM-PA-001 bibliography search (2026-12-03): origin still open.'
   status: draft
   contributors:
   - maintainer
@@ -5563,6 +5566,7 @@ terms:
   markers:
   - MK.SSSEP
   - MK.BOLD_frontoparietal
+  - MK.parametric_prefrontal_beta
   first_source:
     citation: Preuschhof C, Heekeren HR, Taskin B, Schubert T, Villringer A. Neural correlates of vibrotactile working memory
       in the human brain. J Neurosci. 2006;26(51):13231-13239.
@@ -6742,15 +6746,15 @@ terms:
   markers:
   - MK.LRP
   first_source:
-    citation: 'Eimer M, Schlaghecken F. Effects of masked stimuli on motor activation: behavioral and electrophysiological
-      evidence. Journal of Experimental Psychology: Human Perception and Performance 24(6):1737-1747. 1998.'
+    citation: 'Eimer M, Schlaghecken F. Effects of masked stimuli on motor activation: behavioral and electrophysiological evidence. Journal of Experimental Psychology: Human Perception and Performance 24(6):1737-1747. 1998.'
     year: 1998
+    doi: 10.1037/0096-1523.24.6.1737
     verified: false
   aliases:
   - Masked priming
   - Negative compatibility effect paradigm
   - Subliminal response priming
-  notes: migrated from schema-0.1 file CTL-MRP-001
+  notes: migrated from schema-0.1 file CTL-MRP-001 bibliography corrected (OpenAlex, 2026-12-03).
   status: draft
   contributors:
   - maintainer
@@ -8997,8 +9001,8 @@ terms:
       BOLD increase.
     zh: 通过有意的呼吸动作改变动脉二氧化碳，从而改变脑血流与脑状态。过度换气（低碳酸血症）是临床脑电的标准激发程序，使慢波逐渐增多并可诱发发作；屏气（高碳酸血症）是 fMRI 检测脑血管反应性的标准试验，使 BOLD 信号广泛升高。
   markers:
-  - MK.slow_wave
-  - MK.HbO_prefrontal
+  - MK.HV_slowing
+  - MK.BOLD_CVR
   first_source:
     citation: Davis H. Factors affecting changes produced in electroencephalogram by standardized hyperventilation. Archives
       of Neurology and Psychiatry. 1942;47(4):606.
@@ -9714,7 +9718,7 @@ terms:
     zh: >-
       快速音调序列在不可预测的时刻由随机变为规则重复（或相反），被试做无关任务。向规则转变后不久出现持续性响应的上升，反映序列可预测性而非单个偏差刺激。
   markers:
-  - MK.MMN
+  - MK.sustained_regularity_response
   first_source:
     citation: >-
       Barascud N, Pearce MT, Griffiths TD, Friston KJ, Chait M. Brain responses in humans reveal ideal observer-like sensitivity

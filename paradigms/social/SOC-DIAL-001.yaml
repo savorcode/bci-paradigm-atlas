@@ -98,15 +98,7 @@ datasets:
   note: natural dialogue fMRI
 interop:
   bids_task: dialogue
-notes: 'Sources: Jiang et al. 2012 (first_source; 10 pairs, ETG-4000 fNIRS, 20 channels over left frontal, temporal and
-  parietal cortex plus 3 over dorsolateral prefrontal cortex, 10 Hz; timing in trial_structure taken from the article''s
-  methods). Bibliographic data from the OpenAlex API (Crossref request rate-limited; the DOI recalled at first, 10.1523/JNEUROSCI.1191-12.2012,
-  did not resolve and was replaced by the OpenAlex record). Bögels et al. 2015 (Crossref API) is a single-brain EEG study
-  of turn-taking kept as a variant pending review. The conversation-analysis origin of turn-taking (Sacks, Schegloff & Jefferson
-  1974) was not retrieved and is not cited. Class name provisional ID SOC-CONV changed to SOC-DIAL to avoid confusion with
-  SOC-CONF (conformity). Related: SOC-JA (joint action hyperscanning, alias ''hyperscanning''), SOC-EYE (live eye contact
-  hyperscanning), LAN-NAT-001 (listening to natural speech; MK.speech_envelope_tracking could be added once speaker-listener
-  tracking during live dialogue is sourced). [curator_e sprint 6, 2026-10-16]'
+notes: 'Sources: Jiang et al. 2012 (first_source; 10 pairs, ETG-4000 fNIRS, 20 channels over left frontal, temporal and parietal cortex plus 3 over dorsolateral prefrontal cortex, 10 Hz; timing in trial_structure taken from the article''s methods). Bibliographic data from the OpenAlex API (Crossref request rate-limited; the DOI recalled at first, 10.1523/JNEUROSCI.1191-12.2012, did not resolve and was replaced by the OpenAlex record). Bögels et al. 2015 (Crossref API) is a single-brain EEG study of turn-taking kept as a variant pending review. The conversation-analysis origin of turn-taking (Sacks, Schegloff & Jefferson 1974) was not retrieved and is not cited. Class name provisional ID SOC-CONV changed to SOC-DIAL to avoid confusion with SOC-CONF (conformity). Related: SOC-JA (joint action hyperscanning, alias ''hyperscanning''), SOC-EYE (live eye contact hyperscanning), LAN-NAT-001 (listening to natural speech; MK.speech_envelope_tracking could be added once speaker-listener tracking during live dialogue is sourced). [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_e

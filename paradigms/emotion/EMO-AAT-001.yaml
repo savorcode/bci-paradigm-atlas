@@ -76,15 +76,7 @@ variants:
     feedback (to be checked against the full text).
 interop:
   bids_task: approachavoidance
-notes: 'Sources: Solarz 1960 (first_source; earliest lever push/pull compatibility study with valenced words); Chen & Bargh
-  1999 (widely cited computerised version); Roelofs et al. 2009 (fMRI version with emotional faces); Rinck & Becker 2007
-  (joystick zoom version, first_source of EMO-AAT-002). All bibliographic data from the Crossref API. Marker choice: no
-  registry marker indexes approach-avoidance compatibility specifically; MK.frontal_alpha_asymmetry (approach/withdrawal
-  motivation) is used as the closest marker, and the fMRI findings of Roelofs et al. 2009 (ventrolateral prefrontal control
-  of incongruent responses) are not yet represented by a registry marker. No EEG study of the AAT was retrieved in this
-  sprint, so the marker link needs evidence. Phase durations not given because they were not available from the retrieved
-  records. Related: EMO-DOT-001 (attentional bias), SOC-IAT-001 (association compatibility design). [curator_e sprint 6,
-  2026-10-16]'
+notes: 'Sources: Solarz 1960 (first_source; earliest lever push/pull compatibility study with valenced words); Chen & Bargh 1999 (widely cited computerised version); Roelofs et al. 2009 (fMRI version with emotional faces); Rinck & Becker 2007 (joystick zoom version, first_source of EMO-AAT-002). All bibliographic data from the Crossref API. Marker choice: no registry marker indexes approach-avoidance compatibility specifically; MK.frontal_alpha_asymmetry (approach/withdrawal motivation) is used as the closest marker, and the fMRI findings of Roelofs et al. 2009 (ventrolateral prefrontal control of incongruent responses) are not yet represented by a registry marker. No EEG study of the AAT was retrieved in this sprint, so the marker link needs evidence. Phase durations not given because they were not available from the retrieved records. Related: EMO-DOT-001 (attentional bias), SOC-IAT-001 (association compatibility design). [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_e

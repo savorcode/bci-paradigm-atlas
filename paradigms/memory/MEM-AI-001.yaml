@@ -79,13 +79,7 @@ datasets:
   note: category-specific associative inference
 interop:
   bids_task: associativeinference
-notes: 'Preston et al. 2004 (Crossref) is the first source for the human task; Bunsey & Eichenbaum 1996 (OpenAlex record;
-  Crossref rate-limited) is the earlier rodent and human transitive association design and is recorded as a key reference.
-  Trial timing comes from Zeithamova & Preston 2010 (Crossref; methods read on PubMed Central): 72 AB, 72 BC and 72 XY pairs,
-  3 s per pair, 4 s test trials. Both markers rest on these two fMRI studies (hippocampus for inference; medial prefrontal
-  cortex for integration in Zeithamova & Preston 2010). A combined fMRI-fMRS inference dataset (MRC BNDU, Oxford) was found
-  but uses auditory-visual associations and outcome learning across three days, a different configuration, so it is not listed.
-  [curator_d sprint 6, 2026-10-16]'
+notes: 'Preston et al. 2004 (Crossref) is the first source for the human task; Bunsey & Eichenbaum 1996 (OpenAlex record; Crossref rate-limited) is the earlier rodent and human transitive association design and is recorded as a key reference. Trial timing comes from Zeithamova & Preston 2010 (Crossref; methods read on PubMed Central): 72 AB, 72 BC and 72 XY pairs, 3 s per pair, 4 s test trials. Both markers rest on these two fMRI studies (hippocampus for inference; medial prefrontal cortex for integration in Zeithamova & Preston 2010). A combined fMRI-fMRS inference dataset (MRC BNDU, Oxford) was found but uses auditory-visual associations and outcome learning across three days, a different configuration, so it is not listed. [curator_d sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_d

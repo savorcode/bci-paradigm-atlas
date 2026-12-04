@@ -17,7 +17,7 @@ recording_modality:
 stimulus_modality:
 - motor_execution
 markers:
-- MK.slow_wave
+- MK.HV_slowing
 description:
   en: >-
     After a resting baseline with eyes closed, the participant breathes deeply and rapidly for a fixed period (typically 3
@@ -71,9 +71,10 @@ notes: >-
   provoke seizures before the EEG (1920s, not retrieved). Review: Salvati & Beenhakker 2019 (hyperventilation-triggered
   seizures, mechanisms; doi:10.1016/j.brainres.2017.12.037). The 3 min duration is current clinical practice (British
   Society for Clinical Neurophysiology guideline found by web search, no DOI). stimulus_modality motor_execution is the
-  closest taxonomy term for a voluntary breathing manoeuvre. MK.slow_wave (defined for sleep and anaesthesia) is the
-  closest marker for hyperventilation-induced slowing; a dedicated marker is requested in marker_requests.csv. No public
-  dataset verified. bibliography confirmed (Crossref, 2026-10-17).
+  closest taxonomy term for a voluntary breathing manoeuvre. MK.slow_wave (defined for sleep and anaesthesia) is the closest
+  marker for hyperventilation-induced slowing; a dedicated marker is requested in marker_requests.csv. No public dataset
+  verified. bibliography confirmed (Crossref, 2026-10-17). Sprint 10 (2026-12-04, D-089): temporary slow-wave marker
+  replaced by hyperventilation slowing.
 status: draft
 contributors:
 - curator_e

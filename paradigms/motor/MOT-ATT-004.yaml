@@ -80,11 +80,11 @@ notes: >-
   to 200 Hz with movement information in the beta and gamma bands, a seven-state gated mixture-of-experts decoder, cued
   attempted movements for calibration (some decoder updates also used motor imagery), stimulation through a 16-electrode
   paddle lead over the lumbosacral dorsal root entry zones; one participant (C5/C6 incomplete injury). MK.SMR_ERD is the
-  class marker matching the beta-band information; the gamma-band information corresponds to MK.high_gamma, which is not
-  in the MOT-ATT class markers: proposed for addition to the class by the maintainer (class markers must include those of
-  each concrete paradigm). Replaces the provisional class STM-SCS (D-079). Neurorehabilitation with the interface improved
-  walking with the interface switched off (outcome, not part of the protocol). No public dataset verified.
-  [curator_b sprint 7, 2026-10-17]
+  class marker matching the beta-band information; the gamma-band information corresponds to MK.high_gamma, which is not in
+  the MOT-ATT class markers: proposed for addition to the class by the maintainer (class markers must include those of each
+  concrete paradigm). Replaces the provisional class STM-SCS (D-079). Neurorehabilitation with the interface improved
+  walking with the interface switched off (outcome, not part of the protocol). No public dataset verified. [curator_b sprint
+  7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft
 contributors:
 - curator_b

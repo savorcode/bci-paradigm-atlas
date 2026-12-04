@@ -31,6 +31,7 @@ protocol:
   - friction condition changes
   paradigm_timing: synchronous
   feedback: none
+  cue: LED above the object switched on to cue the reach and off to cue the replacement; weight and contact surface change unpredictably between trials
   distinguishing: >-
     Criteria 1 and 2 vs MOT-GRASP-001: a single grasp-and-lift action with unpredictable load and friction perturbations instead
     of a choice between grasp types.
@@ -49,9 +50,11 @@ interop:
   bids_task: grasplift
 notes: >-
   Moved from MOT-GRASP-001 (dataset WAY-EEG-GAL). Task-sheet remark from sprint 1: DOI inferred from URL sdata201447 (not
-  entered). Conditions taken from the dataset title (varying weight and friction); cue type, trial timing and the description
-  of the lift phases still have to be checked against the dataset descriptor before merge. [maintainer, sprint 2] Lead registered
-  as R1306 (literature.csv). bibliography corrected (OpenAlex, 2026-10-05)
+  entered). Conditions taken from the dataset title (varying weight and friction); cue type, trial timing and the
+  description of the lift phases still have to be checked against the dataset descriptor before merge. [maintainer, sprint
+  2] Lead registered as R1306 (literature.csv). bibliography corrected (OpenAlex, 2026-10-05) Checklist (2026-12-03):
+  protocol.cue filled from the first source (LED cue; corrected the same day from the Methods). content disputed
+  (2026-12-03): earlier source candidate found, see content_check.csv.
 status: draft
 contributors:
 - curator_b

@@ -34,15 +34,17 @@ protocol:
   feedback: none
   distinguishing: 'Criterion 2: the observed stimulus is an avatar''s reach-and-grasp movement in VR (first/third-person view) rather than another person''s key presses in a choice task as in ERR-OBS-001.'
 first_source:
-  citation: Pavone et al. 2016, as cited in R0714 (Somon et al. 2017); full reference not seen
+  citation: 'Pavone EF, Tieri G, Rizza G, Tidoni E, Grisoni L, Aglioti SM. Embodying others in immersive virtual reality:
+    electro-cortical signatures of monitoring the errors in the actions of an avatar seen from a first-person perspective.
+    Journal of Neuroscience. 2016;36(2):268-279.'
+  doi: 10.1523/JNEUROSCI.0494-15.2016
   year: 2016
-  verified: false
+  verified: true
 interop:
   bids_task: observeavatar
-notes: 'Leads used: R0714. Pavone et al. 2016 and Padrão et al. 2016 are both 2016; which appeared first is not known - first_source
-  to be confirmed by the maintainer. Task details (reach-to-grasp) from memory of the class literature and to be checked;
-  R0714 describes them as ''computer generated visual representations'' observed in 1PP or 3PP. Sprint 2 (D-057, curator_c,
-  2026-10-03): new concrete paradigm of class ERR-OBS; numbering criterion 2 relative to ERR-OBS-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1320 (literature.csv).'
-status: draft
+notes: 'Leads used: R0714. Pavone et al. 2016 and Padrão et al. 2016 are both 2016; which appeared first is not known - first_source to be confirmed by the maintainer. Task details (reach-to-grasp) from memory of the class literature and to be checked; R0714 describes them as ''computer generated visual representations'' observed in 1PP or 3PP. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-OBS; numbering criterion 2 relative to ERR-OBS-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1320 (literature.csv). bibliography corrected (OpenAlex, 2026-12-03). content verified (publisher, 2026-12-03). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_c
+reviewed_by:
+- lead

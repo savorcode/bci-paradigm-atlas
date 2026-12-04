@@ -251,3 +251,15 @@
 - 覆盖报告新增第 9 节（`coverage_sprint9.md`）；注册表四表刷新（`update_registry.py`）；网站数据重生成。
 - 校验：validate 0 问题；lint --strict 0。
 - 待定：OpenNeuro `config` 判定未核事件文件、`interop.bids_task` 未填，列入会话 4 核对清单；PhysioNet/BNCI 其余项目未逐一处理。
+
+## 2026-12-03/04 · 12 月第 4 次会话 · maintainer（核对与遗留，第十冲刺；v0.2.0 按负责人意见不发布）
+
+- 逐条核对：`scripts/review_checklist.py`（新）对 602 个具体范式跑清单第 1–4、6–8 项；修 2 个中文名、23 个空 protocol 字段（`protocol_fills.csv`）。
+- 书目遗留（D-074）：56 个无短语条目全部处理，`sources_check.csv` +50 行；TBD 9 → 4；`literature.csv` +6。OpenAlex/Crossref 限流严重，逐条 30–60 s 间隔。
+- 内容核实（D-084）：149 个 BCI 范式逐一尝试全文：pass 18、fail_disputed 12、blocked 119。可取全文的出版社：PLOS、Frontiers、Springer Nature 部分、MDPI、bioRxiv、OUP 部分、ISCA；取不到：Elsevier、IEEE、Wiley、IOP、PNAS、Science、NEJM、APA、LWW，PubMed/PMC/Europe PMC 接口不可达。按原文补 5 个 `protocol.classes`。
+- 标记物：D-089 新建 7 个、扩 1 个别名、暂缓 1 个；5 条范式类提议暂缓到 1 月。
+- 兄弟复核：56 对全部判为实质差别；新注册表 `siblings_reviewed.csv`，`check_siblings.py` 识别已复核对。
+- 工具：`verification_report.py` 第 4、6 节按最新行统计；`check_siblings.py` 读已复核表。
+- 校验：validate 0；lint --strict 0；check_siblings 0 dup / 0 to review；verification_report 一致（verified:true 18）。
+- 待负责人：批准 18 条 pass 转 reviewed（`approver = lead`）；确认 D-090 的"出处就地升级"规则并对 12 条 disputed 执行；确认 D-064–D-070、D-074、D-086–D-090 草案。
+- 12-04 负责人确认后：18 条 pass 转 reviewed（`approval/reviewed.csv`，第一批）；6 条 disputed 按就地升级换 first_source（`approval/source_upgrades.csv`），其余 6 条留 1 月；D-064–D-070、D-074、D-086–D-090 标为已确认；README 两张图片的数字改为 602 / 12 / 140。

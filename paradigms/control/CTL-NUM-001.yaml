@@ -68,12 +68,7 @@ datasets:
   note: number comparison task
 interop:
   bids_task: numbercomparison
-notes: Moyer & Landauer 1967 (Crossref) is the origin of the numerical distance effect. Phase durations are typical values;
-  the 1967 paper's exact timing was not seen. Dehaene 1996 (Crossref) is the key ERP study (distance effect over parietal
-  electrodes), now represented by MK.P2p_numerical_distance (added sprint 7, D-079). MK.BOLD_frontoparietal is kept for
-  the fMRI recordings, since Pinel et al. 2001 (NeuroImage 14(5):1013-1026, doi:10.1006/nimg.2001.0913, Crossref) report intraparietal
-  activation modulated by numerical distance in number comparison. Comparison with a fixed standard, formerly a variant here, is now
-  CTL-NUM-003 (criteria 1 and 2; D-079) [curator_c sprint 7, 2026-10-17]. No public dataset verified. [curator_c sprint 6, 2026-10-16; marker updated curator_m sprint 7, 2026-10-17]
+notes: Moyer & Landauer 1967 (Crossref) is the origin of the numerical distance effect. Phase durations are typical values; the 1967 paper's exact timing was not seen. Dehaene 1996 (Crossref) is the key ERP study (distance effect over parietal electrodes), now represented by MK.P2p_numerical_distance (added sprint 7, D-079). MK.BOLD_frontoparietal is kept for the fMRI recordings, since Pinel et al. 2001 (NeuroImage 14(5):1013-1026, doi:10.1006/nimg.2001.0913, Crossref) report intraparietal activation modulated by numerical distance in number comparison. Comparison with a fixed standard, formerly a variant here, is now CTL-NUM-003 (criteria 1 and 2; D-079) [curator_c sprint 7, 2026-10-17]. No public dataset verified. [curator_c sprint 6, 2026-10-16; marker updated curator_m sprint 7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft
 contributors:
 - curator_c

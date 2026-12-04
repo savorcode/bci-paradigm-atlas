@@ -204,8 +204,11 @@ def main() -> None:
                    + [["class", i, status_of.get(("class", i), "-")] for i in tbd_class]) + [""]
 
     # 4. not_found / tbd_open backlog from the check file
-    backlog = [r for r in rows if r["check_status"] in ("not_found", "tbd_open", "mismatch")]
-    lines += ["## 4. 未核实清单（not_found / tbd_open / mismatch）", "", f"{len(backlog)} 行。", ""]
+    latest_rows: dict[tuple, dict] = {}
+    for r in rows:
+        latest_rows[(r["entity_type"], r["entity_id"], r.get("variant_name", ""))] = r
+    backlog = [r for r in latest_rows.values() if r["check_status"] in ("not_found", "tbd_open", "mismatch")]
+    lines += ["## 4. 未核实清单（not_found / tbd_open / mismatch；按每个出处的最新一行）", "", f"{len(backlog)} 行。", ""]
     lines += table(["包", "实体类型", "ID", "状态", "备注（截断）"],
                    [[r["pkg"], r["entity_type"], r["entity_id"] + (f" / {r['variant_name']}" if r.get("variant_name") else ""),
                      r["check_status"], r["note"][:120].replace("|", "/")] for r in backlog]) + [""]
@@ -219,9 +222,13 @@ def main() -> None:
     if ver:
         lines += table(["实体类型", "ID"], [list(v) for v in ver]) + [""]
 
-    # 6. phrase consistency
-    missing, forbidden, d073, unresolved = [], [], 0, []
+    # 6. phrase consistency (latest row per source: later sprints append rows instead of rewriting, D-074)
+    latest_src: dict[tuple, dict] = {}
     for r in rows:
+        latest_src[(r["entity_type"], r["entity_id"], r.get("variant_name", ""))] = r
+    rows_latest = list(latest_src.values())
+    missing, forbidden, d073, unresolved = [], [], 0, []
+    for r in rows_latest:
         txt = notes_of(r, atlas)
         if txt is None:
             unresolved.append(r)
@@ -234,9 +241,9 @@ def main() -> None:
         if D073 in txt:
             d073 += 1
     # concrete files whose first_source failed but whose notes carry the phrase (for a variant check) are listed separately
-    concrete_forbidden = [r for r in rows if r["check_status"] not in OK and r["entity_type"] == "concrete"
+    concrete_forbidden = [r for r in rows_latest if r["check_status"] not in OK and r["entity_type"] == "concrete"
                           and notes_of(r, atlas) and PHRASE.search(notes_of(r, atlas))]
-    lines += ["## 6. notes 短语一致性（D-072 / D-073）", "",
+    lines += ["## 6. notes 短语一致性（D-072 / D-073；按每个出处的最新一行）", "",
               f"- confirmed/corrected/tbd_resolved 但 notes 缺 `bibliography confirmed|corrected`：{len(missing)}",
               f"- not_found/tbd_open/mismatch 但 notes 含该短语：{len(forbidden) + len(concrete_forbidden)}",
               f"- 含 D-073 短语 `{D073} <API>` 的条目：{d073}",

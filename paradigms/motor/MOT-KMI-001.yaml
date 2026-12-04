@@ -75,15 +75,7 @@ datasets:
   note: imagined reaching with speed (slow/fast) crossed with direction and distance; the speed factor matches the class
 interop:
   bids_task: speedimagery
-notes: '[curator_b sprint 7, 2026-10-17] New class from the sprint 7 gap list (rank 5; found through the review by Tai et
-  al. 2024, Front Neurosci, doi 10.3389/fnins.2023.1345961). first_source: Gu et al. 2009 (four ALS patients imagined
-  wrist extensions at fast and slow speed, up to 100 repetitions per condition; speed was coded in the timing of the MRCP
-  peak negativity; mean single-trial misclassification about 30 %), read from the publisher full text page. The Crossref
-  and OpenAlex records list only the first author; the full author list and article number (62) were taken from the
-  publisher page. The same group published a study in healthy participants in the same year (Gu, Dremstrup & Farina,
-  Clin Neurophysiol 2009, doi 10.1016/j.clinph.2009.05.006); whether it used imagined or executed movements was not checked,
-  so priority between the two is open. Cue and imagery durations were not stated in what was read. bibliography confirmed
-  (Crossref, 2026-10-17)'
+notes: '[curator_b sprint 7, 2026-10-17] New class from the sprint 7 gap list (rank 5; found through the review by Tai et al. 2024, Front Neurosci, doi 10.3389/fnins.2023.1345961). first_source: Gu et al. 2009 (four ALS patients imagined wrist extensions at fast and slow speed, up to 100 repetitions per condition; speed was coded in the timing of the MRCP peak negativity; mean single-trial misclassification about 30 %), read from the publisher full text page. The Crossref and OpenAlex records list only the first author; the full author list and article number (62) were taken from the publisher page. The same group published a study in healthy participants in the same year (Gu, Dremstrup & Farina, Clin Neurophysiol 2009, doi 10.1016/j.clinph.2009.05.006); whether it used imagined or executed movements was not checked, so priority between the two is open. Cue and imagery durations were not stated in what was read. bibliography confirmed (Crossref, 2026-10-17) content disputed (2026-12-03): earlier source candidate found, see content_check.csv.'
 status: draft
 contributors:
 - curator_b

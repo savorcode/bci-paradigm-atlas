@@ -1,0 +1,2284 @@
+[
+{
+"id": "EMO-CREAC-001",
+"doi": "10.1073/pnas.93.21.12040",
+"cit": "Grant S, London ED, Newlin DB, Villemagne VL, Liu X, Contoreggi C, Phillips RL, Kimes AS, Margolin A. Activation of memory circuits during cue-elicite",
+"name": "Drug cue reactivity (open loop)",
+"classes": [
+"drug-related cue",
+"neutral cue"
+],
+"cue": "drug-related versus neutral pictures, videos or objects",
+"timing": "block",
+"fb": "none",
+"host": "10.1073",
+"url": "https://doi.org/10.1073/pnas.93.21.12040"
+},
+{
+"id": "EMO-CREAC-002",
+"doi": "10.1111/j.1369-1600.2012.00449.x",
+"cit": "Li X, Hartwell KJ, Borckardt J, Prisciandaro JJ, Saladin ME, Morgan PS, Johnson KA, LeMatty T, Brady KT, George MS. Volitional reduction of anterior c",
+"name": "Craving neurofeedback during drug cue exposure",
+"classes": [
+"smoking cue (reduce craving)",
+"neutral cue"
+],
+"cue": "smoking-related versus neutral pictures",
+"timing": "block",
+"fb": "discrete",
+"host": "10.1111",
+"url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1369-1600.2012.00449.x"
+},
+{
+"id": "EMO-FILM-001",
+"doi": "10.1080/02699939508408966",
+"cit": "Gross JJ, Levenson RW. Emotion elicitation using films. Cognition & Emotion. 1995;9(1):87-108.",
+"name": "Film-clip discrete emotion elicitation",
+"classes": [
+"film clips targeting discrete emotions (one target emotion per clip)",
+"neutral film clips"
+],
+"cue": "validated short film clips, each selected to elicit one discrete emotion, followed by self-report",
+"timing": "block",
+"fb": "none",
+"host": "10.1080",
+"url": "https://doi.org/10.1080/02699939508408966"
+},
+{
+"id": "EMO-FILM-002",
+"doi": "10.1109/T-AFFC.2011.15",
+"cit": "Koelstra S, Mühl C, Soleymani M, Lee JS, Yazdani A, Ebrahimi T, Pun T, Nijholt A, Patras I. DEAP: A Database for Emotion Analysis Using Physiological ",
+"name": "Music-video emotion elicitation with dimensional ratings",
+"classes": [
+"valence rating",
+"arousal rating",
+"dominance rating",
+"liking rating"
+],
+"cue": "one-minute music-video excerpts, each followed by self-assessment",
+"timing": "block",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/T-AFFC.2011.15"
+},
+{
+"id": "EMO-FRUST-001",
+"doi": "10.1097/00001756-200505120-00003",
+"cit": "Abler B, Walter H, Erk S. Neural correlates of frustration. NeuroReport. 2005;16(7):669-672.",
+"name": "Frustration by omission of expected reward",
+"classes": [
+"reward omitted (frustration)",
+"reward received"
+],
+"cue": "visual reward cue and outcome display",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1097",
+"url": "https://doi.org/10.1097/00001756-200505120-00003"
+},
+{
+"id": "EMO-FRUST-002",
+"doi": "10.1007/978-3-642-02315-6_23",
+"cit": "Reuderink B, Nijholt A, Poel M. Affective Pacman: a frustrating game for brain-computer interface experiments. In: Intelligent Technologies for Intera",
+"name": "Frustrating game with ignored input (Affective Pacman)",
+"classes": [
+"normal game play",
+"frustration (input randomly ignored)"
+],
+"cue": "interactive game display",
+"timing": "block",
+"fb": "continuous",
+"host": "10.1007",
+"url": "https://link.springer.com/article/10.1007/978-3-642-02315-6_23"
+},
+{
+"id": "EMO-IAPS-001",
+"doi": "10.1016/s0301-0511(99)00044-7",
+"cit": "Cuthbert BN, Schupp HT, Bradley MM, Birbaumer N, Lang PJ. Brain potentials in affective picture processing: covariation with autonomic arousal and aff",
+"name": "Affective picture viewing",
+"classes": [
+"pleasant pictures",
+"neutral pictures",
+"unpleasant pictures"
+],
+"cue": "affective pictures (IAPS) shown for a few seconds each, often followed by ratings",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/S0301051199000447"
+},
+{
+"id": "EMO-STRESS-001",
+"doi": "10.1159/000119004",
+"cit": "Kirschbaum C, Pirke KM, Hellhammer DH. The 'Trier Social Stress Test' - a tool for investigating psychobiological stress responses in a laboratory set",
+"name": "Trier Social Stress Test (TSST)",
+"classes": [
+"pre-stress baseline",
+"anticipation, public speech and mental arithmetic before an evaluative panel",
+"recovery"
+],
+"cue": "live evaluative panel; speech preparation, free speech and serial subtraction",
+"timing": "block",
+"fb": "none",
+"host": "10.1159",
+"url": "https://doi.org/10.1159/000119004"
+},
+{
+"id": "EMO-STRESS-002",
+"doi": "",
+"cit": "Dedovic K, Renwick R, Khalili Mahani N, Engert V, Lupien SJ, Pruessner JC. The Montreal Imaging Stress Task: using functional imaging to investigate t",
+"name": "Montreal Imaging Stress Task (MIST)",
+"classes": [
+"rest",
+"control arithmetic (no time limit, no evaluation)",
+"experimental arithmetic (adaptive time limit, social-evaluative feedback)"
+],
+"cue": "on-screen arithmetic with a progress bar and a performance indicator",
+"timing": "block",
+"fb": "discrete",
+"host": ""
+},
+{
+"id": "ERR-ERRP-003",
+"doi": "10.1155/2010/307254",
+"cit": "Dal Seno B, Matteucci M, Mainardi L. Online detection of P300 and error potentials in a BCI speller. Computational Intelligence and Neuroscience. 2010",
+"name": "Error-related potentials to P300-speller feedback",
+"classes": [
+"correct character feedback",
+"erroneous character feedback"
+],
+"cue": "visual feedback of the character selected by an online P300 speller",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1155",
+"url": "https://doi.org/10.1155/2010/307254"
+},
+{
+"id": "ERR-ERRP-004",
+"doi": "10.3389/fnhum.2015.00155",
+"cit": "Spüler M, Niethammer C. Error-related potentials during continuous feedback: using EEG to detect errors of different type and severity. Frontiers in H",
+"name": "Error-related potentials during continuous feedback",
+"classes": [
+"correct continuous feedback",
+"execution error",
+"outcome error"
+],
+"cue": "continuous cursor control in a video game; errors inserted at unpredictable times",
+"timing": "continuous",
+"fb": "continuous",
+"host": "10.3389",
+"url": "https://www.frontiersin.org/articles/10.3389/fnhum.2015.00155/full"
+},
+{
+"id": "ERR-OBS-001",
+"doi": "10.1038/nn1239",
+"cit": "van Schie HT, Mars RB, Coles MGH, Bekkering H. Modulation of activity in medial frontal and motor cortices during error observation. Nature Neuroscien",
+"name": "Observation of errors (human performer, choice task)",
+"classes": [
+"observed correct response",
+"observed error"
+],
+"cue": "observer watches another person perform a speeded choice (flanker) task and its responses, without acting",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/nn1239"
+},
+{
+"id": "ERR-OBS-003",
+"doi": "10.1523/JNEUROSCI.0494-15.2016",
+"cit": "Pavone EF, Tieri G, Rizza G, Tidoni E, Grisoni L, Aglioti SM. Embodying others in immersive virtual reality: electro-cortical signatures of monitoring",
+"name": "Observation of avatar action errors in immersive VR",
+"classes": [
+"avatar correct action",
+"avatar erroneous action"
+],
+"cue": "avatar reach-to-grasp actions in immersive VR seen from first- or third-person perspective",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1523",
+"url": "https://www.jneurosci.org/lookup/doi/10.1523/JNEUROSCI.0494-15.2016"
+},
+{
+"id": "ERR-VRPE-001",
+"doi": "10.1145/3290605.3300657",
+"cit": "Gehrke L, Akman S, Lopes P, Chen A, Singh AK, Chen HT, Lin CT, Gramann K. Detecting Visuo-Haptic Mismatches in Virtual Reality using the Prediction Er",
+"name": "Visuo-haptic mismatch in virtual reality",
+"classes": [
+"match (feedback at expected touch)",
+"mismatch (premature feedback)"
+],
+"cue": "visual (and vibrotactile) touch feedback when reaching to tap a virtual object; on a minority of trials feedback is trig",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1145",
+"url": "https://doi.org/10.1145/3290605.3300657"
+},
+{
+"id": "IMG-AUD-001",
+"doi": "10.1162/jocn.1996.8.1.29",
+"cit": "Zatorre RJ, Halpern AR, Perry DW, Meyer E, Evans AC. Hearing in the mind's ear: a PET investigation of musical imagery and perception. Journal of Cogn",
+"name": "Auditory imagery",
+"classes": [
+"imagined song pitch comparison",
+"perceived song pitch comparison"
+],
+"cue": "visually presented words from a familiar song",
+"timing": "block",
+"fb": "none",
+"host": "10.1162",
+"url": "https://doi.org/10.1162/jocn.1996.8.1.29"
+},
+{
+"id": "IMG-CMD-001",
+"doi": "10.1126/science.1130197",
+"cit": "Owen AM, Coleman MR, Boly M, Davis MH, Laureys S, Pickard JD. Detecting awareness in the vegetative state. Science. 2006;313(5792):1402.",
+"name": "Command-following imagery",
+"classes": [
+"motor imagery (playing tennis)",
+"spatial imagery (navigating one's home)",
+"rest"
+],
+"cue": "spoken instruction",
+"timing": "block",
+"fb": "none",
+"host": "10.1126",
+"url": "https://doi.org/10.1126/science.1130197"
+},
+{
+"id": "IMG-CMD-003",
+"doi": "10.1056/NEJMoa0905370",
+"cit": "Monti MM, Vanhaudenhuyse A, Coleman MR, Boly M, Pickard JD, Tshibanda L, Owen AM, Laureys S. Willful modulation of brain activity in disorders of cons",
+"name": "Imagery-based yes/no communication (fMRI)",
+"classes": [
+"yes (one imagery type)",
+"no (the other imagery type)"
+],
+"cue": "spoken question; spoken words marking imagery and rest periods",
+"timing": "block",
+"fb": "none",
+"host": "10.1056",
+"url": "https://doi.org/10.1056/NEJMoa0905370"
+},
+{
+"id": "IMG-MA-002",
+"doi": "10.1371/journal.pone.0123727",
+"cit": "Scherer R, Faller J, Friedrich EVC, Opisso E, Costa U, Kübler A, Müller-Putz GR. Individually adapted imagery improves brain-computer interface perfor",
+"name": "Five-class mental-task BCI",
+"classes": null,
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0123727"
+},
+{
+"id": "MEM-NBK-001",
+"doi": "10.1037/h0043688",
+"cit": "Kirchner WK. Age differences in short-term retention of rapidly changing information. Journal of Experimental Psychology. 1958;55(4):352-358.",
+"name": "n-back task",
+"classes": [
+"target (match n back)",
+"non-target"
+],
+"cue": "single stream of serially presented stimuli",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1037",
+"url": "https://doi.org/10.1037/h0043688"
+},
+{
+"id": "MEM-NBK-002",
+"doi": "10.1006/nimg.1996.0247",
+"cit": "Braver TS, Cohen JD, Nystrom LE, Jonides J, Smith EE, Noll DC. A Parametric Study of Prefrontal Cortex Involvement in Human Working Memory. NeuroImage",
+"name": "Parametric n-back with 0-back control (block design)",
+"classes": [
+"0-back",
+"lower load n-back",
+"higher load n-back"
+],
+"cue": "single stimulus stream (letters, digits or locations) with a block instruction screen indicating n",
+"timing": "block",
+"fb": "none",
+"host": "10.1006",
+"url": "https://doi.org/10.1006/nimg.1996.0247"
+},
+{
+"id": "MOT-BRAKE-001",
+"doi": "10.1088/1741-2560/8/5/056001",
+"cit": "Haufe S, Treder MS, Gugler MF, Sagebaum M, Curio G, Blankertz B. EEG potentials predict upcoming emergency brakings during simulated driving. Journal ",
+"name": "Emergency braking intention during simulated car following",
+"classes": [
+"emergency braking (pre-response interval)",
+"normal driving"
+],
+"cue": "sudden braking of a lead vehicle in a driving simulator (brake lights and deceleration)",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1088",
+"url": "https://iopscience.iop.org/article/10.1088/1741-2560/8/5/056001"
+},
+{
+"id": "MOT-CURSOR-003",
+"doi": "10.7554/elife.18554",
+"cit": "Pandarinath C, Nuyujukian P, Blabe CH, Sorice BL, Saab J, Willett FR, Hochberg LR, Shenoy KV, Henderson JM. High performance communication by people w",
+"name": "Intracortical point-and-click cursor typing",
+"classes": [
+"continuous 2-D cursor velocity",
+"click (selection)"
+],
+"cue": "on-screen keyboard with target characters",
+"timing": "continuous",
+"fb": "continuous",
+"host": "10.7554",
+"url": "https://elifesciences.org/articles/18554"
+},
+{
+"id": "MOT-HW-001",
+"doi": "10.1101/2020.07.01.183384",
+"cit": "Willett FR, Avansino DT, Hochberg LR, Henderson JM, Shenoy KV. High-performance brain-to-text communication via imagined handwriting. bioRxiv (preprin",
+"name": "Attempted handwriting",
+"classes": [
+"handwritten characters (letters and punctuation; set to be checked against R0947)"
+],
+"cue": "visual prompt of the character or sentence to write",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1101",
+"url": "https://www.biorxiv.org/content/10.1101/2020.07.01.183384v1.full"
+},
+{
+"id": "MOT-KMI-002",
+"doi": "10.1186/s12984-017-0307-1",
+"cit": "Wang K, Wang Z, Guo Y, He F, Qi H, Xu M, Ming D. A brain-computer interface driven by imagining different force loads on a single hand: an online feas",
+"name": "Imagined force load of one hand with trial feedback",
+"classes": [
+"high force load",
+"low force load",
+"relaxed"
+],
+"cue": "written word naming the load, followed by a white circle during execution or imagery",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1186",
+"url": "https://link.springer.com/article/10.1186/s12984-017-0307-1"
+},
+{
+"id": "MOT-ME-003",
+"doi": "10.1152/jn.00105.2010",
+"cit": "Gwin JT, Gramann K, Makeig S, Ferris DP. Removal of movement artifact from high-density EEG recorded during walking and running. Journal of Neurophysi",
+"name": "Overground / treadmill walking",
+"classes": [
+"walking",
+"standing"
+],
+"cue": "instruction to start and stop walking",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1152",
+"url": "https://doi.org/10.1152/jn.00105.2010"
+},
+{
+"id": "MOT-MI-011",
+"doi": "10.1093/gigascience/giaa098",
+"cit": "Jeong JH, Cho JH, Shim KH, Kwon BH, Lee BH, Lee DY, Lee DH, Lee SW. Multimodal signal dataset for 11 intuitive movement tasks from single upper extrem",
+"name": "Eleven-task single upper-extremity motor imagery",
+"classes": null,
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1093",
+"url": "https://doi.org/10.1093/gigascience/giaa098"
+},
+{
+"id": "MOT-MRCP-002",
+"doi": "10.3390/brainsci9060127",
+"cit": "Jochumsen M, Navid MS, Nedergaard RW, Signal N, Rashid MU, Hassan A, Haavik H, Taylor D, Niazi IK. Self-paced online vs. cue-based offline brain-compu",
+"name": "Cue-based movement-related cortical potential (associative BCI)",
+"classes": [
+"cued imagined ankle dorsiflexion"
+],
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.3390",
+"url": "https://www.mdpi.com/brainsci9060127"
+},
+{
+"id": "PER-MUSAT-002",
+"doi": "10.21437/smm.2019-11",
+"cit": "Cantisani G, Trégoat G, Essid S, Richard G. MAD-EEG: an EEG dataset for decoding auditory attention to a target instrument in polyphonic music. Procee",
+"name": "Auditory attention decoding of a target instrument in continuous polyphonic music",
+"classes": [
+"attended instrument",
+"unattended instrument(s)"
+],
+"cue": "target instrument indicated before each polyphonic excerpt",
+"timing": "continuous",
+"fb": "none",
+"host": "10.21437",
+"url": "https://doi.org/10.21437/smm.2019-11"
+},
+{
+"id": "PER-TACT-001",
+"doi": "10.1113/jphysiol.1977.sp012025",
+"cit": "Desmedt JE, Robertson D. Differential enhancement of early and late components of the cerebral somatosensory evoked potentials during forced-paced cog",
+"name": "Tactile spatial attention",
+"classes": [
+"attended location",
+"unattended location"
+],
+"cue": "tactile stimuli to left and right hands, attend one side to detect infrequent targets",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1113",
+"url": "https://doi.org/10.1113/jphysiol.1977.sp012025"
+},
+{
+"id": "STA-PVT-001",
+"doi": "10.3758/bf03200977",
+"cit": "Dinges DF, Powell JW. Microcomputer analyses of performance on a portable, simple visual RT task during sustained operations. Behavior Research Method",
+"name": "Psychomotor vigilance task (PVT)",
+"classes": [
+"simple reaction to counter onset"
+],
+"cue": "millisecond counter appearing at random intervals; the reaction time is displayed",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.3758",
+"url": "https://doi.org/10.3758/bf03200977"
+},
+{
+"id": "STA-REST-001",
+"doi": "10.1002/mrm.1910340409",
+"cit": "Biswal B, Yetkin FZ, Haughton VM, Hyde JS. Functional connectivity in the motor cortex of resting human brain using echo-planar MRI. Magnetic Resonanc",
+"name": "Resting state (single continuous condition)",
+"classes": [
+"rest (one eye condition held for the whole run)"
+],
+"cue": "no task; eyes closed, or eyes open on a fixation cross",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1002",
+"url": "https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.1910340409"
+},
+{
+"id": "STM-ADBS-001",
+"doi": "10.3791/51403",
+"cit": "Little S, Pogosyan A, Neal S, Zrinzo L, Hariz M, Foltynie T, Limousin P, Brown P. Controlling Parkinson's disease with adaptive deep brain stimulation",
+"name": "Adaptive (closed-loop) deep brain stimulation",
+"classes": [
+"adaptive (beta-triggered) stimulation",
+"comparison stimulation (conventional or none)"
+],
+"cue": "none",
+"timing": "continuous",
+"fb": "continuous",
+"host": "10.3791",
+"url": "https://doi.org/10.3791/51403"
+},
+{
+"id": "MOT-CURSOR-002",
+"doi": "10.1073/pnas.0403504101",
+"cit": "Wolpaw JR, McFarland DJ. Control of a two-dimensional movement signal by a noninvasive brain-computer interface in humans. Proceedings of the National",
+"name": "Two-dimensional EEG cursor control",
+"classes": [
+"peripheral targets in two dimensions (number to be checked)"
+],
+"cue": "visual target on the screen periphery",
+"timing": "synchronous",
+"fb": "continuous",
+"host": "10.1073",
+"url": "https://doi.org/10.1073/pnas.0403504101"
+},
+{
+"id": "STA-FAT-001",
+"doi": "10.1111/1469-8986.3750614",
+"cit": "Lorist MM, Klein M, Nieuwenhuis S, de Jong R, Mulder G, Meijman TF. Mental fatigue and task control: Planning and preparation. Psychophysiology. 2000;",
+"name": "Mental fatigue induced by prolonged task performance (time-on-task)",
+"classes": [
+"early time on task",
+"late time on task"
+],
+"cue": "carrier cognitive task (task switching in the first source)",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1111",
+"url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1469-8986.3750614"
+},
+{
+"id": "SOC-NAME-002",
+"doi": "10.1080/13554790902724904",
+"cit": "Schnakers C, Perrin F, Schabus M, Hustinx R, Majerus S, Moonen G, Boly M, Vanhaudenhuyse A, Bruno MA, Laureys S. Detecting consciousness in a total lo",
+"name": "Active own-name counting paradigm",
+"classes": [
+"count own name",
+"count another target name",
+"passive listening"
+],
+"cue": "spoken name sequences with an instruction before each block",
+"timing": "block",
+"fb": "none",
+"host": "10.1080",
+"url": "https://doi.org/10.1080/13554790902724904"
+},
+{
+"id": "EMO-FILM-003",
+"doi": "10.1109/TAMD.2015.2431497",
+"cit": "Zheng WL, Lu BL. Investigating critical frequency bands and channels for EEG-based emotion recognition with deep neural networks. IEEE Transactions on",
+"name": "Film-clip three-class valence elicitation (SEED)",
+"classes": [
+"positive",
+"neutral",
+"negative"
+],
+"cue": "film clips, each preceded by a hint and followed by self-assessment",
+"timing": "block",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/TAMD.2015.2431497"
+},
+{
+"id": "MOT-MI-005",
+"doi": "10.1097/00004691-199907000-00010",
+"cit": "Neuper C, Schlögl A, Pfurtscheller G. Enhancement of left-right sensorimotor EEG differences during feedback-regulated motor imagery. Journal of Clini",
+"name": "Left/right-hand motor imagery with continuous visual feedback",
+"classes": [
+"left hand",
+"right hand"
+],
+"cue": "visual arrow cue",
+"timing": "synchronous",
+"fb": "continuous",
+"host": "10.1097",
+"url": "https://doi.org/10.1097/00004691-199907000-00010"
+},
+{
+"id": "MOT-GRASP-002",
+"doi": "10.1007/s00429-014-0902-x",
+"cit": "Bleichner MG, Freudenburg ZV, Jansma JM, Aarnoutse EJ, Vansteensel MJ, Ramsey NF. Give me a sign: decoding four complex hand gestures based on high-de",
+"name": "Complex hand gestures",
+"classes": [
+"gesture 1",
+"gesture 2",
+"gesture 3",
+"gesture 4"
+],
+"cue": "visual cue (gesture picture)",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1007",
+"url": "https://link.springer.com/article/10.1007/s00429-014-0902-x"
+},
+{
+"id": "IMG-CMD-002",
+"doi": "10.1016/s0140-6736(11)61224-5",
+"cit": "Cruse D, Chennu S, Chatelle C, Bekinschtein TA, Fernández-Espejo D, Pickard JD, Laureys S, Owen AM. Bedside detection of awareness in the vegetative s",
+"name": "Bedside EEG motor-imagery command following",
+"classes": [
+"motor-imagery commands (two movements, to be checked against R0858)",
+"relax"
+],
+"cue": "spoken instruction with tone cues",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/S0140673611612245"
+},
+{
+"id": "IMG-MA-001",
+"doi": "",
+"cit": "A new mode of EEG based communication.",
+"name": "Mental arithmetic",
+"classes": [
+"mental arithmetic",
+"baseline (rest)"
+],
+"cue": "visual instruction / arithmetic problem",
+"timing": "synchronous",
+"fb": "none",
+"host": ""
+},
+{
+"id": "SSR-SSVEP-008",
+"doi": "10.1155/2009/864564",
+"cit": "Parini S, Maggi L, Turconi AC, Andreoni G. A robust and self-paced BCI system based on a four class SSVEP paradigm: algorithms and protocols for a hig",
+"name": "Asynchronous (self-paced) SSVEP BCI",
+"classes": [
+"idle state",
+"one control class per target frequency"
+],
+"cue": "continuously flickering frequency-coded targets, no trial cue",
+"timing": "asynchronous",
+"fb": "discrete",
+"host": "10.1155",
+"url": "https://doi.org/10.1155/2009/864564"
+},
+{
+"id": "MOT-GRASP-003",
+"doi": "10.3389/fnins.2020.00849",
+"cit": "Schwarz A, Escolano C, Montesano L, Müller-Putz GR. Analyzing and decoding natural reach-and-grasp actions using gel, water and dry EEG systems. Front",
+"name": "Self-paced natural reach-and-grasp (EEG)",
+"classes": [
+"palmar grasp",
+"lateral grasp",
+"rest"
+],
+"cue": "real objects on a table (no timing cue)",
+"timing": "asynchronous",
+"fb": "none",
+"host": "10.3389",
+"url": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00849/full"
+},
+{
+"id": "IMG-SPI-002",
+"doi": "10.1038/s41597-022-01147-2",
+"cit": "Nieto N, Peterson V, Rufiner HL, Kamienkowski JE, Spies RD. Thinking out loud, an open-access EEG-based BCI dataset for inner speech recognition. Scie",
+"name": "Imagined command words (inner speech)",
+"classes": null,
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/s41597-022-01147-2"
+},
+{
+"id": "IMG-TACT-001",
+"doi": "10.1523/ENEURO.0455-22.2023",
+"cit": "Yakovlev L, Syrov N, Miroshnikov A, Lebedev M, Kaplan A. Event-related desynchronization induced by tactile imagery: an EEG study. eNeuro 10(6):ENEURO",
+"name": "Tactile imagery",
+"classes": [
+"tactile imagery",
+"rest"
+],
+"cue": "visual cue after prior experience of the real vibration",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1523",
+"url": "https://www.jneurosci.org/lookup/doi/10.1523/ENEURO.0455-22.2023"
+},
+{
+"id": "IMG-ROT-001",
+"doi": "10.1126/science.171.3972.701",
+"cit": "Shepard, R. N., & Metzler, J. Mental rotation of three-dimensional objects. Science, 171(3972), 701-703. 1971.",
+"name": "Mental rotation",
+"classes": [
+"same object (rotated)",
+"mirror-image object"
+],
+"cue": "pairs of three-dimensional block figures at different angular disparities",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1126",
+"url": "https://doi.org/10.1126/science.171.3972.701"
+},
+{
+"id": "LAN-OVS-002",
+"doi": "10.1056/nejmoa2027540",
+"cit": "Moses DA, Metzger SL, Liu JR, Anumanchipalli GK, Makin JG, Sun PF, Chartier J, Dougherty ME, Liu PM, Abrams GM, Tu-Chan A, Ganguly K, Chang EF. Neurop",
+"name": "Attempted speech: small-vocabulary word decoding with real-time output",
+"classes": [
+"word from a fixed small vocabulary (size: parameter)"
+],
+"cue": "visually cued words and sentences",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1056",
+"url": "https://doi.org/10.1056/nejmoa2027540"
+},
+{
+"id": "IMG-SAO-001",
+"doi": "10.1371/journal.pone.0064784",
+"cit": "Yao L, Meng J, Zhang D, Sheng X, Zhu X. Selective sensation based brain-computer interface via mechanical vibrotactile stimulation. PLoS ONE 8(6):e647",
+"name": "Somatosensory attentional orientation",
+"classes": [
+"attend left wrist",
+"attend right wrist"
+],
+"cue": "visual cue; equal vibrotactile stimulation of both wrists",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0064784"
+},
+{
+"id": "PER-ODD-004",
+"doi": "10.1037/0278-7393.2.5.509",
+"cit": "Potter, M. C. Short-term conceptual memory for pictures. Journal of Experimental Psychology: Human Learning and Memory. 1976.",
+"name": "RSVP target detection (image triage)",
+"classes": [
+"target image",
+"non-target image"
+],
+"cue": "rapid serial visual presentation of images at one location",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1037",
+"url": "https://doi.org/10.1037/0278-7393.2.5.509"
+},
+{
+"id": "MOT-SWAL-002",
+"doi": "10.1088/1741-2560/11/3/035016",
+"cit": "Yang H, Guan C, Chua KSG, Chok SS, Wang CC, Soon PK, Tang CKY, Ang KK. Detection of motor imagery of swallow EEG signals based on the dual-tree comple",
+"name": "Cued motor imagery of swallowing versus idle",
+"classes": [
+"motor imagery of swallowing",
+"idle"
+],
+"cue": "animated character swallowing (imagery) or filled circle (idle), preceded by a tone and fixation cross",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1088",
+"url": "https://iopscience.iop.org/article/10.1088/1741-2560/11/3/035016"
+},
+{
+"id": "MOT-OBS-001",
+"doi": "10.1152/jn.1995.73.6.2608",
+"cit": "Fadiga L, Fogassi L, Pavesi G, Rizzolatti G. Motor facilitation during action observation: a magnetic stimulation study. Journal of Neurophysiology. 1",
+"name": "Action observation",
+"classes": [
+"action observation",
+"static or non-biological control"
+],
+"cue": "video or live demonstration of hand actions",
+"timing": "block",
+"fb": "none",
+"host": "10.1152",
+"url": "https://doi.org/10.1152/jn.1995.73.6.2608"
+},
+{
+"id": "PER-AAD-001",
+"doi": "10.1093/cercor/bht355",
+"cit": "O'Sullivan JA, Power AJ, Mesgarani N, Rajaram S, Foxe JJ, Shinn-Cunningham BG, Slaney M, Shamma SA, Lalor EC. Attentional selection in a cocktail part",
+"name": "Auditory selective attention (cocktail party)",
+"classes": [
+"attend speaker 1",
+"attend speaker 2"
+],
+"cue": "instruction to attend one of two concurrent, dichotically presented speech streams",
+"timing": "block",
+"fb": "none",
+"host": "10.1093",
+"url": "https://doi.org/10.1093/cercor/bht355"
+},
+{
+"id": "MOT-MRCP-003",
+"doi": "10.3390/brainsci9060127",
+"cit": "Jochumsen M, Navid MS, Nedergaard RW, Signal N, Rashid MU, Hassan A, Haavik H, Taylor D, Niazi IK. Self-paced online vs. cue-based offline brain-compu",
+"name": "Self-paced online MRCP detection triggering peripheral stimulation",
+"classes": [
+"self-paced imagined ankle dorsiflexion",
+"idle"
+],
+"cue": "none (self-paced)",
+"timing": "asynchronous",
+"fb": "discrete",
+"host": "10.3390",
+"url": "https://www.mdpi.com/brainsci9060127"
+},
+{
+"id": "PER-LG-001",
+"doi": "10.1073/pnas.0809667106",
+"cit": "Bekinschtein TA, Dehaene S, Rohaut B, Tadel F, Cohen L, Naccache L. Neural signature of the conscious processing of auditory regularities. Proc Natl A",
+"name": "Local-global paradigm",
+"classes": [
+"local standard / global standard",
+"local deviant / global standard",
+"local standard / global deviant",
+"local deviant / global deviant"
+],
+"cue": "five-tone sequences, one sequence type frequent within each block",
+"timing": "block",
+"fb": "none",
+"host": "10.1073",
+"url": "https://doi.org/10.1073/pnas.0809667106"
+},
+{
+"id": "STA-GAME-001",
+"doi": "10.1111/j.1528-1157.1999.tb00905.x",
+"cit": "Pellouchoud E, Smith ME, McEvoy L, Gevins A. Mental effort-related EEG modulation during video-game play: comparison between juvenile subjects with ep",
+"name": "Video-game play versus watching and rest",
+"classes": [
+"play",
+"watch",
+"rest"
+],
+"cue": "commercial video game on screen",
+"timing": "block",
+"fb": "continuous",
+"host": "10.1111",
+"url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1528-1157.1999.tb00905.x"
+},
+{
+"id": "EMO-FILM-004",
+"doi": "10.1109/TCYB.2018.2797176",
+"cit": "Zheng WL, Liu W, Lu Y, Lu BL, Cichocki A. EmotionMeter: a multimodal framework for recognizing human emotions. IEEE Transactions on Cybernetics. 2019;",
+"name": "Film-clip four-class emotion elicitation (SEED-IV)",
+"classes": [
+"happy",
+"sad",
+"fear",
+"neutral"
+],
+"cue": "film clips with self-assessment; eye tracking recorded alongside EEG",
+"timing": "block",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/TCYB.2018.2797176"
+},
+{
+"id": "SOC-DECEP-001",
+"doi": "10.1097/00001756-200109170-00019",
+"cit": "Spence SA, Farrow TFD, Herford AE, Wilkinson ID, Zheng Y, Woodruff PWR. Behavioural and functional anatomical correlates of deception in humans. Neuro",
+"name": "Instructed lying to autobiographical questions",
+"classes": [
+"lie",
+"truth"
+],
+"cue": "autobiographical yes/no question with a trial-wise truth/lie instruction",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1097",
+"url": "https://doi.org/10.1097/00001756-200109170-00019"
+},
+{
+"id": "MOT-MRCP-001",
+"doi": "10.1007/bf00412364",
+"cit": "Kornhuber HH, Deecke L. Hirnpotentialänderungen bei Willkürbewegungen und passiven Bewegungen des Menschen: Bereitschaftspotential und reafferente Pot",
+"name": "Self-paced movement (movement-related cortical potential)",
+"classes": [
+"self-paced voluntary movement"
+],
+"cue": "none (self-initiated)",
+"timing": "asynchronous",
+"fb": "none",
+"host": "10.1007",
+"url": "https://link.springer.com/article/10.1007/bf00412364"
+},
+{
+"id": "IMG-SPI-001",
+"doi": "10.1016/j.neunet.2009.05.008",
+"cit": "DaSalla CS, Kambara H, Sato M, Koike Y. Single-trial classification of vowel speech imagery using common spatial patterns. Neural Networks. 2009;22(9)",
+"name": "Imagined / inner speech",
+"classes": [
+"imagined vowels (set to be checked against R1109)"
+],
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEUNET200905008"
+},
+{
+"id": "MOT-ME-001",
+"doi": "",
+"cit": "Szurhaj W, Labyt E, Bourriez JL, Cassim F, Defebvre L, Hauser JJ, Guieu JD, Derambure P. Event-related variations in the activity of EEG-rhythms. Appl",
+"name": "Motor execution",
+"classes": [
+"hand/finger movement",
+"rest"
+],
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": ""
+},
+{
+"id": "MOT-KMI-001",
+"doi": "10.3389/neuro.20.003.2009",
+"cit": "Gu Y, Farina D, Murguialday AR, Dremstrup K, Montoya P, Birbaumer N. Offline identification of imagined speed of wrist movements in paralyzed ALS pati",
+"name": "Imagined movement speed (fast versus slow) of one joint",
+"classes": [
+"fast",
+"slow"
+],
+"cue": "cue indicating the speed of the imagined movement",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.3389",
+"url": "https://www.frontiersin.org/articles/10.3389/neuro.20.003.2009/full"
+},
+{
+"id": "LAN-OVS-001",
+"doi": "10.1038/nature11911",
+"cit": "Bouchard KE, Mesgarani N, Johnson K, Chang EF. Functional organization of human sensorimotor cortex for speech articulation. Nature. 2013;495(7441):32",
+"name": "Overt / attempted speech production",
+"classes": [
+"consonant-vowel syllables (set: parameter)"
+],
+"cue": "visually or auditorily prompted syllables, read aloud",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/nature11911"
+},
+{
+"id": "MOT-REACH-001",
+"doi": "10.1523/jneurosci.02-11-01527.1982",
+"cit": "Georgopoulos AP, Kalaska JF, Caminiti R, Massey JT. On the relations between the direction of two-dimensional arm movements and cell discharge in prim",
+"name": "Center-out reaching",
+"classes": [
+"0 deg",
+"45 deg",
+"90 deg",
+"135 deg",
+"180 deg",
+"225 deg",
+"270 deg",
+"315 deg"
+],
+"cue": "visual target light at one of eight radial positions",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1523",
+"url": "https://www.jneurosci.org/lookup/doi/10.1523/jneurosci.02-11-01527.1982"
+},
+{
+"id": "IMG-VIS-001",
+"doi": "10.1126/science.284.5411.167",
+"cit": "Kosslyn SM, Pascual-Leone A, Felician O, Camposano S, Keenan JP, Thompson WL, Ganis G, Sukel KE, Alpert NM. The role of area 17 in visual imagery: con",
+"name": "Visual imagery",
+"classes": [
+"visual imagery of a pattern",
+"perception of the pattern"
+],
+"cue": "instruction to visualise a learned pattern with eyes closed",
+"timing": "block",
+"fb": "none",
+"host": "10.1126",
+"url": "https://doi.org/10.1126/science.284.5411.167"
+},
+{
+"id": "MOT-ATT-002",
+"doi": "10.1371/journal.pone.0049933",
+"cit": "Cruse D, Chennu S, Fernández-Espejo D, Payne WL, Young GB, Owen AM. Detecting awareness in the vegetative state: electroencephalographic evidence for ",
+"name": "Attempted movement to spoken command (disorders of consciousness)",
+"classes": [
+"attempted movement to command (body parts to be checked against R0894)",
+"rest"
+],
+"cue": "spoken (auditory) instruction",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049933"
+},
+{
+"id": "STA-SD-001",
+"doi": "10.1037/h0075739",
+"cit": "Patrick GTW, Gilbert JA. Studies from the psychological laboratory of the University of Iowa: On the effects of loss of sleep. Psychological Review. 1",
+"name": "Total sleep deprivation with repeated waking EEG",
+"classes": [
+"rested",
+"sleep-deprived"
+],
+"cue": "none (state manipulation); repeated resting EEG and vigilance tests",
+"timing": "block",
+"fb": "none",
+"host": "10.1037",
+"url": "https://doi.org/10.1037/h0075739"
+},
+{
+"id": "PER-FBA-002",
+"doi": "10.1088/1741-2560/7/1/016010",
+"cit": "Zhang D, Maye A, Gao X, Hong B, Engel AK, Gao S. An independent brain–computer interface using covert non-spatial visual selective attention. Journal ",
+"name": "Online BCI with non-spatial attention to one of two superimposed rotating dot surfaces",
+"classes": [
+"attend surface 1 (colour 1, one rotation direction)",
+"attend surface 2 (colour 2, opposite rotation direction)"
+],
+"cue": "instruction which surface to attend",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1088",
+"url": "https://iopscience.iop.org/article/10.1088/1741-2560/7/1/016010"
+},
+{
+"id": "PER-TONIC-002",
+"doi": "10.1093/cercor/bhv043",
+"cit": "Schulz E, May ES, Postorino M, Tiemann L, Nickel MM, Witkovsky V, Schmidt P, Gross J, Ploner M. Prefrontal gamma oscillations encode tonic pain in hum",
+"name": "Sustained tonic heat pain with continuous rating",
+"classes": [
+"tonic heat pain",
+"control"
+],
+"cue": "thermode heat to the dorsum of the hand; continuous slider rating",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1093",
+"url": "https://doi.org/10.1093/cercor/bhv043"
+},
+{
+"id": "SSR-SSVEP-005",
+"doi": "10.1073/pnas.1508080112",
+"cit": "Chen X, Wang Y, Nakanishi M, Gao X, Jung T-P, Gao S. High-speed spelling with a noninvasive brain-computer interface. Proc Natl Acad Sci U S A. 2015;1",
+"name": "Joint frequency-phase modulated 40-target SSVEP speller",
+"classes": [
+"40 characters (letters, digits, symbols)"
+],
+"cue": "virtual keyboard of 40 simultaneously flickering characters",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1073",
+"url": "https://doi.org/10.1073/pnas.1508080112"
+},
+{
+"id": "STA-MW-001",
+"doi": "10.1111/j.2164-0947.1970.tb02056.x",
+"cit": "Antrobus, J.S.; Singer, J.L.; Goldstein, S.; Fortgang, M. Mind-wandering and cognitive structure. Transactions of the New York Academy of Sciences 32 ",
+"name": "Mind wandering (probe-caught thought sampling)",
+"classes": [
+"on-task report",
+"off-task report"
+],
+"cue": "thought probes at unpredictable times during a monotonous task",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1111",
+"url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.2164-0947.1970.tb02056.x"
+},
+{
+"id": "ERR-ERRP-001",
+"doi": "10.1109/TBME.2007.908083",
+"cit": "Ferrez PW, Millán JdR. Error-Related EEG Potentials Generated during Simulated Brain-Computer Interaction. IEEE Transactions on Biomedical Engineering",
+"name": "Interaction error-related potentials (discrete user commands)",
+"classes": [
+"correct interface action",
+"erroneous interface action"
+],
+"cue": "user issues discrete commands (e.g., key presses) to move a cursor towards a target; the interface executes the opposite",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/TBME.2007.908083"
+},
+{
+"id": "STA-ANES-001",
+"doi": "10.1007/bf01618421",
+"cit": "Sigl JC, Chamoun NG. An introduction to bispectral analysis for the electroencephalogram. Journal of Clinical Monitoring. 1994;10(6):392-404.",
+"name": "Anesthesia and level of consciousness",
+"classes": [
+"responsive (awake)",
+"loss of responsiveness",
+"return of responsiveness"
+],
+"cue": "anaesthetic administration with periodic auditory or verbal responsiveness probes",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1007",
+"url": "https://link.springer.com/article/10.1007/bf01618421"
+},
+{
+"id": "MOT-ATT-001",
+"doi": "10.1016/j.brainres.2006.12.052",
+"cit": "Müller-Putz GR, Zimmermann D, Graimann B, Nestinger K, Korisek G, Pfurtscheller G. Event-related beta EEG-changes during passive and attempted foot mo",
+"name": "Attempted movement",
+"classes": [
+"attempted foot movement",
+"passive foot movement"
+],
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JBRAINRES200612052"
+},
+{
+"id": "PER-CAT-001",
+"doi": "",
+"cit": "Ungerleider, L.G., Mishkin, M. Two cortical visual systems. Analysis of Visual Behavior (MIT Press). 1982.",
+"name": "Visual object categorization",
+"classes": [
+"object categories (e.g. faces, bodies, places, tools, animals)"
+],
+"cue": "images of objects from several categories, often in rapid succession",
+"timing": "synchronous",
+"fb": "none",
+"host": ""
+},
+{
+"id": "PER-GAZSEL-001",
+"doi": "10.3389/fnins.2016.00528",
+"cit": "Shishkin SL, Nuzhdin YO, Svirin EP, Trofimov AG, Fedorova AA, Kozyrskiy BL, Velichkovsky BM. EEG negativity in fixations used for gaze-based control: ",
+"name": "Intentional versus spontaneous fixations in a gaze-controlled game",
+"classes": [
+"intentional fixation (control-on)",
+"spontaneous fixation (control-off)"
+],
+"cue": "computer game controlled by gaze dwell; no external cue",
+"timing": "asynchronous",
+"fb": "discrete",
+"host": "10.3389",
+"url": "https://www.frontiersin.org/articles/10.3389/fnins.2016.00528/full"
+},
+{
+"id": "LAN-OVS-003",
+"doi": "10.1038/s41586-023-06377-x",
+"cit": "Willett FR, Kunz EM, Fan C, Avansino DT, Wilson GH, Choi EY, Kamdar FB, Glasser MF, Hochberg LR, Druckmann S, Shenoy KV, Henderson JM. A high-performa",
+"name": "Attempted speech: large-vocabulary sentence decoding",
+"classes": [
+"phoneme sequence of an open-vocabulary sentence"
+],
+"cue": "visually cued sentences",
+"timing": "continuous",
+"fb": "continuous",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/s41586-023-06377-x"
+},
+{
+"id": "MOT-REACH-002",
+"doi": "10.1523/JNEUROSCI.5171-07.2008",
+"cit": "Waldert S, Preissl H, Demandt E, Braun C, Birbaumer N, Aertsen A, Mehring C. Hand movement direction decoded from MEG and EEG. Journal of Neuroscience",
+"name": "Four-direction wrist centre-out movement (MEG)",
+"classes": [
+"direction 1",
+"direction 2",
+"direction 3",
+"direction 4"
+],
+"cue": "visual target",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1523",
+"url": "https://www.jneurosci.org/lookup/doi/10.1523/JNEUROSCI.5171-07.2008"
+},
+{
+"id": "MEM-SB-001",
+"doi": "10.1126/science.153.3736.652",
+"cit": "Sternberg S. High-Speed Scanning in Human Memory. Science. 1966;153(3736):652-654.",
+"name": "Sternberg task",
+"classes": [
+"probe in set",
+"probe not in set"
+],
+"cue": "memory set of 1 to several items, retention interval, single probe",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1126",
+"url": "https://doi.org/10.1126/science.153.3736.652"
+},
+{
+"id": "MOT-ME-005",
+"doi": "10.1371/journal.pone.0182578",
+"cit": "Ofner P, Schwarz A, Pereira J, Müller-Putz GR. Upper limb movements can be decoded from the time-domain of low-frequency EEG. PLoS ONE 12(8):e0182578.",
+"name": "Upper-limb multi-joint movement execution (six movements + rest)",
+"classes": [
+"elbow flexion",
+"elbow extension",
+"forearm supination",
+"forearm pronation",
+"hand open",
+"hand close",
+"rest"
+],
+"cue": "visual cue on screen after beep and fixation cross",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0182578"
+},
+{
+"id": "PER-MUSAT-001",
+"doi": "10.1088/1741-2560/11/2/026009",
+"cit": "Treder MS, Purwins H, Miklody D, Sturm I, Blankertz B. Decoding auditory attention to instruments in polyphonic music using single-trial EEG classific",
+"name": "Multi-streamed musical oddball (attention to one instrument)",
+"classes": [
+"instrument 1 attended (Synth-Pop bass / Jazz double bass)",
+"instrument 2 attended (Synth-Pop drums / Jazz piano)",
+"instrument 3 attended (Synth-Pop keyboard / Jazz flute)"
+],
+"cue": "visual cue naming the target instrument, with an auditory preview of its standard and deviant",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1088",
+"url": "https://iopscience.iop.org/article/10.1088/1741-2560/11/2/026009"
+},
+{
+"id": "ERR-ERRP-002",
+"doi": "10.1109/TNSRE.2010.2053387",
+"cit": "Chavarriaga R, Millan JdR. Learning From EEG Error-Related Potentials in Noninvasive Brain-Computer Interfaces. IEEE Transactions on Neural Systems an",
+"name": "Monitoring error-related potentials (autonomous device)",
+"classes": [
+"correct device movement",
+"erroneous device movement"
+],
+"cue": "cursor or device moving autonomously step by step towards a target, without user commands",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/TNSRE.2010.2053387"
+},
+{
+"id": "MOT-CURSOR-001",
+"doi": "10.1016/0013-4694(91)90040-B",
+"cit": "Wolpaw JR, McFarland DJ, Neat GW, Forneris CA. An EEG-based brain-computer interface for cursor control. Electroencephalography and Clinical Neurophys",
+"name": "Closed-loop cursor control",
+"classes": [
+"top target",
+"bottom target"
+],
+"cue": "visual target at the top or bottom edge of the screen",
+"timing": "synchronous",
+"fb": "continuous",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/001346949190040B"
+},
+{
+"id": "STA-MATB-001",
+"doi": "",
+"cit": "The multi-attribute task battery for human operator workload and strategic behavior research (NASA NTRS 19920007912).",
+"name": "Multi-attribute task battery (MATB)",
+"classes": [
+"low workload",
+"high workload"
+],
+"cue": "simultaneous monitoring, tracking, resource-management and communication subtasks",
+"timing": "block",
+"fb": "none",
+"host": ""
+},
+{
+"id": "PER-ODD-008",
+"doi": "10.3389/fnins.2011.00112",
+"cit": "Schreuder M, Rost T, Tangermann M. Listen, you are writing! Speeding up online spelling with a dynamic auditory BCI. Front Neurosci. 2011;5:112.",
+"name": "Auditory spatial P300 BCI (AMUSE)",
+"classes": [
+"loudspeaker directions (e.g. 8 positions at 45 degree spacing)"
+],
+"cue": "short band-pass noise bursts from loudspeakers around the head",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.3389",
+"url": "https://www.frontiersin.org/articles/10.3389/fnins.2011.00112/full"
+},
+{
+"id": "LAN-VF-002",
+"doi": "10.1038/sdata.2018.3",
+"cit": "Shin J, von Lühmann A, Kim DW, Mehnert J, Hwang HJ, Müller KR. Simultaneous acquisition of EEG and NIRS during cognitive tasks for an open access data",
+"name": "Covert word generation mental task (fNIRS/EEG BCI)",
+"classes": [
+"word generation",
+"baseline (rest)"
+],
+"cue": "visual letter cue per trial",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/sdata.2018.3"
+},
+{
+"id": "PER-NAT-001",
+"doi": "10.1126/science.1089506",
+"cit": "Hasson U, Nir Y, Levy I, Fuhrmann Alpert G, Malach R. Intersubject synchronization of cortical activity during natural vision. Science. 2004;303(5664)",
+"name": "Naturalistic image / movie viewing",
+"classes": [
+"continuous film"
+],
+"cue": "free viewing of a continuous feature film without task",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1126",
+"url": "https://doi.org/10.1126/science.1089506"
+},
+{
+"id": "MOT-MI-003",
+"doi": "10.1371/journal.pone.0182578",
+"cit": "Ofner P, Schwarz A, Pereira J, Müller-Putz GR. Upper limb movements can be decoded from the time-domain of low-frequency EEG. PLoS ONE 12(8):e0182578.",
+"name": "Upper-limb multi-joint motor imagery (six movements + rest)",
+"classes": [
+"elbow flexion",
+"elbow extension",
+"forearm supination",
+"forearm pronation",
+"hand open",
+"hand close",
+"rest"
+],
+"cue": "visual cue on screen after beep and fixation cross",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0182578"
+},
+{
+"id": "PER-MVEP-002",
+"doi": "10.1088/1741-2560/5/4/011",
+"cit": "Guo F, Hong B, Gao X, Gao S. A brain–computer interface using motion-onset visual evoked potential. Journal of Neural Engineering. 2008;5.",
+"name": "Motion-onset VEP BCI (multi-target)",
+"classes": [
+"on-screen targets (virtual buttons)"
+],
+"cue": "targets each with a moving element, motion onsets in random order",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1088",
+"url": "https://iopscience.iop.org/article/10.1088/1741-2560/5/4/011"
+},
+{
+"id": "IMG-SAO-002",
+"doi": "10.1109/tnsre.2016.2572226",
+"cit": "Yao L, Sheng X, Zhang D, Jiang N, Farina D, Zhu X. A BCI system based on somatosensory attentional orientation. IEEE Transactions on Neural Systems an",
+"name": "Somatosensory attentional orientation without stimulation",
+"classes": [
+"attend left hand",
+"attend right hand"
+],
+"cue": "visual cue (no tactile stimulus)",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/tnsre.2016.2572226"
+},
+{
+"id": "MOT-GRASP-001",
+"doi": "10.1016/j.neuroimage.2011.06.084",
+"cit": "Pistohl T, Schulze-Bonhage A, Aertsen A, Mehring C, Ball T. Decoding natural grasp types from human ECoG. NeuroImage. 2012;59(1):248-260.",
+"name": "Grasping and hand gestures",
+"classes": [
+"natural grasp types (set to be checked against R0888)"
+],
+"cue": "real objects grasped after a visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEUROIMAGE201106084"
+},
+{
+"id": "STA-MW-002",
+"doi": "",
+"cit": "Zoning out while reading: Evidence for dissociations between experience and metaconsciousness. (Schooler lab publication record)",
+"name": "Mind wandering (self-caught reports)",
+"classes": [
+"self-caught off-task report",
+"on-task period"
+],
+"cue": "ongoing task (e.g. text reading); participant-initiated key press",
+"timing": "asynchronous",
+"fb": "none",
+"host": ""
+},
+{
+"id": "PER-ODD-009",
+"doi": "10.3389/fnins.2010.00019",
+"cit": "Brouwer A-M, Van Erp JBF. A tactile P300 brain-computer interface. Front Neurosci. 2010;4:19.",
+"name": "Tactile P300 BCI",
+"classes": [
+"tactor locations (2, 4 or 6 around the waist in the original)"
+],
+"cue": "vibrotactile stimuli delivered by tactors at different body sites",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.3389",
+"url": "https://www.frontiersin.org/articles/10.3389/fnins.2010.00019/full"
+},
+{
+"id": "MOT-ATT-003",
+"doi": "10.1038/s41598-019-43594-9",
+"cit": "Ofner P, Schwarz A, Pereira J, Wyss D, Wildburger R, Müller-Putz GR. Attempted arm and hand movements can be decoded from low-frequency EEG from perso",
+"name": "Multi-class attempted arm and hand movements (spinal cord injury)",
+"classes": [
+"forearm supination",
+"forearm pronation",
+"hand open",
+"palmar grasp",
+"lateral grasp"
+],
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/s41598-019-43594-9"
+},
+{
+"id": "PER-ODD-001",
+"doi": "10.1126/science.150.3700.1187",
+"cit": "Sutton S, Braren M, Zubin J, John ER. Evoked-potential correlates of stimulus uncertainty. Science. 1965;150(3700):1187-1188.",
+"name": "Oddball paradigm",
+"classes": [
+"standard",
+"target"
+],
+"cue": "sequence of frequent standards and infrequent targets (auditory or visual), targets counted or responded to",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1126",
+"url": "https://doi.org/10.1126/science.150.3700.1187"
+},
+{
+"id": "MOT-MI-008",
+"doi": "10.1371/journal.pone.0162657",
+"cit": "Zhou B, Wu X, Lv Z, Zhang L, Guo X. A fully automated trial selection method for optimization of motor imagery based brain-computer interface. PLoS ON",
+"name": "Three-class motor imagery (left hand / right hand / feet)",
+"classes": [
+"left hand",
+"right hand",
+"feet"
+],
+"cue": "visual arrow cue (left/right/down) after a beep",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0162657"
+},
+{
+"id": "PER-ODD-010",
+"doi": "10.1088/1741-2560/8/5/056016",
+"cit": "Kaufmann T, Schulz SM, Grünzinger C, Kübler A. Flashing characters with famous faces improves ERP-based brain-computer interface performance. Journal ",
+"name": "P300 speller with famous-face flashing",
+"classes": [
+"characters of the matrix"
+],
+"cue": "character matrix with famous faces superimposed on rows and columns in random order",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1088",
+"url": "https://iopscience.iop.org/article/10.1088/1741-2560/8/5/056016"
+},
+{
+"id": "IMG-SPI-003",
+"doi": "10.1109/ICASSP.2015.7178118",
+"cit": "Zhao S, Rudzicz F. Classifying phonological categories in imagined and articulated speech. 2015 IEEE International Conference on Acoustics, Speech and",
+"name": "Imagined phonemes, syllables and words (mixed set)",
+"classes": [
+"iy",
+"uw",
+"piy",
+"tiy",
+"diy",
+"m",
+"n",
+"pat",
+"pot",
+"knew",
+"gnaw"
+],
+"cue": "visual prompt",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/ICASSP.2015.7178118"
+},
+{
+"id": "MOT-HW-002",
+"doi": "10.1016/j.compbiomed.2024.109132",
+"cit": "Crell MR, Müller-Putz GR. Handwritten character classification from EEG through continuous kinematic decoding. Computers in Biology and Medicine 182:1",
+"name": "Executed handwriting of letters (scalp EEG)",
+"classes": [
+"a",
+"d",
+"e",
+"f",
+"j",
+"n",
+"o",
+"s",
+"t",
+"v"
+],
+"cue": "visual letter cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JCOMPBIOMED2024109132"
+},
+{
+"id": "STA-SLP-001",
+"doi": "",
+"cit": "Rechtschaffen A, Kales A (eds). A manual of standardized terminology, techniques and scoring system for sleep stages of human subjects. U.S. Dept. of ",
+"name": "Sleep staging (Rechtschaffen & Kales rules)",
+"classes": [
+"wake",
+"stage 1",
+"stage 2",
+"stage 3",
+"stage 4",
+"REM"
+],
+"cue": "none (overnight polysomnography)",
+"timing": "continuous",
+"fb": "none",
+"host": ""
+},
+{
+"id": "STA-ENG-001",
+"doi": "10.3389/fnhum.2012.00112",
+"cit": "Dmochowski JP, Sajda P, Dias J, Parra LC. Correlated components of ongoing EEG point to emotionally laden attention - a possible marker of engagement?",
+"name": "Engagement during naturalistic video and learning",
+"classes": [
+"naturalistic film or video viewing"
+],
+"cue": "film clips or instructional videos watched by several participants",
+"timing": "continuous",
+"fb": "none",
+"host": "10.3389",
+"url": "https://www.frontiersin.org/articles/10.3389/fnhum.2012.00112/full"
+},
+{
+"id": "MOT-ATT-004",
+"doi": "10.1038/s41586-023-06094-5",
+"cit": "Lorach H, Galvez A, Spagnolo V, et al. Walking naturally after spinal cord injury using a brain–spine interface. Nature. 2023;618(7963):126-133.",
+"name": "Brain-spine interface for walking (attempted leg movements drive epidural spinal cord stimulation)",
+"classes": [
+"rest",
+"left hip",
+"left knee",
+"left ankle",
+"right hip",
+"right knee",
+"right ankle"
+],
+"cue": "cued attempted joint movements for calibration; self-initiated attempts during use",
+"timing": "continuous",
+"fb": "continuous",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/s41586-023-06094-5"
+},
+{
+"id": "PER-IDEAF-002",
+"doi": "10.1371/journal.pone.0118556",
+"cit": "Giraudet L, St-Louis ME, Scannella S, Causse M. P300 event-related potential as an indicator of inattentional deafness? PLoS ONE. 2015;10(2):e0118556.",
+"name": "Auditory alarm oddball during a simulated landing decision task",
+"classes": [
+"control",
+"low load",
+"high load"
+],
+"cue": "landing-approach video on a primary flight display with standard and deviant alarm tones",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118556"
+},
+{
+"id": "STA-DRV-002",
+"doi": "10.1088/1741-2552/aa5a98",
+"cit": "Zheng WL, Lu BL. A multimodal approach to estimating vigilance using EEG and forehead EOG. Journal of Neural Engineering. 2017;14(2):026017.",
+"name": "Continuous simulated driving with eye-tracking vigilance labels",
+"classes": [
+"continuous vigilance index (PERCLOS)"
+],
+"cue": "virtual driving scene; no imposed events",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1088",
+"url": "https://iopscience.iop.org/article/10.1088/1741-2552/aa5a98"
+},
+{
+"id": "MOT-ME-002",
+"doi": "10.1109/iembs.2011.6091341",
+"cit": "Onaran I, Ince NF, Cetin AE. Classification of multichannel ECoG related to individual finger movements with redundant spatial projections. Annual Int",
+"name": "Individual finger movements",
+"classes": [
+"thumb",
+"index",
+"middle",
+"ring",
+"little"
+],
+"cue": "cue to flex an individual finger (cue type to be checked)",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/iembs.2011.6091341"
+},
+{
+"id": "MOT-MI-001",
+"doi": "10.1016/S0304-3940(97)00889-6",
+"cit": "Pfurtscheller G, Neuper C. Motor imagery activates primary sensorimotor area in humans. Neurosci Lett. 1997;239(2-3):65-68.",
+"name": "Cued motor imagery",
+"classes": [
+"left hand",
+"right hand"
+],
+"cue": "visual arrow cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/S0304394097008896"
+},
+{
+"id": "STA-SLP-002",
+"doi": "",
+"cit": "Iber C, Ancoli-Israel S, Chesson A, Quan SF, for the American Academy of Sleep Medicine. The AASM Manual for the Scoring of Sleep and Associated Event",
+"name": "Sleep staging (AASM rules)",
+"classes": [
+"wake",
+"N1",
+"N2",
+"N3",
+"R"
+],
+"cue": "none (overnight polysomnography)",
+"timing": "continuous",
+"fb": "none",
+"host": ""
+},
+{
+"id": "SSR-SSSEP-002",
+"doi": "10.3389/fnhum.2015.00716",
+"cit": "Ahn S, Kim K, Jun SC. Steady-state somatosensory evoked potential for brain-computer interface-present and future. Front Hum Neurosci. 2016;9:716.",
+"name": "Steady-state tactile spatial attention BCI",
+"classes": [
+"attend left",
+"attend right"
+],
+"cue": "simultaneous bilateral vibration at two distinct frequencies; cue to attend one side",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.3389",
+"url": "https://www.frontiersin.org/articles/10.3389/fnhum.2015.00716/full"
+},
+{
+"id": "MOT-ATT-005",
+"doi": "10.1038/s41467-018-04673-z",
+"cit": "Biasiucci A, Leeb R, Iturrate I, et al. Brain-actuated functional electrical stimulation elicits lasting arm motor recovery after stroke. Nat Commun. ",
+"name": "BCI-actuated FES of the paretic hand for stroke rehabilitation (attempted hand extension)",
+"classes": [
+"attempted finger and wrist extension of the affected hand",
+"rest"
+],
+"cue": "visual cues",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/s41467-018-04673-z"
+},
+{
+"id": "SSR-CVEP-002",
+"doi": "10.1371/journal.pone.0133797",
+"cit": "Thielen J, Van Den Broek P, Farquhar J, Desain P. Broad-band visually evoked potentials: re(con)volution in brain-computer interfacing. PLoS One. 2015",
+"name": "c-VEP speller with modulated Gold codes",
+"classes": [
+"36 cells of a 6 x 6 matrix"
+],
+"cue": "speller matrix, each cell flickering with its own modulated Gold code",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0133797"
+},
+{
+"id": "MOT-MI-006",
+"doi": "10.1109/TBME.2004.827088",
+"cit": "Dornhege G, Blankertz B, Curio G, Müller KR. Boosting bit rates in noninvasive EEG single-trial classifications by feature combination and multiclass ",
+"name": "Right-hand vs feet motor imagery (cue-based, no feedback)",
+"classes": [
+"right hand",
+"feet"
+],
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/TBME.2004.827088"
+},
+{
+"id": "MOT-MI-002",
+"doi": "10.1016/j.neuroimage.2005.12.003",
+"cit": "Pfurtscheller G, Brunner C, Schlögl A, Lopes da Silva FH. Mu rhythm (de)synchronization and EEG single-trial classification of different motor imagery",
+"name": "Four-class motor imagery (left hand / right hand / feet / tongue)",
+"classes": [
+"left hand",
+"right hand",
+"feet",
+"tongue"
+],
+"cue": "visual arrow cue (left/right/down/up)",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEUROIMAGE200512003"
+},
+{
+"id": "MOT-GRASP-004",
+"doi": "10.1038/sdata.2014.47",
+"cit": "Luciw MD, Jarocka E, Edin BB. Multi-channel EEG recordings during 3,936 grasp and lift trials with varying weight and friction. Scientific Data. 2014;",
+"name": "Grasp-and-lift with load and friction changes",
+"classes": [
+"weight condition changes",
+"friction condition changes"
+],
+"cue": "auditory go signal after the object is placed; weight and friction change unpredictably between trials",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/sdata.2014.47"
+},
+{
+"id": "SSR-SSMVEP-001",
+"doi": "10.1371/journal.pone.0039707",
+"cit": "Xie J, Xu G, Wang J, Zhang F, Zhang Y. Steady-state motion visual evoked potentials produced by oscillating Newton's rings: implications for brain-com",
+"name": "Steady-state motion VEP (SSMVEP)",
+"classes": [
+"one target per motion frequency"
+],
+"cue": "oscillating Newton's rings (periodic motion, little luminance change)",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039707"
+},
+{
+"id": "MOT-MI-007",
+"doi": "10.1109/tnsre.2012.2189584",
+"cit": "Faller J, Vidaurre C, Solis-Escalante T, Neuper C, Scherer R. Autocalibration and recurrent adaptation: towards a plug and play online ERD-BCI. IEEE T",
+"name": "Right-hand vs feet motor imagery with continuous feedback",
+"classes": [
+"right hand",
+"feet"
+],
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "continuous",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/tnsre.2012.2189584"
+},
+{
+"id": "MOT-MI-004",
+"doi": "10.1016/j.clinph.2008.09.027",
+"cit": "Pfurtscheller G, Solis-Escalante T. Could the beta rebound in the EEG be suitable to realize a \"brain switch\"? Clinical Neurophysiology. 2009;120(1):2",
+"name": "Foot motor imagery brain switch (beta rebound)",
+"classes": [
+"feet motor imagery",
+"rest"
+],
+"cue": "visual cue",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JCLINPH200809027"
+},
+{
+"id": "STA-SCP-002",
+"doi": "10.1038/18581",
+"cit": "Birbaumer N, Ghanayim N, Hinterberger T, Iversen I, Kotchoubey B, Kübler A, Perelmouter J, Taub E, Flor H. A spelling device for the paralysed. Nature",
+"name": "SCP-driven spelling device (Thought Translation Device)",
+"classes": [
+"select letter group (negativity)",
+"reject letter group (positivity)"
+],
+"cue": "letter groups presented on screen in a binary selection tree",
+"timing": "synchronous",
+"fb": "continuous",
+"host": "10.1038",
+"url": "https://www.nature.com/articles/18581"
+},
+{
+"id": "SSR-SSVEP-009",
+"doi": "10.1371/journal.pone.0029519",
+"cit": "Zhang Y, Xu P, Liu T, Hu J, Zhang R, Yao D. Multiple frequencies sequential coding for SSVEP-based brain-computer interface. PLoS ONE. 2012;7(3):e2951",
+"name": "Multiple-frequency sequential coding SSVEP BCI",
+"classes": [
+"one target per frequency sequence"
+],
+"cue": "targets flickering with sequential frequency codes",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1371",
+"url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029519"
+},
+{
+"id": "MOT-MI-010",
+"doi": "10.1109/TBME.2004.827072",
+"cit": "Schalk G, McFarland DJ, Hinterberger T, Birbaumer N, Wolpaw JR. BCI2000: a general-purpose brain-computer interface (BCI) system. IEEE Transactions on",
+"name": "Both-hands vs both-feet motor imagery (target cue)",
+"classes": [
+"both hands",
+"both feet",
+"rest"
+],
+"cue": "visual target at the top or bottom of the screen",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/TBME.2004.827072"
+},
+{
+"id": "MOT-MI-009",
+"doi": "10.1016/j.neuroimage.2007.01.051",
+"cit": "Blankertz B, Dornhege G, Krauledat M, Müller KR, Curio G. The non-invasive Berlin Brain-Computer Interface: fast acquisition of effective performance ",
+"name": "Asynchronous (self-paced) motor imagery with idle state",
+"classes": [
+"motor imagery class A (two of left hand / right hand / foot)",
+"motor imagery class B",
+"idle state"
+],
+"cue": "cue-based calibration; evaluation periods of varying length without trial structure",
+"timing": "asynchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEUROIMAGE200701051"
+},
+{
+"id": "MOT-TRACK-001",
+"doi": "10.1109/iembs.2009.5334606",
+"cit": "Bradberry TJ, Gentili RJ, Contreras-Vidal JL. Decoding three-dimensional hand kinematics from electroencephalographic signals. Annual International Co",
+"name": "Continuous pursuit tracking",
+"classes": [
+"continuous target pursuit"
+],
+"cue": "continuously moving visual target",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/iembs.2009.5334606"
+},
+{
+"id": "MOT-MI-012",
+"doi": "10.1016/S0304-3940(03)00947-9",
+"cit": "Pfurtscheller G, Müller GR, Pfurtscheller J, et al. 'Thought' – control of functional electrical stimulation to restore hand grasp in a patient with t",
+"name": "Foot motor imagery brain switch triggering FES of hand grasp",
+"classes": [
+"foot motor imagery",
+"rest"
+],
+"cue": "imagery of foot movement; cue and pacing of the 2003 sessions to be checked",
+"timing": "asynchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/S0304394003009479"
+},
+{
+"id": "MOT-TRACK-002",
+"doi": "10.1109/embc44109.2020.9175723",
+"cit": "Martínez-Cagigal V, Kobler RJ, Mondini V, Hornero R, Müller-Putz GR. Non-linear online low-frequency EEG decoding of arm movements during a pursuit tr",
+"name": "Online closed-loop pursuit tracking (decoded cursor)",
+"classes": [
+"continuous target pursuit"
+],
+"cue": "continuously moving visual target",
+"timing": "continuous",
+"fb": "continuous",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/embc44109.2020.9175723"
+},
+{
+"id": "MOT-MI-014",
+"doi": "10.1016/j.cogbrainres.2005.08.014",
+"cit": "Neuper C, Scherer R, Reiner M, Pfurtscheller G. Imagery of motor actions: differential effects of kinesthetic and visual-motor mode of imagery in sing",
+"name": "Kinesthetic versus visual motor imagery",
+"classes": [
+"kinesthetic imagery",
+"visual imagery",
+"observation",
+"execution"
+],
+"cue": "visual cue; instruction on imagery mode per block",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JCOGBRAINRES200508014"
+},
+{
+"id": "PER-ODD-011",
+"doi": "10.1109/CJECE.2009.5443854",
+"cit": "Fazel-Rezai R, Abhari K. A region-based P300 speller for brain-computer interface. Canadian Journal of Electrical and Computer Engineering. 2009;34(3)",
+"name": "Region-based P300 speller",
+"classes": [
+"seven regions, then characters within the selected region"
+],
+"cue": "seven screen regions flashing in random order in two selection levels",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/CJECE.2009.5443854"
+},
+{
+"id": "MOT-PASS-001",
+"doi": "10.1016/j.neuroimage.2014.11.026",
+"cit": "Bourguignon M, Piitulainen H, De Tiege X, Jousmaki V, Hari R. Corticokinematic coherence mainly reflects movement-induced proprioceptive feedback. Neu",
+"name": "Passive movement / proprioceptive stimulation",
+"classes": [
+"passive rhythmic finger movement"
+],
+"cue": "none (movement imposed by experimenter or device)",
+"timing": "continuous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEUROIMAGE201411026"
+},
+{
+"id": "STA-DRV-001",
+"doi": "10.1109/TCSI.2005.857555",
+"cit": "Lin CT, Wu RC, Liang SF, Chao WH, Chen YJ, Jung TP. EEG-based drowsiness estimation for safety driving using independent component analysis. IEEE Tran",
+"name": "Simulated driving and sustained vigilance",
+"classes": [
+"alert (short response time)",
+"drowsy (long response time)"
+],
+"cue": "random lane-departure events in a driving simulator, corrected by steering",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/TCSI.2005.857555"
+},
+{
+"id": "PER-CVA-002",
+"doi": "10.1016/j.jneumeth.2009.01.016",
+"cit": "van Gerven M, Jensen O. Attention modulations of posterior alpha as a control signal for two-dimensional brain-computer interfaces. J Neurosci Methods",
+"name": "Covert-attention alpha lateralization BCI",
+"classes": [
+"attend left",
+"attend right"
+],
+"cue": "cue or instruction to attend covertly to one hemifield",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JJNEUMETH200901016"
+},
+{
+"id": "SSR-SSVEP-002",
+"doi": "10.1109/86.847819",
+"cit": "Middendorf M, McMillan G, Calhoun G, Jones KS. Brain-computer interfaces based on the steady-state visual-evoked response. IEEE Trans Rehabil Eng. 200",
+"name": "Frequency-coded multi-target SSVEP BCI",
+"classes": [
+"one target per flicker frequency"
+],
+"cue": "several targets flickering simultaneously at distinct frequencies",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1109",
+"url": "https://doi.org/10.1109/86.847819"
+},
+{
+"id": "PER-MMN-001",
+"doi": "10.1016/0001-6918(78)90006-9",
+"cit": "Naatanen, R., Gaillard, A. W. K., & Mantysalo, S. Early selective-attention effect on evoked potential reinterpreted. Acta Psychologica, 42(4), 313-32",
+"name": "Passive oddball (mismatch negativity)",
+"classes": [
+"standard tone",
+"deviant tone"
+],
+"cue": "tone sequence with infrequent deviants in one physical feature, sounds ignored",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/0001691878900069"
+},
+{
+"id": "PER-MMN-002",
+"doi": "10.1016/0301-0511(81)90043-0",
+"cit": "Lawson EA, Gaillard AWK. Mismatch negativity in a phonetic discrimination task. Biol Psychol. 1981;13:281-288.",
+"name": "Speech-sound (phoneme-contrast) MMN",
+"classes": [
+"standard speech sound",
+"deviant speech sound"
+],
+"cue": "syllables or vowels as standards and deviants, sounds ignored",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/0301051181900430"
+},
+{
+"id": "PER-MMN-003",
+"doi": "10.1016/j.clinph.2003.04.001",
+"cit": "Näätänen R, Pakarinen S, Rinne T, Takegata R. The mismatch negativity (MMN): towards the optimal paradigm. Clin Neurophysiol. 2004;115(1):140-144.",
+"name": "Multi-feature MMN paradigm (Optimum-1)",
+"classes": [
+"standard",
+"frequency deviant",
+"intensity deviant",
+"duration deviant",
+"location deviant",
+"gap deviant"
+],
+"cue": "one tone sequence with five deviant types, standards and deviants alternating",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JCLINPH200304001"
+},
+{
+"id": "PER-ODD-003",
+"doi": "10.1016/0013-4694(88)90149-6",
+"cit": "Farwell LA, Donchin E. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials. Electroencephalogr Clin ",
+"name": "P300 speller (row/column matrix)",
+"classes": [
+"36 characters of a 6 x 6 matrix"
+],
+"cue": "character matrix with random row and column flashes",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/0013469488901496"
+},
+{
+"id": "PER-ODD-005",
+"doi": "10.1016/j.clinph.2012.12.050",
+"cit": "Acqualagna L, Blankertz B. Gaze-independent BCI-spelling using rapid serial visual presentation (RSVP). Clin Neurophysiol. 2013;124(5):901-908.",
+"name": "RSVP speller (gaze-independent)",
+"classes": [
+"letters and symbols of the alphabet"
+],
+"cue": "rapid serial presentation of letters at fixation",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JCLINPH201212050"
+},
+{
+"id": "PER-ODD-006",
+"doi": "10.1016/j.clinph.2010.01.030",
+"cit": "Townsend G, LaPallo BK, Boulay CB, Krusienski DJ, Frye GE, Hauser CK, Schwartz NE, Vaughan TM, Wolpaw JR, Sellers EW. A novel P300-based brain-compute",
+"name": "P300 speller (checkerboard paradigm)",
+"classes": [
+"72 items of an 8 x 9 matrix"
+],
+"cue": "character matrix with flash groups drawn from a virtual checkerboard",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JCLINPH201001030"
+},
+{
+"id": "PER-ODD-007",
+"doi": "10.1016/j.jneumeth.2007.03.005",
+"cit": "Hoffmann U, Vesin J-M, Ebrahimi T, Diserens K. An efficient P300-based brain-computer interface for disabled subjects. J Neurosci Methods. 2008.",
+"name": "Single-item flashing P300 interface (six images)",
+"classes": [
+"television",
+"telephone",
+"lamp",
+"door",
+"window",
+"radio"
+],
+"cue": "six images each flashed individually in random order",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JJNEUMETH200703005"
+},
+{
+"id": "PER-TONIC-001",
+"doi": "10.1016/S0002-8703(36)90370-8",
+"cit": "Hines EA, Brown GE. The cold pressor test for measuring the reactibility of the blood pressure: data concerning 571 normal and hypertensive subjects. ",
+"name": "Cold pressor test (tonic cold pain)",
+"classes": [
+"tonic cold pain (ice water)",
+"baseline / warm-water control"
+],
+"cue": "experimenter instruction to immerse the hand",
+"timing": "block",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/S0002870336903708"
+},
+{
+"id": "SOC-NAME-001",
+"doi": "10.1016/0168-5597(95)00116-a",
+"cit": "Berlad I, Pratt H. P300 in response to subject's own name. Electroencephalogr Clin Neurophysiol 96:472-474. 1995.",
+"name": "Own-name paradigm",
+"classes": [
+"own name",
+"other names"
+],
+"cue": "spoken (or visual) first names, own name presented infrequently",
+"timing": "synchronous",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/016855979500116A"
+},
+{
+"id": "STA-CLAS-001",
+"doi": "10.1016/j.neuron.2013.03.006",
+"cit": "Ngo HVV, Martinetz T, Born J, Mölle M. Auditory closed-loop stimulation of the sleep slow oscillation enhances memory. Neuron 78(3):545-553. 2013.",
+"name": "Closed-loop auditory stimulation of sleep slow oscillations",
+"classes": [
+"stimulation night (sounds phase-locked to slow-oscillation up-states)",
+"sham night (no sounds)"
+],
+"cue": "brief pink-noise bursts triggered by online detection of slow-oscillation up-states",
+"timing": "continuous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEURON201303006"
+},
+{
+"id": "STA-EXER-001",
+"doi": "10.1016/j.neuroimage.2009.12.023",
+"cit": "Yanagisawa H, Dan I, Tsuzuki D, Kato M, Okamoto M, Kyutoku Y, Soya H. Acute moderate exercise elicits increased dorsolateral prefrontal activation and",
+"name": "Acute moderate cycling with pre/post Stroop and fNIRS",
+"classes": [
+"after exercise",
+"after rest"
+],
+"cue": "Stroop task blocks before and after cycling or seated rest",
+"timing": "block",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEUROIMAGE200912023"
+},
+{
+"id": "STA-NF-001",
+"doi": "10.1016/0013-4694(72)90028-4",
+"cit": "Sterman MB, Friar L. Suppression of seizures in an epileptic following sensorimotor EEG feedback training. Electroencephalography and Clinical Neuroph",
+"name": "EEG band-power neurofeedback",
+"classes": [
+"target EEG band-power change (e.g. SMR increase)"
+],
+"cue": "visual or auditory display or reward signal driven by the online band power",
+"timing": "continuous",
+"fb": "continuous",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/0013469472900284"
+},
+{
+"id": "STA-NF-002",
+"doi": "10.1016/S1053-8119(03)00145-9",
+"cit": "Weiskopf N, Veit R, Erb M, Mathiak K, Grodd W, Goebel R, Birbaumer N. Physiological self-regulation of regional brain activity using real-time functio",
+"name": "Haemodynamic regional neurofeedback (rtfMRI / fNIRS)",
+"classes": [
+"regulate target region",
+"rest baseline"
+],
+"cue": "feedback display (e.g. thermometer) updated each volume, with block instructions",
+"timing": "block",
+"fb": "continuous",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/S1053811903001459"
+},
+{
+"id": "STA-PROBE-001",
+"doi": "10.1016/0301-0511(95)05108-2",
+"cit": "Kramer AF, Trejo LJ, Humphrey D. Assessment of mental workload with task-irrelevant auditory probes. Biological Psychology. 1995;40(1-2):83-100.",
+"name": "Ignored auditory oddball probes during a primary task of varied difficulty",
+"classes": [
+"low workload",
+"high workload"
+],
+"cue": "task-irrelevant tones in an oddball sequence (frequent and rare pitch)",
+"timing": "block",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/0301051195051082"
+},
+{
+"id": "STA-PROBE-002",
+"doi": "10.1016/j.biopsycho.2007.10.014",
+"cit": "Allison BZ, Polich J. Workload assessment of computer gaming using a single-stimulus event-related potential paradigm. Biological Psychology. 2008;77(",
+"name": "Single-stimulus ignored probe tones during video-game play",
+"classes": [
+"view only",
+"easy",
+"medium",
+"hard"
+],
+"cue": "single infrequent 1000 Hz tone, ignored (or counted in later runs)",
+"timing": "block",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JBIOPSYCHO200710014"
+},
+{
+"id": "STA-REST-002",
+"doi": "10.1016/j.clinph.2007.07.028",
+"cit": "Barry RJ, Clarke AR, Johnstone SJ, Magee CA, Rushby JA. EEG differences between eyes-closed and eyes-open resting conditions. Clinical Neurophysiology",
+"name": "Alternating eyes-closed / eyes-open rest",
+"classes": [
+"eyes closed",
+"eyes open"
+],
+"cue": "verbal or auditory instruction to open or close the eyes",
+"timing": "block",
+"fb": "none",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JCLINPH200707028"
+},
+{
+"id": "STA-SCP-001",
+"doi": "10.1016/0013-4694(80)90265-5",
+"cit": "Elbert T, Rockstroh B, Lutzenberger W, Birbaumer N. Biofeedback of slow cortical potentials. I. Electroencephalography and Clinical Neurophysiology. 1",
+"name": "SCP self-regulation training (binary)",
+"classes": [
+"cortical negativity",
+"cortical positivity"
+],
+"cue": "trial-wise visual cue indicating the required polarity; the SCP is shown as a moving cursor or object",
+"timing": "synchronous",
+"fb": "continuous",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/0013469480902655"
+},
+{
+"id": "SSR-ASSR-002",
+"doi": "10.1016/j.jneumeth.2011.02.007",
+"cit": "Kim D-W, Hwang H-J, Lim J-H, Lee Y-H, Jung K-Y, Im C-H. Classification of selective attention to auditory stimuli: toward vision-free brain-computer i",
+"name": "ASSR-based auditory BCI (selective attention to two streams)",
+"classes": [
+"attend left stream",
+"attend right stream"
+],
+"cue": "two concurrent tone-burst trains from left and right loudspeakers at different rates",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JJNEUMETH201102007"
+},
+{
+"id": "SSR-CVEP-001",
+"doi": "10.1016/0745-7138(92)90045-7",
+"cit": "Sutter EE. The brain response interface: communication through visually-induced electrical brain responses. J Microcomput Appl. 1992;15(1):31-45.",
+"name": "Code-modulated VEP (c-VEP)",
+"classes": [
+"targets coded by circular shifts of one m-sequence"
+],
+"cue": "targets flickering by time-shifted versions of one binary m-sequence",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/0745713892900457"
+},
+{
+"id": "SSR-CVEP-003",
+"doi": "10.1016/j.neuroimage.2023.120446",
+"cit": "Cabrera Castillos K, Ladouce S, Darmet L, Dehais F. Burst c-VEP based BCI: optimizing stimulus design for enhanced classification with minimal calibra",
+"name": "Burst c-VEP",
+"classes": [
+"target 1",
+"target 2",
+"target 3",
+"target 4"
+],
+"cue": "four targets flickering with burst code sequences",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEUROIMAGE2023120446"
+},
+{
+"id": "SSR-SSVEP-007",
+"doi": "10.1016/j.neucom.2016.01.007",
+"cit": "Kalunga EK, Chevallier S, Barthélemy Q, Djouani K, Monacelli E, Hamam Y. Online SSVEP-based BCI using Riemannian geometry. Neurocomputing. 2016;191:55",
+"name": "Frequency-coded SSVEP with a no-control (rest) class",
+"classes": [
+"13 Hz",
+"17 Hz",
+"21 Hz",
+"rest (no control)"
+],
+"cue": "three flickering LEDs; auditory instruction of the target or rest",
+"timing": "synchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JNEUCOM201601007"
+},
+{
+"id": "STM-PHTMS-001",
+"doi": "10.1016/j.brs.2017.11.016",
+"cit": "Zrenner C, Desideri D, Belardinelli P, Ziemann U. Real-time EEG-defined excitability states determine efficacy of TMS-induced plasticity in human moto",
+"name": "EEG phase-triggered TMS",
+"classes": [
+"negative-peak triggered",
+"positive-peak triggered",
+"random phase"
+],
+"cue": "none",
+"timing": "asynchronous",
+"fb": "discrete",
+"host": "10.1016",
+"url": "https://www.sciencedirect.com/science/article/pii/JBRS201711016"
+}
+]

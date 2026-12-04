@@ -25,6 +25,10 @@ description:
 protocol:
   cue: three visually presented cue words; find a fourth word associated with each
   paradigm_timing: synchronous
+  classes:
+  - insight solution
+  - analytic solution
+  feedback: none
   distinguishing: 'Standard configuration (earliest published): find the word associated with three cue words (Mednick 1962, R0008); insight reports are an additional measure and get no separate number.'
 first_source:
   citation: Mednick S. The associative basis of the creative process. Psychological Review. 1962;69(3):220-232.
@@ -34,9 +38,7 @@ first_source:
   verified: false
 interop:
   bids_task: rat
-notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_remote_associates.html. Leads used: R0008; R0283; R0622.
-  first_source lead: R0008. Neural lead: R0283; review: R0622. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified.
-  Sprint 2 (D-057): protocol added; single configuration, no split. bibliography corrected (Crossref, 2026-10-05)'
+notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_remote_associates.html. Leads used: R0008; R0283; R0622. first_source lead: R0008. Neural lead: R0283; review: R0622. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography corrected (Crossref, 2026-10-05) Checklist (2026-12-03): protocol.classes filled from the description; trial outcome is classified by the participant''s insight report. Checklist (2026-12-03): protocol.feedback filled from the description; no feedback on the solution.'
 status: draft
 contributors:
 - curator_c

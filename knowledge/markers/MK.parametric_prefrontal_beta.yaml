@@ -1,0 +1,60 @@
+schema_version: '0.2'
+id: MK.parametric_prefrontal_beta
+name:
+  en: Parametric prefrontal beta during working-memory retention
+  zh: 工作记忆保持期的参数化前额 β
+aliases:
+- prefrontal beta WM code
+- parametric beta
+type: oscillatory
+recording_modality:
+- EEG
+- MEG
+signature:
+  frequency_hz: 20-25 Hz (beta)
+  polarity: power increases monotonically with the remembered stimulus magnitude
+  topography: right inferior frontal gyrus / prefrontal
+  window_ms: retention interval
+  electrodes:
+  - F8
+  - FC6
+  - F6
+  - FT8
+description:
+  en: Beta-band power over the inferior frontal gyrus during the retention interval of a vibrotactile frequency comparison
+    task that scales monotonically with the frequency held in working memory and predicts discrimination performance; replicated
+    with MEG.
+  zh: 在振动触觉频率比较任务的保持期内，额下回 β 频段功率随记忆中的频率单调变化并预测辨别成绩；MEG 研究已重复。
+generators:
+- region: BR.IFG
+  evidence: B
+  relation: source of the parametric beta modulation in the right inferior frontal gyrus
+  sources:
+  - &id001
+    citation: Spitzer B, Wacker E, Blankenburg F. Oscillatory correlates of vibrotactile frequency processing in human working
+      memory. Journal of Neuroscience. 2010;30(12):4496-4502.
+    doi: 10.1523/JNEUROSCI.6041-09.2010
+    year: 2010
+    verified: false
+  - &id002
+    citation: von Lautz AH, Herding J, Ludwig S, et al. Gamma and beta oscillations in human MEG encode the contents of vibrotactile
+      working memory. Frontiers in Human Neuroscience. 2017;11:576.
+    doi: 10.3389/fnhum.2017.00576
+    year: 2017
+    verified: false
+  note: 'method: EEG and MEG source analysis, two studies from related groups'
+indexes:
+- construct: CN.working_memory
+  evidence: B
+  relation: power encodes the content (frequency) of the remembered stimulus
+  sources:
+  - *id001
+  - *id002
+  note: parametric design; replication across modalities
+notes: 'Sprint 10 (2026-12-04, maintainer): new marker approved under D-089 from a sprint 7 request. Signature values are
+  typical values from the cited studies. Every DOI checked against its OpenAlex or Crossref record (curation/work/sprint10/markers/sources.csv);
+  verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-04) given in signature where
+  applicable.'
+status: draft
+contributors:
+- maintainer

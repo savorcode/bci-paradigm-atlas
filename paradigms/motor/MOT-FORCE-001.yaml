@@ -33,6 +33,7 @@ protocol:
   - sustained isometric contraction
   cue: instruction to hold a steady contraction
   paradigm_timing: block
+  feedback: continuous
   distinguishing: >-
     Standard configuration (earliest published): maintained isometric contraction with simultaneous EEG/MEG and EMG for
     corticomuscular coherence (R1050). Feedback mode (force display or none) to be checked against the original. No sibling
@@ -49,7 +50,9 @@ interop:
   bids_task: isometricforce
 notes: >-
   Leads: R0762, R0881, R0952, R1050. Memory leads in task sheet: R1050 believed Conway et al. 1995 J Physiol; R0881 believed
-  Salenius et al. 1997 J Neurophysiol (unverified). bibliography corrected (OpenAlex, 2026-10-05)
+  Salenius et al. 1997 J Neurophysiol (unverified). bibliography corrected (OpenAlex, 2026-10-05) Checklist (2026-12-03):
+  protocol.feedback filled from the description; visual force target with continuous display of the produced force
+  (force-tracking configuration).
 status: draft
 contributors:
 - curator_b

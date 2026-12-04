@@ -40,15 +40,14 @@ protocol:
   feedback: discrete
   distinguishing: 'Standard configuration (earliest published lead): 4 cues map to action (go/no-go) x outcome valence (win/avoid loss), learned from probabilistic feedback (S_GUITARTMASIP_GNG). Only configuration in this package.'
 first_source:
-  citation: 'Go and no-go learning in reward and punishment: Interactions between affect and effect.'
+  citation: 'Guitart-Masip M, Huys QJM, Fuentemilla L, Dayan P, Duzel E, Dolan RJ. Go and no-go learning in reward and punishment:
+    interactions between affect and effect. NeuroImage. 2012;62(1):154-166.'
+  doi: 10.1016/j.neuroimage.2012.04.024
+  year: 2012
   verified: false
 interop:
   bids_task: ogng
-notes: 'Leads used: S_GUITARTMASIP_GNG (search: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3387384/); S_CAVANAGH2013 (search:
-  https://ski.clps.brown.edu/papers/CavanaghPVLV_JN.pdf). first_source lead: S_GUITARTMASIP_GNG. First-source lead seen only
-  as title + PMC URL (authors/year not shown; from memory: Guitart-Masip et al. 2012, unconfirmed). EEG lead: S_CAVANAGH2013
-  (midfrontal theta). Distinct from CTL-GNG-001: responses are learned from valenced outcomes rather than instructed. Pass
-  1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split.'
+notes: 'Leads used: S_GUITARTMASIP_GNG (search: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3387384/); S_CAVANAGH2013 (search: https://ski.clps.brown.edu/papers/CavanaghPVLV_JN.pdf). first_source lead: S_GUITARTMASIP_GNG. First-source lead seen only as title + PMC URL (authors/year not shown; from memory: Guitart-Masip et al. 2012, unconfirmed). EEG lead: S_CAVANAGH2013 (midfrontal theta). Distinct from CTL-GNG-001: responses are learned from valenced outcomes rather than instructed. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography corrected (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_c

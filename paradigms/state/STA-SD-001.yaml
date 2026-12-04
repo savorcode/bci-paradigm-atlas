@@ -99,16 +99,7 @@ datasets:
   note: 'Stockholm Sleepy Brain Study: sleep deprivation vs normal sleep'
 interop:
   bids_task: rest
-notes: 'Sources: Patrick & Gilbert 1896 (first_source; commonly cited as the first experimental study of sleep loss; content
-  not checked, no abstract in the Crossref or OpenAlex records); Borbély et al. 1981 (recovery-sleep EEG; basis of MK.slow_wave);
-  Cajochen et al. 1995 (waking EEG theta/alpha increase; basis of MK.theta_drowsiness; abstract via the OpenAlex API). Bibliographic
-  data from the Crossref API, except Cajochen 1995 (OpenAlex). Dataset: Xiang et al. 2024 (Crossref API record; eyes-open
-  resting EEG in a sleep-deprivation session and a normal-sleep session, with PVT, PANAS and Stanford Sleepiness Scale);
-  the OpenNeuro accession is taken from the article''s data citation, 71 subjects confirmed by the EEGDash listing of ds004902.
-  The number of hours awake in that dataset was not available from the records. The same dataset is listed without URL
-  under STA-REST-001; the maintainer may keep it there as well. Partial sleep restriction (several nights of shortened
-  sleep) changes the condition set and would be a separate serial number (criterion 1); no source retrieved yet. Related:
-  STA-PVT (vigilance test used as the outcome measure), STA-SLP (sleep staging), STA-DRV. [curator_e sprint 6, 2026-10-16]'
+notes: 'Sources: Patrick & Gilbert 1896 (first_source; commonly cited as the first experimental study of sleep loss; content not checked, no abstract in the Crossref or OpenAlex records); Borbély et al. 1981 (recovery-sleep EEG; basis of MK.slow_wave); Cajochen et al. 1995 (waking EEG theta/alpha increase; basis of MK.theta_drowsiness; abstract via the OpenAlex API). Bibliographic data from the Crossref API, except Cajochen 1995 (OpenAlex). Dataset: Xiang et al. 2024 (Crossref API record; eyes-open resting EEG in a sleep-deprivation session and a normal-sleep session, with PVT, PANAS and Stanford Sleepiness Scale); the OpenNeuro accession is taken from the article''s data citation, 71 subjects confirmed by the EEGDash listing of ds004902. The number of hours awake in that dataset was not available from the records. The same dataset is listed without URL under STA-REST-001; the maintainer may keep it there as well. Partial sleep restriction (several nights of shortened sleep) changes the condition set and would be a separate serial number (criterion 1); no source retrieved yet. Related: STA-PVT (vigilance test used as the outcome measure), STA-SLP (sleep staging), STA-DRV. [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_e

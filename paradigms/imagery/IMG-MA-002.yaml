@@ -26,6 +26,12 @@ description:
   zh: 被试（此处为脑卒中或脊髓损伤的终端用户）每个试次按提示完成 5 种心理任务之一（其中包括心算），不给反馈，依据脑电对任务分类。心算是若干非运动与运动心理任务中的一类。
 protocol:
   n_classes: 5
+  classes:
+  - word association
+  - mental subtraction
+  - spatial navigation
+  - right-hand motor imagery
+  - foot motor imagery
   cue: visual cue
   paradigm_timing: synchronous
   feedback: none
@@ -38,7 +44,7 @@ first_source:
     brain-computer interface performance in end-users with disability. PLoS ONE. 2015;10(5):e0123727.
   doi: 10.1371/journal.pone.0123727
   year: 2015
-  verified: false
+  verified: true
 datasets:
 - name: BNCI2015_004 (MOABB)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2015_004.html
@@ -49,10 +55,14 @@ notes: >-
   Lead: WF-B2-12 [=R1301] (MOABB BNCI2015_004 page). The two MOABB pages disagree on the class list: the dataset page lists
   'mental multiplication, mental letter composing, mental rotation, mental counting, and a baseline task', the summary table
   'math, letter, rotation, ...' (truncated) - the class list is therefore left out until the paper is checked. If the set
-  equals the Keirn & Aunon tasks (R0842), see the note in IMG-MA-001 on swapping roles. D-063 ruling (maintainer, 2026-10-05):
-  no swap with -001; this ID means the multi-class mental-task set. Its content (class list from Scherer et al. 2015, R1301;
-  whether Keirn & Aunon 1990, R0842, used the same five tasks) is to be verified in sprint 3; R0842 stays the class-origin
-  candidate only. bibliography corrected (Crossref, 2026-10-05)
-status: draft
+  equals the Keirn & Aunon tasks (R0842), see the note in IMG-MA-001 on swapping roles. D-063 ruling (maintainer,
+  2026-10-05): no swap with -001; this ID means the multi-class mental-task set. Its content (class list from Scherer et al.
+  2015, R1301; whether Keirn & Aunon 1990, R0842, used the same five tasks) is to be verified in sprint 3; R0842 stays the
+  class-origin candidate only. bibliography corrected (Crossref, 2026-10-05) Content check (2026-12-03): the five tasks
+  filled from Scherer et al. 2015, Methods (D-068 item 1 closed). content verified (publisher, 2026-12-03). Status reviewed
+  (2026-12-04): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

@@ -77,12 +77,7 @@ variants:
     cue set reduced to two hemifields.
 interop:
   bids_task: partialreport
-notes: 'Sperling 1960 (Crossref). Array size, tone cue, whole-report and partial-report figures and the ~300 ms decay are
-  taken from a secondary description of the 1960 experiments found by web search (Phillips, ''Perception and iconic memory'');
-  the full monograph was not seen. Ruff et al. 2007 (OpenAlex record lists the authors in a different order; published order
-  used) supports both markers: postcue readout and precued attention modulated contralateral lateral occipital cortex and
-  engaged a common frontoparietal network. The Ruff configuration (two cue classes) may deserve its own serial number (criterion
-  1); kept as a variant pending maintainer decision. No public dataset verified. [curator_d sprint 6, 2026-10-16]'
+notes: 'Sperling 1960 (Crossref). Array size, tone cue, whole-report and partial-report figures and the ~300 ms decay are taken from a secondary description of the 1960 experiments found by web search (Phillips, ''Perception and iconic memory''); the full monograph was not seen. Ruff et al. 2007 (OpenAlex record lists the authors in a different order; published order used) supports both markers: postcue readout and precued attention modulated contralateral lateral occipital cortex and engaged a common frontoparietal network. The Ruff configuration (two cue classes) may deserve its own serial number (criterion 1); kept as a variant pending maintainer decision. No public dataset verified. [curator_d sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_d
