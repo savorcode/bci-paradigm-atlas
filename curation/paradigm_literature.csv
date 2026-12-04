@@ -1877,3 +1877,9 @@ CTL-FLK-002,R2019,first_source,openalex_s10
 ERR-AAF-001,R2020,first_source,openalex_s10
 ERR-ERRP-003,R2021,first_source,openalex_s10
 ERR-GAM-002,R2022,first_source_candidate,openalex_s10
+ERR-ERRP-004,R2023,first_source,openalex_s10
+MOT-GRASP-003,R2024,first_source,openalex_s10
+PER-ODD-008,R2025,first_source,openalex_s10
+SSR-SSSEP-002,R1732,first_source,openalex_s10
+MOT-MRCP-002,R2026,first_source,openalex_s10
+MOT-MRCP-003,R2027,first_source,openalex_s10

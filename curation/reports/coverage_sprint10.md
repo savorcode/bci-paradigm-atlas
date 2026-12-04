@@ -16,7 +16,7 @@
 | 变体 | 43 |
 | first_source 为 TBD 的范式 | 4（0.7%） |
 | 出处已核实（verified: true）的 first_source | 18 |
-| status: reviewed 的范式 | 0 |
+| status: reviewed 的范式 | 18 |
 | 未被任何范式使用的标记物 | 1 |
 
 ## 2. 分布

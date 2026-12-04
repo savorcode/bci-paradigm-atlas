@@ -106,7 +106,10 @@ notes: >-
   s, two sessions, 60 trials per class per session). This matches the class list given in the D-057 example for MOT-MI-003
   (elbow flexion/extension, forearm supination/pronation, hand open/close); the '11 classes' in that example correspond to a
   different dataset, Jeong et al. 2020, which is filed as MOT-MI-011. Low-frequency marker per the title of the source.
-  bibliography confirmed (OpenAlex, 2026-10-05) content verified (publisher, 2026-12-03).
-status: draft
+  bibliography confirmed (OpenAlex, 2026-10-05) content verified (publisher, 2026-12-03). Status reviewed (2026-12-04):
+  content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

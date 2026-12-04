@@ -1,6 +1,6 @@
 # 逐条核对清单报告 / Review checklist report
 
-具体范式 602 个（其中 BCI 用过 149 个）；发现 602 条，涉及 467 个条目。
+具体范式 602 个（其中 BCI 用过 149 个）；发现 600 条，涉及 466 个条目。
 
 | 项 | 内容 | 发现数 | 涉及条目 |
 |---|---|---|---|
@@ -8,7 +8,7 @@
 | 2 | 范式类存在（兄弟可区分见 check_siblings） | 0 | 0 |
 | 3 | 模态与 BCI 类别完整 | 0 | 0 |
 | 4 | protocol 六字段与英文 distinguishing | 0 | 0 |
-| 5 | 出处：书目核实短语、DOI、内容核实（BCI 条目） | 173 | 145 |
+| 5 | 出处：书目核实短语、DOI、内容核实（BCI 条目） | 171 | 143 |
 | 6 | 数据集（含被试数与 URL） | 400 | 394 |
 | 7 | 标记物非空且有知识层关联 | 29 | 29 |
 | 8 | notes 非空 | 0 | 0 |
@@ -17,8 +17,9 @@
 
 | 项 | 发现 | 条目数 |
 |---|---|---|
-| 5 | BCI paradigm: content check blocked | 121 |
-| 5 | BCI paradigm: content check fail_disputed | 12 |
+| 5 | BCI paradigm: content check blocked | 119 |
+| 5 | BCI paradigm: content check fail_disputed | 6 |
+| 5 | BCI paradigm: content check fail_disputed,blocked | 6 |
 | 5 | first_source TBD | 4 |
 | 5 | first_source has no doi/pmid/arxiv/url | 19 |
 | 5 | no bibliography-check phrase in notes | 17 |
@@ -136,7 +137,7 @@
 | ERR-ERRP-002 | 5 | BCI paradigm: content check blocked |
 | ERR-ERRP-003 | 5 | BCI paradigm: content check blocked |
 | ERR-ERRP-003 | 6 | no dataset with subjects |
-| ERR-ERRP-004 | 5 | BCI paradigm: content check fail_disputed |
+| ERR-ERRP-004 | 5 | BCI paradigm: content check fail_disputed,blocked |
 | ERR-EYEBL-001 | 6 | no dataset |
 | ERR-GAM-001 | 6 | no dataset |
 | ERR-GAM-002 | 5 | first_source has no doi/pmid/arxiv/url |
@@ -303,7 +304,7 @@
 | MOT-GRASP-001 | 5 | BCI paradigm: content check blocked |
 | MOT-GRASP-002 | 5 | BCI paradigm: content check blocked |
 | MOT-GRASP-002 | 6 | no dataset |
-| MOT-GRASP-003 | 5 | BCI paradigm: content check fail_disputed |
+| MOT-GRASP-003 | 5 | BCI paradigm: content check fail_disputed,blocked |
 | MOT-GRASP-004 | 5 | BCI paradigm: content check fail_disputed |
 | MOT-GRASP-004 | 6 | no dataset with subjects |
 | MOT-GRASP-004 | 6 | no dataset with url |
@@ -337,9 +338,9 @@
 | MOT-MIRR-001 | 6 | no dataset |
 | MOT-MRCP-001 | 5 | BCI paradigm: content check blocked |
 | MOT-MRCP-001 | 6 | no dataset |
-| MOT-MRCP-002 | 5 | BCI paradigm: content check fail_disputed |
+| MOT-MRCP-002 | 5 | BCI paradigm: content check fail_disputed,blocked |
 | MOT-MRCP-002 | 6 | no dataset |
-| MOT-MRCP-003 | 5 | BCI paradigm: content check fail_disputed |
+| MOT-MRCP-003 | 5 | BCI paradigm: content check fail_disputed,blocked |
 | MOT-MRCP-003 | 6 | no dataset |
 | MOT-MVF-001 | 6 | no dataset |
 | MOT-OBS-001 | 5 | BCI paradigm: content check blocked |
@@ -443,7 +444,7 @@
 | PER-ODD-006 | 5 | BCI paradigm: content check blocked |
 | PER-ODD-006 | 6 | no dataset |
 | PER-ODD-007 | 5 | BCI paradigm: content check blocked |
-| PER-ODD-008 | 5 | BCI paradigm: content check fail_disputed |
+| PER-ODD-008 | 5 | BCI paradigm: content check fail_disputed,blocked |
 | PER-ODD-009 | 6 | no dataset |
 | PER-ODD-010 | 5 | BCI paradigm: content check blocked |
 | PER-ODD-010 | 6 | no dataset |
@@ -579,7 +580,6 @@
 | SSR-BEAT-001 | 7 | marker MK.SSEP_beat has no generator or construct link |
 | SSR-BINB-001 | 6 | no dataset |
 | SSR-CVEP-001 | 5 | BCI paradigm: content check blocked |
-| SSR-CVEP-002 | 5 | BCI paradigm: content check blocked |
 | SSR-CVEP-003 | 5 | BCI paradigm: content check blocked |
 | SSR-FFR-001 | 6 | no dataset |
 | SSR-FPAS-001 | 5 | first_source has no doi/pmid/arxiv/url |
@@ -591,11 +591,10 @@
 | SSR-NSSEP-001 | 6 | no dataset |
 | SSR-NSSEP-001 | 7 | marker MK.SSEP_nociceptive has no generator or construct link |
 | SSR-RVS-001 | 6 | no dataset |
-| SSR-SSMVEP-001 | 5 | BCI paradigm: content check blocked |
 | SSR-SSMVEP-001 | 6 | no dataset |
 | SSR-SSMVEP-001 | 7 | marker MK.SSMVEP has no generator or construct link |
 | SSR-SSSEP-001 | 6 | no dataset |
-| SSR-SSSEP-002 | 5 | BCI paradigm: content check fail_disputed |
+| SSR-SSSEP-002 | 5 | BCI paradigm: content check fail_disputed,blocked |
 | SSR-SSSEP-002 | 6 | no dataset |
 | SSR-SSVEP-001 | 6 | no dataset |
 | SSR-SSVEP-002 | 5 | BCI paradigm: content check blocked |

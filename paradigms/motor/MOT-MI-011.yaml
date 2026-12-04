@@ -71,7 +71,10 @@ notes: >-
   motor imagery, 82,500 trials; the 11 tasks are not enumerated on that page). The class list must be added from the paper
   before merge; the cue type is assumed visual (check). This is the '11 classes' dataset of the D-057 example. bibliography
   confirmed (OpenAlex, 2026-10-05) content verified (publisher, 2026-12-04). Content check (2026-12-04): the eleven class
-  names filled from the first source (D-067 item 3 closed).
-status: draft
+  names filled from the first source (D-067 item 3 closed). Status reviewed (2026-12-04): content check passed and approved
+  by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

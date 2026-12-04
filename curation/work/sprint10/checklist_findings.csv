@@ -104,7 +104,7 @@ ERR-ERRP-001,6,no dataset
 ERR-ERRP-002,5,BCI paradigm: content check blocked
 ERR-ERRP-003,5,BCI paradigm: content check blocked
 ERR-ERRP-003,6,no dataset with subjects
-ERR-ERRP-004,5,BCI paradigm: content check fail_disputed
+ERR-ERRP-004,5,"BCI paradigm: content check fail_disputed,blocked"
 ERR-EYEBL-001,6,no dataset
 ERR-GAM-001,6,no dataset
 ERR-GAM-002,5,first_source has no doi/pmid/arxiv/url
@@ -271,7 +271,7 @@ MOT-FORCE-001,7,marker MK.corticomuscular_coherence has no generator or construc
 MOT-GRASP-001,5,BCI paradigm: content check blocked
 MOT-GRASP-002,5,BCI paradigm: content check blocked
 MOT-GRASP-002,6,no dataset
-MOT-GRASP-003,5,BCI paradigm: content check fail_disputed
+MOT-GRASP-003,5,"BCI paradigm: content check fail_disputed,blocked"
 MOT-GRASP-004,5,BCI paradigm: content check fail_disputed
 MOT-GRASP-004,6,no dataset with subjects
 MOT-GRASP-004,6,no dataset with url
@@ -305,9 +305,9 @@ MOT-MI-014,5,BCI paradigm: content check blocked
 MOT-MIRR-001,6,no dataset
 MOT-MRCP-001,5,BCI paradigm: content check blocked
 MOT-MRCP-001,6,no dataset
-MOT-MRCP-002,5,BCI paradigm: content check fail_disputed
+MOT-MRCP-002,5,"BCI paradigm: content check fail_disputed,blocked"
 MOT-MRCP-002,6,no dataset
-MOT-MRCP-003,5,BCI paradigm: content check fail_disputed
+MOT-MRCP-003,5,"BCI paradigm: content check fail_disputed,blocked"
 MOT-MRCP-003,6,no dataset
 MOT-MVF-001,6,no dataset
 MOT-OBS-001,5,BCI paradigm: content check blocked
@@ -411,7 +411,7 @@ PER-ODD-005,5,BCI paradigm: content check blocked
 PER-ODD-006,5,BCI paradigm: content check blocked
 PER-ODD-006,6,no dataset
 PER-ODD-007,5,BCI paradigm: content check blocked
-PER-ODD-008,5,BCI paradigm: content check fail_disputed
+PER-ODD-008,5,"BCI paradigm: content check fail_disputed,blocked"
 PER-ODD-009,6,no dataset
 PER-ODD-010,5,BCI paradigm: content check blocked
 PER-ODD-010,6,no dataset
@@ -547,7 +547,6 @@ SSR-ASSR-003,6,no dataset
 SSR-BEAT-001,7,marker MK.SSEP_beat has no generator or construct link
 SSR-BINB-001,6,no dataset
 SSR-CVEP-001,5,BCI paradigm: content check blocked
-SSR-CVEP-002,5,BCI paradigm: content check blocked
 SSR-CVEP-003,5,BCI paradigm: content check blocked
 SSR-FFR-001,6,no dataset
 SSR-FPAS-001,5,first_source has no doi/pmid/arxiv/url
@@ -559,11 +558,10 @@ SSR-IM-001,7,marker MK.intermodulation has no generator or construct link
 SSR-NSSEP-001,6,no dataset
 SSR-NSSEP-001,7,marker MK.SSEP_nociceptive has no generator or construct link
 SSR-RVS-001,6,no dataset
-SSR-SSMVEP-001,5,BCI paradigm: content check blocked
 SSR-SSMVEP-001,6,no dataset
 SSR-SSMVEP-001,7,marker MK.SSMVEP has no generator or construct link
 SSR-SSSEP-001,6,no dataset
-SSR-SSSEP-002,5,BCI paradigm: content check fail_disputed
+SSR-SSSEP-002,5,"BCI paradigm: content check fail_disputed,blocked"
 SSR-SSSEP-002,6,no dataset
 SSR-SSVEP-001,6,no dataset
 SSR-SSVEP-002,5,BCI paradigm: content check blocked

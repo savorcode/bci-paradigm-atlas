@@ -38,8 +38,10 @@ first_source:
   verified: true
 interop:
   bids_task: ssmvep
-notes: 'Leads used: R0556, R1089. D-013: kept separate from SSR-SSVEP-001 with its own marker MK.SSMVEP. [curator_a sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete paradigm identified for this class in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (publisher, 2026-12-04).'
-status: draft
+notes: 'Leads used: R0556, R1089. D-013: kept separate from SSR-SSVEP-001 with its own marker MK.SSMVEP. [curator_a sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete paradigm identified for this class in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (publisher, 2026-12-04). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_a
 - curator_e
+reviewed_by:
+- lead

@@ -55,7 +55,9 @@ notes: >-
   Lead: WF-B2-10 [=R1294] (MOABB BNCI2019_001 page: 10 participants with cervical SCI, attempted movements, five classes,
   visual cue, 'movement icon displayed when movement detected' in the online paradigm). Offline sessions without feedback
   are part of the same dataset (parameter). bibliography corrected (Crossref, 2026-10-05) content verified (publisher,
-  2026-12-03).
-status: draft
+  2026-12-03). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

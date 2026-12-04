@@ -36,11 +36,11 @@ protocol:
     Criterion 4 vs MOT-MRCP-001: online detection of each self-paced MRCP triggers peripheral nerve stimulation (discrete,
     closed loop) instead of offline averaging; criterion 1 also differs (idle class).
 first_source:
-  citation: >-
-    Jochumsen M, Navid MS, Nedergaard RW, Signal N, Rashid MU, Hassan A, Haavik H, Taylor D, Niazi IK. Self-paced online vs.
-    cue-based offline brain-computer interfaces for inducing neural plasticity. Brain Sciences 9(6):127. 2019.
-  doi: 10.3390/brainsci9060127
-  year: 2019
+  citation: Niazi IK, Mrachacz-Kersting N, Jiang N, Dremstrup K, Farina D. Peripheral electrical stimulation triggered by
+    self-paced detection of motor intention enhances motor evoked potentials. IEEE Transactions on Neural Systems and Rehabilitation
+    Engineering. 2012;20(4):595-604.
+  doi: 10.1109/TNSRE.2012.2194309
+  year: 2012
   verified: false
 interop:
   bids_task: mrcp
@@ -48,7 +48,10 @@ notes: >-
   Leads: WS-B2-04 [=R1298], WF-B2-19 (self-paced paradigm 'based on earlier protocols from Niazi et al. [14]'; about 75%
   true positives, about 1 false positive per minute). Origin (Niazi et al.) not read; first_source is the paper seen.
   bibliography confirmed (Crossref, 2026-10-05) content disputed (2026-12-03): earlier source candidate found, see
-  content_check.csv.
+  content_check.csv. first_source replaced (2026-12-04): Jochumsen M, Navid MS, Nedergaard RW, Signal N, Rashid MU, Hassan
+  A, Haavik H, Taylor D, Niazi IK 2019 (doi 10.3390/brainsci9060127) -> Niazi IK, Mrachacz-Kersting N, Jiang N, Dremstrup K,
+  Farina D 2012 (doi 10.1109/TNSRE.2012.2194309); the earlier paper describes the same configuration (D-090 in-place source
+  upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04).
 status: draft
 contributors:
 - curator_b

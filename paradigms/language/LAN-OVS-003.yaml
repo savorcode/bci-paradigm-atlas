@@ -57,7 +57,9 @@ variants:
     verified: false
   note: Same task configuration with additional synthesised-speech and facial-avatar outputs; kept as a variant (output channel,
     not a numbering criterion). Lead R0838. bibliography corrected (OpenAlex, 2026-10-05).
-notes: 'New configuration (sprint 2). Leads: R0839 (A high-performance speech neuroprosthesis; intracortical), R0838 (speech decoding and avatar control; ECoG), R0850 (systematic review). Both leads are title and PMID only; which was published first has to be checked. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 1;4. bibliography corrected (OpenAlex, 2026-10-05) content verified (publisher, 2026-12-03).'
-status: draft
+notes: 'New configuration (sprint 2). Leads: R0839 (A high-performance speech neuroprosthesis; intracortical), R0838 (speech decoding and avatar control; ECoG), R0850 (systematic review). Both leads are title and PMID only; which was published first has to be checked. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 1;4. bibliography corrected (OpenAlex, 2026-10-05) content verified (publisher, 2026-12-03). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_d
+reviewed_by:
+- lead

@@ -62,7 +62,9 @@ first_source:
   verified: true
 interop:
   bids_task: inattentionaldeafness
-notes: '[curator_a sprint 7, 2026-10-17] Second concrete paradigm of PER-IDEAF, the passive-BCI configuration. Protocol read from the open-access full text of Giraudet et al. 2015: 15 analysed participants (16 recruited); a rare visual alarm (p = 0.1, 150 ms red circle) was also included and never coincided with a deviant tone; N100 at Fz did not change with load, whereas the P300 at Pz fell from about 6.1 microvolts (control) to 1.6 (low load) and -0.8 (high load); the miss rate correlated with P300 amplitude under low load (r = -0.79). The inter-stimulus interval is not specified in the article. The review by Alimardani & Hiraki 2020 (Front Robot AI) lists inattentional deafness among passive-BCI targets. bibliography confirmed (Crossref, 2026-10-17) content verified (publisher, 2026-12-03).'
-status: draft
+notes: '[curator_a sprint 7, 2026-10-17] Second concrete paradigm of PER-IDEAF, the passive-BCI configuration. Protocol read from the open-access full text of Giraudet et al. 2015: 15 analysed participants (16 recruited); a rare visual alarm (p = 0.1, 150 ms red circle) was also included and never coincided with a deviant tone; N100 at Fz did not change with load, whereas the P300 at Pz fell from about 6.1 microvolts (control) to 1.6 (low load) and -0.8 (high load); the miss rate correlated with P300 amplitude under low load (r = -0.79). The inter-stimulus interval is not specified in the article. The review by Alimardani & Hiraki 2020 (Front Robot AI) lists inattentional deafness among passive-BCI targets. bibliography confirmed (Crossref, 2026-10-17) content verified (publisher, 2026-12-03). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_a
+reviewed_by:
+- lead

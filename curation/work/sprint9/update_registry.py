@@ -70,6 +70,9 @@ for r in cp:
     d = concrete.get(r["id"])
     if d is not None:
         r["datasets"] = "; ".join((x.get("name") if isinstance(x, dict) else str(x)) for x in d.get("datasets") or [])
+        r["status"] = d.get("status", r.get("status", ""))
+        if "first_source_status" in r:
+            r["first_source_status"] = "verified" if (d.get("first_source") or {}).get("verified") else ("TBD" if "TBD" in str((d.get("first_source") or {}).get("citation", "")) else "unverified")
 write(cp_path, list(cp[0].keys()), cp)
 
 # 3. marker registries

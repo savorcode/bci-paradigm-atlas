@@ -36,14 +36,14 @@ protocol:
   feedback: discrete
   distinguishing: 'Criteria 1;2: concurrent bilateral vibration at different frequencies, the condition being attend left/right; -001 is passive stimulation at a single site.'
 first_source:
-  citation: Ahn S, Kim K, Jun SC. Steady-state somatosensory evoked potential for brain-computer interface-present and future.
-    Front Hum Neurosci. 2016;9:716.
-  doi: 10.3389/fnhum.2015.00716
-  year: 2016
+  citation: 'Müller-Putz GR, Scherer R, Neuper C, Pfurtscheller G. Steady-state somatosensory evoked potentials: suitable
+    brain signals for brain-computer interfaces? IEEE Transactions on Neural Systems and Rehabilitation Engineering. 2006;14(1):30-37.'
+  doi: 10.1109/TNSRE.2005.863842
+  year: 2006
   verified: false
 interop:
   bids_task: sssep
-notes: 'Former variant of SSR-SSSEP-001 (D-012), split under D-057. first_source is the BCI review R1048 (doi 10.3389/fnhum.2015.00716), not an origin paper; the first attend-left/right SSSEP BCI is to be located (D-032). Lead R1049 (NCSU project page). Feedback mode set to discrete following the review''s description of online SSSEP BCIs; to be checked. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). content disputed (2026-12-03): earlier source candidate found, see content_check.csv.'
+notes: 'Former variant of SSR-SSSEP-001 (D-012), split under D-057. first_source is the BCI review R1048 (doi 10.3389/fnhum.2015.00716), not an origin paper; the first attend-left/right SSSEP BCI is to be located (D-032). Lead R1049 (NCSU project page). Feedback mode set to discrete following the review''s description of online SSSEP BCIs; to be checked. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). content disputed (2026-12-03): earlier source candidate found, see content_check.csv. first_source replaced (2026-12-04): Ahn S, Kim K, Jun SC 2016 (doi 10.3389/fnhum.2015.00716) -> Müller-Putz GR, Scherer R, Neuper C, Pfurtscheller G 2006 (doi 10.1109/TNSRE.2005.863842); the earlier paper describes the same configuration (D-090 in-place source upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04).'
 status: draft
 contributors:
 - curator_a

@@ -1,26 +1,26 @@
 # 出处书目核实汇总 / Bibliographic verification summary
 
-来源：`curation/verification/sources_check.csv`（865 行）；图谱：603 个具体范式、387 个范式类。
+来源：`curation/verification/sources_check.csv`（871 行）；图谱：603 个具体范式、387 个范式类。
 
 ## 1. 各包按 check_status 计数
 
 | 包 | confirmed | corrected | tbd_resolved | tbd_open | not_found | mismatch | 合计 |
 |---|---|---|---|---|---|---|---|
-| A | 117 | 30 | 57 | 4 | 5 | 0 | 213 |
-| B | 51 | 86 | 5 | 0 | 6 | 0 | 148 |
+| A | 117 | 32 | 57 | 4 | 5 | 0 | 215 |
+| B | 51 | 89 | 5 | 0 | 6 | 0 | 151 |
 | C | 35 | 107 | 6 | 9 | 15 | 0 | 172 |
 | D | 45 | 96 | 21 | 4 | 3 | 0 | 169 |
-| E | 74 | 78 | 5 | 0 | 6 | 0 | 163 |
-| 合计 | 322 | 397 | 94 | 17 | 35 | 0 | 865 |
+| E | 74 | 79 | 5 | 0 | 6 | 0 | 164 |
+| 合计 | 322 | 403 | 94 | 17 | 35 | 0 | 871 |
 
 ## 2. 各包按实体类型与 check_status 计数
 
 | 包 | 实体类型 | confirmed | corrected | tbd_resolved | tbd_open | not_found | mismatch | 合计 |
 |---|---|---|---|---|---|---|---|---|
-| A | concrete | 97 | 17 | 31 | 2 | 3 | 0 | 150 |
+| A | concrete | 97 | 19 | 31 | 2 | 3 | 0 | 152 |
 | A | variant | 1 | 2 | 0 | 0 | 0 | 0 | 3 |
 | A | class | 19 | 11 | 26 | 2 | 2 | 0 | 60 |
-| B | concrete | 36 | 55 | 5 | 0 | 3 | 0 | 99 |
+| B | concrete | 36 | 58 | 5 | 0 | 3 | 0 | 102 |
 | B | class | 15 | 31 | 0 | 0 | 3 | 0 | 49 |
 | C | concrete | 31 | 59 | 5 | 8 | 9 | 0 | 112 |
 | C | variant | 0 | 2 | 0 | 0 | 0 | 0 | 2 |
@@ -28,10 +28,10 @@
 | D | concrete | 38 | 57 | 15 | 2 | 2 | 0 | 114 |
 | D | variant | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
 | D | class | 7 | 38 | 6 | 2 | 1 | 0 | 54 |
-| E | concrete | 53 | 43 | 4 | 0 | 4 | 0 | 104 |
+| E | concrete | 53 | 44 | 4 | 0 | 4 | 0 | 105 |
 | E | variant | 0 | 5 | 0 | 0 | 0 | 0 | 5 |
 | E | class | 21 | 30 | 1 | 0 | 2 | 0 | 54 |
-| 合计 | concrete | 255 | 231 | 60 | 12 | 21 | 0 | 579 |
+| 合计 | concrete | 255 | 237 | 60 | 12 | 21 | 0 | 585 |
 | 合计 | variant | 1 | 10 | 0 | 0 | 0 | 0 | 11 |
 | 合计 | class | 66 | 156 | 34 | 5 | 14 | 0 | 275 |
 
@@ -117,7 +117,7 @@
 
 ## 7. 内容核实一致性（D-084）
 
-来源：`curation/verification/content_check.csv`（151 行，149 个出处的最新结论）。按结论：pass 18、fail_replace 0、fail_disputed 12、blocked 119；YAML 中 `verified: true` 18 条。
+来源：`curation/verification/content_check.csv`（175 行，149 个出处的最新结论）。按结论：pass 18、fail_replace 0、fail_disputed 6、blocked 125；YAML 中 `verified: true` 18 条。
 
 - 不一致：0
 

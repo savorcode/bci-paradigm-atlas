@@ -65,7 +65,9 @@ notes: >-
   read and are left open. Earliest continuous-music configuration found in this sprint; earlier work may exist.
   MK.speech_envelope_tracking is the closest registry marker (envelope tracking of speech); a music-envelope generalisation
   is requested in marker_requests.csv. bibliography confirmed (OpenAlex, 2026-10-17). content verified (publisher,
-  2026-12-04).
-status: draft
+  2026-12-04). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_a
+reviewed_by:
+- lead

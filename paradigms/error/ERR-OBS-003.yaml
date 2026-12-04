@@ -42,7 +42,9 @@ first_source:
   verified: true
 interop:
   bids_task: observeavatar
-notes: 'Leads used: R0714. Pavone et al. 2016 and Padrão et al. 2016 are both 2016; which appeared first is not known - first_source to be confirmed by the maintainer. Task details (reach-to-grasp) from memory of the class literature and to be checked; R0714 describes them as ''computer generated visual representations'' observed in 1PP or 3PP. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-OBS; numbering criterion 2 relative to ERR-OBS-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1320 (literature.csv). bibliography corrected (OpenAlex, 2026-12-03). content verified (publisher, 2026-12-03).'
-status: draft
+notes: 'Leads used: R0714. Pavone et al. 2016 and Padrão et al. 2016 are both 2016; which appeared first is not known - first_source to be confirmed by the maintainer. Task details (reach-to-grasp) from memory of the class literature and to be checked; R0714 describes them as ''computer generated visual representations'' observed in 1PP or 3PP. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-OBS; numbering criterion 2 relative to ERR-OBS-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1320 (literature.csv). bibliography corrected (OpenAlex, 2026-12-03). content verified (publisher, 2026-12-03). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_c
+reviewed_by:
+- lead

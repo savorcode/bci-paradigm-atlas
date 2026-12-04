@@ -48,7 +48,10 @@ notes: >-
   Leads: R0894 (first_source, title + PMID), R0895 (EEG detection of mental imagery and attempted movements in DoC). Split
   out of MOT-ATT-001, where the DoC use was mentioned in notes. Overlaps with IMG-CMD-002 (imagery instead of attempt).
   bibliography corrected (OpenAlex, 2026-10-05) Content check (2026-12-03): body parts filled from the Methods of the first
-  source (left and right hand). content verified (publisher, 2026-12-03).
-status: draft
+  source (left and right hand). content verified (publisher, 2026-12-03). Status reviewed (2026-12-04): content check passed
+  and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

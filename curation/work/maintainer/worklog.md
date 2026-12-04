@@ -262,3 +262,4 @@
 - 工具：`verification_report.py` 第 4、6 节按最新行统计；`check_siblings.py` 读已复核表。
 - 校验：validate 0；lint --strict 0；check_siblings 0 dup / 0 to review；verification_report 一致（verified:true 18）。
 - 待负责人：批准 18 条 pass 转 reviewed（`approver = lead`）；确认 D-090 的"出处就地升级"规则并对 12 条 disputed 执行；确认 D-064–D-070、D-074、D-086–D-090 草案。
+- 12-04 负责人确认后：18 条 pass 转 reviewed（`approval/reviewed.csv`，第一批）；6 条 disputed 按就地升级换 first_source（`approval/source_upgrades.csv`），其余 6 条留 1 月；D-064–D-070、D-074、D-086–D-090 标为已确认；README 两张图片的数字改为 602 / 12 / 140。

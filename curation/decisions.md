@@ -657,7 +657,7 @@
 - **影响**：v0.1.0 发布前需完成 D-058（SSR-SSVEP-006）、D-063（IMG-MA）的处理。
 - **裁定说明**（2026-10-05）：确认，**一处修订**：IMG-MA-001/-002 **不对调**。依 D-062，-001 是标准配置——BNCI2015_004 类 / fNIRS 心算 BCI 所用的"心算 vs 静息"二分类——与 Keirn & Aunon 1990（R0842）实际包含的任务集无关；R0842 只记为范式类源头候选。IMG-MA-002 的内容（类别表、与 R0842 的关系）在 sprint 3 核实，ID 含义不变。STA-SCP-001 的改义按草案接受。ID 含义自 v0.1.0 发布起冻结。**已执行**（维护者，2026-10-05）：IMG-MA-001 distinguishing 改为"Canonical configuration / 标准配置（公认）"并写明 R0842 仅为类源头候选；IMG-MA-002 distinguishing 与 notes 注明"内容待 sprint 3 核实"；IMG-MA、STA-SCP 类 notes 与 STA-SCP-001 notes 记录裁定；方法说明 §6 永久性一段加入冻结点。
 
-### D-064 ERR-OBS 与 ERR-ERRP 的边界（草案，待负责人确认）
+### D-064 ERR-OBS 与 ERR-ERRP 的边界（已确认（负责人，2026-12-04））
 - **问题**：观察机器/光标的错误（R0714 引用的 Ullsperger et al. 2007、Gentsch et al. 2009）现归 ERR-ERRP-002（监视型 ErrP，BNCI 013-2015）；ERR-OBS-003 是 VR 中化身的动作错误。包 C 问边界在哪里。
 - **决定**：
   1. **ERR-OBS**：被观察者是**另一个行动者**（他人或第三人称化身）在**其自己的任务**上出错，观察者自身的任务不受影响；读出为观察性 ERN/oERN、观察性 Pe。
@@ -666,13 +666,13 @@
 - **理由**：以"出错的主体是谁、对被试的后果是什么"划界，与 BCI 用途（监督装置）一致，也与两类标记物文献的分野一致。
 - **影响**：ERR-OBS、ERR-ERRP 类描述补一句边界说明（确认后由包 C 写 class_updates）；D-037 – D-042 的类边界不受影响。
 
-### D-065 情绪面孔–词冲突任务（Etkin 2006）新建范式类（草案，待负责人确认）
+### D-065 情绪面孔–词冲突任务（Etkin 2006）新建范式类（已确认（负责人，2026-12-04））
 - **问题**：包 E 问 Etkin et al. 2006（R0349）的情绪面孔–词冲突任务应作为 EMO-EST-002 还是新范式类。
 - **决定**：**新建范式类**，暂定 `EMO-ECONF`（情绪冲突任务 / emotional conflict task），不作为 EMO-EST-002。EMO-EST（情绪 Stroop）测的是情绪词对无关任务（报颜色）的**注意偏向**，无任务相关的冲突；Etkin 任务中任务相关维度（面孔表情）与无关维度（情绪词）**冲突**，构念是情绪冲突的监测与解决，主要标记物为喙部 ACC / 杏仁核 BOLD 及冲突适应效应。按文件开头的判定基准（构念改变 → 独立范式类），应另立范式类。包 E 在 sprint 3 建 `EMO-ECONF-001`（first_source R0349 待核）与类条目（class_updates `action: add`），标记物如登记表无合适项则提交申请。
 - **理由**：构念不同；与 D-019（情绪 Stroop 独立于 Stroop）同一口径。
 - **影响**：EMO-EST-001 notes 中的说明保留；candidates.csv 在建档时新增候选行。
 
-### D-066 新具体范式的 first_source 质量（草案，待负责人确认）
+### D-066 新具体范式的 first_source 质量（已确认（负责人，2026-12-04））
 - **问题**：新具体范式多由公开数据集页面找到，first_source 常是数据集文献、综述或所见最早文献：包 A——PER-ODD-008（AMUSE 数据集文献 R1270，2011；更早的 AMUSE 论文未见）、SSR-SSVEP-006（数据集比较研究 R1267）、SSR-SSSEP-002（综述）；PER-ODD-002 对 Squires et al. 1975 的归属只依据 Wikipedia（R1272）；SSR-SSVEP-005（R1274）、PER-MMN-003（R1275）作者未见；PER-CUE-002 与 -001 共用 Posner 1980。包 C——ERR-OBS-002/-003、ERR-GAM-003 只有 R0714 的转引（R1319 – R1321），ERR-ERRP-002 题名未见（R1310），ERR-ADAPT-002（R1001）无作者/年份。包 E——EMO-FC-002、EMO-REG-002、SOC-GAZE-002、SOC-PAIN-002、STA-MW-002 只有题名，EMO-FILM-003 作者由 URL 推断。另有 64 个具体范式 first_source 为 TBD。
 - **决定**：
   1. **允许**以数据集文献、综述或所见最早文献作为新具体范式的 first_source，但：`literature.csv` 中该行加 `qa_flag`（数据集/综述 → `weak_origin`；Wikipedia 或他文转引 → `secondhand`；题名未见 → `title_placeholder`）；文件 notes 写"earliest seen; origin not established"。本次登记的 R1266 – R1343 已按此标记（已执行）。
@@ -690,7 +690,7 @@
 
 ## 十九、各包的其余事项
 
-### D-067 D-057 给号示例勘误（草案，待负责人知悉；勘误已执行）
+### D-067 D-057 给号示例勘误（已确认（负责人，2026-12-04）；勘误已执行）
 - **问题**：包 B 指出 D-057 的 MI 示例与实际文件不符：示例把 MOT-MI-003 写成"单侧上肢 11 类动作想象（如肘屈伸、前臂旋前/旋后、手抓握/张开）"，而这组动作出自 Ofner et al. 2017（6 种动作 + 休息 = 7 类，MOABB Ofner2017，R1288），11 类出自 Jeong et al. 2020（GigaScience，R1292，类别名未在所见页面列出）。包 B 已按出处建 MOT-MI-003 = Ofner 2017、MOT-MI-011 = Jeong 2020。
 - **决定**：
   1. 示例改为实际编号：MOT-MI-003 = 7 类上肢动作想象（Ofner 2017），MOT-MI-011 = 11 类上肢动作想象（Jeong 2020）。D-057 标题与状态行注明"给号示例已勘误，规则未改"，**确认状态不变**（勘误不改变任何给号规则）。
@@ -699,7 +699,7 @@
 - **理由**：示例是给策展人照抄的，必须与文件一致；勘误由维护者执行，负责人知悉即可。
 - **影响**：已执行——`curation/decisions.md`（D-057 标题、状态行、示例表）、`docs/methodology.md` 与 `docs/methodology.zh-CN.md` §6。
 
-### D-068 包 B 的待核对项（草案，待负责人确认）
+### D-068 包 B 的待核对项（已确认（负责人，2026-12-04））
 - **问题**：(1) IMG-MA：MOABB 两页对 BNCI2015_004 的类别列表不一致（IMG-MA-002 `classes` 空缺）；(2) 若干 protocol 字段来自现有文件描述或题名、未对照原文（notes 标 "to be checked"：MOT-ATT-001/-002、MOT-GRASP-001/-002/-004、MOT-HW-001、IMG-SPI-001/-002、IMG-CMD-002、MOT-FORCE-001 反馈未填）；(3) MOT-TRACK-001 的 first_source（R0889，"Decoding three-dimensional hand kinematics from EEG"）可能是三维中心外伸运动而非追踪；(4) MOT-HW 改名为"书写（尝试或实际执行）"以容纳 MOT-HW-002（健康被试实际书写，Crell & Müller-Putz 2024）；(5) MOT-MI-004 外骨骼行走 MI 数据库的类别集未核对。
 - **决定**：
   1. IMG-MA：`classes` 保持空缺，直到核对 Scherer et al. 2015（R1301）原文；若 Keirn & Aunon 1990（R0842）原始为五任务，按 D-063 在 v0.1.0 发布前对调 -001/-002 内容。
@@ -709,7 +709,7 @@
   5. MOT-MI-004：核对外骨骼行走数据库的类别集；若与"足部想象 vs 静息"不同，按准则 1 另给号。
 - **影响**：包 B sprint 3 任务。
 
-### D-069 包 C 的其余事项（草案，待负责人确认）
+### D-069 包 C 的其余事项（已确认（负责人，2026-12-04））
 - **问题**：(1) ERP CORE 数据集凭记忆归入 CTL-FLK-002（箭头版），页面未写刺激类型；(2) ERR-VRPE-001 新增的 EMS 力反馈条件、ERR-ADAPT 终点反馈 vs 连续光标反馈是否构成新序号；(3) ERR-GAM-002 的准则 1 论据（-001 中金额是否为因素）待核；(4) D-042 若 ERR-AAF 并入 LAN-SIS，线索 R1259 交包 D。
 - **决定**：
   1. ERP CORE 暂留 CTL-FLK-002，数据集条目 notes 已写"from memory, to be checked"；核对 ERP CORE 论文（R1317）后若为字母版则移回 CTL-FLK-001。
@@ -718,7 +718,7 @@
   4. D-042 维持待议；若并入，在 LAN-SIS 下取 LAN-SIS-003（包 D）。
 - **影响**：包 C sprint 3 任务。
 
-### D-070 包 E 的其余事项（草案，待负责人确认）
+### D-070 包 E 的其余事项（已确认（负责人，2026-12-04））
 - **问题**：(1) AMIGOS 用影片（非音乐视频）但用维度评分，暂挂 EMO-FILM-002；(2) LEMON 是否为睁/闭眼交替组块未核对，暂挂 STA-REST-002；(3) EMO-FILM 纯音乐诱发暂作 -002 的变体；(4) EMO-FILM 的 class_updates 把 6 个原有类别名删掉了。
 - **决定**：
   1. AMIGOS：影片刺激 + 维度评分，与 -001（离散情绪影片）差准则 1、与 -002（音乐视频）差准则 2，应为**新具体范式 EMO-FILM-005**；核对 AMIGOS 数据集论文后由包 E 建档，在此之前留在 -002，notes 已写"placement provisional"。
@@ -765,8 +765,8 @@
 - **理由**：在检索接口不可用时，这是唯一能把题名-only 记录补成完整书目的办法；把它写成固定短语，内容核实时可以优先复查。
 - **影响**：**已执行**（维护者，2026-10-07）：108 条（A 69、E 26、D 8、B 5；含对应范式类与变体）加 D-073 短语；`verification_report.py` 统计该短语。包 B 的 5 条 tbd_resolved 与包 E 的类条目按第 4 款整体标注。
 
-### D-074 书目核实遗留清单（not_found / tbd_open）→ 第四冲刺（草案，待负责人确认）
-> 状态：草案，待负责人确认
+### D-074 书目核实遗留清单（not_found / tbd_open）→ 第四冲刺（已确认（负责人，2026-12-04））
+> 状态：已确认（负责人，2026-12-04）；第十冲刺已处理，见 D-090
 - **内容**：第三冲刺 682 行中 **not_found 35 行、tbd_open 12 行**（合计 47 行；mismatch 0）。按包：A 7（not_found 5、tbd_open 2）、B 6（not_found 6）、C 23（not_found 15、tbd_open 8）、D 5（not_found 3、tbd_open 2）、E 6（not_found 6）。按实体：具体范式 30（not_found 21、tbd_open 9）、范式类 17（not_found 14、tbd_open 3）。
   - **因限流未检查**（包 C，15 行 = 9 个具体范式 + 6 个类，记为 not_found 但实为"未检查"）：CTL-MRP-001、CTL-WASON-001、ERR-ERRP-001、ERR-GAM-001、ERR-GAM-003、ERR-OBS-002、ERR-OBS-003、ERR-OGNG-001、ERR-PRT-001 及类 CTL-MRP、CTL-WASON、ERR-ERRP、ERR-GAM、ERR-OGNG、ERR-PRT。检索词已在 `sources_check.csv` 的 note 中。
   - **Crossref / OpenAlex 无记录**（20 行）：测验手册与指南（LAN-VF-001 / LAN-VF、MEM-FR-002、STA-SLP-001、STA-SLP-002 / STA-SLP、STA-MATB-001 / STA-MATB 的 NASA TM、SSR-SSVEP-003 的临床指南）、只有题名或"作者 年份"的转引（IMG-MA-001 / IMG-MA 的 R0842、PER-CAT-001 / PER-CAT、SSR-FPAS-001 / SSR-FPAS、MOT-SACC-001 / MOT-SACC、MOT-SMS-001 / MOT-SMS、STA-MW-002）。
@@ -886,8 +886,8 @@
 
 ## 二十六、第八冲刺：扩展到 600 个以上具体范式（2026 年 12 月第 2 次会话）
 
-### D-086 第八冲刺新增 79 个范式类与 133 个具体范式（草案，待负责人确认；已执行）
-> 状态：草案，待负责人确认；已执行（2026-12-03）。工作文件见 `curation/work/sprint8/`。
+### D-086 第八冲刺新增 79 个范式类与 133 个具体范式（已确认（负责人，2026-12-04）；已执行）
+> 状态：已确认（负责人，2026-12-04）；已执行（2026-12-03）。工作文件见 `curation/work/sprint8/`。
 - **问题**：12 月目标 D 要求在现行纳入标准下把具体范式扩展到 600 个以上；基线 469 个。
 - **做法**（`gap/gap_summary.md`）：
   1. 第七冲刺缺口清单中未建的 30 个候选全部按纳入标准复核并建类。
@@ -901,8 +901,8 @@
 
 ## 二十七、第九冲刺：公开数据集与头皮标记物读出（2026 年 12 月第 3 次会话）
 
-### D-087 具体范式挂接公开数据集的字段与匹配规则（草案，待负责人确认；已执行）
-> 状态：草案，待负责人确认；已执行（2026-12-03）。工作文件见 `curation/work/sprint9/datasets/`。
+### D-087 具体范式挂接公开数据集的字段与匹配规则（已确认（负责人，2026-12-04）；已执行）
+> 状态：已确认（负责人，2026-12-04）；已执行（2026-12-03）。工作文件见 `curation/work/sprint9/datasets/`。
 - **问题**：12 月目标 E 要求给具体范式挂接公开数据集并建立数据集注册表；基线 60 个具体范式（71 条数据集条目）有数据集，条目只有 `name / url / identifier / subjects`，没有记录模态和来源，无法统计模态与样本规模。
 - **字段**：`datasets[]` 在 schema 0.2 内新增可选字段 `sessions`（每人会话数）、`recording_modality`（取 `taxonomy/recording_modality.yaml`）、`channels`、`source`（元数据来源及版本）、`retrieved`（取得日期）、`match`（匹配等级，见下）、`note`（任务设计与本范式的对应说明）。`identifier` 统一写 `<来源>:<来源内标识>`（`moabb:BNCI2014_001`、`openneuro:ds003061`、`physionet:eegmat`）。既有条目不改。
 - **匹配规则**：数据集按任务设计与具体范式比对，只看四条编号准则（D-057）：
@@ -916,8 +916,8 @@
 - **已知偏差**：OpenNeuro 的筛选只凭题名和说明，`config` 判定未逐一核对事件文件；BIDS 任务名（`interop.bids_task`）本次未填。两者在会话 4 的核对清单中标为"数据集条目待核"，不计入内容核实（D-084）。
 - **影响**：不涉及纳入标准、核实规则和标识符。MOT-TRACK-001 的一条既有条目名称由 BNCI2020_002 更正为 BNCI2025_002（MOABB 类名）。
 
-### D-088 EEG 标记物的头皮读出窗口与电极（草案，待负责人确认；已执行）
-> 状态：草案，待负责人确认；已执行（2026-12-03）。工作文件见 `curation/work/sprint9/markers/`。
+### D-088 EEG 标记物的头皮读出窗口与电极（已确认（负责人，2026-12-04）；已执行）
+> 状态：已确认（负责人，2026-12-04）；已执行（2026-12-03）。工作文件见 `curation/work/sprint9/markers/`。
 - **问题**：工厂对接需要每个 EEG 标记物的典型读出窗口与电极位置，注册表只有 `latency_ms` 与文字描述；另有 39 个记录模态含 EEG 的具体范式没有任何头皮标记物。
 - **做法**：
   1. `marker.schema.json` 的 `signature` 新增可选字段 `window_ms`（字符串，如 `250-500`）和 `electrodes`（数组，10-20 位点）。97 个 EEG/MEG 标记物按教科书与综述常用值填写（`eeg_readout.csv`，100 行，3 个无头皮读出的留空），同时在 notes 追加来源与日期短语。数值是典型值，不是测得值；具体范式的窗口以其文献为准。
@@ -927,8 +927,8 @@
 
 ## 二十八、第十冲刺：逐条核对、内容核实与遗留事项（2026 年 12 月第 4 次会话）
 
-### D-089 第七冲刺与第九冲刺的标记物申请、第八冲刺的范式类提议（草案，待负责人确认；已执行）
-> 状态：草案，待负责人确认；已执行（2026-12-04）。工作文件 `curation/work/sprint10/markers/`。
+### D-089 第七冲刺与第九冲刺的标记物申请、第八冲刺的范式类提议（已确认（负责人，2026-12-04）；已执行）
+> 状态：已确认（负责人，2026-12-04）；已执行（2026-12-04）。工作文件 `curation/work/sprint10/markers/`。
 - **申请 9 条的处理**：
   1. **新建 7 个标记物**（出处均经 OpenAlex/Crossref 记录核对，`sources.csv`）：MK.stimulus_preceding_negativity（刺激前负波，Brunia & Damen 1988；替换 PER-GAZSEL-001 暂用的 MK.CNV）、MK.BOLD_somatosensory_cortex（体感皮层 BOLD，Blakemore 1998、Ruben 2001；供 MOT-SATT 触觉配置建档时使用，暂未挂范式）、MK.sMMN（体感失匹配负波，Kekoni 1997、Akatsuka 2007；替换 PER-SMMN-001 暂用的 MK.MMN）、MK.HV_slowing（过度换气慢化，Davis 1942、Salvati 2019；替换 STA-RESP-001 暂用的 MK.slow_wave）、MK.BOLD_CVR（脑血管反应性，Kastrup 1998、Urback 2017；替换 STA-RESP-002 暂用的 MK.HbO_prefrontal）、MK.parametric_prefrontal_beta（Spitzer 2010、von Lautz 2017；加到 MEM-VTWM-001）、MK.sustained_regularity_response（Barascud 2016、Southwell 2017；替换 PER-REGTR-001 暂用的 MK.MMN）。对应 5 个范式类按 D-061 同步（`marker_assignments.csv`）。标记物 133 → 140。
   2. **不新建** MK.music_envelope_tracking：MK.speech_envelope_tracking 的含义扩为"连续声学包络的神经跟踪（语音或音乐）"，加别名并在 notes 写明；PER-MUSAT-002 继续用它。
@@ -936,11 +936,11 @@
 - **提议 5 条**（`curation/work/sprint8/proposals.csv`：LAN-NWR、CTL-DSST、CTL-CGT、STA-PHARM、PER-TONIC-003）：全部**暂缓至 1 月**，原因不变（无可靠源头文献或与既有类重叠待议）；MOT-SATT 触觉配置（MOT-SATT-002）随 MK.BOLD_somatosensory_cortex 就绪，1 月建档。
 - **影响**：不改标识符；`markers.csv`、`paradigm_markers.csv` 刷新；网站数据重生成。
 
-### D-090 第十冲刺：逐条核对、书目遗留、内容核实与兄弟复核（草案，待负责人确认；已执行）
-> 状态：草案，待负责人确认；已执行（2026-12-03/04）。工作文件 `curation/work/sprint10/`；报告 `curation/reports/review_checklist_sprint10.md`、`verification_sprint10.md`、`coverage_sprint10.md`。
+### D-090 第十冲刺：逐条核对、书目遗留、内容核实与兄弟复核（已确认（负责人，2026-12-04）；已执行）
+> 状态：已确认（负责人，2026-12-04）；已执行（2026-12-03/04）。工作文件 `curation/work/sprint10/`；报告 `curation/reports/review_checklist_sprint10.md`、`verification_sprint10.md`、`coverage_sprint10.md`。
 - **逐条核对（简报第四节清单）**：新脚本 `scripts/review_checklist.py` 对 602 个具体范式自动检查第 1–4、6–8 项，输出报告与 `checklist_findings.csv`。机械问题已修：2 个中文名补"任务"字样；15 个条目的 23 个 `protocol` 空字段按描述与出处补齐（`protocol_fills.csv`，每条写明依据，MOT-GRASP-004 的 cue 按原文更正为 LED）。剩余发现全部属于需要资料的项：371 个无数据集、149 个 BCI 条目待内容核实（见下）、31 个无 DOI 出处、29 个范式所用标记物在知识层没有关联（29 个标记物，多为第七冲刺以后新建，1 月补关联）。
 - **书目核实遗留（D-074）**：对 56 个没有核实短语的条目做了处理（`bibliography/checks.csv`，49 + 1 行追加到 `sources_check.csv`）：26 个第七冲刺条目 confirmed；包 C "未检查"的 15 行中 9 个出处 corrected（补 DOI，4 个转引出处补全）；TBD 开放行 9 个中 5 个 resolved（CTL-SW-003 Arrington & Logan 2004、CTL-SIM-002 Craft & Simon 1970、CTL-FLK-002 Kopp et al. 1996、ERR-AAF-001 Burnett et al. 1997、ERR-ERRP-003 Dal Seno et al. 2010，均标"earliest seen"），4 个仍开放（CTL-STR-002、ERR-GAM-002 候选 Dunning & Hajcak 2007 待读原文、MEM-PA-001 Calkins 1894 无记录、SSR-SWEEP-001 Tyler 1979 无记录）；手册/指南类 8 条维持 not_found。`literature.csv` +6（R2017–R2022），3 条转引行补全。`verification_report.py` 第 4、6 节改为按每个出处的最新一行统计（D-074 追加不覆盖）。
-- **内容核实（D-084）**：对 149 个 BCI 用过的具体范式（`bci_category` 非 none，比简报的 144 多出第八冲刺的 5 个）逐一尝试取全文：**pass 18、fail_disputed 12、blocked 119**（`content_check.csv` 149 行 + 2 行复核）。pass 的 18 条出处已置 `verified: true` 并加短语；按 D-085 转 `reviewed` 需负责人在 `approver` 列签 `lead`，本次未转。fail_disputed 的 12 条全部是"文献描述了该配置，但作者自述或明显存在更早来源"（如 ERR-ERRP-004 ← Milekovic 2012、PER-ODD-008 ← Schreuder 2010、SSR-SSSEP-002 ← Müller-Putz 2006、MOT-MRCP-002/-003 ← 同组 2012 年论文），候选写在 `earlier_candidate`。blocked 的原因：Elsevier 37、IEEE 16、无 DOI 8、Science 6、IOP 6、Wiley 5、PNAS 4、其他出版社 37；本环境取不到这些出版社页面，PubMed/PMC/Europe PMC 接口也不可达。核实过程中按原文补齐 5 个条目的 `protocol.classes`（IMG-MA-002、IMG-SPI-002、MOT-ATT-002、MOT-HW-001、MOT-MI-011；D-067 第 3 款、D-068 第 1 款闭合）。
-- **提议：出处"就地升级"规则**（待负责人确认）：当内容核实发现**更早的文献描述了同一配置**（四准则不变）时，直接把 `first_source` 换成更早文献、保留编号，notes 写明"first_source replaced (<date>): <旧> → <新>"，并在 `content_check.csv` 以新出处追加一行；不走 D-063 的作废换号（那是条目含义改变时的做法）。确认后对 12 条 fail_disputed 执行。
+- **内容核实（D-084）**：对 149 个 BCI 用过的具体范式（`bci_category` 非 none，比简报的 144 多出第八冲刺的 5 个）逐一尝试取全文：**pass 18、fail_disputed 12、blocked 119**（`content_check.csv` 149 行 + 2 行复核）。pass 的 18 条出处已置 `verified: true` 并加短语；负责人于 2026-12-04 批准，`content_check.csv` 追加 `approver = lead` 行，18 个条目改为 `reviewed`（`curation/work/sprint10/approval/reviewed.csv`）；这是图谱第一批 reviewed 条目。fail_disputed 的 12 条全部是"文献描述了该配置，但作者自述或明显存在更早来源"（如 ERR-ERRP-004 ← Milekovic 2012、PER-ODD-008 ← Schreuder 2010、SSR-SSSEP-002 ← Müller-Putz 2006、MOT-MRCP-002/-003 ← 同组 2012 年论文），候选写在 `earlier_candidate`。blocked 的原因：Elsevier 37、IEEE 16、无 DOI 8、Science 6、IOP 6、Wiley 5、PNAS 4、其他出版社 37；本环境取不到这些出版社页面，PubMed/PMC/Europe PMC 接口也不可达。核实过程中按原文补齐 5 个条目的 `protocol.classes`（IMG-MA-002、IMG-SPI-002、MOT-ATT-002、MOT-HW-001、MOT-MI-011；D-067 第 3 款、D-068 第 1 款闭合）。
+- **出处"就地升级"规则**（负责人 2026-12-04 确认）：当内容核实发现**更早的文献描述了同一配置**（四准则不变）时，直接把 `first_source` 换成更早文献、保留编号，notes 写明"first_source replaced (<date>): <旧> → <新>"，并在 `content_check.csv` 以新出处追加一行；不走 D-063 的作废换号（那是条目含义改变时的做法）。已对候选经 API 核对的 6 条执行（ERR-ERRP-004、MOT-GRASP-003、PER-ODD-008、SSR-SSSEP-002、MOT-MRCP-002、MOT-MRCP-003；`curation/work/sprint10/approval/source_upgrades.csv`），新出处的全文未取得，`content_check.csv` 追加 blocked 行；其余 6 条（MOT-MI-008、MOT-KMI-001、PER-GAZSEL-001、IMG-SPI-002、MOT-ATT-005、MOT-GRASP-004）候选未经核对或属行为学起源，保持 fail_disputed，1 月处理。
 - **兄弟复核**：`check_siblings.py` 的 56 对 REVIEW 逐对核对（`siblings_review.csv`），全部为准则 1/2/3 的实质差别（准则 2：23 对；1：14；1+2：6；3：5；2+3：4；1+3：4），无需合并。新建 `curation/registry/siblings_reviewed.csv`，脚本改为把已复核的对报告为 REVIEWED（现为 0 对待复核）。
-- **其他**：README 的规模数字改为 602 / 387 / 140 / 536（图片未重绘）；D-064–D-070、D-074、D-086–D-088 的草案状态由负责人一并确认。v0.2.0 发布按负责人意见推迟，本冲刺不打标签。
+- **其他**：README 的规模数字改为 602 / 387 / 140 / 536，两张图片的数字同步改为 602 / 12 / 140（外圈刻度仍按旧数据绘制）；D-064–D-070、D-074、D-086–D-090 由负责人于 2026-12-04 一并确认。v0.2.0 发布按负责人意见推迟，本冲刺不打标签。

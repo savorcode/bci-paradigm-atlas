@@ -56,7 +56,9 @@ notes: >-
   (arXiv). Sprint 2 (D-057): feedback mode set to discrete (decoded characters shown) from the file description; check
   against R0947. EEG imagined handwriting (R0886, arXiv) is noted under MOT-HW-002. bibliography corrected (Crossref,
   2026-10-05) Content check (2026-12-03): the 31-character set filled from the first source (D-068 item 2). content verified
-  (preprint, 2026-12-03).
-status: draft
+  (preprint, 2026-12-03). Status reviewed (2026-12-04): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

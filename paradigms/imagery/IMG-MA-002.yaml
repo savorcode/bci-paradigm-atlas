@@ -59,7 +59,10 @@ notes: >-
   2026-10-05): no swap with -001; this ID means the multi-class mental-task set. Its content (class list from Scherer et al.
   2015, R1301; whether Keirn & Aunon 1990, R0842, used the same five tasks) is to be verified in sprint 3; R0842 stays the
   class-origin candidate only. bibliography corrected (Crossref, 2026-10-05) Content check (2026-12-03): the five tasks
-  filled from Scherer et al. 2015, Methods (D-068 item 1 closed). content verified (publisher, 2026-12-03).
-status: draft
+  filled from Scherer et al. 2015, Methods (D-068 item 1 closed). content verified (publisher, 2026-12-03). Status reviewed
+  (2026-12-04): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

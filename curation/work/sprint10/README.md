@@ -16,3 +16,7 @@ Work files for decisions D-089 and D-090. Scripts run from the repository root.
 3. `python3 curation/work/sprint10/markers/build_markers.py`
 4. `python3 curation/work/sprint9/update_registry.py`
 5. `python3 scripts/validate.py && python3 scripts/lint_language.py --strict && python3 scripts/check_siblings.py && python3 scripts/verification_report.py`
+
+## approval/ (2026-12-04, after the lead's confirmation)
+- `reviewed.csv` — the 18 paradigms whose content check passed and which the lead approved; their status is `reviewed` (approval rows appended to `curation/verification/content_check.csv`).
+- `source_upgrades.csv` — the six first_source replacements made under the D-090 in-place rule (old DOI → earlier DOI).

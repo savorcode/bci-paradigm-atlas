@@ -61,7 +61,10 @@ notes: >-
   design of Schulz et al. 2015; the record retrieved is bibliographic only, so these parameters and the control condition
   need a full-text check. Earlier tonic-heat EEG studies are likely; this is the earliest configuration with continuous
   rating found in this sprint, and the serial number rests on criterion 2. No public dataset was verified. bibliography
-  confirmed (Crossref, 2026-10-17). content verified (publisher, 2026-12-04).
-status: draft
+  confirmed (Crossref, 2026-10-17). content verified (publisher, 2026-12-04). Status reviewed (2026-12-04): content check
+  passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_a
+reviewed_by:
+- lead
