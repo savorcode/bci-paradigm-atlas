@@ -36,8 +36,10 @@ protocol:
   feedback: none
   distinguishing: 'Criterion 2: stimuli are coloured visual stimuli in the left or right visual field (CTL-SIM-001 uses auditory stimuli to the left or right ear).'
 first_source:
-  citation: 'TBD: origin of the visual Simon task not identified; HED task catalog lists it as the standard variant without
-    a reference'
+  citation: 'Craft JL, Simon JR. Processing symbolic information from a visual display: interference from an irrelevant directional
+    cue. Journal of Experimental Psychology. 1970;83(3):415-420.'
+  doi: 10.1037/h0028843
+  year: 1970
   verified: false
 datasets:
 - name: Simon task (OpenNeuro ds000101)
@@ -71,8 +73,7 @@ datasets:
   note: Simon conflict task (147 participants)
 interop:
   bids_task: simon
-notes: 'Leads used: HED Simon task page (fetched in sprint 2); R0516 review. first_source TBD (D-032). Sprint 2 (D-057, curator_c,
-  2026-10-03): new concrete paradigm of class CTL-SIM; numbering criterion 2 relative to CTL-SIM-001; all sources unverified.'
+notes: 'Leads used: HED Simon task page (fetched in sprint 2); R0516 review. first_source TBD (D-032). Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class CTL-SIM; numbering criterion 2 relative to CTL-SIM-001; all sources unverified. bibliography corrected (OpenAlex, 2026-12-03): TBD resolved, earliest seen.'
 status: draft
 contributors:
 - curator_c

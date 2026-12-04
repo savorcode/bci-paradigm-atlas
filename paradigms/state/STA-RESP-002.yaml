@@ -18,7 +18,7 @@ recording_modality:
 stimulus_modality:
 - motor_execution
 markers:
-- MK.HbO_prefrontal
+- MK.BOLD_CVR
 description:
   en: >-
     Blocks of normal breathing alternate with cued breath holds of a fixed duration (often after an expiration), repeated
@@ -74,12 +74,13 @@ interop:
   bids_task: breathhold
 notes: >-
   [curator_e sprint 7, 2026-10-17] Earliest breath-hold BOLD study found; earlier breath-hold studies with other readouts
-  (transcranial Doppler) were not searched. Review: Urback, MacIntosh & Goldstein 2017 (systematic review of breath-hold
-  CVR fMRI; doi:10.1016/j.neubiorev.2017.05.003). Phase durations are approximate ranges, not values from the first
-  source. MK.HbO_prefrontal is the only hemodynamic registry marker that is not tied to a cognitive task; it is used as
-  the closest marker, and a global cerebrovascular-reactivity marker is requested in marker_requests.csv. fNIRS is listed
-  because breath-hold challenges are also run with fNIRS; no reference for that was retrieved in this sprint. No public
-  dataset verified. bibliography confirmed (Crossref, 2026-10-17).
+  (transcranial Doppler) were not searched. Review: Urback, MacIntosh & Goldstein 2017 (systematic review of breath-hold CVR
+  fMRI; doi:10.1016/j.neubiorev.2017.05.003). Phase durations are approximate ranges, not values from the first source.
+  MK.HbO_prefrontal is the only hemodynamic registry marker that is not tied to a cognitive task; it is used as the closest
+  marker, and a global cerebrovascular-reactivity marker is requested in marker_requests.csv. fNIRS is listed because
+  breath-hold challenges are also run with fNIRS; no reference for that was retrieved in this sprint. No public dataset
+  verified. bibliography confirmed (Crossref, 2026-10-17). Sprint 10 (2026-12-04, D-089): temporary prefrontal HbO replaced
+  by the cerebrovascular-reactivity marker.
 status: draft
 contributors:
 - curator_e

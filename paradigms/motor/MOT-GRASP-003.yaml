@@ -52,7 +52,8 @@ interop:
 notes: >-
   Leads: WF-B2-13 [=R1296] (MOABB BNCI2020_001 page: 45 subjects, palmar/lateral grasp/rest, 'Movement was self-paced', 80
   trials per grasp type) and R0885 (Decoding different reach-and-grasp movements using non-invasive EEG; earlier, not read).
-  R0885 may be the earlier source of this configuration (check). bibliography confirmed (OpenAlex, 2026-10-05)
+  R0885 may be the earlier source of this configuration (check). bibliography confirmed (OpenAlex, 2026-10-05) content
+  disputed (2026-12-03): earlier source candidate found, see content_check.csv.
 status: draft
 contributors:
 - curator_b

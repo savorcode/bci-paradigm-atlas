@@ -63,17 +63,7 @@ variants:
   note: The no-punishment rounds of Fehr & Gächter 2000 serve as the repeated baseline; contributions decline over rounds.
 interop:
   bids_task: publicgoods
-notes: 'Sources: Marwell & Ames 1979 (first_source; among the earliest controlled public goods experiments; whether it
-  is the very first is not established, earlier work on the free-rider problem should be assessed); Fehr & Gächter 2000
-  (repeated design and punishment, first_source of SOC-PGG-002); Krajbich, Camerer, Ledyard & Rangel 2009 Science 326(5952):596-599,
-  doi:10.1126/science.1177302 (fMRI measures of value used to implement an efficient public goods mechanism; BCI-related
-  key reference, not the standard game). Bibliographic data from the Crossref API (Marwell 1979, Fehr 2000) and the OpenAlex
-  API (Krajbich 2009). Markers MK.FRN and MK.BOLD_striatum_reward are taken over from SOC-TRUST by analogy (outcome of
-  others'' cooperative choices); no EEG or fMRI study of the standard public goods game was retrieved in this sprint, so
-  both links need evidence. Overlap: SOC-TRUST lists ''public goods game (related)'' as an alias; it has no public goods
-  concrete paradigm, and the n-player group-account structure differs from dyadic trust and prisoner''s dilemma games,
-  so a separate class is proposed and the alias should be removed from SOC-TRUST when this class is merged. Phase durations
-  are not given because the first source used a questionnaire procedure. [curator_e sprint 6, 2026-10-16]'
+notes: 'Sources: Marwell & Ames 1979 (first_source; among the earliest controlled public goods experiments; whether it is the very first is not established, earlier work on the free-rider problem should be assessed); Fehr & Gächter 2000 (repeated design and punishment, first_source of SOC-PGG-002); Krajbich, Camerer, Ledyard & Rangel 2009 Science 326(5952):596-599, doi:10.1126/science.1177302 (fMRI measures of value used to implement an efficient public goods mechanism; BCI-related key reference, not the standard game). Bibliographic data from the Crossref API (Marwell 1979, Fehr 2000) and the OpenAlex API (Krajbich 2009). Markers MK.FRN and MK.BOLD_striatum_reward are taken over from SOC-TRUST by analogy (outcome of others'' cooperative choices); no EEG or fMRI study of the standard public goods game was retrieved in this sprint, so both links need evidence. Overlap: SOC-TRUST lists ''public goods game (related)'' as an alias; it has no public goods concrete paradigm, and the n-player group-account structure differs from dyadic trust and prisoner''s dilemma games, so a separate class is proposed and the alias should be removed from SOC-TRUST when this class is merged. Phase durations are not given because the first source used a questionnaire procedure. [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_e

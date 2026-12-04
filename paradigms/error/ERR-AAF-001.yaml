@@ -39,16 +39,14 @@ protocol:
   feedback: continuous
   distinguishing: 'Standard configuration: during sustained vowel phonation the participant''s own voice, played back in real time through headphones, is briefly shifted up or down in pitch (closed-loop auditory feedback perturbation). Source undetermined (TBD, see first_source); only configuration in this package.'
 first_source:
-  citation: 'TBD: no origin source identified yet (see curation/work/pkg_C/status.csv)'
+  citation: 'Burnett TA, Senner JE, Larson CR. Voice F0 responses to pitch-shifted auditory feedback: a preliminary study.
+    Journal of Voice. 1997;11(2):202-211.'
+  doi: 10.1016/s0892-1997(97)80079-3
+  year: 1997
   verified: false
 interop:
   bids_task: pitchshift
-notes: 'Leads used: S_BEHROOZMAND2016 (search: https://neuinfo.org/literature/pmid:26835556?rpKey=on). first_source lead:
-  none (TBD). Origin not identified: the only lead (S_BEHROOZMAND2016) is a 2016 study; one search for the behavioural pitch-shift
-  origin (Burnett et al. 1998, memory) did not surface the paper. Possible family overlap with language (LAN-OVS-001) to be
-  discussed. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration,
-  no split. D-042 pending: if ERR-AAF is merged into LAN-SIS (package D), this configuration should receive a new serial under
-  LAN-SIS instead of a variant; lead S_BEHROOZMAND2016 (R1259) handed over in worklog.'
+notes: 'Leads used: S_BEHROOZMAND2016 (search: https://neuinfo.org/literature/pmid:26835556?rpKey=on). first_source lead: none (TBD). Origin not identified: the only lead (S_BEHROOZMAND2016) is a 2016 study; one search for the behavioural pitch-shift origin (Burnett et al. 1998, memory) did not surface the paper. Possible family overlap with language (LAN-OVS-001) to be discussed. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. D-042 pending: if ERR-AAF is merged into LAN-SIS (package D), this configuration should receive a new serial under LAN-SIS instead of a variant; lead S_BEHROOZMAND2016 (R1259) handed over in worklog. bibliography corrected (Crossref, 2026-12-03): TBD resolved, earliest seen.'
 status: draft
 contributors:
 - curator_c

@@ -1,0 +1,65 @@
+schema_version: '0.2'
+id: MK.BOLD_somatosensory_cortex
+name:
+  en: Somatosensory cortex BOLD (S1/S2)
+  zh: 体感皮层 BOLD（S1/S2）
+aliases:
+- S1 BOLD
+- S2 BOLD
+- somatosensory BOLD
+type: hemodynamic
+recording_modality:
+- fMRI
+signature:
+  latency_ms: haemodynamic (4-6 s to peak)
+  polarity: positive BOLD; attenuated for self-produced touch
+  topography: contralateral postcentral gyrus (S1) and bilateral parietal operculum (S2)
+description:
+  en: Blood-oxygen-level-dependent response in primary (postcentral gyrus) and secondary (parietal operculum) somatosensory
+    cortex to tactile stimulation. S2 is somatotopically organised; the response to a tactile stimulus is smaller when the
+    stimulus is produced by the participant's own movement than when it is externally produced (sensory attenuation).
+  zh: 触觉刺激在初级（中央后回）和次级（顶叶岛盖）体感皮层诱发的血氧水平依赖响应。S2 有躯体拓扑组织；当触觉刺激由被试自己的动作产生时，响应小于外部产生的刺激（感觉衰减）。
+generators:
+- region: BR.S1
+  evidence: B
+  relation: contralateral postcentral activation by tactile stimulation, attenuated for self-produced touch
+  sources:
+  - &id001
+    citation: Blakemore SJ, Wolpert DM, Frith CD. Central cancellation of self-produced tickle sensation. Nature Neuroscience.
+      1998;1(7):635-640.
+    doi: 10.1038/2870
+    year: 1998
+    verified: false
+  note: 'method: fMRI; single study for the attenuation effect'
+- region: BR.SII
+  evidence: B
+  relation: somatotopic activation of the parietal operculum by tactile stimulation of different body parts
+  sources:
+  - &id002
+    citation: Ruben J, Schwiemann J, Deuchert M, et al. Somatotopic organization of human secondary somatosensory cortex.
+      Cerebral Cortex. 2001;11(5):463-473.
+    doi: 10.1093/cercor/11.5.463
+    year: 2001
+    verified: false
+  note: 'method: fMRI'
+indexes:
+- construct: CN.somatosensation
+  evidence: B
+  relation: response amplitude follows tactile stimulation and its predictability
+  sources:
+  - *id001
+  - *id002
+  note: two independent laboratories
+- construct: CN.sensorimotor_integration
+  evidence: C
+  relation: attenuation for self-produced touch indexes the comparison between predicted and actual sensory feedback
+  sources:
+  - *id001
+  note: single study
+notes: 'Sprint 10 (2026-12-04, maintainer): new marker approved under D-089 from a sprint 7 request. Signature values are
+  typical values from the cited studies. Every DOI checked against its OpenAlex or Crossref record (curation/work/sprint10/markers/sources.csv);
+  verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-04) given in signature where
+  applicable.'
+status: draft
+contributors:
+- maintainer

@@ -71,11 +71,7 @@ variants:
     increases and reduced lateralisation in Part B.
 interop:
   bids_task: trailmaking
-notes: Reitan 1958 (Crossref) used as first source; the test predates it (Army Individual Test Battery, 1944; Partington's
-  Pathways Test), but no record of those was retrieved. Administration details (25 circles; 1-13 and A-L; immediate error
-  correction) follow Bowie & Harvey 2006 (Crossref), Nature Protocols; the 5-minute discontinuation rule is to be checked.
-  Feedback recorded as discrete because the examiner flags each error. Fujiki et al. 2013 (Crossref and OpenAlex records incomplete
-  for co-author given names) supports MK.HbO_prefrontal. No public dataset verified. [curator_c sprint 6, 2026-10-16]
+notes: Reitan 1958 (Crossref) used as first source; the test predates it (Army Individual Test Battery, 1944; Partington's Pathways Test), but no record of those was retrieved. Administration details (25 circles; 1-13 and A-L; immediate error correction) follow Bowie & Harvey 2006 (Crossref), Nature Protocols; the 5-minute discontinuation rule is to be checked. Feedback recorded as discrete because the examiner flags each error. Fujiki et al. 2013 (Crossref and OpenAlex records incomplete for co-author given names) supports MK.HbO_prefrontal. No public dataset verified. [curator_c sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft
 contributors:
 - curator_c

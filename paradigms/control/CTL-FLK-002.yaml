@@ -40,8 +40,10 @@ protocol:
   feedback: none
   distinguishing: 'Criterion 2: stimuli are arrows (direction judgement) and the stimulus-response mapping is given directly by arrow direction (CTL-FLK-001 uses target and flanker letters whose mapping must be learned).'
 first_source:
-  citation: 'TBD: origin of the arrow flanker not identified; HED task catalog lists it as the standard variant without a
-    reference'
+  citation: Kopp B, Rist F, Mattler U. N200 in the flanker task as a neurobehavioral tool for investigating executive control.
+    Psychophysiology. 1996;33(3):282-294.
+  doi: 10.1111/j.1469-8986.1996.tb00425.x
+  year: 1996
   verified: false
 datasets:
 - name: 'ERP CORE (flankers paradigm: ERN and LRP)'
@@ -108,12 +110,7 @@ datasets:
   note: flankers FAR (48)
 interop:
   bids_task: flanker
-notes: 'Leads used: HED task page (variant list fetched in sprint 2); ERP CORE (https://erpinfo.org/erp-core: flankers paradigm
-  for LRP and ERN; preprint Kappenman et al. 2020, doi 10.31234/osf.io/4azqm; data doi 10.18115/D5JW4R). The ERP CORE page
-  did not state the stimulus type: assignment of ERP CORE to the arrow version is from memory and must be checked (if letters,
-  move the dataset back to CTL-FLK-001). first_source TBD (D-032). The ANT (CTL-ANT) also uses arrow flankers. Sprint 2 (D-057,
-  curator_c, 2026-10-03): new concrete paradigm of class CTL-FLK; numbering criterion 2 relative to CTL-FLK-001; all sources
-  unverified. [maintainer, sprint 2] Lead registered as R1317 (literature.csv).'
+notes: 'Leads used: HED task page (variant list fetched in sprint 2); ERP CORE (https://erpinfo.org/erp-core: flankers paradigm for LRP and ERN; preprint Kappenman et al. 2020, doi 10.31234/osf.io/4azqm; data doi 10.18115/D5JW4R). The ERP CORE page did not state the stimulus type: assignment of ERP CORE to the arrow version is from memory and must be checked (if letters, move the dataset back to CTL-FLK-001). first_source TBD (D-032). The ANT (CTL-ANT) also uses arrow flankers. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class CTL-FLK; numbering criterion 2 relative to CTL-FLK-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1317 (literature.csv). bibliography corrected (Crossref, 2026-12-03): TBD resolved, earliest seen.'
 status: draft
 contributors:
 - curator_c

@@ -437,7 +437,7 @@ ERR-PROTO-001,ERR-PROTO,MK.BOLD_visual_cortex,MK.BOLD_visual_cortex;MK.BOLD_dlPF
 ERR-PROTO-002,ERR-PROTO,MK.BOLD_visual_cortex,MK.BOLD_visual_cortex;MK.BOLD_dlPFC;MK.BOLD_striatum_reward
 LAN-DISC-001,LAN-DISC,MK.N400,MK.N400
 MEM-CSPAN-003,MEM-CSPAN,MK.alpha_posterior;MK.frontal_midline_theta,MK.alpha_posterior;MK.frontal_midline_theta
-MEM-VTWM-001,MEM-VTWM,MK.SSSEP;MK.BOLD_frontoparietal,MK.SSSEP;MK.BOLD_frontoparietal
+MEM-VTWM-001,MEM-VTWM,MK.SSSEP;MK.BOLD_frontoparietal;MK.parametric_prefrontal_beta,MK.SSSEP;MK.BOLD_frontoparietal;MK.parametric_prefrontal_beta
 MOT-ATT-004,MOT-ATT,MK.SMR_ERD,MK.SMR_ERD;MK.motor_cortical_spiking;MK.low_freq_kinematics
 MOT-ATT-005,MOT-ATT,MK.SMR_ERD,MK.SMR_ERD;MK.motor_cortical_spiking;MK.low_freq_kinematics
 MOT-BRAKE-001,MOT-BRAKE,MK.P3b;MK.MRCP,MK.P3b;MK.MRCP
@@ -450,12 +450,12 @@ MOT-SWAL-002,MOT-SWAL,MK.SMR_ERD,MK.BOLD_motor_network;MK.BOLD_anterior_insula;M
 PER-CROWD-002,PER-CROWD,MK.N1_visual,MK.N1_visual
 PER-FBA-001,PER-FBA,MK.SSVEP,MK.SSVEP
 PER-FBA-002,PER-FBA,MK.SSVEP,MK.SSVEP
-PER-GAZSEL-001,PER-GAZSEL,MK.FRP;MK.CNV,MK.FRP;MK.CNV
+PER-GAZSEL-001,PER-GAZSEL,MK.FRP;MK.stimulus_preceding_negativity,MK.FRP;MK.stimulus_preceding_negativity
 PER-IDEAF-001,PER-IDEAF,MK.N1_auditory;MK.P3b,MK.N1_auditory;MK.P3b
 PER-IDEAF-002,PER-IDEAF,MK.P3b;MK.N1_auditory,MK.N1_auditory;MK.P3b
 PER-MUSAT-001,PER-MUSAT,MK.P3b,MK.P3b;MK.speech_envelope_tracking
 PER-MUSAT-002,PER-MUSAT,MK.speech_envelope_tracking,MK.P3b;MK.speech_envelope_tracking
-PER-SMMN-001,PER-SMMN,MK.MMN,MK.MMN
+PER-SMMN-001,PER-SMMN,MK.sMMN,MK.sMMN
 PER-SURR-001,PER-SURR,MK.SSVEP,MK.SSVEP
 PER-TONIC-001,PER-TONIC,MK.gamma_power;MK.BOLD_anterior_insula,MK.gamma_power;MK.BOLD_anterior_insula
 PER-TONIC-002,PER-TONIC,MK.gamma_power,MK.gamma_power;MK.BOLD_anterior_insula
@@ -464,8 +464,8 @@ SSR-BINB-001,SSR-BINB,MK.ASSR,MK.ASSR
 STA-GAME-001,STA-GAME,MK.frontal_midline_theta;MK.alpha_posterior;MK.SMR_ERD,MK.frontal_midline_theta;MK.alpha_posterior;MK.SMR_ERD
 STA-PROBE-001,STA-PROBE,MK.N1_auditory;MK.P2_auditory;MK.P3a,MK.N1_auditory;MK.P2_auditory;MK.P3a
 STA-PROBE-002,STA-PROBE,MK.N1_auditory;MK.P2_auditory;MK.P3a,MK.N1_auditory;MK.P2_auditory;MK.P3a
-STA-RESP-001,STA-RESP,MK.slow_wave,MK.slow_wave;MK.HbO_prefrontal
-STA-RESP-002,STA-RESP,MK.HbO_prefrontal,MK.slow_wave;MK.HbO_prefrontal
+STA-RESP-001,STA-RESP,MK.HV_slowing,MK.HV_slowing;MK.BOLD_CVR
+STA-RESP-002,STA-RESP,MK.BOLD_CVR,MK.HV_slowing;MK.BOLD_CVR
 STM-TACEP-001,STM-TACEP,MK.N140_somatosensory,MK.N140_somatosensory
 STM-TACEP-002,STM-TACEP,MK.N140_somatosensory,MK.N140_somatosensory
 CTL-CPT-004,CTL-CPT,MK.P3b;MK.alpha_posterior,MK.CNV;MK.P3b;MK.DMN_connectivity;MK.alpha_posterior
@@ -566,7 +566,7 @@ PER-PITCH-001,PER-PITCH,MK.N1_auditory,MK.N1_auditory;MK.BOLD_auditory_cortex
 PER-PITCH-002,PER-PITCH,MK.BOLD_auditory_cortex,MK.N1_auditory;MK.BOLD_auditory_cortex
 PER-PLAC-001,PER-PLAC,MK.BOLD_dACC;MK.BOLD_anterior_insula;MK.BOLD_dlPFC,MK.BOLD_dACC;MK.BOLD_anterior_insula;MK.BOLD_dlPFC;MK.LEP
 PER-PLAC-002,PER-PLAC,MK.LEP,MK.BOLD_dACC;MK.BOLD_anterior_insula;MK.BOLD_dlPFC;MK.LEP
-PER-REGTR-001,PER-REGTR,MK.MMN,MK.MMN
+PER-REGTR-001,PER-REGTR,MK.sustained_regularity_response,MK.sustained_regularity_response
 PER-SCENE-001,PER-SCENE,MK.BOLD_category_selective,MK.BOLD_category_selective
 PER-SENSUB-001,PER-SENSUB,MK.BOLD_category_selective,MK.BOLD_category_selective
 PER-SPCHLOC-001,PER-SPCHLOC,MK.BOLD_auditory_cortex;MK.BOLD_language_network,MK.BOLD_auditory_cortex;MK.BOLD_language_network

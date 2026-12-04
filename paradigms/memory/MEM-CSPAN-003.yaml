@@ -84,11 +84,11 @@ notes: >-
   letters correctly recalled, math accuracy percentage in red, 85% criterion, 800 ms letters, time limit = practice mean +
   2.5 SD, set sizes 3-7 with three sets each, 4 x 3 letter matrix, untimed recall). Moved from a variant of MEM-CSPAN-002
   (D-079). That the 1989 procedure gave no feedback is still taken from the MEM-CSPAN-002 record and has not been confirmed
-  from the Turner & Engle full text; if it did give feedback, this file reduces to a criterion-2 difference only, which still
-  holds. Markers: Scharinger et al. 2017 (EEG during an operation span task, see MEM-CSPAN-002 notes) supports both class
-  markers for operation span; whether that study used the automated version was not checked. Cognitive Atlas term
-  trm_4c40d10cd776e (operation span task) is shared with MEM-CSPAN-002. No public dataset verified.
-  [curator_d sprint 7, 2026-10-17]
+  from the Turner & Engle full text; if it did give feedback, this file reduces to a criterion-2 difference only, which
+  still holds. Markers: Scharinger et al. 2017 (EEG during an operation span task, see MEM-CSPAN-002 notes) supports both
+  class markers for operation span; whether that study used the automated version was not checked. Cognitive Atlas term
+  trm_4c40d10cd776e (operation span task) is shared with MEM-CSPAN-002. No public dataset verified. [curator_d sprint 7,
+  2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft
 contributors:
 - curator_d

@@ -43,10 +43,7 @@ first_source:
   verified: false
 interop:
   bids_task: sssep
-notes: Former variant of SSR-SSSEP-001 (D-012), split under D-057. first_source is the BCI review R1048 (doi 10.3389/fnhum.2015.00716),
-  not an origin paper; the first attend-left/right SSSEP BCI is to be located (D-032). Lead R1049 (NCSU project page). Feedback
-  mode set to discrete following the review's description of online SSSEP BCIs; to be checked. [curator_e sprint 3, 2026-10-05]
-  bibliography corrected (OpenAlex, 2026-10-05).
+notes: 'Former variant of SSR-SSSEP-001 (D-012), split under D-057. first_source is the BCI review R1048 (doi 10.3389/fnhum.2015.00716), not an origin paper; the first attend-left/right SSSEP BCI is to be located (D-032). Lead R1049 (NCSU project page). Feedback mode set to discrete following the review''s description of online SSSEP BCIs; to be checked. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). content disputed (2026-12-03): earlier source candidate found, see content_check.csv.'
 status: draft
 contributors:
 - curator_a

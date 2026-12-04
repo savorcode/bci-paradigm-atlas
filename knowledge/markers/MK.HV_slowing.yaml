@@ -1,0 +1,58 @@
+schema_version: '0.2'
+id: MK.HV_slowing
+name:
+  en: Hyperventilation-induced EEG slowing
+  zh: 过度换气引起的脑电慢化
+aliases:
+- hyperventilation build-up
+- HV slowing
+- hyperventilation-induced delta/theta
+type: oscillatory
+recording_modality:
+- EEG
+signature:
+  frequency_hz: 1-7 Hz (delta and theta)
+  polarity: power increase, high-amplitude rhythmic slowing
+  topography: diffuse, often frontally dominant; bilateral synchronous
+  window_ms: epoch of interest
+  electrodes:
+  - Fz
+  - F3
+  - F4
+  - Cz
+  - Pz
+description:
+  en: Build-up of high-amplitude delta and theta activity during voluntary hyperventilation that resolves within about a minute
+    after breathing returns to normal; stronger in children and with lower blood glucose, and the basis of hyperventilation
+    as an activation procedure in clinical EEG.
+  zh: 主动过度换气期间逐渐出现的高波幅 δ、θ 活动，呼吸恢复后约一分钟内消退；在儿童和血糖较低时更明显，是临床脑电检查中过度换气激发试验的基础。
+generators:
+- region: BR.thalamus
+  evidence: C
+  relation: hypocapnia-induced slowing attributed to thalamocortical rhythm generation
+  sources:
+  - &id001
+    citation: 'Salvati KA, Beenhakker MP. Out of thin air: hyperventilation-triggered seizures. Brain Research. 2019;1703:41-52.'
+    doi: 10.1016/j.brainres.2017.12.037
+    year: 2019
+    verified: false
+  note: review of mechanisms; mostly animal data
+indexes:
+- construct: CN.brain_state
+  evidence: B
+  relation: degree of slowing follows the hypocapnic state produced by hyperventilation
+  sources:
+  - citation: Davis H, Wallace WM. Factors affecting changes produced in electroencephalogram by standardized hyperventilation.
+      Archives of Neurology and Psychiatry. 1942;47(4):606-625.
+    doi: 10.1001/archneurpsyc.1942.02290040096005
+    year: 1942
+    verified: false
+  - *id001
+  note: classic quantitative description plus a mechanistic review
+notes: 'Sprint 10 (2026-12-04, maintainer): new marker approved under D-089 from a sprint 7 request. Signature values are
+  typical values from the cited studies. Every DOI checked against its OpenAlex or Crossref record (curation/work/sprint10/markers/sources.csv);
+  verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-04) given in signature where
+  applicable.'
+status: draft
+contributors:
+- maintainer

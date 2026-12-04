@@ -45,9 +45,10 @@ first_source:
 interop:
   bids_task: mrcp
 notes: >-
-  Leads: WS-B2-04 [=R1298], WF-B2-19 (self-paced paradigm 'based on earlier protocols from Niazi et al. [14]'; about 75% true
-  positives, about 1 false positive per minute). Origin (Niazi et al.) not read; first_source is the paper seen. bibliography
-  confirmed (Crossref, 2026-10-05)
+  Leads: WS-B2-04 [=R1298], WF-B2-19 (self-paced paradigm 'based on earlier protocols from Niazi et al. [14]'; about 75%
+  true positives, about 1 false positive per minute). Origin (Niazi et al.) not read; first_source is the paper seen.
+  bibliography confirmed (Crossref, 2026-10-05) content disputed (2026-12-03): earlier source candidate found, see
+  content_check.csv.
 status: draft
 contributors:
 - curator_b

@@ -1,0 +1,53 @@
+schema_version: '0.2'
+id: MK.BOLD_CVR
+name:
+  en: Global BOLD response to hypercapnia (cerebrovascular reactivity)
+  zh: 高碳酸血症的全脑 BOLD 响应（脑血管反应性）
+aliases:
+- BOLD CVR
+- breath-hold BOLD
+- cerebrovascular reactivity map
+type: hemodynamic
+recording_modality:
+- fMRI
+- fNIRS
+signature:
+  latency_ms: rises over 10-20 s after breath-hold onset and peaks after its end
+  polarity: positive BOLD increase in grey matter
+  topography: widespread grey matter; larger in grey than white matter
+description:
+  en: Widespread increase of the BOLD signal in grey matter during breath holding or inhalation of carbon dioxide, reflecting
+    vasodilation in response to raised arterial carbon dioxide; used to map cerebrovascular reactivity rather than neural
+    activity.
+  zh: 屏气或吸入二氧化碳期间灰质 BOLD 信号的广泛升高，反映动脉二氧化碳升高引起的血管扩张；用于绘制脑血管反应性，而非神经活动。
+generators:
+- region: BR.visual_cortex
+  evidence: C
+  relation: regional BOLD increase during breath holding, among other grey-matter regions
+  sources:
+  - &id001
+    citation: Kastrup A, Li TQ, Takahashi A, Glover GH, Moseley ME. Functional magnetic resonance imaging of regional cerebral
+      blood oxygenation changes during breath holding. Stroke. 1998;29(12):2641-2645.
+    doi: 10.1161/01.STR.29.12.2641
+    year: 1998
+    verified: false
+  note: vascular rather than neural origin; listed to anchor the regional measurement
+indexes:
+- construct: CN.brain_state
+  evidence: B
+  relation: signal change follows the hypercapnic state; it is a vascular, not a cognitive, measure
+  sources:
+  - *id001
+  - citation: 'Urback AL, MacIntosh BJ, Goldstein BI. Cerebrovascular reactivity measured by functional magnetic resonance
+      imaging during breath-hold challenge: a systematic review. Neuroscience & Biobehavioral Reviews. 2017;79:27-47.'
+    doi: 10.1016/j.neubiorev.2017.05.003
+    year: 2017
+    verified: false
+  note: systematic review of breath-hold CVR studies
+notes: 'Sprint 10 (2026-12-04, maintainer): new marker approved under D-089 from a sprint 7 request. Signature values are
+  typical values from the cited studies. Every DOI checked against its OpenAlex or Crossref record (curation/work/sprint10/markers/sources.csv);
+  verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-04) given in signature where
+  applicable.'
+status: draft
+contributors:
+- maintainer

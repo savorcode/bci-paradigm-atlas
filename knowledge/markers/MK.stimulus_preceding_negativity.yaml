@@ -1,0 +1,71 @@
+schema_version: '0.2'
+id: MK.stimulus_preceding_negativity
+name:
+  en: Stimulus-preceding negativity (SPN)
+  zh: 刺激前负波（SPN）
+aliases:
+- SPN
+- stimulus preceding negativity
+- feedback-anticipation negativity
+type: erp_component
+recording_modality:
+- EEG
+- MEG
+signature:
+  latency_ms: slow negativity during the 1-3 s before an expected feedback or outcome stimulus
+  polarity: negative
+  topography: right-dominant frontal and parietal; prefrontal maximum for feedback with motivational value
+  window_ms: -1000-0
+  electrodes:
+  - F4
+  - Fz
+  - F3
+  - P4
+  - Pz
+description:
+  en: Slow negative shift that develops in the interval before a stimulus that carries information the participant is waiting
+    for, such as performance feedback or the outcome of a choice, and ends when that stimulus arrives. It is distinguished
+    from the readiness potential and the CNV by its non-motor nature and its growth toward the anticipated stimulus. Also
+    reported before fixations used as selection commands in gaze-based interfaces.
+  zh: 在被试等待携带信息的刺激（如成绩反馈、选择结果）到来之前的间隔中逐渐增大的慢负电位，刺激到达时结束。它与准备电位和关联性负变的区别在于不含运动成分、且随预期刺激的临近而增大。在注视选择界面中用作选择命令的注视前也有报告。
+generators:
+- region: BR.anterior_insula
+  evidence: C
+  relation: dipole models of the pre-feedback SPN place sources in the anterior insula and prefrontal cortex
+  sources:
+  - citation: Böcker KBE, Brunia CHM, van den Berg-Lenssen MMC. A spatiotemporal dipole model of the stimulus preceding negativity
+      (SPN) prior to feedback stimuli. Brain Topography. 1994;7(1):71-88.
+    doi: 10.1007/BF01184839
+    year: 1994
+    verified: false
+  note: 'method: EEG dipole model; single laboratory'
+indexes:
+- construct: CN.anticipation
+  evidence: B
+  relation: SPN amplitude grows with the expectation of an informative stimulus and is absent when the stimulus carries no
+    information
+  sources:
+  - citation: Brunia CHM, Damen EJP. Distribution of slow brain potentials related to motor preparation and stimulus anticipation
+      in a time estimation task. Electroencephalography and Clinical Neurophysiology. 1988;69(3):234-243.
+    doi: 10.1016/0013-4694(88)90132-0
+    year: 1988
+    verified: false
+  - &id001
+    citation: Brunia CHM, van Boxtel GJM. Wait and see. International Journal of Psychophysiology. 2001;43(1):59-75.
+    doi: 10.1016/S0167-8760(01)00179-9
+    year: 2001
+    verified: false
+  note: time-estimation task with knowledge-of-results feedback; review by the originating laboratory
+- construct: CN.reward_anticipation
+  evidence: C
+  relation: larger before feedback with motivational (reward) value
+  sources:
+  - *id001
+  note: review-level evidence; no primary reward study checked
+notes: 'Sprint 10 (2026-12-04, maintainer): new marker approved under D-089 from a sprint 7 request. Signature values are
+  typical values from the cited studies. Every DOI checked against its OpenAlex or Crossref record (curation/work/sprint10/markers/sources.csv);
+  verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-04) given in signature where
+  applicable.'
+status: draft
+contributors:
+- maintainer

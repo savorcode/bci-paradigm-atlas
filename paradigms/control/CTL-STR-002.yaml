@@ -52,9 +52,7 @@ datasets:
   note: Stroop task
 interop:
   bids_task: stroop
-notes: 'Leads used: HED Stroop page (fetched in sprint 2); R0096. first_source TBD (D-032). N450 origin (Liotti et al. 2000,
-  task-sheet memory) not seen. Emotional Stroop is EMO-EST (D-019). Sprint 2 (D-057, curator_c, 2026-10-03): new concrete
-  paradigm of class CTL-STR; numbering criterion 3 relative to CTL-STR-001; all sources unverified.'
+notes: 'Leads used: HED Stroop page (fetched in sprint 2); R0096. first_source TBD (D-032). N450 origin (Liotti et al. 2000, task-sheet memory) not seen. Emotional Stroop is EMO-EST (D-019). Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class CTL-STR; numbering criterion 3 relative to CTL-STR-001; all sources unverified. bibliography search (2026-12-03): origin still open.'
 status: draft
 contributors:
 - curator_c

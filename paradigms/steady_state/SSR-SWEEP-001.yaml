@@ -32,10 +32,7 @@ first_source:
   verified: false
 interop:
   bids_task: sweepvep
-notes: 'Leads used: R0787. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).
-  Maintainer note (decisions.md): may be discussed as a variant of SSR-SSVEP-001 at the second meeting. Only lead is a 2020
-  review. [curator_a sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete
-  paradigm identified for this class in sprint 2.'
+notes: 'Leads used: R0787. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv). Maintainer note (decisions.md): may be discussed as a variant of SSR-SSVEP-001 at the second meeting. Only lead is a 2020 review. [curator_a sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete paradigm identified for this class in sprint 2. bibliography search (2026-12-03): origin still open.'
 status: draft
 contributors:
 - curator_a

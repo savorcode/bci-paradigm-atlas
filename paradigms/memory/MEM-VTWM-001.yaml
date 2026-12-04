@@ -22,6 +22,7 @@ stimulus_modality:
 markers:
 - MK.SSSEP
 - MK.BOLD_frontoparietal
+- MK.parametric_prefrontal_beta
 description:
   en: Two vibrotactile stimuli in the flutter range (about 10-35 Hz) are applied one after the other to a fingertip, separated
     by a short delay. The participant keeps the frequency of the first stimulus (f1) in mind and decides whether the second
@@ -87,15 +88,7 @@ variants:
     Source of the phase durations above.
 interop:
   bids_task: vibrotactilewm
-notes: 'animal origin: the two-interval flutter comparison was developed in monkey single-unit studies (Romo and colleagues,
-  late 1990s, as summarised in the introduction of von Lautz et al. 2017; not retrieved and not cited). Per D-031 the first
-  human neural study is used as first_source: Preuschhof et al. 2006 (OpenAlex record; Crossref request was rate-limited),
-  whose abstract does not give frequencies or delay length. Phase durations are from von Lautz et al. 2017 (full text, Frontiers);
-  Spitzer et al. 2010 (OpenAlex record) supports the SSSEP and prefrontal beta findings. No registry marker covers parametric
-  prefrontal beta power during retention; MK.SSSEP (stimulus-locked S1 response) and MK.BOLD_frontoparietal (lateral prefrontal
-  and inferior parietal activity in Preuschhof 2006) are used, and a new marker is requested (marker_requests.csv). Differs
-  from MEM-DMS, which tests recognition of discrete items rather than a remembered quantity. [curator_d sprint 7, 2026-10-17]
-  bibliography confirmed (OpenAlex, 2026-10-17).'
+notes: 'animal origin: the two-interval flutter comparison was developed in monkey single-unit studies (Romo and colleagues, late 1990s, as summarised in the introduction of von Lautz et al. 2017; not retrieved and not cited). Per D-031 the first human neural study is used as first_source: Preuschhof et al. 2006 (OpenAlex record; Crossref request was rate-limited), whose abstract does not give frequencies or delay length. Phase durations are from von Lautz et al. 2017 (full text, Frontiers); Spitzer et al. 2010 (OpenAlex record) supports the SSSEP and prefrontal beta findings. No registry marker covers parametric prefrontal beta power during retention; MK.SSSEP (stimulus-locked S1 response) and MK.BOLD_frontoparietal (lateral prefrontal and inferior parietal activity in Preuschhof 2006) are used, and a new marker is requested (marker_requests.csv). Differs from MEM-DMS, which tests recognition of discrete items rather than a remembered quantity. [curator_d sprint 7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-10-17). Sprint 10 (2026-12-04, D-089): retention-period read-out added; SSSEP kept as the stimulus-locked marker.'
 status: draft
 contributors:
 - curator_d

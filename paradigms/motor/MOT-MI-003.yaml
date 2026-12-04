@@ -61,7 +61,7 @@ first_source:
     EEG. PLoS ONE 12(8):e0182578. 2017.
   doi: 10.1371/journal.pone.0182578
   year: 2017
-  verified: false
+  verified: true
 datasets:
 - name: Ofner2017 (BNCI Horizon 2020 upper-limb movement data; MOABB)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.Ofner2017.html
@@ -102,11 +102,11 @@ datasets:
 interop:
   bids_task: motorimagery
 notes: >-
-  Lead: WF-B2-03 [=R1288] (MOABB Ofner2017 page: 15 subjects, seven classes, ME and MI conditions, 3 s trials with cue at
-  2 s, two sessions, 60 trials per class per session). This matches the class list given in the D-057 example for MOT-MI-003
-  (elbow flexion/extension, forearm supination/pronation, hand open/close); the '11 classes' in that example correspond to
-  a different dataset, Jeong et al. 2020, which is filed as MOT-MI-011. Low-frequency marker per the title of the source.
-  bibliography confirmed (OpenAlex, 2026-10-05)
+  Lead: WF-B2-03 [=R1288] (MOABB Ofner2017 page: 15 subjects, seven classes, ME and MI conditions, 3 s trials with cue at 2
+  s, two sessions, 60 trials per class per session). This matches the class list given in the D-057 example for MOT-MI-003
+  (elbow flexion/extension, forearm supination/pronation, hand open/close); the '11 classes' in that example correspond to a
+  different dataset, Jeong et al. 2020, which is filed as MOT-MI-011. Low-frequency marker per the title of the source.
+  bibliography confirmed (OpenAlex, 2026-10-05) content verified (publisher, 2026-12-03).
 status: draft
 contributors:
 - curator_b

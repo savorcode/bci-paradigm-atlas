@@ -75,14 +75,15 @@ interop:
   bids_task: attemptedmovement
 notes: >-
   Biasiucci et al. 2018 (Crossref record). Configuration from the publisher's full text: 16 EEG electrodes over the
-  sensorimotor cortex; features in the mu (10-12 Hz) and beta (18-24 Hz) bands selected per patient; Gaussian classifier with
-  evidence accumulation; FES on the extensor digitorum communis only; 27 patients (14 BCI-FES, 13 sham-FES), 10 sessions over
-  5 weeks. FES parameters are in the supplementary methods (not read). This is the earliest controlled BCI-FES study whose
-  record could be retrieved in this sprint; earlier smaller controlled comparisons of motor-imagery BCI-FES with FES alone
-  were seen in web search results but no record could be retrieved, so first_source may move once they are checked (they
-  would belong to MOT-MI if the patients imagined rather than attempted). Related protocol: MOT-MRCP-003 (MRCP detection
-  triggering peripheral nerve stimulation). Replaces the provisional class MOT-FES (D-079). No public dataset verified.
-  [curator_b sprint 7, 2026-10-17]
+  sensorimotor cortex; features in the mu (10-12 Hz) and beta (18-24 Hz) bands selected per patient; Gaussian classifier
+  with evidence accumulation; FES on the extensor digitorum communis only; 27 patients (14 BCI-FES, 13 sham-FES), 10
+  sessions over 5 weeks. FES parameters are in the supplementary methods (not read). This is the earliest controlled BCI-FES
+  study whose record could be retrieved in this sprint; earlier smaller controlled comparisons of motor-imagery BCI-FES with
+  FES alone were seen in web search results but no record could be retrieved, so first_source may move once they are checked
+  (they would belong to MOT-MI if the patients imagined rather than attempted). Related protocol: MOT-MRCP-003 (MRCP
+  detection triggering peripheral nerve stimulation). Replaces the provisional class MOT-FES (D-079). No public dataset
+  verified. [curator_b sprint 7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03). content disputed (2026-12-03):
+  earlier source candidate found, see content_check.csv.
 status: draft
 contributors:
 - curator_b

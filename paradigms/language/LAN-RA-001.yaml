@@ -71,16 +71,7 @@ variants:
     if the maintainer prefers.
 interop:
   bids_task: readaloud
-notes: 'Sources: Forster & Chambers 1973 (first_source; standard single-word naming paradigm compared with lexical decision);
-  Petersen et al. 1988 (first neuroimaging study including a reading-aloud condition). Both from the Crossref API. Cattell
-  (1886) measured reading times for lists of words and letters and is often named as the historical precursor; that record
-  was not retrieved and is not cited. Overlap check: LAN-OVS (overt/attempted speech production) also involves reading
-  prompted words aloud, but its markers and purpose are articulatory decoding for speech neuroprostheses (MK.high_gamma,
-  MK.motor_cortical_spiking); LAN-RA covers the psycholinguistic print-to-speech task with latency effects. LAN-PN (picture
-  naming) is the pictorial counterpart; LAN-LDT-001 is the comparison task in the first source. MK.BOLD_language_network
-  is the closest marker; a reading-specific marker (left ventral occipitotemporal / VWFA) is handled under LAN-VWFA.
-  Fixation and interval durations not recorded because they were not checked against the article. [curator_d sprint 6,
-  2026-10-16]'
+notes: 'Sources: Forster & Chambers 1973 (first_source; standard single-word naming paradigm compared with lexical decision); Petersen et al. 1988 (first neuroimaging study including a reading-aloud condition). Both from the Crossref API. Cattell (1886) measured reading times for lists of words and letters and is often named as the historical precursor; that record was not retrieved and is not cited. Overlap check: LAN-OVS (overt/attempted speech production) also involves reading prompted words aloud, but its markers and purpose are articulatory decoding for speech neuroprostheses (MK.high_gamma, MK.motor_cortical_spiking); LAN-RA covers the psycholinguistic print-to-speech task with latency effects. LAN-PN (picture naming) is the pictorial counterpart; LAN-LDT-001 is the comparison task in the first source. MK.BOLD_language_network is the closest marker; a reading-specific marker (left ventral occipitotemporal / VWFA) is handled under LAN-VWFA. Fixation and interval durations not recorded because they were not checked against the article. [curator_d sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_d

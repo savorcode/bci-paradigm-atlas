@@ -35,6 +35,7 @@ protocol:
   - larger-later reward
   cue: pairs of monetary amounts with delays
   paradigm_timing: synchronous
+  feedback: none
   distinguishing: 'Standard configuration (earliest published lead): repeated choices between a smaller immediate and a larger delayed reward to find indifference points (Rachlin et al. 1991, R1134). Only configuration in this package.'
 first_source:
   citation: Rachlin H, Raineri A, Cross D. Subjective Probability and Delay. Journal of the Experimental Analysis of Behavior.
@@ -74,12 +75,7 @@ datasets:
   note: delay discounting bidding
 interop:
   bids_task: delaydiscounting
-notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_delay_discounting.html. Leads used: S_RACHLIN1991 (search:
-  https://behavioristbookclub.com/aba-research/aba-fundamentals/subjective-probability-and-delay/); R0288; R0385; R0518. first_source
-  lead: S_RACHLIN1991. Leads R0288 (McClure et al. 2004) and R0385 (Kable & Glimcher 2007) are the first neuroimaging studies,
-  not the origin of the behavioural paradigm; first_source found by search (Rachlin et al. 1991). Earlier behavioural work
-  (task sheet: Ainslie 1975, Mazur 1987) unconfirmed. Review: R0518. Pass 1 skeleton (curator_c, 2026-10-03); all sources
-  unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography corrected (Crossref, 2026-10-05)'
+notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_delay_discounting.html. Leads used: S_RACHLIN1991 (search: https://behavioristbookclub.com/aba-research/aba-fundamentals/subjective-probability-and-delay/); R0288; R0385; R0518. first_source lead: S_RACHLIN1991. Leads R0288 (McClure et al. 2004) and R0385 (Kable & Glimcher 2007) are the first neuroimaging studies, not the origin of the behavioural paradigm; first_source found by search (Rachlin et al. 1991). Earlier behavioural work (task sheet: Ainslie 1975, Mazur 1987) unconfirmed. Review: R0518. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; single configuration, no split. bibliography corrected (Crossref, 2026-10-05) Checklist (2026-12-03): protocol.feedback filled from the description; choices without trial-wise outcome; one choice paid at the end.'
 status: draft
 contributors:
 - curator_c

@@ -16,7 +16,7 @@ recording_modality:
 stimulus_modality:
 - auditory
 markers:
-- MK.MMN
+- MK.sustained_regularity_response
 description:
   en: >-
     Sequences of 50-ms tone pips change at a random point from random frequencies to a repeating cycle of frequencies, or
@@ -44,7 +44,8 @@ first_source:
   verified: false
 notes: >-
   [maintainer sprint 8, 2026-12-03] The sustained regularity response has no registry marker; MK.MMN is used as the closest
-  marker and a marker request is filed (marker_requests.csv). bibliography confirmed (OpenAlex, 2026-12-03).
+  marker and a marker request is filed (marker_requests.csv). bibliography confirmed (OpenAlex, 2026-12-03). Sprint 10
+  (2026-12-04, D-089): temporary MMN replaced by the sustained regularity response.
 status: draft
 contributors:
 - maintainer

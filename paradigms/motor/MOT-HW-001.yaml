@@ -26,7 +26,12 @@ description:
   zh: 瘫痪被试仿佛握笔一样尝试书写提示的字母或句子。解码每个尝试书写字符期间的运动皮层神经元放电，得到笔迹轨迹或字符身份，从而输出文本。
 protocol:
   classes:
-  - handwritten characters (letters and punctuation; set to be checked against R0947)
+  - 26 lowercase letters
+  - comma
+  - apostrophe
+  - question mark
+  - period (written as a tilde)
+  - space (written as >)
   cue: visual prompt of the character or sentence to write
   paradigm_timing: synchronous
   feedback: discrete
@@ -40,7 +45,7 @@ first_source:
     handwriting. bioRxiv (preprint). 2020.
   doi: 10.1101/2020.07.01.183384
   year: 2020
-  verified: false
+  verified: true
 datasets:
 - name: 'Data from: High-performance brain-to-text communication via handwriting (Dryad)'
 interop:
@@ -48,8 +53,10 @@ interop:
 notes: >-
   Leads: R0886, R0947, R0948. first_source uses the bioRxiv preprint (R0948, earliest dated, DOI present); the peer-reviewed
   version is R0947 (memory lead: Willett et al. 2021 Nature, unverified). R0886 is an EEG imagined-handwriting method paper
-  (arXiv). Sprint 2 (D-057): feedback mode set to discrete (decoded characters shown) from the file description; check against
-  R0947. EEG imagined handwriting (R0886, arXiv) is noted under MOT-HW-002. bibliography corrected (Crossref, 2026-10-05)
+  (arXiv). Sprint 2 (D-057): feedback mode set to discrete (decoded characters shown) from the file description; check
+  against R0947. EEG imagined handwriting (R0886, arXiv) is noted under MOT-HW-002. bibliography corrected (Crossref,
+  2026-10-05) Content check (2026-12-03): the 31-character set filled from the first source (D-068 item 2). content verified
+  (preprint, 2026-12-03).
 status: draft
 contributors:
 - curator_b

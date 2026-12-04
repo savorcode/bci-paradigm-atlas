@@ -67,18 +67,7 @@ first_source:
 interop:
   bids_task: operationspan
   cognitive_atlas_task: trm_4c40d10cd776e
-notes: 'Turner & Engle 1989 (Crossref). Set sizes and timing in trial_structure follow the automated version (Unsworth et
-  al. 2005, Crossref); the 800 ms letter duration and mean + 2.5 SD time limit are from general knowledge of that paper and
-  are to be checked. Feedback recorded as none for the 1989 procedure (not confirmed from the full text); the automated version
-  gives recall and math-accuracy feedback after each set, which may justify a separate serial number (criterion 4; see proposals.csv).
-  Example equation and set range also appear in the HED task description of the operation span task. Scharinger et al. 2017
-  (Crossref) recorded EEG during an operation span task: prolonged parietal alpha effects and smaller frontal theta increases
-  than n-back, supporting both markers (theta weaker). Conway et al. 2005 is the methodological review. Cognitive Atlas term
-  trm_4c40d10cd776e (operation span task). No public dataset verified. [curator_d sprint 6, 2026-10-16] The automated
-  version (Unsworth et al. 2005) is now MEM-CSPAN-003 (criterion 4: per-set feedback; D-079) and its variant entry was removed
-  here. The aliases "automated operation span" and "Aospan", the trial_structure values and the distinguishing sentence
-  about the automated version still describe it and should be moved or rewritten by the maintainer (fields outside this
-  sprint''s edit scope). [curator_d sprint 7, 2026-10-17]'
+notes: 'Turner & Engle 1989 (Crossref). Set sizes and timing in trial_structure follow the automated version (Unsworth et al. 2005, Crossref); the 800 ms letter duration and mean + 2.5 SD time limit are from general knowledge of that paper and are to be checked. Feedback recorded as none for the 1989 procedure (not confirmed from the full text); the automated version gives recall and math-accuracy feedback after each set, which may justify a separate serial number (criterion 4; see proposals.csv). Example equation and set range also appear in the HED task description of the operation span task. Scharinger et al. 2017 (Crossref) recorded EEG during an operation span task: prolonged parietal alpha effects and smaller frontal theta increases than n-back, supporting both markers (theta weaker). Conway et al. 2005 is the methodological review. Cognitive Atlas term trm_4c40d10cd776e (operation span task). No public dataset verified. [curator_d sprint 6, 2026-10-16] The automated version (Unsworth et al. 2005) is now MEM-CSPAN-003 (criterion 4: per-set feedback; D-079) and its variant entry was removed here. The aliases "automated operation span" and "Aospan", the trial_structure values and the distinguishing sentence about the automated version still describe it and should be moved or rewritten by the maintainer (fields outside this sprint''s edit scope). [curator_d sprint 7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_d

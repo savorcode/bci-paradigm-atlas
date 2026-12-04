@@ -73,8 +73,9 @@ interop:
   bids_task: motorimagery
 notes: >-
   Leads: WF-B2-08 [=R1290] (MOABB Zhou2016 page: 1 s beep, 5 s arrow, 4 s blank; 3 sessions; 25 trials per class per run)
-  and WF-B2-02 (Beetl2021_B classes left_hand, right_hand, feet). First source is the earliest publication seen, not an established
-  origin. bibliography corrected (OpenAlex, 2026-10-05)
+  and WF-B2-02 (Beetl2021_B classes left_hand, right_hand, feet). First source is the earliest publication seen, not an
+  established origin. bibliography corrected (OpenAlex, 2026-10-05) content disputed (2026-12-03): earlier source candidate
+  found, see content_check.csv.
 status: draft
 contributors:
 - curator_b

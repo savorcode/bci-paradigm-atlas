@@ -44,7 +44,7 @@ first_source:
   doi: 10.1038/s41586-023-06377-x
   pmid: '37612500'
   year: 2023
-  verified: false
+  verified: true
 variants:
 - name: Speech synthesis and avatar output (ECoG)
   source:
@@ -57,10 +57,7 @@ variants:
     verified: false
   note: Same task configuration with additional synthesised-speech and facial-avatar outputs; kept as a variant (output channel,
     not a numbering criterion). Lead R0838. bibliography corrected (OpenAlex, 2026-10-05).
-notes: 'New configuration (sprint 2). Leads: R0839 (A high-performance speech neuroprosthesis; intracortical), R0838 (speech
-  decoding and avatar control; ECoG), R0850 (systematic review). Both leads are title and PMID only; which was published first
-  has to be checked. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057):
-  1;4. bibliography corrected (OpenAlex, 2026-10-05)'
+notes: 'New configuration (sprint 2). Leads: R0839 (A high-performance speech neuroprosthesis; intracortical), R0838 (speech decoding and avatar control; ECoG), R0850 (systematic review). Both leads are title and PMID only; which was published first has to be checked. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 1;4. bibliography corrected (OpenAlex, 2026-10-05) content verified (publisher, 2026-12-03).'
 status: draft
 contributors:
 - curator_d

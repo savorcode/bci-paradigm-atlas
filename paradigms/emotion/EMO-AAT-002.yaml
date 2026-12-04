@@ -58,12 +58,7 @@ first_source:
   verified: false
 interop:
   bids_task: approachavoidance
-notes: 'Sources: Rinck & Becker 2007 (first_source of this configuration; bibliographic data from the Crossref API). The
-  zoom feature and the format-based instruction are described from the curator''s knowledge of the standard version and
-  must be checked against the full text. Numbered separately from EMO-AAT-001 because both the cue/instruction (criterion
-  2) and the feedback mode (criterion 4) change; this joystick version is the one most widely used in clinical and training
-  (cognitive bias modification) research. Marker: as for EMO-AAT-001, MK.frontal_alpha_asymmetry is the closest marker;
-  no neural study of this version was retrieved in this sprint. [curator_e sprint 6, 2026-10-16]'
+notes: 'Sources: Rinck & Becker 2007 (first_source of this configuration; bibliographic data from the Crossref API). The zoom feature and the format-based instruction are described from the curator''s knowledge of the standard version and must be checked against the full text. Numbered separately from EMO-AAT-001 because both the cue/instruction (criterion 2) and the feedback mode (criterion 4) change; this joystick version is the one most widely used in clinical and training (cognitive bias modification) research. Marker: as for EMO-AAT-001, MK.frontal_alpha_asymmetry is the closest marker; no neural study of this version was retrieved in this sprint. [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_e

@@ -25,8 +25,9 @@ description:
   zh: 意识障碍患者在床旁脑电记录中按口头指令尝试活动某一身体部位，试次在尝试运动与休息之间交替。与指令锁时、可靠的感觉运动节律变化被视为隐蔽指令跟随的证据。
 protocol:
   classes:
-  - attempted movement to command (body parts to be checked against R0894)
-  - rest
+  - attempt to move the right hand
+  - attempt to move the left hand
+  - relax
   cue: spoken (auditory) instruction
   paradigm_timing: synchronous
   feedback: none
@@ -40,13 +41,14 @@ first_source:
   doi: 10.1371/journal.pone.0049933
   pmid: '23185489'
   year: 2012
-  verified: false
+  verified: true
 interop:
   bids_task: attemptedmovement
 notes: >-
   Leads: R0894 (first_source, title + PMID), R0895 (EEG detection of mental imagery and attempted movements in DoC). Split
-  out of MOT-ATT-001, where the DoC use was mentioned in notes. Overlaps with IMG-CMD-002 (imagery instead of attempt). bibliography
-  corrected (OpenAlex, 2026-10-05)
+  out of MOT-ATT-001, where the DoC use was mentioned in notes. Overlaps with IMG-CMD-002 (imagery instead of attempt).
+  bibliography corrected (OpenAlex, 2026-10-05) Content check (2026-12-03): body parts filled from the Methods of the first
+  source (left and right hand). content verified (publisher, 2026-12-03).
 status: draft
 contributors:
 - curator_b

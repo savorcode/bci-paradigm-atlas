@@ -55,10 +55,7 @@ datasets:
   note: continuous feedback processing
 interop:
   bids_task: errpcontinuous
-notes: 'Leads used: R1308 (10 subjects; execution vs outcome errors; severity manipulated without significant EEG difference);
-  R1309 (title-only search hit https://bibliographie.uni-tuebingen.de/xmlui/handle/10900/76582). Please add both to literature.csv.
-  Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-ERRP; numbering criterion 3;4 relative to ERR-ERRP-001;
-  all sources unverified. bibliography corrected (Crossref, 2026-10-05)'
+notes: 'Leads used: R1308 (10 subjects; execution vs outcome errors; severity manipulated without significant EEG difference); R1309 (title-only search hit https://bibliographie.uni-tuebingen.de/xmlui/handle/10900/76582). Please add both to literature.csv. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-ERRP; numbering criterion 3;4 relative to ERR-ERRP-001; all sources unverified. bibliography corrected (Crossref, 2026-10-05) content disputed (2026-12-03): earlier source candidate found, see content_check.csv.'
 status: draft
 contributors:
 - curator_c

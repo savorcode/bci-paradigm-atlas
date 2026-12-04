@@ -47,7 +47,7 @@ first_source:
     interfacing. PLoS One. 2015;10(7):e0133797.'
   doi: 10.1371/journal.pone.0133797
   year: 2015
-  verified: false
+  verified: true
 datasets:
 - name: Thielen 2015 c-VEP speller dataset
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.Thielen2015.html
@@ -66,9 +66,7 @@ datasets:
   note: Gold-code c-VEP speller used for zero-training decoding, 30 participants
 interop:
   bids_task: cvep
-notes: 'Lead: MOABB dataset page Thielen2015 (S2A27 [=R1279]): modulated Gold codes, 36 classes (6 x 6), 4.2 s trials (4 code
-  cycles), 1 s cue, 1 s feedback, 12 subjects; data DOI 10.34973/1ecz-1232. New in sprint 2. [curator_e sprint 3, 2026-10-05]
-  bibliography confirmed (OpenAlex, 2026-10-05).'
+notes: 'Lead: MOABB dataset page Thielen2015 (S2A27 [=R1279]): modulated Gold codes, 36 classes (6 x 6), 4.2 s trials (4 code cycles), 1 s cue, 1 s feedback, 12 subjects; data DOI 10.34973/1ecz-1232. New in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography confirmed (OpenAlex, 2026-10-05). content verified (publisher, 2026-12-04).'
 status: draft
 contributors:
 - curator_a

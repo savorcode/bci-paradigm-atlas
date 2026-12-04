@@ -63,10 +63,7 @@ first_source:
   verified: false
 interop:
   bids_task: readingspan
-notes: Daneman & Carpenter 1980 (OpenAlex record; Crossref rate-limited). Set sizes 2-6 with three sets per size and the comprehension
-  correlation are from general knowledge of the paper and the Conway et al. 2005 user's guide (Crossref); to be checked against
-  the full text. Marker MK.alpha_posterior is inferred from the operation span EEG study (Scharinger et al. 2017) and has
-  not been shown for reading span. No public dataset verified. [curator_d sprint 6, 2026-10-16]
+notes: Daneman & Carpenter 1980 (OpenAlex record; Crossref rate-limited). Set sizes 2-6 with three sets per size and the comprehension correlation are from general knowledge of the paper and the Conway et al. 2005 user's guide (Crossref); to be checked against the full text. Marker MK.alpha_posterior is inferred from the operation span EEG study (Scharinger et al. 2017) and has not been shown for reading span. No public dataset verified. [curator_d sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft
 contributors:
 - curator_d

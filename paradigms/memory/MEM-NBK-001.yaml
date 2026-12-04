@@ -3,7 +3,7 @@ id: MEM-NBK-001
 class: MEM-NBK
 name:
   en: n-back task
-  zh: n-back
+  zh: n-back 任务
 aliases:
 - Kirchner task
 - N-Back

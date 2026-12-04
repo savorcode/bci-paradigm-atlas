@@ -70,12 +70,7 @@ variants:
     timing (a parameter-level change).
 interop:
   bids_task: temporalorder
-notes: 'Hirsh & Sherrick 1961 (Crossref record) is the earliest retrieved record of the order-judgement task across modalities;
-  the ~20 ms threshold is quoted from a secondary summary (Seminars in Hearing 2004 retrospective) found by web search, the
-  full text was not seen. Phase durations are typical values, not from the first source. Marker: MK.prestimulus_alpha_phase
-  (added sprint 7, D-079) covers the alpha-phase framing account (Varela et al. 1981; Milton & Pleydell-Pearce 2016) and
-  replaces the stand-in MK.alpha_posterior, which indexes alpha power rather than phase. Vroomen & Keetels 2010 review the TOJ/SJ methods. No public dataset verified. [curator_a
-  sprint 6, 2026-10-16; marker updated curator_m sprint 7, 2026-10-17]'
+notes: 'Hirsh & Sherrick 1961 (Crossref record) is the earliest retrieved record of the order-judgement task across modalities; the ~20 ms threshold is quoted from a secondary summary (Seminars in Hearing 2004 retrospective) found by web search, the full text was not seen. Phase durations are typical values, not from the first source. Marker: MK.prestimulus_alpha_phase (added sprint 7, D-079) covers the alpha-phase framing account (Varela et al. 1981; Milton & Pleydell-Pearce 2016) and replaces the stand-in MK.alpha_posterior, which indexes alpha power rather than phase. Vroomen & Keetels 2010 review the TOJ/SJ methods. No public dataset verified. [curator_a sprint 6, 2026-10-16; marker updated curator_m sprint 7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03).'
 status: draft
 contributors:
 - curator_a

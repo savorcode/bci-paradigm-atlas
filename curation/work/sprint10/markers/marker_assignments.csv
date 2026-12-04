@@ -1,0 +1,7 @@
+paradigm_id,class_id,remove,add,reason
+PER-GAZSEL-001,PER-GAZSEL,MK.CNV,MK.stimulus_preceding_negativity,"temporary CNV replaced by the requested SPN marker (Shishkin et al. 2016 describe the pre-fixation negativity as SPN-like)"
+PER-SMMN-001,PER-SMMN,MK.MMN,MK.sMMN,"temporary auditory MMN replaced by the somatosensory mismatch marker (D-041 rule)"
+STA-RESP-001,STA-RESP,MK.slow_wave,MK.HV_slowing,"temporary slow-wave marker replaced by hyperventilation slowing"
+STA-RESP-002,STA-RESP,MK.HbO_prefrontal,MK.BOLD_CVR,"temporary prefrontal HbO replaced by the cerebrovascular-reactivity marker"
+MEM-VTWM-001,MEM-VTWM,,MK.parametric_prefrontal_beta,"retention-period read-out added; SSSEP kept as the stimulus-locked marker"
+PER-REGTR-001,PER-REGTR,MK.MMN,MK.sustained_regularity_response,"temporary MMN replaced by the sustained regularity response"
