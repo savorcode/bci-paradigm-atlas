@@ -157,8 +157,8 @@ datasets:
   - EEG
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: ChineseEEG linguistic corpus
+  match: related
+  note: 'ChineseEEG linguistic corpus; events check 2026-12-06: reading of a Chinese novel, not listening'
 - name: The "Podcast" ECoG dataset (OpenNeuro ds005574)
   url: https://openneuro.org/datasets/ds005574
   identifier: openneuro:ds005574

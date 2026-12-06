@@ -11,6 +11,38 @@ signature:
   - Cz
   - FCz
 description: {en: 'Large fronto-central negativity evoked by sudden perturbations of upright balance, peaking roughly 100-200 ms after perturbation onset; its amplitude varies with perturbation predictability and magnitude.', zh: 由突然的直立平衡扰动诱发的显著额中央负波，约在扰动起始后 100-200 ms 达到峰值，其幅度随扰动可预测性和强度变化。}
-notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). New marker requested by package B for MOT-PERT-001 (marker_requests.csv); not yet in curation/registry/markers.csv. Generators and indexes to be added in the second pass. Scalp read-out window and electrodes (D-088, 2026-12-03): locked to perturbation onset.'
+generators:
+- region: BR.SMA
+  evidence: C
+  sources:
+  - citation: 'Marlin A, Mochizuki G, Staines WR, McIlroy WE. Localizing evoked cortical activity associated with balance
+      reactions: does the anterior cingulate play a role? J Neurophysiol. 2014;111(12):2634-2643.'
+    doi: 10.1152/jn.00511.2013
+    year: 2014
+    verified: false
+  - citation: 'Varghese JP, McIlroy RE, Barnett-Cowan M. Perturbation-evoked potentials: significance and application in balance
+      control research. Neurosci Biobehav Rev. 2017;83:267-280.'
+    doi: 10.1016/j.neubiorev.2017.10.022
+    year: 2017
+    verified: false
+  note: 'method: MEG/EEG source; source analysis places the perturbation N1 in the supplementary motor area rather than the
+    anterior cingulate'
+indexes:
+- construct: CN.sensorimotor_integration
+  evidence: B
+  relation: larger for unpredictable than predictable perturbations of balance, interpreted as cortical detection of postural
+    instability
+  sources:
+  - citation: Adkin AL, Quant S, Maki BE, McIlroy WE. Cortical responses associated with predictable and unpredictable compensatory
+      balance reactions. Exp Brain Res. 2006;172(1):85-93.
+    doi: 10.1007/s00221-005-0310-9
+    year: 2006
+    verified: false
+  - citation: 'Varghese JP, McIlroy RE, Barnett-Cowan M. Perturbation-evoked potentials: significance and application in balance
+      control research. Neurosci Biobehav Rev. 2017;83:267-280.'
+    doi: 10.1016/j.neubiorev.2017.10.022
+    year: 2017
+    verified: false
+notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). New marker requested by package B for MOT-PERT-001 (marker_requests.csv); not yet in curation/registry/markers.csv. Generators and indexes to be added in the second pass. Scalp read-out window and electrodes (D-088, 2026-12-03): locked to perturbation onset. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors: [curator_b]

@@ -47,7 +47,7 @@ first_source:
     in Biology and Medicine 182:109132. 2024.
   doi: 10.1016/j.compbiomed.2024.109132
   year: 2024
-  verified: false
+  verified: true
 datasets:
 - name: BNCI2024_001 (MOABB)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2024_001.html
@@ -57,7 +57,8 @@ interop:
 notes: >-
   Leads: WF-B2-11 [=R1297] (MOABB BNCI2024_001 page: 20 healthy subjects, ten letters, 'no visual feedback of the writing',
   8.5 s task window) and R0886 (EEG imagined handwriting, arXiv 2025). Executed writing by healthy participants extends the
-  class beyond 'attempted' (class_updates.yaml: class renamed). bibliography confirmed (OpenAlex, 2026-10-05)
+  class beyond 'attempted' (class_updates.yaml: class renamed). bibliography confirmed (OpenAlex, 2026-10-05) content
+  verified (library, 2026-12-06)
 status: draft
 contributors:
 - curator_b

@@ -25,9 +25,26 @@ description:
     information must be retrieved and evaluated. It is associated with post-retrieval monitoring and evaluation
     processes.
   zh: 再认测试中右额区晚期持续出现的 ERP 效应，在需要提取并评估来源或情境信息时尤为明显，与提取后的监控和评估过程相关。
+indexes:
+- construct: CN.recognition_memory
+  evidence: B
+  relation: late (from about 600 ms) right frontal positivity for recognised items, linked to post-retrieval monitoring of
+    retrieved information
+  sources:
+  - citation: Wilding EL, Rugg MD. An event-related potential study of recognition memory with and without retrieval of source.
+      Brain. 1996;119(3):889-905.
+    doi: 10.1093/brain/119.3.889
+    year: 1996
+    verified: false
+  - citation: 'Hayama HR, Johnson JD, Rugg MD. The relationship between the right frontal old/new ERP effect and post-retrieval
+      monitoring: specific or non-specific? Neuropsychologia. 2008;46(5):1211-1223.'
+    doi: 10.1016/j.neuropsychologia.2007.11.021
+    year: 2008
+    verified: false
 notes: >-
   First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
-  checking; generators and indexes will be added in the second pass.
+  checking; generators and indexes will be added in the second pass. [sprint 11, 2026-12-06] 0 generator and 1 index links
+  added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors:
 - maintainer

@@ -65,6 +65,8 @@ datasets:
   retrieved: '2026-12-03'
   match: related
   note: expectation effects on pain and visual perception
+interop:
+  bids_task: placebo
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

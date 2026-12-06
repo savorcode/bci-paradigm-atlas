@@ -68,8 +68,8 @@ datasets:
   - fMRI
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: 'cerebrovascular reactivity: CO2 inhalation'
+  match: related
+  note: 'cerebrovascular reactivity: CO2 inhalation; events check 2026-12-06: CO2 inhalation challenge, not breath holding'
 interop:
   bids_task: breathhold
 notes: >-

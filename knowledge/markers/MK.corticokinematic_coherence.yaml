@@ -15,6 +15,38 @@ signature:
   - CP4
 
 description: {en: 'Coherence between MEG/EEG over the primary sensorimotor cortex and limb kinematics (e.g. acceleration) during rhythmic active or passive movements, mainly reflecting proprioceptive afference.', zh: 节律性主动或被动运动时，初级感觉运动皮层上的 MEG/EEG 与肢体运动学信号（如加速度）之间的相干，主要反映本体感觉传入。}
-notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). New marker requested by package B for MOT-PASS-001 (marker_requests.csv); not yet in curation/registry/markers.csv. Generators and indexes to be added in the second pass. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral to the moving limb.'
+generators:
+- region: BR.sensorimotor_cortex
+  evidence: B
+  sources:
+  - citation: Bourguignon M, De Tiege X, Op de Beeck M, Pirotte B, Van Bogaert P, Goldman S, Hari R, Jousmaki V. Functional
+      motor-cortex mapping using corticokinematic coherence. NeuroImage. 2011;55(4):1475-1479.
+    doi: 10.1016/j.neuroimage.2011.01.031
+    year: 2011
+    verified: false
+  - citation: Bourguignon M, Piitulainen H, De Tiege X, Jousmaki V, Hari R. Corticokinematic coherence mainly reflects movement-induced
+      proprioceptive feedback. NeuroImage. 2015;106:382-390.
+    doi: 10.1016/j.neuroimage.2014.11.026
+    year: 2015
+    verified: false
+  note: 'method: MEG/EEG source; MEG source analysis places coherence with limb kinematics in the hand region of primary sensorimotor
+    cortex'
+indexes:
+- construct: CN.sensorimotor_integration
+  evidence: B
+  relation: coherence at the movement frequency is similar for active and passive movement and mainly reflects proprioceptive
+    afference from the moving limb
+  sources:
+  - citation: Bourguignon M, Piitulainen H, De Tiege X, Jousmaki V, Hari R. Corticokinematic coherence mainly reflects movement-induced
+      proprioceptive feedback. NeuroImage. 2015;106:382-390.
+    doi: 10.1016/j.neuroimage.2014.11.026
+    year: 2015
+    verified: false
+  - citation: Bourguignon M, De Tiege X, Op de Beeck M, Pirotte B, Van Bogaert P, Goldman S, Hari R, Jousmaki V. Functional
+      motor-cortex mapping using corticokinematic coherence. NeuroImage. 2011;55(4):1475-1479.
+    doi: 10.1016/j.neuroimage.2011.01.031
+    year: 2011
+    verified: false
+notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). New marker requested by package B for MOT-PASS-001 (marker_requests.csv); not yet in curation/registry/markers.csv. Generators and indexes to be added in the second pass. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral to the moving limb. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors: [curator_b]

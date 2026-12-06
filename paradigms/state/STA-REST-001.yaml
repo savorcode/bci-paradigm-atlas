@@ -67,8 +67,8 @@ datasets:
   - EEG
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: CRYPTO and PROVIDE EEG baseline rest
+  match: related
+  note: 'CRYPTO and PROVIDE EEG baseline rest; events check 2026-12-06: participants watched screen savers with target events, not a plain resting condition'
 - name: Resting state with closed eyes for patients with depression and healthy participants (OpenNeuro ds002748)
   url: https://openneuro.org/datasets/ds002748
   identifier: openneuro:ds002748

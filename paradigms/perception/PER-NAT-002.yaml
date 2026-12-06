@@ -108,6 +108,8 @@ datasets:
   retrieved: '2026-12-03'
   match: config
   note: NOD-EEG natural object images
+interop:
+  bids_task: naturalimages
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

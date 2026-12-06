@@ -25,8 +25,28 @@ description:
   en: Posterior negativity in the deviant-minus-standard difference wave elicited by infrequent visual deviants in an unattended
     stimulus sequence; considered the visual counterpart of the auditory MMN.
   zh: 在未被注意的视觉刺激序列中，低频视觉偏差刺激诱发的、偏差减标准差异波中的后部负波；被视为听觉 MMN 的视觉对应物。
-notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv.
+indexes:
+- construct: CN.prediction_violation
+  evidence: B
+  relation: posterior negativity to rare, task-irrelevant visual changes in a regular sequence, interpreted as automatic detection
+    of violated visual regularities
+  sources:
+  - citation: Czigler I, Balazs L, Winkler I. Memory-based detection of task-irrelevant visual changes. Psychophysiology.
+      2002;39(6):869-873.
+    doi: 10.1111/1469-8986.3960869
+    year: 2002
+    verified: false
+  - citation: 'Stefanics G, Kremlacek J, Czigler I. Visual mismatch negativity: a predictive coding view. Front Hum Neurosci.
+      2014;8:666.'
+    doi: 10.3389/fnhum.2014.00666
+    year: 2014
+    verified: false
+  - citation: Kimura M, Schroger E, Czigler I. Visual mismatch negativity and its importance in visual cognitive sciences.
+      NeuroReport. 2011;22(14):669-673.
+    doi: 10.1097/wnr.0b013e32834973ba
+    year: 2011
+    verified: false
+notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. [sprint 11, 2026-12-06] 0 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors:
 - curator_a

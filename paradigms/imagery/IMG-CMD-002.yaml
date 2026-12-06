@@ -25,8 +25,8 @@ description:
   zh: 在床旁，意识障碍患者在大量短试次中听到以提示音标记的简短口头指令，想象两种动作之一或放松。若对指令特异的感觉运动节律变化的分类高于机会水平，即视为隐蔽指令跟随的证据。
 protocol:
   classes:
-  - motor-imagery commands (two movements, to be checked against R0858)
-  - relax
+  - right-hand motor imagery
+  - toe motor imagery
   cue: spoken instruction with tone cues
   paradigm_timing: synchronous
   feedback: none
@@ -40,13 +40,13 @@ first_source:
   doi: 10.1016/s0140-6736(11)61224-5
   pmid: '22078855'
   year: 2011
-  verified: false
+  verified: true
 interop:
   bids_task: commandfollowing
 notes: >-
-  Leads: R0858 (first_source, title + PMID; memory lead Cruse et al. 2011 Lancet, unverified), R0870. Converted from the IMG-CMD-001
-  variant 'Bedside EEG motor-imagery command following'. Motor attempts instead of imagery are MOT-ATT-002. bibliography corrected
-  (OpenAlex, 2026-10-05)
+  Leads: R0858 (first_source, title + PMID; memory lead Cruse et al. 2011 Lancet, unverified), R0870. Converted from the
+  IMG-CMD-001 variant 'Bedside EEG motor-imagery command following'. Motor attempts instead of imagery are MOT-ATT-002.
+  bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-06)
 status: draft
 contributors:
 - curator_b

@@ -64,8 +64,8 @@ datasets:
   - EEG
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: BCIT mind wandering
+  match: related
+  note: 'BCIT mind wandering; events check 2026-12-06: simulated driving with an auditory task; no thought probes'
 interop:
   bids_task: mindwandering
 notes: 'Lead refs (curation/literature.csv): R0020 [first_source_candidate], R0356 [other], R0364 [other], R0390 [other],

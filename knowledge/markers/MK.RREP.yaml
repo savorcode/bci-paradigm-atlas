@@ -22,7 +22,33 @@ description:
   en: Evoked potential to brief inspiratory occlusions or resistive loads, reflecting cortical processing of respiratory mechanosensory
     afferents.
   zh: 对短暂吸气阻断或阻力负荷产生的诱发电位，反映皮层对呼吸机械感觉传入的加工。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): P1 about 50 ms to P3 about 300-400 ms after occlusion.'
+generators:
+- region: BR.sensorimotor_cortex
+  evidence: C
+  sources:
+  - citation: Logie ST, Colrain IM, Webster KE. Source dipole analysis of the early components of the RREP. Brain Topogr.
+      1998;11(2):153-164.
+    doi: 10.1023/a:1022210723257
+    year: 1998
+    verified: false
+  note: 'method: MEG/EEG source; dipole analysis places the early components in bilateral sensorimotor cortex (single study)'
+indexes:
+- construct: CN.interoception
+  evidence: B
+  relation: cortical response to inspiratory occlusion; later components are modulated by anxiety and attention, so it indexes
+    the cortical processing of respiratory sensation
+  sources:
+  - citation: Davenport PW, Friedman WA, Thompson FJ, Franzen O. Respiratory-related cortical potentials evoked by inspiratory
+      occlusion in humans. J Appl Physiol. 1986;60(6):1843-1848.
+    doi: 10.1152/jappl.1986.60.6.1843
+    year: 1986
+    verified: false
+  - citation: von Leupoldt A, Chan PYS, Bradley MM, Lang PJ, Davenport PW. The impact of anxiety on the neural processing
+      of respiratory sensations. NeuroImage. 2011;55(1):247-252.
+    doi: 10.1016/j.neuroimage.2010.11.050
+    year: 2011
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): P1 about 50 ms to P3 about 300-400 ms after occlusion. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

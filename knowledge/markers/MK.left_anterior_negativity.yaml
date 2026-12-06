@@ -24,10 +24,36 @@ description:
     Negative ERP deflection over left anterior sites elicited by morphosyntactic violations such as agreement errors,
     often preceding a P600. An earlier variant (ELAN) has been reported for phrase-structure violations.
   zh: 由一致性错误等形态句法违例在左前部电极诱发的负向 ERP 成分，常出现在 P600 之前。短语结构违例中报告过更早出现的变体（ELAN）。
+generators:
+- region: BR.IFG
+  evidence: C
+  sources:
+  - citation: Friederici AD, von Cramon DY, Kotz SA. Language related brain potentials in patients with cortical and subcortical
+      left hemisphere lesions. Brain. 1999;122(6):1033-1047.
+    doi: 10.1093/brain/122.6.1033
+    year: 1999
+    verified: false
+  note: 'method: lesion; patients with left anterior (inferior frontal) lesions lack the early anterior negativity while the
+    N400 is preserved (single lesion study)'
+indexes:
+- construct: CN.syntactic_processing
+  evidence: B
+  relation: anterior, often left-lateralised negativity to word-category and morphosyntactic violations
+  sources:
+  - citation: 'Neville H, Nicol JL, Barss A, Forster KI, Garrett MF. Syntactically based sentence processing classes: evidence
+      from event-related brain potentials. J Cogn Neurosci. 1991;3(2):151-165.'
+    doi: 10.1162/jocn.1991.3.2.151
+    year: 1991
+    verified: false
+  - citation: Friederici AD. Towards a neural basis of auditory sentence processing. Trends Cogn Sci. 2002;6(2):78-84.
+    doi: 10.1016/s1364-6613(00)01839-8
+    year: 2002
+    verified: false
 notes: >-
   First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
   checking; generators and indexes will be added in the second pass. Scalp read-out window and electrodes (D-088,
-  2026-12-03): early variant 100-300 ms.
+  2026-12-03): early variant 100-300 ms. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI
+  checked against its Crossref record (D-091).
 status: draft
 contributors:
 - maintainer

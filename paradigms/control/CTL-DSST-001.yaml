@@ -1,0 +1,59 @@
+schema_version: '0.2'
+id: CTL-DSST-001
+class: CTL-DSST
+name:
+  en: Computerised digit symbol matching (fMRI)
+  zh: 计算机化数字符号匹配（fMRI）
+aliases:
+- DSST
+- digit symbol coding
+- symbol digit modalities
+family: control
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- visual
+- cognitive_task
+markers:
+- MK.BOLD_frontoparietal
+description:
+  en: A digit-symbol key is shown with a probe pair, and participants indicate by button press whether the probe matches the
+    key; blocks of the task alternate with a control condition, and BOLD activity is related to task performance.
+  zh: 屏幕呈现数字-符号对照表与一对探测项，被试按键判断探测项是否与对照表一致；任务组块与控制条件交替，BOLD 活动与任务成绩相关联。
+trial_structure:
+  phases:
+  - name: digit symbol matching block
+  - name: control block
+  conditions:
+  - digit symbol matching
+  - control
+protocol:
+  n_classes: 2
+  classes:
+  - digit symbol matching
+  - control
+  cue: digit-symbol key with a probe pair; match/non-match button press
+  stimulus_coding: pairing of digits with abstract symbols
+  paradigm_timing: block
+  feedback: none
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): a scanner version of the WAIS digit symbol
+    test with match decisions in blocks, BOLD related to performance (Usui et al. 2009).'
+first_source:
+  citation: 'Usui N, Haji T, Maruyama M, Katsuyama N, Uchida S, Hozawa A, Omori K, Tsuji I, Kawashima R, Taira M. Cortical
+    areas related to performance of WAIS Digit Symbol Test: a functional imaging study. Neurosci Lett. 2009;463(1):1-5.'
+  doi: 10.1016/j.neulet.2009.07.048
+  year: 2009
+  verified: false
+variants: []
+datasets: []
+interop:
+  bids_task: digitsymbol
+notes: '[sprint 11, 2026-12-06] Built from the abstract and the Crossref record of the first source; full text not read, timing
+  and trial counts to be checked against the article (D-091). bibliography confirmed (Crossref, 2026-12-06). Sprint 8 proposal
+  CTL-DSST (closest existing CTL-SW). Earlier neural recordings of the DSST were not found in the Crossref and atlas registry
+  search; the attribution can be revised.'
+status: draft
+contributors:
+- maintainer

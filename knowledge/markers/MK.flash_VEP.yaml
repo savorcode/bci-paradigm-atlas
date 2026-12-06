@@ -22,8 +22,33 @@ description:
   en: Series of occipital positive and negative waves evoked by diffuse light flashes, more variable between individuals than
     the pattern-reversal VEP.
   zh: 由弥散闪光诱发的一系列枕区正负波，个体间变异大于图形翻转 VEP。
-notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking.
+generators:
+- region: BR.visual_cortex
+  evidence: C
+  sources:
+  - citation: Odom JV, Bach M, Brigell M, Holder GE, McCulloch DL, Mizota A, Tormene AP. ISCEV standard for clinical visual
+      evoked potentials (2016 update). Doc Ophthalmol. 2016;133(1):1-9.
+    doi: 10.1007/s10633-016-9553-y
+    year: 2016
+    verified: false
+  note: 'method: scalp topography; maximal over occipital sites, attributed to visual cortex in the clinical standard'
+indexes:
+- construct: CN.early_visual
+  evidence: B
+  relation: response to diffuse light flashes that tests the integrity of the visual pathway without requiring fixation or
+    acuity
+  sources:
+  - citation: Ciganek L. The EEG response (evoked potential) to light stimulus in man. Electroencephalogr Clin Neurophysiol.
+      1961;13(2):165-172.
+    doi: 10.1016/0013-4694(61)90132-8
+    year: 1961
+    verified: false
+  - citation: Odom JV, Bach M, Brigell M, Holder GE, McCulloch DL, Mizota A, Tormene AP. ISCEV standard for clinical visual
+      evoked potentials (2016 update). Doc Ophthalmol. 2016;133(1):1-9.
+    doi: 10.1007/s10633-016-9553-y
+    year: 2016
+    verified: false
+notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors:
 - curator_a

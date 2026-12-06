@@ -44,7 +44,7 @@ python scripts/build_graph.py
 
 | Version | Atlas coverage |
 |---|---|
-| In development | 602 active concrete paradigms (387 classes) across 12 families, linked to 140 neural markers; 536 public datasets attached to 231 of them. |
+| In development | 607 active concrete paradigms (390 classes) across 12 families, linked to 140 neural markers; 536 public datasets attached to 231 of them. |
 | v0.1.0 · 2026-10-08 | Protocols for all 404 active concrete paradigms, covering all 12 families. |
 | v0.0.1 · 2026-10-01 | First public atlas with three seed paradigms. |
 

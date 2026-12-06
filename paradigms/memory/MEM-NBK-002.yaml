@@ -96,6 +96,8 @@ datasets:
   retrieved: '2026-12-03'
   match: related
   note: working memory and reward in adults
+interop:
+  bids_task: nback
 notes: 'New configuration (sprint 2). Leads: R0319, R0154, R0486, R1325 (Shin et al. 2018 data descriptor, bibliographic data
   from the TU Berlin BibTeX file; the article page itself returned reCAPTCHA, so the load levels used in the dataset were
   not checked). Passive-BCI workload classification uses this protocol. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.)

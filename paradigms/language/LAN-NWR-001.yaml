@@ -1,0 +1,61 @@
+schema_version: '0.2'
+id: LAN-NWR-001
+class: LAN-NWR
+name:
+  en: Spoken word and pseudoword repetition (PET)
+  zh: 真词与假词口语复述（PET）
+aliases:
+- nonword repetition
+- pseudoword repetition
+- NWR
+family: language
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- auditory
+- motor_execution
+markers:
+- MK.BOLD_language_network
+description:
+  en: Participants hear spoken real words and pseudowords one at a time and repeat each aloud. Regional cerebral blood flow
+    is compared between pseudoword and word repetition; in the first study literate and illiterate adults were compared, and
+    the groups differed mainly for pseudowords.
+  zh: 被试逐个听到口语真词与假词并大声复述。比较假词与真词复述时的局部脑血流；首个研究比较了识字与不识字的成人，两组差异主要见于假词。
+trial_structure:
+  phases:
+  - name: word repetition scans
+  - name: pseudoword repetition scans
+  conditions:
+  - word repetition
+  - pseudoword repetition
+protocol:
+  n_classes: 2
+  classes:
+  - word repetition
+  - pseudoword repetition
+  cue: spoken words and pseudowords presented one at a time
+  stimulus_coding: lexical status of the item to be repeated
+  paradigm_timing: block
+  feedback: none
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): repetition of spoken words and pseudowords
+    during PET, compared between literate and illiterate adults (Castro-Caldas et al. 1998).'
+first_source:
+  citation: Castro-Caldas A, Petersson KM, Reis A, Stone-Elander S, Ingvar M. The illiterate brain. Learning to read and write
+    during childhood influences the functional organization of the adult brain. Brain. 1998;121(6):1053-1063.
+  doi: 10.1093/brain/121.6.1053
+  year: 1998
+  verified: false
+variants: []
+datasets: []
+interop:
+  bids_task: nonwordrepetition
+notes: '[sprint 11, 2026-12-06] Built from the abstract and the Crossref record of the first source; full text not read, timing
+  and trial counts to be checked against the article (D-091). bibliography confirmed (Crossref, 2026-12-06). Sprint 8 proposal
+  LAN-NWR (closest existing LAN-PHA). Earlier PET studies of word repetition used real words only; an event-related fMRI version
+  with auditory pseudowords is Strand et al. 2008 (doi 10.1016/j.brainres.2008.02.097).'
+status: draft
+contributors:
+- maintainer

@@ -23,7 +23,23 @@ description:
   en: Steady-state responses at combinations of two or more tagging frequencies (for example f1+f2), which arise only from
     nonlinear neural interaction of the tagged inputs and therefore index their integration.
   zh: 两个或多个标记频率组合处（如 f1+f2）的稳态响应，只能来自被标记输入之间的非线性神经交互，因而反映其整合。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at intermodulation frequencies.'
+indexes:
+- construct: CN.perceptual_organization
+  evidence: B
+  relation: responses at combinations of two tagging frequencies appear only when the tagged parts are integrated into a whole
+    (face, Gestalt) and decrease when the whole is disrupted
+  sources:
+  - citation: Boremanse A, Norcia AM, Rossion B. An objective signature for visual binding of face parts in the human brain.
+      J Vis. 2013;13(11):6.
+    doi: 10.1167/13.11.6
+    year: 2013
+    verified: false
+  - citation: Alp N, Kogo N, Van Belle G, Wagemans J, Rossion B. Frequency tagging yields an objective neural signature of
+      Gestalt formation. Brain Cogn. 2016;104:15-24.
+    doi: 10.1016/j.bandc.2016.01.008
+    year: 2016
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at intermodulation frequencies. [sprint 11, 2026-12-06] 0 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

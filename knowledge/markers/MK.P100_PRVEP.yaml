@@ -23,7 +23,38 @@ description:
   en: Large positive midline occipital peak of the pattern-reversal VEP, the most consistent VEP component across individuals
     and the main clinical measure of visual pathway conduction.
   zh: 图形翻转 VEP 中位于枕中线的较大正峰，是个体间最稳定的 VEP 成分，也是评估视觉通路传导的主要临床指标。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): pattern-reversal VEP, referenced to Fz.'
+generators:
+- region: BR.extrastriate
+  evidence: B
+  sources:
+  - citation: Di Russo F, Pitzalis S, Spitoni G, Aprile T, Patria F, Spinelli D, Hillyard SA. Identification of the neural
+      sources of the pattern-reversal VEP. NeuroImage. 2005;24(3):874-886.
+    doi: 10.1016/j.neuroimage.2004.09.029
+    year: 2005
+    verified: false
+  - citation: Di Russo F, Martinez A, Sereno MI, Pitzalis S, Hillyard SA. Cortical sources of the early components of the
+      visual evoked potential. Hum Brain Mapp. 2002;15(2):95-111.
+    doi: 10.1002/hbm.10010
+    year: 2002
+    verified: false
+  note: 'method: MEG/EEG source; dipole modelling co-registered with fMRI retinotopy places the main pattern-reversal P100
+    source in dorsal extrastriate cortex (middle occipital gyrus), with a contribution from striate cortex'
+indexes:
+- construct: CN.early_visual
+  evidence: B
+  relation: 'latency reflects conduction along the afferent visual pathway: it is delayed in optic neuritis and demyelination,
+    which makes it the standard clinical VEP measure'
+  sources:
+  - citation: Halliday AM, McDonald WI, Mushin J. Delayed visual evoked response in optic neuritis. Lancet. 1972;299(7758):982-985.
+    doi: 10.1016/s0140-6736(72)91155-5
+    year: 1972
+    verified: false
+  - citation: Odom JV, Bach M, Brigell M, Holder GE, McCulloch DL, Mizota A, Tormene AP. ISCEV standard for clinical visual
+      evoked potentials (2016 update). Doc Ophthalmol. 2016;133(1):1-9.
+    doi: 10.1007/s10633-016-9553-y
+    year: 2016
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): pattern-reversal VEP, referenced to Fz. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

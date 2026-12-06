@@ -1,0 +1,69 @@
+schema_version: '0.2'
+id: MOT-SATT-002
+class: MOT-SATT
+name:
+  en: Self-produced versus externally produced touch (fMRI)
+  zh: 自产与外产触觉对比（fMRI）
+aliases:
+- self-tickling
+- tactile sensory attenuation
+- self-produced tactile stimulation
+family: motor
+bci_category:
+- none
+recording_modality:
+- fMRI
+stimulus_modality:
+- somatosensory
+- motor_execution
+markers:
+- MK.BOLD_somatosensory_cortex
+description:
+  en: A tactile stimulus is stroked across the palm of one hand either by the participant, who moves it with the other hand,
+    or by the experimenter, and a condition with the same movement but no touch controls for the movement itself. Self-produced
+    touch is perceived as less intense and evokes less activity in secondary somatosensory and anterior cingulate cortex than
+    externally produced touch, which is taken as evidence that the predicted sensory consequences of one's own movement are
+    cancelled.
+  zh: 触觉刺激在一只手的掌心上划过：或由被试用另一只手操作产生，或由实验者产生；另设只做同样动作而无触觉的条件，以控制动作本身。自产触觉主观上较弱，在次级体感皮层与前扣带皮层引起的活动小于外产触觉，被视为大脑抵消自身动作可预测感觉后果的证据。
+trial_structure:
+  phases:
+  - name: self-produced tactile stimulation block
+    note: participant moves the stimulus across the other palm
+  - name: externally produced tactile stimulation block
+    note: experimenter moves the stimulus
+  - name: movement without tactile stimulation block
+  - name: rest block
+  conditions:
+  - self-produced touch
+  - externally produced touch
+  - movement without touch
+  - rest
+protocol:
+  n_classes: 4
+  classes:
+  - self-produced touch
+  - externally produced touch
+  - movement without touch
+  - rest
+  cue: block instruction; tactile stimulus moved across the left palm by the participant's right hand or by the experimenter
+  stimulus_coding: identical tactile stimulation contrasted by who produces it, with a movement-only control
+  paradigm_timing: block
+  feedback: none
+  distinguishing: 'Criterion 2: the stimulus changes from brief clicks or flashes (MOT-SATT-001) to self- versus externally
+    produced touch on the palm with a movement-only control, read out as somatosensory and cingulate BOLD (Blakemore, Wolpert
+    & Frith 1998).'
+first_source:
+  citation: Blakemore SJ, Wolpert DM, Frith CD. Central cancellation of self-produced tickle sensation. Nat Neurosci. 1998;1(7):635-640.
+  doi: 10.1038/2870
+  year: 1998
+  verified: false
+variants: []
+datasets: []
+interop:
+  bids_task: selftouch
+notes: '[sprint 11, 2026-12-06] Built from the abstract and the Crossref record of the first source; full text not read, timing
+  and trial counts to be checked against the article (D-091). bibliography confirmed (Crossref, 2026-12-06). Built with MK.BOLD_somatosensory_cortex
+  (D-089), as planned in the MOT-SATT-001 notes.'
+status: draft
+contributors:
+- maintainer

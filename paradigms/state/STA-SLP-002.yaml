@@ -126,6 +126,8 @@ datasets:
   match: config
   note: 197 whole-night polysomnograms (153 Sleep Cassette, 44 Sleep Telemetry) with manually scored hypnograms; EEG Fpz-Cz
     and Pz-Oz plus EOG and chin EMG
+interop:
+  bids_task: sleep
 notes: 'Source: sprint-2 S2-09 [=R1337] (https://sleepreviewmag.com/sleep-diagnostics/in-lab-tests/polysomnography/coming-to-consensus/)
   for the citation and the differences from R&K. Lead refs: R0890, R0891, R0892 (automatic staging; which scheme each uses
   not checked). Sleep-EDF stays with STA-SLP-001 (R&K labels). New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057);

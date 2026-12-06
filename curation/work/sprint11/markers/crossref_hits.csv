@@ -1,0 +1,79 @@
+key,doi,crossref_title,journal,year,first_author
+N300a,10.1016/s0926-6410(01)00014-3,Neural activity associated with the realization of a delayed intention,Cognitive Brain Research,2001,West
+N300b,10.1016/j.neuropsychologia.2010.12.028,The temporal dynamics of prospective memory: A review of the ERP and prospective memory literature,Neuropsychologia,2011,West
+N300c,10.1016/j.neuropsychologia.2004.06.012,Neural correlates of prospective and retrospective memory,Neuropsychologia,2005,West
+OERP1,10.1093/chemse/18.6.751,Suggestions for collection and reporting of chemosensory (olfactory) event-related potentials,Chemical Senses,1993,Evans
+OERP2,10.1093/chemse/22.5.493,Multiple Olfactory Activity in the Human Neocortex Identified by Magnetic Source Imaging,Chemical Senses,1997,Kettenmann
+OERP3,10.1016/j.neuroscience.2010.02.013,Spatio-temporal dynamics of olfactory processing in the human brain: an event-related source imaging study,Neuroscience,2010,Lascano
+ORN1,10.1037/0096-1523.27.5.1072,Bottom-up and top-down influences on auditory scene analysis: Evidence from event-related brain potentials,J Exp Psychol Hum Percept Perform,2001,Alain
+ORN2,10.1016/j.heares.2007.01.011,Breaking the wave: Effects of attention and learning on concurrent sound perception,Hearing Research,2007,Alain
+ORN3,10.1121/1.1631945,Representation of concurrent acoustic objects in primary auditory cortex,J Acoust Soc Am,2003,Dyson
+P100a,10.1002/hbm.10010,Cortical sources of the early components of the visual evoked potential,Human Brain Mapping,2001,Di Russo
+P100b,10.1007/s10633-016-9553-y,ISCEV standard for clinical visual evoked potentials (2016 update),Documenta Ophthalmologica,2016,Odom
+P100c,10.1016/s0140-6736(72)91155-5,Delayed visual evoked response in optic neuritis,The Lancet,1972,Halliday
+P50b,10.1016/s0006-3223(02)01673-6,Neuronal substrates of sensory gating within the human brain,Biological Psychiatry,2003,Grunwald
+P50c,10.1016/j.neuroimage.2006.12.011,Generators of the intracranial P50 response in auditory sensory gating,NeuroImage,2007,Korzyukov
+P50e,10.1093/schbul/13.4.669,Neurobiological Studies of Sensory Gating in Schizophrenia,Schizophrenia Bulletin,1987,Freedman
+Pd1,10.1162/jocn.2009.21039,Electrophysiological Indices of Target and Distractor Processing in Visual Search,J Cogn Neurosci,2009,Hickey
+Pd2,10.1523/jneurosci.4161-13.2014,Suppression of Salient Objects Prevents Distraction in Visual Search,J Neurosci,2014,Gaspar
+RREP1,10.1152/jappl.1986.60.6.1843,Respiratory-related cortical potentials evoked by inspiratory occlusion in humans,J Appl Physiol,1986,Davenport
+RREP2,10.1016/j.neuroimage.2010.11.050,The impact of anxiety on the neural processing of respiratory sensations,NeuroImage,2011,von Leupoldt
+RREP3,10.1023/a:1022210723257,Source Dipole Analysis of the Early Components of the RREP,Brain Topography,1998,Logie
+SPN1,10.1016/j.neuropsychologia.2012.10.003,Symmetry perception and affective responses: A combined EEG/EMG study,Neuropsychologia,2012,Makin
+SPN2,10.3758/cabn.3.4.289,Descriptive and evaluative judgment processes: Behavioral and electrophysiological indices of processing symmetry and aesthetics,Cogn Affect Behav Neurosci,2003,Jacobsen
+SPN3,10.1073/pnas.0500319102,Symmetry activates extrastriate visual cortex in human and nonhuman primates,PNAS,2005,Sasaki
+BEAT1,10.1523/jneurosci.0411-11.2011,Tagging the Neuronal Entrainment to Beat and Meter,J Neurosci,2011,Nozaradan
+BEAT2,10.1523/jneurosci.3203-12.2012,Selective Neuronal Entrainment to the Beat and Meter Embedded in a Musical Rhythm,J Neurosci,2012,Nozaradan
+BEAT3,10.1007/s00429-016-1348-0,Intracerebral evidence of rhythm transform in the human auditory cortex,Brain Struct Funct,2016,Nozaradan
+NOCI1,10.1016/j.neuroimage.2011.12.015,Steady-state evoked potentials to tag specific components of nociceptive cortical processing,NeuroImage,2012,Colon
+NOCI1b,10.1523/jneurosci.3977-10.2011,Nociceptive Steady-State Evoked Potentials Elicited by Rapid Periodic Thermal Stimulation of Cutaneous Nociceptors,J Neurosci,2011,Mouraux
+NOCI2,10.1016/j.neuroimage.2016.11.045,EEG frequency tagging using ultra-slow periodic heat stimulation of the skin reveals cortical activity specifically related to C fiber thermonociceptors,NeuroImage,2017,Colon
+SSMVEP1,10.1371/journal.pone.0039707,Steady-State Motion Visual Evoked Potentials Produced by Oscillating Newton's Rings: Implications for Brain-Computer Interfaces,PLoS ONE,2012,Xie
+SSMVEP3,10.1007/s10633-006-9043-8,A primer on motion visual evoked potentials,Documenta Ophthalmologica,2007,Heinrich
+CKC1,10.1016/j.neuroimage.2011.01.031,Functional motor-cortex mapping using corticokinematic coherence,NeuroImage,2011,Bourguignon
+CKC2,10.1016/j.neuroimage.2014.11.026,Corticokinematic coherence mainly reflects movement-induced proprioceptive feedback,NeuroImage,2015,Bourguignon
+CMC1,10.1113/jphysiol.1995.sp021104,Synchronization between motor cortex and spinal motoneuronal pool during the performance of a maintained motor task in man,J Physiol,1995,Conway
+CMC2,10.1152/jn.1997.77.6.3401,Cortical Control of Human Motoneuron Firing During Isometric Contraction,J Neurophysiol,1997,Salenius
+CMC3,10.1523/jneurosci.20-23-08838.2000,Human Cortical Muscle Coherence Is Directly Related to Specific Motor Parameters,J Neurosci,2000,Kilner
+FVEP1,10.1016/0013-4694(61)90132-8,The EEG response (evoked potential) to light stimulus in man,Electroencephalogr Clin Neurophysiol,1961,Ciganek
+ANES1,10.1073/pnas.1221180110,Electroencephalogram signatures of loss and recovery of consciousness from propofol,PNAS,2013,Purdon
+ANES2,10.1073/pnas.1017069108,Thalamocortical model for a propofol-induced alpha-rhythm associated with loss of consciousness,PNAS,2010,Ching
+ANES3,10.1073/pnas.1700148114,Thalamocortical synchronization during induction and emergence from propofol-induced unconsciousness,PNAS,2017,Flores
+GAM2,10.1016/j.neuron.2008.03.027,Transient Induced Gamma-Band Response in EEG as a Manifestation of Miniature Saccades,Neuron,2008,Yuval-Greenberg
+GAM4,10.1523/jneurosci.0421-12.2012,Gamma-Band Activity in Human Prefrontal Cortex Codes for the Number of Relevant Items Maintained in Working Memory,J Neurosci,2012,Roux
+GAM5,10.1523/jneurosci.18-11-04244.1998,Induced gamma-Band Activity during the Delay of a Visual Short-Term Memory Task in Humans,J Neurosci,1998,Tallon-Baudry
+GAM6,10.1371/journal.pbio.0050133,Gamma Oscillations in Human Primary Somatosensory Cortex Reflect Pain Perception,PLoS Biol,2007,Gross
+IHC3,10.1093/brain/122.5.855,Functional coupling of human cortical sensorimotor areas during bimanual skill acquisition,Brain,1999,Andres
+IHC4,10.1007/s00221-002-1253-z,The functional role of interhemispheric synchronization in the control of bimanual timing tasks,Exp Brain Res,2002,Serrien
+IM1,10.1167/13.11.6,An objective signature for visual binding of face parts in the human brain,J Vis,2013,Boremanse
+IM2,10.1016/j.bandc.2016.01.008,Frequency tagging yields an objective neural signature of Gestalt formation,Brain Cogn,2016,Alp
+LAN1,10.1162/jocn.1991.3.2.151,Syntactically Based Sentence Processing Classes: Evidence from Event-Related Brain Potentials,J Cogn Neurosci,1991,Neville
+LAN2,10.1016/s1364-6613(00)01839-8,Towards a neural basis of auditory sentence processing,Trends Cogn Sci,2002,Friederici
+LAN3,10.1093/brain/122.6.1033,Language related brain potentials in patients with cortical and subcortical left hemisphere lesions,Brain,1999,Friederici
+PN1a,10.1007/s00221-005-0310-9,Cortical responses associated with predictable and unpredictable compensatory balance reactions,Exp Brain Res,2006,Adkin
+PN1b,10.1016/j.neubiorev.2017.10.022,Perturbation-evoked potentials: Significance and application in balance control research,Neurosci Biobehav Rev,2017,Varghese
+PN1d,10.1152/jn.00511.2013,Localizing evoked cortical activity associated with balance reactions: does the anterior cingulate play a role?,J Neurophysiol,2014,Marlin
+RIFG1,10.1523/jneurosci.3359-09.2009,Intracranial EEG Reveals a Time- and Frequency-Specific Role for the Right Inferior Frontal Gyrus and Primary Motor Cortex in Stopping Initiated Responses,J Neurosci,2009,Swann
+RIFG2,10.1016/j.tics.2013.12.003,Inhibition and the right inferior frontal cortex: one decade on,Trends Cogn Sci,2014,Aron
+RIFG3,10.1162/jocn_a_01183,Establishing a Right Frontal Beta Signature for Stopping Action in Scalp EEG,J Cogn Neurosci,2018,Wagner
+RFON1,10.1093/brain/119.3.889,An event-related potential study of recognition memory with and without retrieval of source,Brain,1996,Wilding
+RFON2,10.1016/j.neuropsychologia.2007.11.021,The relationship between the right frontal old/new ERP effect and post-retrieval monitoring: Specific or non-specific?,Neuropsychologia,2008,Hayama
+STN1,10.1523/jneurosci.21-03-01033.2001,Dopamine Dependency of Oscillations between Subthalamic Nucleus and Pallidum in Parkinson's Disease,J Neurosci,2001,Brown
+STN2,10.1111/j.1460-9568.2006.04717.x,Reduction in subthalamic 8-35 Hz oscillatory activity correlates with clinical improvement in Parkinson's disease,Eur J Neurosci,2006,Kuhn
+STN3,10.1093/brain/awh106,Event-related beta desynchronization in human subthalamic nucleus correlates with motor performance,Brain,2004,Kuhn
+VMMN1,10.1111/1469-8986.3960869,Memory-based detection of task-irrelevant visual changes,Psychophysiology,2002,Czigler
+VMMN2,10.3389/fnhum.2014.00666,Visual mismatch negativity: a predictive coding view,Front Hum Neurosci,2014,Stefanics
+VMMN3,10.1097/wnr.0b013e32834973ba,Visual mismatch negativity and its importance in visual cognitive sciences,NeuroReport,2011,Kimura
+IAB1,10.1016/s0167-8760(02)00107-1,Paradox lost? Exploring the role of alpha oscillations during externally vs. internally directed attention,Int J Psychophysiol,2003,Cooper
+IAB2,10.1016/j.neuroimage.2013.05.001,You can't stop the music: Reduced auditory alpha power and coupling between auditory and memory regions facilitate the illusory perception of music during noise,NeuroImage,2013,Muller
+IAB3,10.1016/j.neuroimage.2016.02.013,Orienting attention to visual or verbal/auditory imagery differentially impairs the processing of visual stimuli,NeuroImage,2016,Villena-Gonzalez
+SATT1,10.1038/2870,Central cancellation of self-produced tickle sensation,Nature Neuroscience,1998,Blakemore
+NWR1,10.1093/brain/121.6.1053,The illiterate brain. Learning to read and write during childhood influences the functional organization of the adult brain,Brain,1998,Castro-Caldas
+NWR2,10.1016/j.brainres.2008.02.097,Phonological working memory with auditory presentation of pseudo-words - An event related fMRI Study,Brain Research,2008,Strand
+DSST1,10.1016/j.neulet.2009.07.048,Cortical areas related to performance of WAIS Digit Symbol Test: A functional imaging study,Neuroscience Letters,2009,Usui
+CGT1,10.1523/jneurosci.19-20-09029.1999,"Choosing between Small, Likely Rewards and Large, Unlikely Rewards Activates Inferior and Orbital Prefrontal Cortex",J Neurosci,1999,Rogers
+CGT2,10.1016/s0893-133x(98)00091-8,"Dissociable Deficits in the Decision-Making Cognition of Chronic Amphetamine Abusers, Opiate Abusers, Patients with Focal Damage to Prefrontal Cortex",Neuropsychopharmacology,1999,Rogers
+CAF1,10.1006/nimg.2001.0973,On the Use of Caffeine as a Contrast Booster for BOLD fMRI Studies,NeuroImage,2002,Mulderink
+CAF2,10.1016/j.clinph.2005.08.008,Caffeine effects on resting-state arousal,Clin Neurophysiol,2005,Barry
+CAP1,10.1093/brain/121.5.931,Neural activation during acute capsaicin-evoked pain and allodynia assessed with PET,Brain,1998,Iadarola
+CAP3,10.1093/cercor/bhv043,Prefrontal Gamma Oscillations Encode Tonic Pain in Humans,Cerebral Cortex,2015,Schulz

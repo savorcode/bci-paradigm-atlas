@@ -43,7 +43,7 @@ first_source:
   doi: 10.1016/j.clinph.2008.09.027
   pmid: '19028138'
   year: 2009
-  verified: false
+  verified: true
 datasets:
 - name: >-
     An EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton (configuration
@@ -51,10 +51,11 @@ datasets:
 interop:
   bids_task: motorimagery
 notes: >-
-  Leads: R0883 (first_source, title + PMID only), R0922, R0955. Converted from the MOT-MI-001 variant 'Lower-limb / foot motor
-  imagery' (D-014, merged candidate MOT-GAIT-001; the ID MOT-GAIT-001 stays void, D-057 item 7). Cue type and class set taken
-  from the variant note and title; check against the original. The exoskeleton-walking MI database was moved here from MOT-MI-001;
-  its class set may differ (possible separate protocol). bibliography corrected (OpenAlex, 2026-10-05)
+  Leads: R0883 (first_source, title + PMID only), R0922, R0955. Converted from the MOT-MI-001 variant 'Lower-limb / foot
+  motor imagery' (D-014, merged candidate MOT-GAIT-001; the ID MOT-GAIT-001 stays void, D-057 item 7). Cue type and class
+  set taken from the variant note and title; check against the original. The exoskeleton-walking MI database was moved here
+  from MOT-MI-001; its class set may differ (possible separate protocol). bibliography corrected (OpenAlex, 2026-10-05)
+  content verified (library, 2026-12-06)
 status: draft
 contributors:
 - curator_b

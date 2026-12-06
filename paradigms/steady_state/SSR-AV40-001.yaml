@@ -64,6 +64,8 @@ datasets:
   retrieved: '2026-12-03'
   match: config
   note: multisensory flicker in healthy young adults
+interop:
+  bids_task: multisensoryflicker
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

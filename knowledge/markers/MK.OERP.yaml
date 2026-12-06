@@ -21,7 +21,39 @@ signature:
 description:
   en: Long-latency event-related potential to odour onset in a constant air stream, comprising N1, P2 and later positive components.
   zh: 在恒定气流中对气味起始产生的长潜伏期事件相关电位，包括 N1、P2 及更晚的正成分。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): olfactory N1 about 300-400 ms and P2 up to about 800 ms.'
+generators:
+- region: BR.insula
+  evidence: C
+  sources:
+  - citation: Kettenmann B, Hummel C, Stefan H, Kobal G. Multiple olfactory activity in the human neocortex identified by
+      magnetic source imaging. Chem Senses. 1997;22(5):493-502.
+    doi: 10.1093/chemse/22.5.493
+    year: 1997
+    verified: false
+  - citation: 'Lascano AM, Hummel T, Lacroix JS, Landis BN, Michel CM. Spatio-temporal dynamics of olfactory processing in
+      the human brain: an event-related source imaging study. Neuroscience. 2010;167(3):700-708.'
+    doi: 10.1016/j.neuroscience.2010.02.013
+    year: 2010
+    verified: false
+  note: 'method: MEG/EEG source; magnetic and electrical source imaging place the olfactory evoked activity in several neocortical
+    areas, with insular and orbitofrontal/temporal sources among them; no intracranial confirmation'
+indexes:
+- construct: CN.chemosensation
+  evidence: B
+  relation: elicited by odour onset embedded in a constant humidified air stream without tactile or thermal change, so the
+    response reflects olfactory processing; amplitude grows with odour intensity
+  sources:
+  - citation: Evans WJ, Kobal G, Lorig TS, Prah JD. Suggestions for collection and reporting of chemosensory (olfactory) event-related
+      potentials. Chem Senses. 1993;18(6):751-756.
+    doi: 10.1093/chemse/18.6.751
+    year: 1993
+    verified: false
+  - citation: Kettenmann B, Hummel C, Stefan H, Kobal G. Multiple olfactory activity in the human neocortex identified by
+      magnetic source imaging. Chem Senses. 1997;22(5):493-502.
+    doi: 10.1093/chemse/22.5.493
+    year: 1997
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): olfactory N1 about 300-400 ms and P2 up to about 800 ms. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

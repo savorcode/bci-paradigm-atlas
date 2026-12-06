@@ -72,6 +72,8 @@ datasets:
   retrieved: '2026-12-03'
   match: related
   note: navigational affordances in the occipital place area
+interop:
+  bids_task: scenelocalizer
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

@@ -51,8 +51,8 @@ datasets:
   - EEG
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: subcortical responses to music and speech
+  match: related
+  note: 'subcortical responses to music and speech; events check 2026-12-06: continuous music and speech with deconvolved subcortical responses, not a repeated speech syllable'
 - name: Fundamental frequency predominantly drives talker differences in auditory brainstem res... (OpenNeuro ds005340)
   url: https://openneuro.org/datasets/ds005340
   identifier: openneuro:ds005340
@@ -61,8 +61,8 @@ datasets:
   - EEG
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: talker differences in auditory brainstem responses
+  match: related
+  note: 'talker differences in auditory brainstem responses; events check 2026-12-06: peaky speech and clicks for the ABR, not a repeated speech syllable'
 - name: The effect of speech masking on the subcortical response to speech (OpenNeuro ds005408)
   url: https://openneuro.org/datasets/ds005408
   identifier: openneuro:ds005408

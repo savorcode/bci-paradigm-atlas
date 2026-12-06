@@ -413,3 +413,6 @@ C411,B,stimulation,STM-ACUP-001,STM-ACUP,2,针刺刺激,Acupuncture stimulation,
 C412,B,motor,MOT-PANT-001,MOT-PANT,1,工具使用的哑剧动作（实践能力）,Tool-use pantomime (praxis),pantomime of tool use; praxis task; imitation of tool use,MK.BOLD_premotor_parietal; MK.BOLD_motor_network,fMRI,基础,3,收录,D-086,1,1,,,,,第一遍完成,sprint 8 新增范式类（缺口分析）
 C413,B,imagery,IMG-EMO-001,IMG-EMO,1,脚本引导的情绪想象,Script-driven emotional imagery,script-driven imagery; symptom provocation imagery; personalised trauma script,MK.BOLD_amygdala; MK.BOLD_mPFC,PET; fMRI,基础,3,收录,D-086,1,1,,,,,第一遍完成,sprint 8 新增范式类（缺口分析）
 C414,A,steady_state,SSR-AV40-001,SSR-AV40,1,40 Hz 视听感觉刺激,40-Hz audiovisual sensory stimulation,gamma sensory stimulation; 40 Hz light and sound; GENUS,MK.SSVEP; MK.ASSR,EEG,基础,3,收录,D-086,1,1,,,,,第一遍完成,sprint 8 新增范式类（缺口分析）
+C415,A,language,LAN-NWR-001,LAN-NWR,1,假词复述,Nonword repetition,pseudoword repetition; NWR,MK.BOLD_language_network,PET; fMRI,基础,3,收录,D-091,1,1,,,,,第一遍完成,sprint 11 新增范式类（第八冲刺提议）
+C416,C,control,CTL-DSST-001,CTL-DSST,1,数字符号替换测验,Digit symbol substitution test,DSST; digit symbol coding,MK.BOLD_frontoparietal,fMRI,基础,3,收录,D-091,1,1,,,,,第一遍完成,sprint 11 新增范式类（第八冲刺提议）
+C417,C,control,CTL-CGT-001,CTL-CGT,1,明确概率的赌博任务（剑桥赌博任务）,Gamble task with explicit odds (Cambridge gamble),Cambridge gamble task; CGT,MK.BOLD_vmPFC_value,PET; fMRI,基础,3,收录,D-091,1,1,,,,,第一遍完成,sprint 11 新增范式类（第八冲刺提议）

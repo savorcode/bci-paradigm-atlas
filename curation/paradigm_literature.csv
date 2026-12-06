@@ -1883,3 +1883,8 @@ PER-ODD-008,R2025,first_source,openalex_s10
 SSR-SSSEP-002,R1732,first_source,openalex_s10
 MOT-MRCP-002,R2026,first_source,openalex_s10
 MOT-MRCP-003,R2027,first_source,openalex_s10
+MOT-SATT-002,R2083,first_source,crossref_s11
+PER-TONIC-003,R2084,first_source,crossref_s11
+LAN-NWR-001,R2085,first_source,crossref_s11
+CTL-DSST-001,R2086,first_source,crossref_s11
+CTL-CGT-001,R2087,first_source,crossref_s11

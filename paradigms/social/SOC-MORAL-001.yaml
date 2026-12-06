@@ -41,16 +41,6 @@ first_source:
   year: 2001
   verified: false
 datasets:
-- name: Social cognitive tasks (animate movement task, moral judgment task, false belief task) (OpenNeuro ds000109)
-  url: https://openneuro.org/datasets/ds000109
-  identifier: openneuro:ds000109
-  subjects: 48
-  recording_modality:
-  - fMRI
-  source: OpenNeuro dataset_description.json / participants.tsv
-  retrieved: '2026-12-03'
-  match: config
-  note: moral judgement task
 - name: Moral judgments of intentional and accidental moral violations across Harm and Purity d... (OpenNeuro ds000212)
   url: https://openneuro.org/datasets/ds000212
   identifier: openneuro:ds000212

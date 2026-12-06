@@ -1,0 +1,64 @@
+schema_version: '0.2'
+id: PER-TONIC-003
+class: PER-TONIC
+name:
+  en: Capsaicin-induced tonic pain and secondary hyperalgesia (PET)
+  zh: 辣椒素诱发的持续性疼痛与继发痛觉过敏（PET）
+aliases:
+- capsaicin pain
+- intradermal capsaicin
+- capsaicin-evoked allodynia
+family: perception
+bci_category:
+- none
+recording_modality:
+- PET
+stimulus_modality:
+- somatosensory
+- pharmacological
+markers:
+- MK.BOLD_anterior_insula
+description:
+  en: Capsaicin is injected into the skin of the forearm, producing several minutes of ongoing burning pain followed by an
+    area of secondary hyperalgesia in which light brushing becomes painful (allodynia). Regional cerebral blood flow is measured
+    during the ongoing pain and during brushing of the hyperalgesic skin and compared with baseline and with brushing before
+    the injection.
+  zh: 在前臂皮内注射辣椒素，产生数分钟持续的烧灼痛，随后出现继发痛觉过敏区，轻刷皮肤即引起疼痛（触诱发痛）。在持续疼痛期以及轻刷过敏区皮肤时测量局部脑血流，并与基线及注射前的轻刷相比较。
+trial_structure:
+  phases:
+  - name: baseline scans
+  - name: ongoing pain after intradermal capsaicin
+  - name: brushing of the hyperalgesic skin (allodynia)
+  conditions:
+  - baseline
+  - capsaicin pain
+  - brush-evoked allodynia
+  - brushing before capsaicin
+protocol:
+  n_classes: 3
+  classes:
+  - capsaicin pain
+  - brush-evoked allodynia
+  - baseline
+  cue: intradermal capsaicin injection into the forearm, then brushing of the skin around the injection site
+  stimulus_coding: chemical tonic pain followed by mechanical allodynia, compared with non-painful brushing and baseline
+  paradigm_timing: block
+  feedback: none
+  distinguishing: 'Criterion 2: the tonic pain is chemical (intradermal capsaicin) and includes a secondary-hyperalgesia condition,
+    unlike ice-water immersion (PER-TONIC-001) or contact heat (PER-TONIC-002) (Iadarola et al. 1998).'
+first_source:
+  citation: Iadarola MJ, Berman KF, Zeffiro TA, Byas-Smith MG, Gracely RH, Max MB, Bennett GJ. Neural activation during acute
+    capsaicin-evoked pain and allodynia assessed with PET. Brain. 1998;121(5):931-947.
+  doi: 10.1093/brain/121.5.931
+  year: 1998
+  verified: false
+variants: []
+datasets: []
+interop:
+  bids_task: capsaicin
+notes: '[sprint 11, 2026-12-06] Built from the abstract and the Crossref record of the first source; full text not read, timing
+  and trial counts to be checked against the article (D-091). bibliography confirmed (Crossref, 2026-12-06). PET regional
+  blood flow; MK.BOLD_anterior_insula stands for the haemodynamic insular response (no PET-specific marker in the registry).'
+status: draft
+contributors:
+- maintainer

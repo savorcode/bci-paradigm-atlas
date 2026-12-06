@@ -21,7 +21,22 @@ description:
   en: Positivity over posterior sites contralateral to a lateralised distractor, interpreted as an index of active suppression
     of the distractor.
   zh: 偏侧干扰项对侧后部电极出现的正波，被解释为主动抑制干扰项的指标。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral minus ipsilateral positivity to a distractor.'
+indexes:
+- construct: CN.distractor_suppression
+  evidence: B
+  relation: positivity contralateral to a salient distractor that is larger when the distractor is successfully ignored, interpreted
+    as active suppression
+  sources:
+  - citation: Hickey C, Di Lollo V, McDonald JJ. Electrophysiological indices of target and distractor processing in visual
+      search. J Cogn Neurosci. 2009;21(4):760-775.
+    doi: 10.1162/jocn.2009.21039
+    year: 2009
+    verified: false
+  - citation: Gaspar JM, McDonald JJ. Suppression of salient objects prevents distraction in visual search. J Neurosci. 2014;34(16):5658-5666.
+    doi: 10.1523/jneurosci.4161-13.2014
+    year: 2014
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral minus ipsilateral positivity to a distractor. [sprint 11, 2026-12-06] 0 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

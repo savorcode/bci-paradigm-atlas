@@ -49,9 +49,11 @@ first_source:
 interop:
   bids_task: passivemovement
 notes: >-
-  Search sources (curation/work/pkg_B/search_log.md): N01 https://aaltodoc.aalto.fi/items/8554bd13-c042-4f54-8dcd-2cc10e38cfdb/full.
-  New candidate (pkg B). Requests new marker MK.corticokinematic_coherence (marker_requests.csv). Passive movements also appear
-  as a comparison condition in R0922 (MOT-ATT-001). bibliography confirmed (OpenAlex, 2026-10-05)
+  Search sources (curation/work/pkg_B/search_log.md): N01
+  https://aaltodoc.aalto.fi/items/8554bd13-c042-4f54-8dcd-2cc10e38cfdb/full. New candidate (pkg B). Requests new marker
+  MK.corticokinematic_coherence (marker_requests.csv). Passive movements also appear as a comparison condition in R0922
+  (MOT-ATT-001). bibliography confirmed (OpenAlex, 2026-10-05) content disputed (2026-12-06): Piitulainen H, Bourguignon M,
+  De Tiège X, Hari R, Jousmäki V. Corticokinematic coherence during active and passive finger movements. Neuroscience. 2013
 status: draft
 contributors:
 - curator_b

@@ -37,7 +37,7 @@ protocol:
   classes:
   - foot motor imagery
   - rest
-  cue: imagery of foot movement; cue and pacing of the 2003 sessions to be checked
+  cue: cue-based calibration (right-hand versus foot imagery, 160 trials); online, each detected foot-imagery beta burst switches the FES to the next grasp phase at the patient's pace
   stimulus_coding: beta band-power threshold detection; each detection advances one phase of the FES grasp sequence
   feedback: discrete
   paradigm_timing: asynchronous
@@ -51,7 +51,7 @@ first_source:
     hand grasp in a patient with tetraplegia. Neurosci Lett. 2003;351(1):33-36.
   doi: 10.1016/S0304-3940(03)00947-9
   year: 2003
-  verified: false
+  verified: true
 interop:
   bids_task: motorimagery
 notes: >-
@@ -65,7 +65,7 @@ notes: >-
   MOT-MI-004 (Pfurtscheller & Solis-Escalante 2009); suggested note for MOT-MI-004 recorded in the sprint 7 change list.
   Replaces the provisional class MOT-FES (D-079). No public dataset verified. [curator_b sprint 7, 2026-10-17] bibliography
   confirmed (Crossref, 2026-12-03). Checklist (2026-12-03): protocol.paradigm_timing filled from the description; self-paced
-  foot imagery with threshold trigger (Pfurtscheller et al. 2003).
+  foot imagery with threshold trigger (Pfurtscheller et al. 2003). content verified (library, 2026-12-06)
 status: draft
 contributors:
 - curator_b

@@ -2630,6 +2630,7 @@ terms:
   markers:
   - MK.N1_auditory
   - MK.P2_auditory
+  - MK.BOLD_somatosensory_cortex
   first_source:
     citation: Schafer EWP, Marcus MM. Self-stimulation alters human sensory brain responses. Science. 1973;181(4095):175-177.
     doi: 10.1126/science.181.4095.175
@@ -4107,6 +4108,33 @@ terms:
   contributors:
   - maintainer
   - curator_c
+- id: LAN-NWR
+  name:
+    en: Nonword repetition
+    zh: 假词复述
+  family: language
+  description:
+    en: Participants hear pronounceable nonwords (pseudowords) and repeat them aloud, usually compared with the repetition
+      of real words. Because nonwords have no lexical entry, repeating them relies on phonological encoding, short-term storage
+      and articulation, and haemodynamic responses in left perisylvian language areas are compared between nonwords and words.
+    zh: 被试听到可发音的非词（假词）并大声复述，通常与真词复述相比较。假词没有词汇表征，复述依赖语音编码、短时储存与发音，比较假词与真词在左侧外侧裂语言区的血流动力学响应。
+  markers:
+  - MK.BOLD_language_network
+  first_source:
+    citation: Castro-Caldas A, Petersson KM, Reis A, Stone-Elander S, Ingvar M. The illiterate brain. Learning to read and
+      write during childhood influences the functional organization of the adult brain. Brain. 1998;121(6):1053-1063.
+    doi: 10.1093/brain/121.6.1053
+    year: 1998
+    verified: false
+  aliases:
+  - nonword repetition
+  - pseudoword repetition
+  - NWR
+  notes: '[sprint 11, 2026-12-06] New class from the sprint 8 proposal (D-091); standard configuration LAN-NWR-001. bibliography
+    confirmed (Crossref, 2026-12-06).'
+  status: draft
+  contributors:
+  - maintainer
 - id: LAN-PN
   name:
     en: Picture naming
@@ -6704,6 +6732,34 @@ terms:
   contributors:
   - maintainer
   - curator_b
+- id: CTL-CGT
+  name:
+    en: Gamble task with explicit odds (Cambridge gamble)
+    zh: 明确概率的赌博任务（剑桥赌博任务）
+  family: control
+  description:
+    en: On each trial the odds of winning are shown explicitly (for example as the ratio of red and blue boxes hiding a token)
+      and the participant chooses between a likely small reward and an unlikely large one, or bets a proportion of points.
+      Unlike the Iowa gambling task there is nothing to learn from feedback, so the task isolates risky choice under known
+      probabilities.
+    zh: 每个试次明确给出获胜概率（如隐藏代币的红、蓝盒子比例），被试在高概率小奖励与低概率大奖励之间选择，或押注一定比例的积分。与爱荷华赌博任务不同，不需要从反馈中学习，因而单独考察已知概率下的风险选择。
+  markers:
+  - MK.BOLD_vmPFC_value
+  first_source:
+    citation: Rogers RD, Owen AM, Middleton HC, Williams EJ, Pickard JD, Sahakian BJ, Robbins TW. Choosing between small,
+      likely rewards and large, unlikely rewards activates inferior and orbital prefrontal cortex. J Neurosci. 1999;19(20):9029-9038.
+    doi: 10.1523/JNEUROSCI.19-20-09029.1999
+    year: 1999
+    verified: false
+  aliases:
+  - Cambridge gamble task
+  - CGT
+  - risky choice with explicit probabilities
+  notes: '[sprint 11, 2026-12-06] New class from the sprint 8 proposal (D-091); standard configuration CTL-CGT-001. bibliography
+    confirmed (Crossref, 2026-12-06).'
+  status: draft
+  contributors:
+  - maintainer
 - id: CTL-MIXG
   name:
     en: Mixed gambles (loss aversion) task
@@ -7063,6 +7119,33 @@ terms:
   - maintainer
   - curator_c
   - curator_b
+- id: CTL-DSST
+  name:
+    en: Digit symbol substitution test
+    zh: 数字符号替换测验
+  family: control
+  description:
+    en: A key pairs the digits 1-9 with abstract symbols, and participants match digits to symbols as quickly as possible.
+      The test indexes processing speed and is a standard part of intelligence batteries; computerised versions present one
+      digit-symbol pair at a time for a match/non-match decision during brain recording.
+    zh: 对照表将数字 1-9 与抽象符号配对，被试尽快将数字与符号对应。该测验反映加工速度，是智力测验的标准分测验；计算机化版本在脑记录期间每次呈现一对数字与符号，要求判断是否匹配。
+  markers:
+  - MK.BOLD_frontoparietal
+  first_source:
+    citation: 'Usui N, Haji T, Maruyama M, Katsuyama N, Uchida S, Hozawa A, Omori K, Tsuji I, Kawashima R, Taira M. Cortical
+      areas related to performance of WAIS Digit Symbol Test: a functional imaging study. Neurosci Lett. 2009;463(1):1-5.'
+    doi: 10.1016/j.neulet.2009.07.048
+    year: 2009
+    verified: false
+  aliases:
+  - DSST
+  - digit symbol coding
+  - symbol digit modalities
+  notes: '[sprint 11, 2026-12-06] New class from the sprint 8 proposal (D-091); standard configuration CTL-DSST-001. bibliography
+    confirmed (Crossref, 2026-12-06).'
+  status: draft
+  contributors:
+  - maintainer
 - id: CTL-SYLL
   name:
     en: Syllogistic (deductive) reasoning

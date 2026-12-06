@@ -25,8 +25,28 @@ description:
   en: Steady-state response of motion-sensitive visual cortex to periodic motion stimuli (oscillating, expanding-contracting
     or moving patterns) at the motion frequency, obtained with little luminance flicker.
   zh: 运动敏感视皮层对周期性运动刺激（振荡、收缩—扩张或移动图案）在运动频率处产生的稳态响应，基本不需要亮度闪烁。
-notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking.
+generators:
+- region: BR.MT
+  evidence: C
+  sources:
+  - citation: Heinrich SP. A primer on motion visual evoked potentials. Doc Ophthalmol. 2007;114(2):83-105.
+    doi: 10.1007/s10633-006-9043-8
+    year: 2007
+    verified: false
+  note: 'method: scalp topography; motion VEPs are attributed to motion-sensitive cortex (human MT+) on the basis of topography
+    and source studies reviewed by Heinrich (2007)'
+indexes:
+- construct: CN.early_visual
+  evidence: C
+  relation: periodic motion (oscillating rings) evokes a steady-state response at the motion frequency with little luminance
+    change (single study introducing it for BCI)
+  sources:
+  - citation: 'Xie J, Xu G, Wang J, Zhang F, Zhang Y. Steady-state motion visual evoked potentials produced by oscillating
+      Newton''s rings: implications for brain-computer interfaces. PLoS One. 2012;7(6):e39707.'
+    doi: 10.1371/journal.pone.0039707
+    year: 2012
+    verified: false
+notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors:
 - curator_a

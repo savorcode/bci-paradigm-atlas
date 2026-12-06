@@ -54,8 +54,8 @@ datasets:
   - fMRI
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: visual working memory study one
+  match: related
+  note: 'visual working memory study one; events check 2026-12-06: number, position and fraction working-memory conditions, not a change-detection display'
 - name: 'Visual working memory: Study two Task fMRI and Behavioural response (OpenNeuro ds001635)'
   url: https://openneuro.org/datasets/ds001635
   identifier: openneuro:ds001635
@@ -63,8 +63,8 @@ datasets:
   - fMRI
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: visual working memory study two
+  match: related
+  note: 'visual working memory study two; events check 2026-12-06: number, position, rotation and addition working-memory conditions, not a change-detection display'
 - name: Color Change Detection Task (OpenNeuro ds005624)
   url: https://openneuro.org/datasets/ds005624
   identifier: openneuro:ds005624

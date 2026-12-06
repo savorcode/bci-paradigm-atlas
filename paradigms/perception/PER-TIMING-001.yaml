@@ -54,6 +54,8 @@ datasets:
   retrieved: '2026-12-03'
   match: config
   note: interval timing task (139 participants)
+interop:
+  bids_task: intervaltiming
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft
