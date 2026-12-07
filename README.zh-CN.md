@@ -1,6 +1,6 @@
 # 脑机接口范式图谱
 
-![思维刻度脑机接口范式图谱。602 个具体范式按 12 个范式族排列，连线指向 140 个神经标记物。](docs/images/atlas-zh.gif)
+![思维刻度脑机接口范式图谱。607 个具体范式按 12 个范式族排列，连线指向 140 个神经标记物。](docs/images/atlas-zh.gif)
 
 **简体中文** · [English](README.md) · [在线探索图谱](https://atlas.mentiscale.com/) · [浏览具体范式](paradigms/) · [静态封面](docs/images/atlas-zh.png) · [GitHub](https://github.com/savorcode/bci-paradigm-atlas)
 

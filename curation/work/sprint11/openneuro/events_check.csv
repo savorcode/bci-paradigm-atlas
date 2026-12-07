@@ -81,7 +81,7 @@ ds003466,PER-HAPT-001,motor;rest,no,confirmed,config,task label and task descrip
 ds003470,PER-VS-001,multar,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
 ds003474,ERR-PSEL-001,ProbabilisticSelection,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
 ds003478,STA-REST-002,Rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
-ds003483,CTL-SYLL-001,deduction;induction,yes,check,check,"deduction and induction runs; events carry numeric codes only, syllogism format not confirmed",2026-12-06
+ds003483,CTL-SYLL-001,deduction;induction,yes,downgraded,related,"separate deduction and induction MEG runs; trigger codes only (2, 8, 100), no README or stimulus description, syllogism format and valid/invalid classes not confirmable",2026-12-07
 ds003484,CTL-FORAGE-001,mos,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
 ds003565,MEM-SB-001,VerbalWorkingMemory,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
 ds003612,MOT-MI-014,execution;imagery,yes,downgraded,related,kinesthetic imagery and execution only; no visual-imagery condition to contrast,2026-12-06
@@ -211,7 +211,7 @@ ds005810,PER-NAT-002,ImageNet;noise,yes,confirmed,config,task labels and event c
 ds005811,PER-NAT-002,ImageNet,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
 ds005866,CTL-FLK-002,FlankerNEAR,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
 ds005868,CTL-FLK-002,flankersFAR,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
-ds005917,STA-KET-001,dotprobe;emoeval;nback;rest,yes,check,check,"task runs (dot probe, emotional faces) are released; the infusion runs and drug condition labels were not found in the task files",2026-12-06
+ds005917,STA-KET-001,dotprobe;emoeval;nback;rest,yes,downgraded,related,"MRI sessions at baseline and 2-3 and 10-11 days after ketamine or placebo infusion (rest, dot probe, emotional faces, n-back); no scanning during the infusion",2026-12-07
 ds005935,MOT-OBS-001,MirrorNeuron,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
 ds006036,SSR-SSVEP-003,photomark,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
 ds006039,MEM-AI-001,aim;local,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
