@@ -12,7 +12,7 @@ MOT-REACH-001,10.1523/jneurosci.02-11-01527.1982,PMC,PMC6564361,pmc.ncbi.nlm.nih
 EMO-CREAC-001,10.1073/pnas.93.21.12040,PMC,PMC38179,europepmc.org,published,to read (scanned page images only)
 EMO-CREAC-002,10.1111/j.1369-1600.2012.00449.x,PMC,PMC3389595,pmc.ncbi.nlm.nih.gov,accepted,pass
 EMO-FILM-001,10.1080/02699939508408966,library,,,,to read
-EMO-FILM-002,10.1109/t-affc.2011.15,repository copy,,archive-ouverte.unige.ch,accepted,to read
+EMO-FILM-002,10.1109/t-affc.2011.15,repository copy,,archive-ouverte.unige.ch,accepted,fail_disputed
 EMO-FRUST-001,10.1097/00001756-200505120-00003,library,,,,to read
 EMO-STRESS-001,10.1159/000119004,library,,,,to read
 EMO-STRESS-002,,library (no DOI),,,,to read
@@ -31,7 +31,7 @@ STM-ADBS-001,10.3791/51403,PMC,PMC4217393,pmc.ncbi.nlm.nih.gov,published,fail_di
 MOT-CURSOR-002,10.1073/pnas.0403504101,PMC,PMC535103,pmc.ncbi.nlm.nih.gov,published,fail_disputed
 STA-FAT-001,10.1111/1469-8986.3750614,library,,,,to read
 SOC-NAME-002,10.1080/13554790902724904,repository copy,,orbi.uliege.be,submitted,fail_disputed
-EMO-FILM-003,10.1109/tamd.2015.2431497,library,,,,to read
+EMO-FILM-003,10.1109/tamd.2015.2431497,library,,,,fail_disputed
 MOT-MI-005,10.1097/00004691-199907000-00010,library,,,,to read
 IMG-MA-001,,library (no DOI),,,,to read
 SSR-SSVEP-008,10.1155/2009/864564,PMC,PMC2676320,pmc.ncbi.nlm.nih.gov,published,fail_disputed
@@ -44,7 +44,7 @@ MOT-OBS-001,10.1152/jn.1995.73.6.2608,library,,,,to read
 PER-AAD-001,10.1093/cercor/bht355,PMC,PMC4481604,pmc.ncbi.nlm.nih.gov,published,fail_disputed
 PER-LG-001,10.1073/pnas.0809667106,PMC,PMC2635770,pmc.ncbi.nlm.nih.gov,published,pass
 STA-GAME-001,10.1111/j.1528-1157.1999.tb00905.x,library,,,,to read
-EMO-FILM-004,10.1109/tcyb.2018.2797176,library,,,,to read
+EMO-FILM-004,10.1109/tcyb.2018.2797176,library,,,,pass
 SOC-DECEP-001,10.1097/00001756-200109170-00019,library,,,,to read
 MOT-MRCP-001,10.1007/bf00412364,library,,,,to read
 MOT-ME-001,,library (no DOI),,,,to read
@@ -64,24 +64,24 @@ MOT-CURSOR-001,10.1016/0013-4694(91)90040-b,library,,,,to read
 STA-MATB-001,,library (no DOI),,,,to read
 PER-NAT-001,10.1126/science.1089506,library,,,,to read
 PER-MVEP-002,10.1088/1741-2560/5/4/011,library,,,,to read
-IMG-SAO-002,10.1109/tnsre.2016.2572226,library,,,,to read
+IMG-SAO-002,10.1109/tnsre.2016.2572226,library,,,,pass
 STA-MW-002,,library (no DOI),,,,to read
 PER-ODD-001,10.1126/science.150.3700.1187,library,,,,to read
 PER-ODD-010,10.1088/1741-2560/8/5/056016,library,,,,to read
-IMG-SPI-003,10.1109/icassp.2015.7178118,library,,,,to read
+IMG-SPI-003,10.1109/icassp.2015.7178118,library,,,,pass
 STA-SLP-001,,library (no DOI),,,,to read
 STA-DRV-002,10.1088/1741-2552/aa5a98,repository copy,,arxiv.org,submitted,pass
-MOT-ME-002,10.1109/iembs.2011.6091341,library,,,,to read
+MOT-ME-002,10.1109/iembs.2011.6091341,library,,,,fail_disputed
 STA-SLP-002,,library (no DOI),,,,to read
-MOT-MI-006,10.1109/tbme.2004.827088,repository copy,,publica.fraunhofer.de,submitted,to read
-MOT-MI-007,10.1109/tnsre.2012.2189584,repository copy,,zenodo.org,submitted,to read
+MOT-MI-006,10.1109/tbme.2004.827088,repository copy,,publica.fraunhofer.de,submitted,fail_disputed
+MOT-MI-007,10.1109/tnsre.2012.2189584,repository copy,,zenodo.org,submitted,fail_disputed
 SSR-SSVEP-009,10.1371/journal.pone.0029519,PMC,PMC3295792,pmc.ncbi.nlm.nih.gov,published,pass
-MOT-MI-010,10.1109/tbme.2004.827072,library,,,,to read
-MOT-TRACK-001,10.1109/iembs.2009.5334606,library,,,,to read
-MOT-TRACK-002,10.1109/embc44109.2020.9175723,library,,,,to read
-PER-ODD-011,10.1109/cjece.2009.5443854,library,,,,to read
-STA-DRV-001,10.1109/tcsi.2005.857555,library,,,,to read
-SSR-SSVEP-002,10.1109/86.847819,library,,,,to read
+MOT-MI-010,10.1109/tbme.2004.827072,library,,,,fail_disputed
+MOT-TRACK-001,10.1109/iembs.2009.5334606,library,,,,fail_disputed
+MOT-TRACK-002,10.1109/embc44109.2020.9175723,library,,,,fail_disputed
+PER-ODD-011,10.1109/cjece.2009.5443854,library,,,,fail_disputed
+STA-DRV-001,10.1109/tcsi.2005.857555,library,,,,pass
+SSR-SSVEP-002,10.1109/86.847819,library,,,,pass
 PER-MMN-001,10.1016/0001-6918(78)90006-9,library,,,,to read
 PER-MMN-002,10.1016/0301-0511(81)90043-0,library,,,,to read
 PER-MMN-003,10.1016/j.clinph.2003.04.001,library,,,,to read
@@ -108,8 +108,8 @@ ERR-ERRP-004,10.1088/1741-2560/9/2/026007,library,,,,to read
 MOT-GRASP-003,10.1088/1741-2552/aa8911,publisher (open),,doi.org,published,fail_disputed
 PER-ODD-008,10.1371/journal.pone.0009813,PMC,PMC2848564,pmc.ncbi.nlm.nih.gov,published,pass
 MOT-MRCP-002,10.1113/jphysiol.2011.222851,PMC,PMC3413497,pmc.ncbi.nlm.nih.gov,published,pass
-MOT-MRCP-003,10.1109/tnsre.2012.2194309,library,,,,to read
-MOT-MI-008,10.1109/tbme.2004.827062,library,,,,to read
+MOT-MRCP-003,10.1109/tnsre.2012.2194309,library,,,,pass
+MOT-MI-008,10.1109/tbme.2004.827062,library,,,,pass
 MOT-KMI-001,10.1016/j.clinph.2009.05.006,library,,,,to read
 PER-GAZSEL-001,10.1007/978-3-642-39188-0_71,library,,,,to read
 IMG-SPI-002,10.1016/j.eswa.2016.04.011,library,,,,to read
