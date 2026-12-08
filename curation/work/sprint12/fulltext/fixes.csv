@@ -13,3 +13,7 @@ SSR-SSVEP-008,protocol.feedback,continuous,Parini et al. 2009 2.1.3 The Testing 
 IMG-AUD-001,protocol.classes,imagined song pitch comparison; perceived song pitch comparison; visual control (word length judgement),Zatorre et al. 1996 Methods
 SSR-CVEP-003,protocol.feedback,none,Cabrera Castillos et al. 2023 2.3 Experimental protocol (offline four-class protocol)
 STA-SD-001,protocol.cue,none (state manipulation); physiological and psychological tests repeated every 6 h during about 90 h without sleep,Patrick and Gilbert 1896
+IMG-SAO-002,protocol.feedback,discrete,Yao et al. 2017 calibration and evaluation block paradigm
+IMG-SPI-003,protocol.cue,"text prompt on the screen played aloud, followed by 2 s preparation",Zhao and Rudzicz 2015 experimental protocol
+MOT-ME-002,protocol.cue,"visual cue naming the finger (2 s), then 2 s rest",Methods: data recording
+STA-DRV-001,protocol.classes,continuous driving error (deviation from the lane centre after random drifts),Lin et al. 2005 D. Drowsiness Measurement
