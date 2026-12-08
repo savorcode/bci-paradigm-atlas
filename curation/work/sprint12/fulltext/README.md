@@ -8,4 +8,6 @@ Queue: the 117 first sources that were still `blocked` after sprint 11 (`queue.c
 
 Part 1 (2026-12-08): 22 sources read through PubMed Central (NCBI E-utilities XML, or the article page opened one at a time): pass 13, fail_disputed 9, 11 protocol corrections. Three PMC records hold scanned page images only (PER-TACT-001, MOT-REACH-001, EMO-CREAC-001) and are read from the PDF with the rest.
 
+Part 2 (2026-12-08): 16 sources read from PDFs (14 open copies already in the lead's Zotero library, plus two downloaded from an institutional repository and PMC): pass 10, fail_disputed 6, 3 protocol corrections. MOT-GRASP-003 is a configuration mismatch (cue-paced trials, three grasp types) and is left for the lead.
+
 The remaining sources are read from PDFs saved by the lead (open copies and institutional access); no automated access to publisher sites. Rows are appended to `curation/verification/content_check.csv` and the YAML updated with `sprint11/fulltext/apply_content.py` adapted to this folder once the batch is complete.
