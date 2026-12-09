@@ -23,6 +23,8 @@ description:
     recording days, with EEG, EMG and EOG recorded together. The large intuitive task set targets multi-degree-of-freedom
     control of a single arm.
   zh: 被试在三天的记录中想象（并在另外的组块中执行）单侧上肢的 11 种不同动作任务，同时记录脑电、肌电和眼电。这一直观的大任务集面向单臂多自由度控制。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 11
   classes:

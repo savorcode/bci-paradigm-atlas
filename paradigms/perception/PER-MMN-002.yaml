@@ -25,6 +25,7 @@ description:
     so the paradigm indexes language-specific phoneme representations.
   zh: 以音节或元音作为标准刺激与偏差刺激，例如母语与非母语的音位对比。偏差语音诱发 MMN，其幅度取决于该对比在被试语言中是否构成音位对立，因此可反映语言特异的音位表征。
 trial_structure:
+  design: oddball_sequence
   conditions:
   - standard speech sound
   - deviant speech sound (phonemic or non-phonemic contrast)

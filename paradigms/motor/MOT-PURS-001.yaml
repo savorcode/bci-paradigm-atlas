@@ -25,6 +25,8 @@ description:
     fixation or saccade conditions. Pursuit activates the frontal and supplementary eye fields, parietal cortex and motion-sensitive
     cortex.
   zh: 被试用眼睛跟随平滑移动的视觉目标（如做正弦运动的圆点），并与注视或眼跳条件对比。平滑追踪激活额眼区、辅助眼区、顶叶皮层和运动敏感皮层。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

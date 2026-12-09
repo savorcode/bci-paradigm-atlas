@@ -23,6 +23,7 @@ description:
     slow responses and elicit a fronto-central N2 and an initial lateralised readiness potential towards the incorrect hand.
   zh: 被试对出现在注视点左侧或右侧的刺激的颜色（或形状）作左/右键反应，与任务无关的刺激位置与反应侧一致或不一致。不一致试次反应变慢，并诱发额中央 N2 及先偏向错误手的偏侧化准备电位。
 trial_structure:
+  design: stimulus_response
   conditions:
   - corresponding
   - non-corresponding

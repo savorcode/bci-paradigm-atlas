@@ -24,6 +24,8 @@ description:
     Academy of Sleep Medicine manual, which merges the former stages 3 and 4 into N3 and adds frontal EEG derivations for
     slow-wave scoring. These labels are the targets of most current automatic sleep-staging models.
   zh: 按美国睡眠医学会手册将整夜多导睡眠图以 30 秒一帧判读为清醒、N1、N2、N3 与 R 五期；该手册把原 3、4 期合并为 N3，并为慢波判读增加额区导联。目前多数自动睡眠分期模型以这一标注为目标。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 5
   classes:

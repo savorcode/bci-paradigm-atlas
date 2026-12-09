@@ -28,6 +28,7 @@ description:
     critical words.
   zh: 被试阅读或聆听结构复杂度或暂时歧义程度不同的句子（如宾语关系从句与主语关系从句、花园路径句），并回答理解问题。复杂句或需要重新分析的句子提高左侧额颞语言网络的 BOLD 活动，并在关键词处调制 N400 和 P600 响应。
 trial_structure:
+  design: stimulus_response
   conditions:
   - complex (e.g. object relative)
   - simple (e.g. subject relative)

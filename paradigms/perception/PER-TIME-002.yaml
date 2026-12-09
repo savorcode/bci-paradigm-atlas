@@ -27,6 +27,7 @@ description:
     binding window.
   zh: 以一系列视听 SOA（声音领先或落后）呈现短暂光刺激和短暂声音，被试判断二者是否同时。“同时”反应在各 SOA 上的分布给出主观同时点（Stone 等发现其在个体间稳定地不同）以及时间整合窗的宽度。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation
     duration_ms: 500-1000

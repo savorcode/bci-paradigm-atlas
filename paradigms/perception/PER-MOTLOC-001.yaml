@@ -23,6 +23,8 @@ description:
     fixates. The contrast localises the motion-selective area MT/V5 at the occipito-temporal junction.
   zh: >-
     小方块场按组块交替作一致运动或保持静止，被试注视中心。该对比在枕颞交界处定位运动选择区 MT/V5。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

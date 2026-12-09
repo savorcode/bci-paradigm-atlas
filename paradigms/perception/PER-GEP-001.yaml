@@ -23,6 +23,8 @@ description:
     in a constant rinsing flow so that onset is not signalled by touch or temperature. Taste onset evokes gustatory evoked
     potentials with long latencies over central sites.
   zh: 由味觉刺激仪在持续冲洗液流中向舌面短脉冲给予味觉溶液（如蔗糖、糖精或盐），使刺激起始不伴随触觉或温度线索。味觉起始在中央区诱发潜伏期较长的味觉诱发电位。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

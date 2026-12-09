@@ -29,16 +29,32 @@ description:
     fronto-central negativity at about 100-250 ms that reflects automatic detection of a violation of the regularity encoded
     from the standards.
   zh: 在高频标准纯音中插入在单一物理特征（如频率、强度或时长）上不同的低频偏差纯音，被试忽略声音。偏差刺激诱发失匹配负波，一种约 100–250 ms 的额中央负波，反映对标准刺激所编码规律的违反的自动检测。
+trial_structure:
+  design: oddball_sequence
+  phases:
+  - name: tone
+    duration_ms: 100
+    note: 1000 Hz pure tone incl. 5 ms rise/fall; standard 80 dB, deviant 70 dB (ERP CORE)
+  - name: inter-stimulus interval
+    duration_ms: 450-550
+    note: silent gap, rectangular jitter; participants watch a silent video
+  typical_trials: 1000
+  conditions:
+  - standard tone (p ≈ 0.8)
+  - deviant tone (p ≈ 0.2)
 protocol:
   n_classes: 2
   classes:
   - standard tone
   - deviant tone
   cue: tone sequence with infrequent deviants in one physical feature, sounds ignored
-  stimulus_coding: Speech-contrast MMN split off as PER-MMN-002 (criterion 2); multi-feature paradigm split off as PER-MMN-003 (criterion 1).
+  stimulus_coding: Speech-contrast MMN split off as PER-MMN-002 (criterion 2); multi-feature paradigm split off as PER-MMN-003
+    (criterion 1).
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 'Standard configuration (earliest published, i.e. first_source): passive oddball, rare deviants in a single physical feature within a pure-tone sequence, the participant ignores the sounds. Other concrete paradigms of the class: PER-MMN-002, PER-MMN-003 (see their distinguishing; maintainer correction in the sprint 2 QA).'
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): passive oddball, rare deviants in a single
+    physical feature within a pure-tone sequence, the participant ignores the sounds. Other concrete paradigms of the class:
+    PER-MMN-002, PER-MMN-003 (see their distinguishing; maintainer correction in the sprint 2 QA).'
 first_source:
   citation: Naatanen, R., Gaillard, A. W. K., & Mantysalo, S. Early selective-attention effect on evoked potential reinterpreted.
     Acta Psychologica, 42(4), 313-329. 1978.
@@ -65,7 +81,9 @@ notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_mismatch_ne
   D-017/D-030; its leads were taken from curation/paradigm_literature.csv because no pkg D hand-off list was available in
   this worktree. [curator_a sprint 2, 2026-10-03] D-057: the speech-sound variant (merged candidate LAN-PHON-001, D-017) is
   now PER-MMN-002; the multi-feature paradigm is PER-MMN-003. [curator_e sprint 3, 2026-10-05] bibliography confirmed (Crossref,
-  2026-10-05).'
+  2026-10-05). Executable spec (phases, typical_trials, conditions) from: ERP CORE: Kappenman ES, Farrens JL, Zhang W, Stewart
+  AX, Luck SJ. ERP CORE: An open resource for human event-related potential research. NeuroImage. 2021;225:117465. doi:10.1016/j.neuroimage.2020.117465
+  [D-092].'
 status: draft
 contributors:
 - curator_a

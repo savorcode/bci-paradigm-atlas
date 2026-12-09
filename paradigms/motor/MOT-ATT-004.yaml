@@ -30,6 +30,7 @@ description:
     慢性不完全性颈髓损伤被试在左右感觉运动皮层上方各植入一个硬膜外 ECoG 装置。从皮层信号的时频特征中连续解码其移动任一侧髋、膝或踝关节的意图，
     解码出的关节与幅度经桨状电极调制腰骶脊髓的硬膜外电刺激，使尝试的动作由受刺激的下肢完成。解码器先在坐姿下以提示性尝试关节运动校准，之后用于站立、行走、上楼梯和通过复杂地形。
 trial_structure:
+  design: closed_loop_control
   phases:
   - name: calibration
     note: cued attempted hip, knee and ankle movements of each leg while seated, followed by online adaptive calibration

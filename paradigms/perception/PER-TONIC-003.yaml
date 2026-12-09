@@ -25,6 +25,7 @@ description:
     the injection.
   zh: 在前臂皮内注射辣椒素，产生数分钟持续的烧灼痛，随后出现继发痛觉过敏区，轻刷皮肤即引起疼痛（触诱发痛）。在持续疼痛期以及轻刷过敏区皮肤时测量局部脑血流，并与基线及注射前的轻刷相比较。
 trial_structure:
+  design: block_alternation
   phases:
   - name: baseline scans
   - name: ongoing pain after intradermal capsaicin

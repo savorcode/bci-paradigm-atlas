@@ -23,6 +23,7 @@ description:
     of frontal-midline theta during encoding and maintenance.
   zh: 被试听到或看到长度递增的数字序列，并按原顺序复述（顺背广度）；广度为能正确复述的最长序列。计算机化版本的 EEG 研究报告编码与保持期额中线 θ 随负荷增加。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - sequence length (parameter)
 protocol:

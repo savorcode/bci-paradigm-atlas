@@ -24,6 +24,7 @@ description:
     character is identified with template-based spatial filtering and shown as feedback in online spelling.
   zh: 虚拟键盘的 40 个字符同时闪烁，每个字符由唯一的频率（基准数据集中为 8–15.8 Hz，间隔 0.2 Hz）与相位组合标记。视觉提示后进入短暂闪烁期，用基于模板的空间滤波识别被注视的字符，在线拼写时显示为反馈。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: cue
     duration_ms: 500

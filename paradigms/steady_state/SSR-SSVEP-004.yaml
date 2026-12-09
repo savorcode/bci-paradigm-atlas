@@ -25,6 +25,7 @@ description:
     frequency of the attended stimulus is enhanced, so the tagged frequencies track the allocation of attention.
   zh: 同时呈现两个或多个刺激（如分别位于左右视野），各以自己的频率闪烁。被试注视中央，按提示隐蔽地注意其中一个；被注意刺激频率上的 SSVEP 增强，因此各标记频率追踪注意的分配。
 trial_structure:
+  design: steady_state_stimulation
   conditions:
   - attend stimulus tagged at f1
   - attend stimulus tagged at f2

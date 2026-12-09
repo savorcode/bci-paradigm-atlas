@@ -24,6 +24,7 @@ description:
     stored the item; delay-period EEG activity such as the CDA is related to memory load and precision.
   zh: 记忆阵列之后是保持期，随后探测一个位置，被试在连续量尺上复现该项目被记住的特征（如在色轮上选颜色或调整朝向）。误差分布把记忆精度与存储概率分开；保持期 EEG 活动（如 CDA）与记忆负荷和精度相关。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - set size (parameter)
   - probed item (continuous report)

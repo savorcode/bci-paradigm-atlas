@@ -28,6 +28,7 @@ description:
     to subsequent behavioural adaptation.
   zh: 训练阶段，被试依据概率性反馈在奖赏概率不同的固定刺激对中学习选择；随后的测试阶段使用无反馈的新组合，检验被试更多地从正性还是负性结果中学习。训练阶段的反馈诱发 FRN 与额中线 θ，二者与随后的行为调整相关。
 trial_structure:
+  design: choice_outcome
   conditions:
   - training pairs with feedback
   - novel test pairs without feedback

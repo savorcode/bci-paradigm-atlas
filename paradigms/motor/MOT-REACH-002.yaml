@@ -21,6 +21,8 @@ description:
   en: Participants make actual wrist movements in one of four directions from a centre position, and the movement direction
     is decoded from directionally modulated low-frequency MEG activity over motor areas.
   zh: 被试从中心位置向四个方向之一做实际的腕部运动，依据运动区上受方向调制的低频脑磁活动解码运动方向。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 4
   classes:

@@ -28,6 +28,7 @@ description:
     the error-related negativity followed by the error positivity.
   zh: 被试辨认中央目标字母，其两侧干扰字母对应相同（相容）或相反（不相容）的反应。不相容试次诱发额中央 N2，错误反应诱发错误相关负波（ERN），随后出现错误正波（Pe）。
 trial_structure:
+  design: stimulus_response
   conditions:
   - compatible
   - incompatible

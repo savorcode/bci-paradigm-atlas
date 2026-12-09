@@ -23,6 +23,8 @@ description:
     recording.
   zh: >-
     多个载波音各以 80–100 Hz 附近自己的速率调幅，同时呈现给双耳，提取每个调制频率上的响应。该技术在一次记录中评估多个频率的听力。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   classes:
   - carrier frequencies, each with its own modulation rate

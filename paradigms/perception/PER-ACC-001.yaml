@@ -22,6 +22,8 @@ description:
     in every trial without an oddball structure. The change evokes an N1-P2 complex, the acoustic change complex, which indicates
     cortical detection of the change and is used clinically, for example in cochlear-implant users.
   zh: 在持续的声音中引入变化（如频率、强度或元音过渡的变化），每个试次都出现该变化而不采用 oddball 结构。变化诱发 N1–P2 复合波，即声学变化复合波，表明皮层检测到了变化，临床上用于如人工耳蜗使用者。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

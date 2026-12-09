@@ -24,6 +24,8 @@ description:
     the CS- (for example rings of graded size) is presented, and responses are compared along the similarity gradient. Neural
     and autonomic responses decline with decreasing similarity to the CS+.
   zh: 在差别条件化之后，呈现一组在 CS+ 与 CS- 之间按相似度逐级变化的泛化刺激（如大小分级的圆环），比较沿相似度梯度的反应。神经与自主反应随与 CS+ 相似度的降低而减弱。
+trial_structure:
+  design: cue_target
 protocol:
   classes:
   - CS+

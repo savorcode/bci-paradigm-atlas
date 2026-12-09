@@ -28,6 +28,8 @@ description:
     other for voluntary actions; neural correlates include the readiness potential before the action and attenuation of the
     auditory N1 to self-caused tones.
   zh: 被试自主按键，短暂延迟后出现声音，被试判断动作或声音出现的时刻（如借助 Libet 时钟）或二者的间隔。自主动作时，知觉到的动作与结果时刻相互靠近；神经相关指标包括动作前的准备电位，以及对自身引起声音的听觉 N1 衰减。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 2
   classes:

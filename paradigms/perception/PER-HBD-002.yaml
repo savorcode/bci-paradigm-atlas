@@ -25,6 +25,7 @@ description:
     compared between periods of attention to the heartbeat and to external stimuli.
   zh: 在没有外部刺激、也不触摸脉搏的情况下，被试在不同长度的时间段内默数自己的心跳并报告次数，与心电记录的实际次数比较计算准确度。比较注意心跳与注意外部刺激时的心跳诱发电位。
 trial_structure:
+  design: block_alternation
   conditions:
   - counting intervals of different lengths (e.g. 25-45 s)
 protocol:

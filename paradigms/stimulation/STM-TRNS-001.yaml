@@ -28,6 +28,7 @@ description:
     通过头皮电极（通常位于运动皮层上方）施加数分钟弱交流电，其幅度与频率随机变化（白噪声频谱，最高可达数百赫兹），并与伪刺激比较。在刺激前及刺激后若干时间点测量皮层兴奋性：
     最初以单脉冲 TMS 运动诱发电位测量；脑电研究比较刺激前后静息或任务脑电的频段功率。
 trial_structure:
+  design: pre_post_readout
   phases:
   - name: baseline read-out
     note: single-pulse TMS MEPs (40 pulses per time point in the group's 2008 series) or resting EEG

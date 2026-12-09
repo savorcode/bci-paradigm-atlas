@@ -23,6 +23,8 @@ description:
     response in ventral temporal cortex.
   zh: >-
     按组块呈现词、假词、倒放言语、纯音和无结构噪声，做简单检测任务。颞上沟对所有类言语声音的反应强于纯音和噪声，腹侧颞叶还有词特异反应。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 5
   classes:

@@ -25,6 +25,8 @@ description:
     with the heartbeat, or with a longer delay. Participants judge whether the stimuli are synchronous with their heartbeats;
     cortical responses time-locked to the R-peak (heartbeat-evoked potential) can be compared between conditions.
   zh: 外部声音（或光）由被试的 R 波触发，延迟较短（感觉与心跳同时）或较长。被试判断刺激是否与心跳同步；可比较不同条件下与 R 波锁时的皮层响应（心跳诱发电位）。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

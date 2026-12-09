@@ -27,6 +27,7 @@ description:
   zh: >-
     用耳机分别向两耳呈现频率略有不同的两个纯音（如一耳 400 Hz、另一耳 410 Hz）。差频在任一耳中都不存在，只由脑干的双耳交互产生，被听成拍。在数分钟的聆听中记录脑电，分析拍频处的稳态响应或频谱功率变化，通常与单耳拍（两音在每耳中混合）或仅载波音对照比较。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: baseline
     duration_ms: 60000-300000

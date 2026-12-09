@@ -22,6 +22,8 @@ description:
     Healthy participants write a cued letter with a finger inside a box while fixating on the screen, without visual feedback
     of the writing, and the letter is classified from EEG via continuous decoding of the writing kinematics.
   zh: 健康被试注视屏幕，在一个方框内用手指书写提示的字母，书写时没有笔迹的视觉反馈；通过连续解码书写运动学，从脑电中对字母分类。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 10
   classes:

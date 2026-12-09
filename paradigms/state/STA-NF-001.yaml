@@ -28,6 +28,8 @@ description:
     and fed back as a visual or auditory display or a reward signal, and over sessions the participant learns to change it
     in the target direction.
   zh: 实时提取目标脑电频段（如感觉运动节律或后部 α）的功率，以视觉、听觉显示或奖励信号的形式反馈；经过多次训练，被试学会使其朝目标方向变化。
+trial_structure:
+  design: closed_loop_control
 protocol:
   n_classes: 1
   classes:

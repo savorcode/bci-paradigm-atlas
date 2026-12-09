@@ -22,6 +22,8 @@ description:
     a gap. Gaps at and above threshold evoke an N1-P2 complex whose amplitude grows with gap duration.
   zh: >-
     在连续宽带噪声中插入时长不同的静音间隙，被试检测到间隙时按键。阈限及以上的间隙诱发 N1–P2 复合波，幅度随间隙时长增大。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

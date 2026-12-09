@@ -29,6 +29,8 @@ description:
     as a mild shock or loud noise, while a control stimulus (CS-) is never paired, and an extinction phase without shocks
     may follow. Differential CS+ > CS- responses include amygdala BOLD changes during acquisition.
   zh: 在一次实验中，中性条件刺激（CS+）多次与轻微电击或强噪声等厌恶性无条件刺激配对，对照刺激（CS-）从不配对，其后可接无电击的消退阶段。CS+ 与 CS- 的差异反应包括习得阶段杏仁核 BOLD 的变化。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

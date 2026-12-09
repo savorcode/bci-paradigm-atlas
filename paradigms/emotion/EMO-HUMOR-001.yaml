@@ -21,6 +21,8 @@ description:
   en: Participants view funny and matched non-funny cartoons or jokes and rate their funniness. Humorous items engage mesolimbic
     reward regions, including ventral striatum BOLD that scales with rated funniness.
   zh: 被试观看有趣与匹配的无趣漫画或笑话，并评定其有趣程度。幽默材料激活中脑边缘奖赏脑区，其中腹侧纹状体 BOLD 随评定的有趣程度变化。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

@@ -23,6 +23,8 @@ description:
     the first ~10 ms shows waves I-V generated along the auditory nerve and brainstem pathway; their latencies are used for
     hearing screening and neurodiagnosis.
   zh: 以较高速率呈现短声或短纯音，并对数千次响应进行叠加平均。刺激后约 10 ms 内出现由听神经和脑干通路产生的 I–V 波，其潜伏期用于听力筛查和神经诊断。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

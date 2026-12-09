@@ -28,6 +28,7 @@ description:
     activity in left temporal and frontal language regions.
   zh: 被试命名图片，同时忽略书面或口语干扰词；干扰词与图片名称语义相关、语音相关或无关，并以不同的刺激起始间隔呈现。语义相关干扰词使命名变慢（语义干扰），语音相关干扰词使命名变快（语音促进），并伴随左侧颞叶与额叶语言区活动。
 trial_structure:
+  design: stimulus_response
   conditions:
   - semantically related distractor
   - phonologically related distractor

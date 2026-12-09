@@ -26,6 +26,8 @@ description:
     position and velocity are reconstructed offline. Low-frequency EEG amplitudes (below about 2 Hz) and intracranial high-gamma
     activity track the kinematics.
   zh: 被试用手或光标连续跟随移动的视觉目标，同时记录脑电或皮层脑电，离线重建手的位置与速度。低频脑电幅值（约 2 Hz 以下）与颅内高 γ 活动跟随运动学参数。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 1
   classes:

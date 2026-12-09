@@ -26,6 +26,8 @@ description:
     holds a false belief about its location, and then answer a question about where the character will look, alongside reality
     and memory control questions. Belief attribution increases BOLD in the temporoparietal junction.
   zh: 被试观看或聆听一个短故事：主人公没有看到物品被移走，因而对其位置持有错误信念；随后回答主人公会到哪里寻找，以及现实与记忆控制问题。信念归因增强颞顶联合区 BOLD。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

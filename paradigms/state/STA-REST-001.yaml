@@ -31,6 +31,8 @@ description:
     eyes open on a fixation cross. Spontaneous fluctuations reveal functional networks such as the default mode network, and
     eyes-closed rest shows strong posterior alpha.
   zh: 被试在单一条件下安静休息数分钟，不执行任务，闭眼或睁眼注视十字。自发波动揭示默认模式网络等功能网络，闭眼静息时后部 α 明显。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 1
   classes:

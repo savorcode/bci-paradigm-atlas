@@ -25,6 +25,7 @@ description:
     and can serve as a gaze-independent BCI.
   zh: 用户在注视中央时将隐蔽注意转向左侧或右侧，在线逐试次分类后部 α 功率的偏侧化并给出反馈（如二元选择）。该信号不依赖眼动，可作为不依赖注视的 BCI。
 trial_structure:
+  design: cue_action
   conditions:
   - attend left
   - attend right

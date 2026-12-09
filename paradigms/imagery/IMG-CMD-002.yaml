@@ -23,6 +23,8 @@ description:
     of two movements or to relax, in many short trials. Classification of command-specific sensorimotor rhythm changes above
     chance is taken as evidence of covert command following.
   zh: 在床旁，意识障碍患者在大量短试次中听到以提示音标记的简短口头指令，想象两种动作之一或放松。若对指令特异的感觉运动节律变化的分类高于机会水平，即视为隐蔽指令跟随的证据。
+trial_structure:
+  design: cue_action
 protocol:
   classes:
   - right-hand motor imagery

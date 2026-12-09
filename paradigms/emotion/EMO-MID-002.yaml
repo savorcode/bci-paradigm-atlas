@@ -24,6 +24,8 @@ description:
     but the incentive is social: successful trials are followed by a smiling or approving face instead of money. Anticipation
     of social reward recruits ventral striatal BOLD.'
   zh: 与金钱激励延迟任务相同，线索提示对随后靶刺激的快速反应能否获得奖励，但奖励是社会性的：成功试次之后出现微笑或赞许的面孔而非金钱。对社会奖赏的预期激活腹侧纹状体 BOLD。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

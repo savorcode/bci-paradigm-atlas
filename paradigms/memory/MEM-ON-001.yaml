@@ -29,6 +29,7 @@ description:
     mid-frontal effect (FN400) associated with familiarity and a later left parietal effect associated with recollection.'
   zh: 学习阶段之后，学过的（旧）项目与未学过的（新）项目混合呈现，被试判断每个项目是旧还是新。正确再认的旧项目比正确拒绝的新项目诱发更正的 ERP：较早的额中部效应（FN400）与熟悉性相关，较晚的左顶叶效应与回想相关。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - old (hit)
   - new (correct rejection)

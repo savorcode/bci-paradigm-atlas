@@ -29,6 +29,8 @@ description:
     that gives no supportive feedback, with baseline and recovery periods before and after. Acute stress is accompanied by
     changes in frontal alpha asymmetry and prefrontal HbO.
   zh: 被试在不给予支持性反馈的评价小组面前准备并发表自由演讲，然后大声进行连续减法；前后各有基线与恢复期。急性应激伴随额叶 α 不对称与前额叶 HbO 的变化。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

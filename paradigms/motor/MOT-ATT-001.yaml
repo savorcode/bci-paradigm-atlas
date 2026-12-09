@@ -27,6 +27,8 @@ description:
     the attempt is compared with passive movement of the same foot. The attempt produces sensorimotor beta ERD/ERS over the
     foot area of motor cortex; no feedback is given.
   zh: 瘫痪被试按视觉提示尝试完成其无法实际执行的足部动作，并与同一足的被动运动比较。尝试运动在运动皮层足区引起感觉运动 β 节律 ERD/ERS；不给反馈。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

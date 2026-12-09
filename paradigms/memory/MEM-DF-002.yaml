@@ -23,6 +23,7 @@ description:
     interpreted as a shift of mental context or inhibition.
   zh: 被试学习第一个列表后，收到遗忘该列表或继续记住的指示，然后学习第二个列表；最后测试两个列表的记忆。遗忘指示降低列表 1 的回忆并提高列表 2 的回忆；EEG 研究把遗忘指示与振荡活动的变化联系起来，并解释为心理情境转换或抑制。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - forget list 1
   - remember list 1

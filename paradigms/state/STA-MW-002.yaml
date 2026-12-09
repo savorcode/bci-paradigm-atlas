@@ -25,6 +25,8 @@ description:
     often combined with thought probes to separate lapses with and without awareness. Off-task periods are accompanied by
     increased posterior alpha and reduced stimulus-evoked responses.
   zh: 在阅读等持续任务中，被试每当察觉自己的注意离开任务时就按键；比较这些自我觉察报告之前的时段与专注时段。该方法常与思维探测结合，以区分有觉察与无觉察的走神。走神时段伴随后部 α 增强与刺激诱发反应减弱。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 2
   classes:

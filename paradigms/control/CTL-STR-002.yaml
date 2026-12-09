@@ -24,6 +24,7 @@ description:
     peaking around 450 ms (N450).
   zh: 颜色词逐个以一致或不一致的墨水颜色呈现，被试在每个试次上报告墨色，通常按键（也可口头）。不一致试次反应变慢，并诱发约 450 ms 达峰的额中央负波（N450）。
 trial_structure:
+  design: stimulus_response
   conditions:
   - congruent
   - incongruent

@@ -23,6 +23,8 @@ description:
     and prefrontal cortex.
   zh: >-
     以交叉设计静脉输注亚麻醉剂量氯胺酮或生理盐水，并在输注期间追踪 BOLD 信号。氯胺酮产生广泛的皮层信号增强，在前扣带与前额叶最强。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

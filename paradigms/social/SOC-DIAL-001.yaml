@@ -29,6 +29,7 @@ description:
     of the left inferior frontal cortex increases only during face-to-face dialogue.
   zh: 相互认识的两名被试围绕给定话题自由交谈，像日常对话一样轮流发言，同时记录双方的脑活动。对话与独白（一人讲述、另一人倾听）对比，并设背对背就座条件，以区分话轮交替与视觉接触的作用。左侧额下回的脑间同步仅在面对面对话中增强。
 trial_structure:
+  design: block_alternation
   phases:
   - name: resting baseline
     duration_ms: 180000

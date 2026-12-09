@@ -24,6 +24,8 @@ description:
     conditions such as memory recall. The hypnotic state is accompanied by reduced dorsal anterior cingulate activity and
     altered connectivity between prefrontal cortex and the default mode network.
   zh: 高、低催眠易感性的被试聆听标准化的催眠诱导，并与静息或对照条件（如记忆回忆）比较。催眠状态伴随背侧前扣带活动降低，以及前额叶与默认模式网络之间连接的改变。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

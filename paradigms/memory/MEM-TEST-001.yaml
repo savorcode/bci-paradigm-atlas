@@ -23,6 +23,8 @@ description:
     lateral temporal cortex more than restudy.
   zh: >-
     学习词对后在扫描仪中要么重学，要么通过线索回忆练习，延迟后进行最终线索回忆测试。导致后来保持的提取练习试次比重学更强地激活海马、内侧前额叶与外侧颞叶。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   n_classes: 2
   classes:

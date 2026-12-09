@@ -23,6 +23,8 @@ description:
     cortical potential lasting several seconds, and the SCP is shown continuously as a moving cursor or object. The trained
     signal is the slow cortical potential itself.
   zh: 每个试次中，提示要求被试产生持续数秒的头顶慢皮层电位负向或正向偏移，SCP 以移动的光标或物体连续显示。被训练的信号就是慢皮层电位本身。
+trial_structure:
+  design: closed_loop_control
 protocol:
   n_classes: 2
   classes:

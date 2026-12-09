@@ -27,6 +27,7 @@ description:
     the tactile counterpart of the auditory MMN; its dependence on the stimulation rate is examined as well.
   zh: 向手指施加高频出现的标准振动触觉刺激，低频偏差刺激在振动频率或刺激部位上不同，被试注意其他事物（如阅读或忽略刺激）。偏差刺激在体感区与额中央区约 100–250 ms 诱发失匹配响应，是听觉 MMN 的触觉对应物；同时考察其对刺激速率的依赖。
 trial_structure:
+  design: oddball_sequence
   phases:
   - name: stimulus
     note: brief vibrotactile burst to a finger; durations and inter-stimulus intervals not read in the source (fast and

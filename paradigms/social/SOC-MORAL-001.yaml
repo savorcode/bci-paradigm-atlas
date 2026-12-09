@@ -22,6 +22,8 @@ description:
     action is carried out, and judge whether the action is appropriate. Personal dilemmas increase medial prefrontal BOLD
     relative to impersonal and non-moral dilemmas.
   zh: 被试阅读道德两难情境（如电车难题的各种变体），这些情境在伤害行为是否由本人亲自实施上有所不同，并判断该行为是否恰当。与非亲身及非道德两难相比，亲身两难增强内侧前额叶 BOLD。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

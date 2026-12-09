@@ -27,6 +27,7 @@ description:
     the second stimulus and frontal midline theta are used to localise and quantify the central processing bottleneck.
   zh: 两个各需单独快速反应的刺激以可变的刺激起始间隔先后呈现；间隔越短，对第二个刺激的反应越慢（心理不应期）。对第二个刺激的 P3 潜伏期和额中线 θ 被用来定位和量化中枢加工瓶颈。
 trial_structure:
+  design: stimulus_response
   conditions:
   - short SOA
   - long SOA

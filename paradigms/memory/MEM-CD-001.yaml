@@ -27,6 +27,7 @@ description:
   zh: 短暂呈现分布于整个屏幕的简单视觉项目（如彩色方块）记忆阵列，经过短暂空白保持期后呈现测试阵列，其中可能有一个项目发生变化，被试报告是否有变化。通过改变集合大小估计视觉工作记忆容量。在这一全视野配置中不能直接测得本类的标记物（对侧延迟活动），后者由偏侧化配置
     MEM-CD-003 获得。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - set size (parameter)
   - change

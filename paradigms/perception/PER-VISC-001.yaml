@@ -24,6 +24,8 @@ description:
     participants, and differs in patients with irritable bowel syndrome.
   zh: >-
     直肠气囊在不同扫描中充至无痛压力、疼痛压力以及预期但未给予的疼痛压力，并评定感觉。健康被试中实际和预期的疼痛扩张均伴前扣带活动，肠易激综合征患者有所不同。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

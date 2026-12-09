@@ -27,6 +27,7 @@ description:
     FN400.
   zh: 测试时，被试把认出的项目分为“记得”（能回想起学习情节的具体细节）或“知道”（只有熟悉感而无回想），其他项目判为新。ERP 与 fMRI 研究比较“记得”与“知道”反应，以分离与回想和熟悉性相关的活动，如顶叶新旧效应与 FN400。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - remember
   - know

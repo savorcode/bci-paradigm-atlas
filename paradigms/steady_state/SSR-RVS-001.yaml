@@ -22,6 +22,8 @@ description:
     relative to the rhythm. Entrained alpha oscillations persist briefly after the stream, and target detection varies with
     the phase of the entrained rhythm.
   zh: 在接近阈限的靶刺激之前呈现处于或接近 α 频率的节律性视觉刺激流，靶刺激相对于节律处于不同相位。被夹带的 α 振荡在刺激流结束后短暂持续，靶检测率随夹带节律的相位而变化。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

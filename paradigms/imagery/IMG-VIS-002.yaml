@@ -25,6 +25,8 @@ description:
     the category-selective ventral regions (fusiform face area for faces, parahippocampal place area for places) in proportion
     to, but weaker than, perception.
   zh: 被试按提示想象熟悉的面孔或熟悉的场所，与实际看到同类刺激比较。想象激活类别选择性的腹侧区域（面孔对应梭状回面孔区，场所对应海马旁回位置区），模式与知觉一致但较弱。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

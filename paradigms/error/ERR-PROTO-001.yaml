@@ -26,6 +26,7 @@ description:
     as or better than trained items, showing that an abstract category representation has been learned.
   zh: 由少数原型点阵经统计扭曲生成随机点阵，每个范畴一个原型。被试在纠正性反馈下学习把扭曲样例归入各范畴，学习中从未见过原型；随后测试旧样例、新样例和未见过的原型。原型的分类成绩与训练样例相当或更好，说明被试习得了抽象的范畴表征。
 trial_structure:
+  design: choice_outcome
   phases:
   - name: pattern presentation
     note: one dot pattern per trial

@@ -22,6 +22,8 @@ description:
     Participants are shown a prompt for one item of a mixed set of phonemes, syllables and phonologically similar words and
     imagine speaking it; the item is classified from 62-channel EEG.
   zh: 向被试呈现一个提示，项目来自由音素、音节和语音相近的词组成的混合集合，被试想象说出该项目；依据 62 导脑电对项目分类。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 11
   classes:

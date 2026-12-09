@@ -23,6 +23,8 @@ description:
     and crowding errors of the matrix speller.
   zh: >-
     字符分成屏幕上的七个区域，各区域整体闪烁；选中某区域后，其字符重新分配到各区域，第二次选择确定字符。两级编码减少了矩阵拼写器的邻近与拥挤错误。
+trial_structure:
+  design: oddball_sequence
 protocol:
   classes:
   - seven regions, then characters within the selected region

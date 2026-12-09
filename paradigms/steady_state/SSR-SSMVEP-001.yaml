@@ -22,6 +22,8 @@ description:
     gratings) at distinct frequencies with little luminance change. Motion-sensitive visual cortex follows the motion frequency,
     producing a steady-state motion VEP with less visual fatigue than flicker SSVEP.
   zh: 目标以不同频率进行周期性运动（如振荡牛顿环、收缩—扩张棋盘格或移动光栅），且亮度变化很小。运动敏感视皮层跟随运动频率，产生稳态运动视觉诱发电位，视觉疲劳低于闪烁 SSVEP。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   classes:
   - one target per motion frequency

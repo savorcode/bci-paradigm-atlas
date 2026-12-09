@@ -22,6 +22,8 @@ description:
     including empty rooms, but not to objects or faces.
   zh: >-
     室内外场景照片组块与物体、面孔和打乱图片组块交替，被试被动观看或做一后任务。海马旁回场所区对场景（含空房间）选择性反应，对物体和面孔无反应。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 4
   classes:

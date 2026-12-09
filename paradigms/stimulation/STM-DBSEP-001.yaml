@@ -28,6 +28,8 @@ description:
     evokes a high-frequency, decaying resonant local response (ERNA) and cortical evoked potentials whose features vary with
     electrode location.
   zh: 通过植入电极（如丘脑底核）以短串或单脉冲方式施加深部脑刺激，同时从同一电极的非刺激触点和/或头皮脑电记录响应。刺激诱发高频、逐渐衰减的局部共振响应（ERNA）以及皮层诱发电位，其特征随电极位置而变化。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

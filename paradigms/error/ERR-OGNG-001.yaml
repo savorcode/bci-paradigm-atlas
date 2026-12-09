@@ -23,6 +23,7 @@ description:
     can be measured. Overcoming the Pavlovian bias is associated with increased cue-locked midfrontal theta power.
   zh: 被试依据反馈学习四种线索，每种线索要求以反应（Go）或不反应（NoGo）来获得奖赏或避免惩罚，使动作与结果效价相互正交，从而可以测量巴甫洛夫偏向（为奖赏而 Go、为避罚而 NoGo）。克服巴甫洛夫偏向与线索锁时的额中线 θ 功率升高相关。
 trial_structure:
+  design: choice_outcome
   conditions:
   - go to win
   - go to avoid losing

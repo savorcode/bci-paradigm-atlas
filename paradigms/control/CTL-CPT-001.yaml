@@ -24,6 +24,7 @@ description:
     attention over many minutes. Targets elicit a P3.
   zh: 被试监视长时间、快速呈现的字母流，每当目标字母出现即作反应，需要持续数分钟的注意。目标诱发 P3。
 trial_structure:
+  design: stimulus_response
   conditions:
   - target
   - non-target

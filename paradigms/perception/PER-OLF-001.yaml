@@ -22,6 +22,8 @@ description:
     tactile or thermal change accompanies the odour. Odour onset evokes olfactory event-related potentials (N1, P2 and later
     positivity) with long latencies.
   zh: 通过嗅觉刺激仪将气味以短脉冲形式嵌入恒温加湿的持续气流中，使气味出现时不伴随触觉或温度变化。气味起始诱发潜伏期较长的嗅觉事件相关电位（N1、P2 及其后的正波）。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

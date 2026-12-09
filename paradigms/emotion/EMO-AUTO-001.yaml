@@ -29,6 +29,8 @@ description:
   en: Participants retrieve and relive personal memories, typically cued by words or by scripts prepared beforehand, without
     external affective stimuli. Recall of emotional versus neutral episodes modulates amygdala BOLD and EEG band power.
   zh: 被试在无外部情绪刺激的条件下提取并重新体验个人记忆，通常由线索词或事先准备的脚本引导。回忆情绪性与中性事件的差异体现在杏仁核 BOLD 与脑电频段功率的调制上。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

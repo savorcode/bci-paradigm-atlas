@@ -23,6 +23,8 @@ description:
     engages medial temporal and prefrontal regions, information-integration learning the body of the caudate.
   zh: >-
     通过试错反馈把 Gabor 图案分为两类，类别边界要么是单一维度上可言语化的规则，要么是不可言语化的两维整合。规则学习激活内侧颞叶与前额叶，信息整合学习激活尾状核体部。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

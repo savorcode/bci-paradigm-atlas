@@ -24,6 +24,8 @@ description:
     bar, while participants alternate between blocks in which they try to up- or down-regulate it and rest blocks. Learned
     regulation is read out from the target region itself, such as the amygdala in emotion-regulation training.
   zh: 实时计算预先选定的目标脑区的血流动力学信号并加以显示（如温度计条），被试在试图上调或下调该信号的组块与休息组块之间交替。习得的调节由目标脑区本身读出，如情绪调节训练中的杏仁核。
+trial_structure:
+  design: closed_loop_control
 protocol:
   n_classes: 2
   classes:

@@ -22,6 +22,8 @@ description:
     the visual modality.
   zh: >-
     被试闭眼按组块用手探索日常物体或纹理，并在另外的组块中观看同样的物体或纹理。外侧枕叶的一个区域在触觉和视觉两种通道中都对物体的反应强于纹理。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 4
   classes:

@@ -28,6 +28,7 @@ description:
     during speaking compared with listening.
   zh: 被试发出言语声音并听到自己的声音，将其听觉反应与被动聆听同一录音时的反应比较。说话时听觉皮层反应（M100/N1 与高 γ 活动）比聆听时受到抑制。
 trial_structure:
+  design: stimulus_response
   conditions:
   - speak
   - listen

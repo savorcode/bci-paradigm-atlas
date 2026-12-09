@@ -25,6 +25,8 @@ description:
     with sham stimulation of the earlobe, while participants perform a task or rest. Effects on the noradrenergic system are
     assessed through the amplitude of the P3b in a concurrent oddball task, among other measures.
   zh: 在外耳（耳甲艇）对迷走神经耳支施加电刺激，并与耳垂伪刺激比较，被试同时完成任务或静息。通过同时进行的 oddball 任务中 P3b 的波幅等指标评估其对去甲肾上腺素能系统的作用。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

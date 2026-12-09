@@ -23,6 +23,7 @@ description:
     key; blocks of the task alternate with a control condition, and BOLD activity is related to task performance.
   zh: 屏幕呈现数字-符号对照表与一对探测项，被试按键判断探测项是否与对照表一致；任务组块与控制条件交替，BOLD 活动与任务成绩相关联。
 trial_structure:
+  design: block_alternation
   phases:
   - name: digit symbol matching block
   - name: control block

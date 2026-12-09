@@ -24,6 +24,7 @@ description:
     comparing the reconstruction with the envelopes of all instruments in the mixture.
   zh: 被试聆听不含插入偏差的复调音乐混音，注意其中指定的一件乐器。被注意的乐器从连续脑电中解码，例如由脑电重建其音频包络，并与混音中各乐器的包络比较。
 trial_structure:
+  design: continuous_recording
   phases:
   - name: cue
     note: target instrument indicated before each excerpt (method not read in the source)

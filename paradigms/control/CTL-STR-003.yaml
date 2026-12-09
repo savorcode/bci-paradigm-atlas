@@ -24,6 +24,8 @@ description:
     only a button press and was designed for fMRI, where interference activates the anterior cingulate.
   zh: >-
     呈现 1–4 个相同的词，被试报告词的个数；干扰试次中词是与计数冲突的数字词，中性试次中是动物名。该任务只需按键，为 fMRI 设计，干扰激活前扣带。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

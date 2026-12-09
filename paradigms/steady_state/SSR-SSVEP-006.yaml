@@ -21,6 +21,7 @@ description:
     analysis-based methods.
   zh: 12 个目标以 9.25–14.75 Hz（间隔 0.5 Hz）的不同频率和不同相位闪烁，排列类似数字小键盘。每个试次刺激窗为 4 s，用基于典型相关分析的方法检测被注视目标。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: flicker
     duration_ms: 4000

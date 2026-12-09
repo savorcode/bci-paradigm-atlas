@@ -27,6 +27,7 @@ description:
     load reduces the early auditory response (about 100 ms) and the later P3 to the tones.
   zh: 被试在低或高知觉负荷下完成视觉任务，在关键试次中与视觉画面同时呈现一个意外的、与任务无关的声音，随后询问是否听到任何声音。高视觉负荷下漏听的人明显更多。采用重复无关声音的神经测量版本显示，高视觉负荷会减弱对声音的早期听觉响应（约 100 ms）和之后的 P3。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: visual task trials (low or high perceptual load)
   - name: critical trial

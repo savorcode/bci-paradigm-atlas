@@ -30,6 +30,7 @@ description:
     left-lateralised language and speech-motor regions.
   zh: 逐个呈现书面词和可发音的假词，被试尽快将其读出；命名潜伏期从刺激出现测到发声开始。词频、词汇性和拼写—发音规则性对潜伏期的影响用于研究文字如何转换为语音；朗读激活左侧化的语言和言语运动脑区。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation
     note: duration not recorded here

@@ -24,6 +24,8 @@ description:
     and anterior cingulate mark the integration of the congruent pair.
   zh: >-
     甜味和鼻后香草气味单独或同时给予，比较合并反应与单通道反应之和。前岛叶/额盖、眶额皮层和前扣带的超加性反应反映一致配对的整合。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

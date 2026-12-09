@@ -26,6 +26,7 @@ description:
     oscillations follow the subjective pain.
   zh: 以热刺激器对手部皮肤施加约 10 分钟的疼痛热刺激，被试用滑杆连续评定疼痛强度。由于恒定或缓变刺激下主观强度会波动，脑电频段功率可分别与刺激强度和疼痛评分相关联；前额 γ 振荡随主观疼痛变化。
 trial_structure:
+  design: continuous_recording
   phases:
   - name: tonic heat stimulation with continuous rating
     duration_ms: 600000

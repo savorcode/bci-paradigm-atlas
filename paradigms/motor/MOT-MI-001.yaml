@@ -31,6 +31,7 @@ description:
     feedback is given during the trials (screening/calibration design).
   zh: 每个试次由视觉箭头提示被试想象左手或右手的动作，但不实际执行。对侧手区感觉运动 mu/β 节律的偏侧化 ERD 区分两类；试次中不给反馈（筛查/校准设计）。
 trial_structure:
+  design: cue_action
   phases:
   - name: fixation
     duration_ms: 2000

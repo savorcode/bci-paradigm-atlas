@@ -23,6 +23,8 @@ description:
   en: A regular, externally timed sound sequence occasionally omits a stimulus. Although no input arrives, an omission response
     is evoked at the expected time of the missing sound, taken as evidence of sensory prediction.
   zh: 外部定时的规则声音序列中偶尔遗漏一个刺激。尽管没有输入，在被遗漏声音的预期时刻仍诱发遗漏响应，被视为感觉预测的证据。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

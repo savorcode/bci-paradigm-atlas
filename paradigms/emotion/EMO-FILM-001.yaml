@@ -30,6 +30,8 @@ description:
     or disgust, or a neutral state, and report their emotional experience after each clip. Sustained affective states are
     indexed by frontal alpha asymmetry and by band-power patterns across frequency bands.
   zh: 被试观看经过验证的影片片段，每段用于诱发一种离散情绪（如愉悦、悲伤、恐惧、厌恶）或中性状态，每段之后报告情绪体验。持续的情绪状态以额叶 α 不对称与各频段功率模式为指标。
+trial_structure:
+  design: block_alternation
 protocol:
   classes:
   - film clips targeting discrete emotions (one target emotion per clip)

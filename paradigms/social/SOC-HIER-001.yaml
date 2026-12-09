@@ -25,6 +25,8 @@ description:
     medial prefrontal cortex.
   zh: >-
     在一个简单反应游戏中被试被分配到中等等级，并看到高地位和低地位玩家的照片与等级，一个版本等级固定，另一个版本等级随成绩变化。高地位玩家激活枕顶区、纹状体与腹外侧前额叶；不稳定等级另外激活杏仁核与内侧前额叶。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 4
   classes:

@@ -22,6 +22,8 @@ description:
     position. Search becomes faster for repeated configurations without explicit recognition; the learned context enhances
     the N2pc to the target and engages the hippocampus.
   zh: 被试在干扰项中搜索靶刺激，部分画面布局跨组块重复且靶位置固定。即使不能外显识别，重复布局下的搜索也会变快；习得的情境增强靶刺激的 N2pc，并激活海马。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

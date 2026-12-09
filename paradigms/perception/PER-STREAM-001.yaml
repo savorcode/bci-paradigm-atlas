@@ -23,6 +23,8 @@ description:
     that they are heard as one or as two streams. Deviants defined within one stream elicit an MMN only when the streams are
     segregated, which is used as an index of stream formation.
   zh: 以不同频率间隔和速率呈现交替音序列（如 ABA- 三音组），使其被听成一个或两个声流。只有在声流分离时，定义在单一声流内的偏差才诱发 MMN，以此作为声流形成的指标。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

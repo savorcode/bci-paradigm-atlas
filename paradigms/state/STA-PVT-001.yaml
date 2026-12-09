@@ -25,6 +25,8 @@ description:
     session, and participants respond as fast as possible; lapses and slowing index reduced vigilance, particularly after
     sleep loss. Slower responses are preceded by increased theta and posterior alpha power.
   zh: 在 3–10 分钟的测试中，简单视觉刺激（如毫秒计数器）以数秒的随机间隔出现，被试尽快反应；反应失误和变慢反映警觉下降，尤其在睡眠不足后。反应变慢之前 θ 与后部 α 功率升高。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

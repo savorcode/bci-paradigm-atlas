@@ -22,6 +22,8 @@ description:
     or the local level. Global precedence and interference effects are accompanied by modulation of the posterior N2 and of
     the P3b.
   zh: 呈现层级刺激（由小字母组成的大字母），被试辨认整体或局部层面。整体优先与干扰效应伴随后部 N2 和 P3b 的调制。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

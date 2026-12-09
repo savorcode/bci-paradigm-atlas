@@ -24,6 +24,7 @@ description:
     in left inferior frontal gyrus.
   zh: 一种项目再认（Sternberg 型）任务，其中部分负探测项属于上一试次的记忆集（近期负探测项），其余不属于；拒绝近期负探测项更慢、更易出错，反映工作记忆中的前摄干扰。解决该干扰稳定地伴随左侧额下回 BOLD 活动增强。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - positive
   - recent negative

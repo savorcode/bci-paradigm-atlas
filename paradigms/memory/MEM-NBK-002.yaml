@@ -33,6 +33,7 @@ description:
   zh: 不同负荷的 n-back 组块（通常包括对固定靶反应的 0-back 控制以及两个或以上 n > 0 的水平）与休息或彼此交替，比较或分类不同负荷水平的神经活动。这是神经影像与被动式 BCI 心理负荷研究的标准协议：负荷增加使额中线
     θ 增强、后部 α 与 P3b 波幅降低、前额与额顶血流动力学响应增加。
 trial_structure:
+  design: block_alternation
   conditions:
   - 0-back (control)
   - 'n-back levels (set: parameter)'

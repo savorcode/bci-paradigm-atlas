@@ -24,6 +24,7 @@ description:
     The paradigm is used to study working-memory training and its neural and behavioural transfer effects.
   zh: 被试多次训练双 n-back，每个组块后根据成绩调整 n，使任务始终保持较高难度；训练前后以未训练的测验评估迁移。该范式用于研究工作记忆训练及其神经与行为迁移效应。
 trial_structure:
+  design: stimulus_response
   conditions:
   - 'training sessions (number: parameter)'
   - pre-test

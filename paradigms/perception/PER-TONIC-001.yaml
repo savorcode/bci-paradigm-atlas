@@ -31,6 +31,7 @@ description:
     被试将一只手浸入冰水至腕部，持续固定时长（通常 1 至数分钟）或直至无法忍受，之前有基线期，常以温水浸泡为对照。疼痛持续数分钟而非毫秒级，因此脑活动作为持续状态分析（整段的频段功率、连接或
     BOLD），而不是刺激锁时的诱发响应。
 trial_structure:
+  design: block_alternation
   phases:
   - name: baseline
     duration_ms: 60000-180000

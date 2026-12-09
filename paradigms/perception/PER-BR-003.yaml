@@ -23,6 +23,8 @@ description:
     trials.
   zh: >-
     间断呈现 Necker 立方体，被试报告其知觉朝向是否相对上一次呈现发生了翻转。翻转试次相对稳定知觉试次显示早期枕区差异和晚期正波。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

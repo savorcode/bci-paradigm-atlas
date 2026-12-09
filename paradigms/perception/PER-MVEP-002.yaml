@@ -22,6 +22,7 @@ description:
     to select it, giving a flicker-free visual BCI with selection feedback.
   zh: 屏幕上多个目标各含一个小运动元素，其运动起始按随机顺序轮流出现。用户注意目标，检测与该目标运动锁时的运动起始 VEP（N2）以选中它，构成无闪烁、带选择反馈的视觉 BCI。
 trial_structure:
+  design: oddball_sequence
   conditions:
   - motion onset in attended target
   - motion onset in other targets

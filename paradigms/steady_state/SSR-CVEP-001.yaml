@@ -23,6 +23,8 @@ description:
     The attended target is identified by matching the EEG response to code-specific templates, which allows many targets in
     a speller.
   zh: 每个目标按照伪随机二值编码闪烁，通常为同一 m 序列的不同循环移位。将脑电响应与各编码对应的模板进行匹配，识别被注视的目标，从而在拼写器中支持大量目标。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   classes:
   - targets coded by circular shifts of one m-sequence

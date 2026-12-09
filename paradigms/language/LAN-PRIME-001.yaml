@@ -28,6 +28,21 @@ description:
     a smaller N400 than unrelated targets.
   zh: 先呈现启动词，随后呈现与之语义相关或无关的目标词，被试对目标词作出反应（如词汇判断）或仅阅读。与无关目标词相比，相关目标词加工更快，诱发的 N400 更小。
 trial_structure:
+  design: cue_target
+  phases:
+  - name: prime word (cue)
+    duration_ms: 200
+    note: red prime word (ERP CORE word-pair judgement)
+  - name: prime-target interval
+    duration_ms: 900-1100
+    note: rectangular jitter
+  - name: target word
+    duration_ms: 200
+    note: green target word; related / unrelated judgement
+  - name: inter-trial interval
+    duration_ms: 1400-1600
+    note: rectangular jitter; response collected in this interval
+  typical_trials: 120
   conditions:
   - related
   - unrelated
@@ -40,7 +55,8 @@ protocol:
   cue: visible prime word followed by a target word
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 'Standard configuration (earliest published): visible prime word + target word (lexical decision or reading; Meyer & Schvaneveldt 1971, R0022). Differs from -002 (masked priming, criterion 2).'
+  distinguishing: 'Standard configuration (earliest published): visible prime word + target word (lexical decision or reading;
+    Meyer & Schvaneveldt 1971, R0022). Differs from -002 (masked priming, criterion 2).'
 first_source:
   citation: 'Meyer, D. E., & Schvaneveldt, R. W. Facilitation in recognizing pairs of words: Evidence of a dependence between
     retrieval operations. Journal of Experimental Psychology, 90(2), 227-234. 1971.'
@@ -78,7 +94,8 @@ notes: 'HED task page: https://www.hedtags.org/hed-task/tasks/hedtsk_semantic_pr
   boundary. R0022 (Meyer & Schvaneveldt 1971) chosen as origin. Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added
   (-001 = earliest/standard configuration). Visible (unmasked) priming; masked priming moved to LAN-PRIME-002. Indirect (mediated)
   priming logged as proposed (single lead R0847). Sibling concrete paradigms: LAN-PRIME-002. bibliography confirmed (Crossref,
-  2026-10-05)'
+  2026-10-05) Executable spec (phases, typical_trials) from: ERP CORE (Kappenman et al., 2021, NeuroImage 225:117465, doi:10.1016/j.neuroimage.2020.117465)
+  [D-092].'
 status: draft
 contributors:
 - curator_d

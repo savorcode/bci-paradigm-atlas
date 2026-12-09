@@ -26,6 +26,7 @@ description:
     can parse the linguistic structure.
   zh: 呈现等时的音节序列，音节组合成短语和句子，但边界处没有任何声学线索；对照序列使用随机音节或被试不懂的语言。皮层响应不仅在音节频率处出现谱峰，还在短语与句子频率处出现谱峰，且只有当听者能够解析语言结构时才出现。
 trial_structure:
+  design: steady_state_stimulation
   conditions:
   - structured (sentences)
   - random syllables

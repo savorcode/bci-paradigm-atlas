@@ -29,6 +29,7 @@ description:
     hemodynamic activity.
   zh: 主试依次敲击（或计算机依次点亮）板上的若干方块，被试复现这一序列；广度为能正确复现的最长序列（Corsi 方块敲击）。空间工作记忆保持激活额顶区域的血流动力学活动。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - sequence length (parameter)
 protocol:

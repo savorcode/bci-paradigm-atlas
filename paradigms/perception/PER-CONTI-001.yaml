@@ -23,6 +23,8 @@ description:
     arrays.
   zh: >-
     Gabor 元素阵列或含由共线元素构成的整体形状，或为随机排列，被试检测形状。外侧枕叶与早期视网膜拓扑区对整合轮廓的反应强于随机阵列。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

@@ -23,6 +23,8 @@ description:
     visibility from mask-related processing.
   zh: >-
     靶圆盘之后以不同刺激起始异步呈现不重叠的环形掩蔽，被试评定靶的可见度。可见度随异步呈 U 形，ERP 成分把可见度与掩蔽相关加工分开。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

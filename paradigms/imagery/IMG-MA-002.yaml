@@ -24,6 +24,8 @@ description:
     a mental arithmetic task, and the task is classified from EEG without feedback. Mental arithmetic is one class among several
     non-motor and motor mental tasks.
   zh: 被试（此处为脑卒中或脊髓损伤的终端用户）每个试次按提示完成 5 种心理任务之一（其中包括心算），不给反馈，依据脑电对任务分类。心算是若干非运动与运动心理任务中的一类。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 5
   classes:

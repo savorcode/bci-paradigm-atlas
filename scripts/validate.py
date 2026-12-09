@@ -65,6 +65,7 @@ def main() -> int:
     v = validators()
     recording, stimulus = terms("recording_modality"), terms("stimulus_modality")
     families, marker_types = terms("families"), terms("marker_types")
+    trial_designs = terms("trial_designs")
 
     vocab: dict[str, set[str]] = {}
     deprecated: dict[str, str] = {}
@@ -96,6 +97,9 @@ def main() -> int:
         for m in d.get("stimulus_modality", []):
             if m not in stimulus:
                 rep.add(path, f"unknown stimulus_modality '{m}'")
+        design = (d.get("trial_structure") or {}).get("design")
+        if design is not None and design not in trial_designs:
+            rep.add(path, f"unknown trial_structure.design '{design}'")
 
     markers: set[str] = set()
     for path in marker_files():

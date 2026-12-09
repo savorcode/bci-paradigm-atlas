@@ -24,6 +24,7 @@ description:
     TMS over this region increases habitual counting.
   zh: 被试尽可能随机地生成一串数字（或字母），通常由声音提示节拍，这需要抑制如顺序计数之类的习惯性序列。随机生成增加背外侧前额叶血流，对该区域施加 TMS 会增加习惯性计数。
 trial_structure:
+  design: block_alternation
   conditions:
   - random generation
   - counting

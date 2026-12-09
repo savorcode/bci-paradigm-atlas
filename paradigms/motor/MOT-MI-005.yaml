@@ -23,6 +23,8 @@ description:
     the output of an online classifier is fed back continuously as a moving visual object (e.g. a smiley moving left or right).
     The closed loop lets participants adjust their sensorimotor rhythm modulation within the trial.
   zh: 与二分类提示范式相同，箭头提示被试想象左手或右手；不同的是在想象期内，在线分类器的输出以移动的视觉对象（如向左或向右移动的笑脸）连续反馈给被试。闭环使被试能在试次内调整其感觉运动节律调制。
+trial_structure:
+  design: closed_loop_control
 protocol:
   n_classes: 2
   classes:

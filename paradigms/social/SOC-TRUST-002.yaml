@@ -23,6 +23,8 @@ description:
     are revealed; mutual cooperation pays more than mutual defection but each player is tempted to defect. Mutual cooperation
     is associated with striatal reward BOLD, and partner choices elicit the feedback-related negativity.
   zh: 两名玩家在多轮中同时选择合作或背叛，每轮后公布双方选择与收益；双方合作的收益高于双方背叛，但每人都有背叛的诱惑。相互合作与纹状体奖赏 BOLD 有关，对方的选择诱发反馈相关负波。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

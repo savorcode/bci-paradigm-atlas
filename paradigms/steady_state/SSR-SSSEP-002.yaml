@@ -22,6 +22,7 @@ description:
     classified as a binary command.
   zh: 双手（或双腕）同时接受两种不同频率的振动刺激。用户按指令注意左侧或右侧的振动；被注意一侧频率上的 SSSEP 增强，据此分类为二元指令。
 trial_structure:
+  design: steady_state_stimulation
   conditions:
   - attend left vibration
   - attend right vibration

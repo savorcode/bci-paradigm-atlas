@@ -23,6 +23,8 @@ description:
     and precuneus activity increase with dissonance, orbitofrontal and subcallosal activity with consonance.
   zh: >-
     一段新旋律配以六个不协和级别的和弦在不同扫描中呈现，并评定愉悦度。海马旁回与楔前叶活动随不协和增强，眶额与胼胝体下区活动随协和增强。
+trial_structure:
+  design: block_alternation
 protocol:
   classes:
   - six dissonance levels

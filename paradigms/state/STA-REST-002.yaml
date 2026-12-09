@@ -24,6 +24,8 @@ description:
     Eye opening blocks posterior alpha power (alpha reactivity), which serves as a quick check of signal quality and as a
     resting biomarker.
   zh: 被试不执行任务，在闭眼与睁眼组块之间交替休息，比较两种条件。睁眼使后部 α 功率被阻断（α 反应性），可用于快速检查信号质量，也作为静息态生物标志物。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

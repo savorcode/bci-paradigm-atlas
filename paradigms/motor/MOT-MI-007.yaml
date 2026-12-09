@@ -23,6 +23,8 @@ description:
     visual feedback (a cursor or bar) during the imagery period. The protocol is used to train naive users from the first
     session.
   zh: 被试按提示想象右手或双脚运动，想象期内由在线、自适应校准的分类器驱动连续视觉反馈（光标或条形图）。该协议用于从第一次实验起训练无经验的用户。
+trial_structure:
+  design: closed_loop_control
 protocol:
   n_classes: 2
   classes:

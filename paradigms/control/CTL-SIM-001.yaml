@@ -26,6 +26,7 @@ description:
     hand.
   zh: 被试对呈现于左耳或右耳的听觉刺激的非空间特征作左/右键反应，与任务无关的刺激侧别与反应侧一致或不一致。不一致试次反应变慢，并诱发额中央 N2 及先偏向错误手的偏侧化准备电位。
 trial_structure:
+  design: stimulus_response
   conditions:
   - corresponding
   - non-corresponding

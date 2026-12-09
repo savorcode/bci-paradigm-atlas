@@ -27,9 +27,15 @@ description:
     as in cortically coupled computer vision.
   zh: 图像在同一位置以高速率（每秒数张）逐张呈现。被试在非靶图像中寻找低频出现的靶类别图像；通过单试次检测靶图像诱发的 P300 来标记或排序图像（如皮层耦合计算机视觉）。
 trial_structure:
+  design: rsvp
+  phases:
+  - name: image
+    duration_ms: 500
+    note: images shown back to back at 2 Hz with no inter-stimulus interval (target-only condition)
+  typical_trials: 1440
   conditions:
-  - target image
-  - non-target image
+  - target image (p ≈ 0.05)
+  - non-target image (p ≈ 0.95)
 protocol:
   n_classes: 2
   classes:
@@ -38,7 +44,8 @@ protocol:
   cue: rapid serial visual presentation of images at one location
   paradigm_timing: continuous
   feedback: none
-  distinguishing: 'Criteria 2;3: the stimulus is a rapid image stream at a single location (RSVP), presented as a continuous stream rather than discrete trials; like -001 a two-class open-loop detection.'
+  distinguishing: 'Criteria 2;3: the stimulus is a rapid image stream at a single location (RSVP), presented as a continuous
+    stream rather than discrete trials; like -001 a two-class open-loop detection.'
 first_source:
   citation: 'Potter, M. C. Short-term conceptual memory for pictures. Journal of Experimental Psychology: Human Learning and
     Memory. 1976.'
@@ -90,10 +97,13 @@ datasets:
   note: TMNRED Chinese semantic target identification RSVP
 interop:
   bids_task: rsvp
-notes: Former variant "Rapid serial visual presentation (RSVP) target detection" of PER-ODD-001 (merged candidate PER-RSVP-001,
+notes: 'Former variant "Rapid serial visual presentation (RSVP) target detection" of PER-ODD-001 (merged candidate PER-RSVP-001,
   D-011), split under D-057; the RSVP typing part of the old variant is PER-ODD-005. first_source R0038 (Potter 1976) is the
   RSVP presentation origin, not an EEG study; BCI leads R0869 (C3Vision history page), R0843 (RSVP-BCI review). Dataset moved
-  from PER-ODD-001. [curator_e sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05).
+  from PER-ODD-001. [curator_e sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05). Executable spec (phases,
+  typical_trials, conditions) from: Marathe AR, Ries AJ, Lawhern VJ, Lance BJ, Touryan J, McDowell K, Cecotti H. The effect
+  of target and non-target similarity on neural classification performance: a boost from confidence. Front Neurosci. 2015;9:270.
+  doi:10.3389/fnins.2015.00270 [D-092].'
 status: draft
 contributors:
 - curator_a

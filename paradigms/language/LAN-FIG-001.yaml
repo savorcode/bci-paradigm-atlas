@@ -21,6 +21,8 @@ description:
     The metaphorical ending elicits a larger N400, which is reduced when a supportive context precedes it.
   zh: >-
     逐词阅读末词为隐喻或字面意义的短句，前面有或没有语境。隐喻结尾诱发更大的 N400，前有支持性语境时减小。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

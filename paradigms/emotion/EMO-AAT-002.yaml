@@ -27,6 +27,7 @@ description:
     category indexes an implicit approach tendency, and the reverse an avoidance tendency.
   zh: 呈现令人恐惧或中性物体的图片，被试按与内容无关的特征（如图片为横幅或竖幅）拉或推摇杆。拉动使图片放大、推动使图片缩小，形成接近或远离的视觉感受。对某类刺激拉比推快表示内隐趋近倾向，反之为回避倾向。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: picture
     duration_ms: until response

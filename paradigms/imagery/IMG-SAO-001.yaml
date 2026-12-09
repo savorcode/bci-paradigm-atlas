@@ -24,6 +24,8 @@ description:
     one side to make a binary selection. Selective sensation produces lateralised sensorimotor rhythm ERD over the contralateral
     somatosensory cortex.
   zh: 双侧手腕同时接受相同的振动触觉刺激，被试在每个提示试次中注意一侧的感觉以完成二选一。选择性感觉在对侧体感皮层引起偏侧化的感觉运动节律 ERD。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

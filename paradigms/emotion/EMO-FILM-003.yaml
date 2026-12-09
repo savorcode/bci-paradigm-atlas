@@ -24,6 +24,8 @@ description:
     and followed by self-assessment and rest, and the session is repeated on different days. EEG differential-entropy and
     band-power features across frequency bands are used to classify the three classes.
   zh: 被试观看用于诱发正性、中性或负性情绪的影片片段，每段前有简短提示，之后进行自评与休息；实验在不同日期重复进行。利用各频段的脑电微分熵与功率特征对三类情绪进行分类。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

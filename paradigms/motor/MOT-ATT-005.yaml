@@ -30,6 +30,7 @@ description:
     存在上肢瘫痪的慢性卒中患者按提示尝试伸展患侧手的手指与腕。累积感觉运动皮层（主要为病灶侧半球）的 mu 与 β 频带特征，直至解码器置信度达到阈值；每次检测触发指总伸肌的功能性电刺激，
     使手张开。未检测到意图的试次超时结束。在对照研究中，假刺激组接受相同的电刺激，但刺激时刻随机，不由脑活动驱动。
 trial_structure:
+  design: cue_action
   phases:
   - name: preparation cue
     duration_ms: 3000

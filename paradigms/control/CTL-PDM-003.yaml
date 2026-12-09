@@ -23,6 +23,8 @@ description:
     with a comparison of evidence.
   zh: >-
     以高或低噪声呈现退化的面孔或房屋图片，被试判断属于哪一类。左背外侧前额叶活动随面孔与房屋选择性感觉信号的差异变化，与证据比较一致。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

@@ -25,6 +25,7 @@ description:
     of the auditory M100/N1 during speaking is reduced when the feedback does not match the expected sound.
   zh: 被试说话时，自身声音的听觉反馈被实时改变（如音高或共振峰偏移、混入噪声），与未改变的反馈以及聆听回放比较。当反馈与预期声音不符时，说话时听觉 M100/N1 的抑制减弱。
 trial_structure:
+  design: cue_action
   conditions:
   - speak, normal feedback
   - speak, altered feedback

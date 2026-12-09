@@ -20,6 +20,8 @@ description:
   en: A dictator decides how to divide an endowment between themselves and a passive anonymous recipient who cannot respond.
     The value of prosocial choices is reflected in ventromedial prefrontal BOLD.
   zh: 独裁者决定如何在自己与不能作出回应的匿名被动接受者之间分配一笔钱。亲社会选择的价值反映在腹内侧前额叶 BOLD 中。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

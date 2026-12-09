@@ -23,6 +23,8 @@ description:
     The phase of the visual cortex BOLD response at the stimulation frequency at each voxel gives its preferred polar angle
     or eccentricity, which maps the visual field and delineates the borders of early visual areas.
   zh: 闪烁棋盘格构成的缓慢旋转楔形和扩张环周期性地扫过视野。每个体素视觉皮层 BOLD 响应在刺激频率上的相位给出其偏好的极角或离心率，据此绘制视野图并划定早期视觉区边界。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

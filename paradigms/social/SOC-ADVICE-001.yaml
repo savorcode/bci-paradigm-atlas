@@ -24,6 +24,8 @@ description:
     by ventral striatum and advice-reliability prediction errors by the anterior cingulate gyrus.
   zh: >-
     每个试次被试在奖赏概率随时间漂移的蓝、绿两个选项间选择，同时显示同谋者的建议，其准确率也在漂移。奖赏预测误差由腹侧纹状体承载，建议可靠性的预测误差由前扣带回承载。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

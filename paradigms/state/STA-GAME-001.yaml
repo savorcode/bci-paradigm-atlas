@@ -29,6 +29,7 @@ description:
     serves as an index of mental effort and engagement during interactive play.
   zh: 分别在被试玩电子游戏、观看他人玩同一游戏以及睁眼安静静坐时记录脑电。玩游戏时额中线 θ 增强、中央区 mu 功率降低，玩与观看时后部 α 均降低，与实验室任务中心理负荷增加的模式相同；这一对比可作为交互式游戏中心理努力与投入度的指标。
 trial_structure:
+  design: block_alternation
   phases:
   - name: game play
   - name: watching another person play

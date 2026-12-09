@@ -23,6 +23,8 @@ description:
     cortex, whereas auditory cortex responds equally to both.
   zh: >-
     在扫描仪中回放被试自己的咔嗒声及其物体回声的双耳录音，以及去除回声的同一录音并比较。盲人回声定位专家中含回声的录音激活距状皮层，而听觉皮层对两者反应相同。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

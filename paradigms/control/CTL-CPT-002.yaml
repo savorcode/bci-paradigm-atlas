@@ -26,6 +26,7 @@ description:
     the probe, and probes elicit a P3.
   zh: 字母以线索–探测刺激对呈现：只有当探测刺激 X 跟在线索 A 之后（AX，最常见）才作目标反应，对 AY、BX、BY 作非目标反应，从而测量线索情境的保持及其对优势反应的抑制。线索诱发为探测刺激做准备的关联性负变，探测刺激诱发 P3。
 trial_structure:
+  design: cue_target
   conditions:
   - AX
   - AY

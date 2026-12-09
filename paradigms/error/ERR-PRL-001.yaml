@@ -25,6 +25,7 @@ description:
     reversal-related shifts are tracked by striatal (and orbitofrontal) BOLD.
   zh: 被试依据概率性反馈学习两个刺激中哪一个通常获得奖赏，达到学习标准后刺激–奖赏关联在无提示的情况下反转。反馈诱发 FRN，奖赏预测误差和与反转相关的转换反映在纹状体（及眶额）BOLD 信号中。
 trial_structure:
+  design: choice_outcome
   conditions:
   - stimulus A
   - stimulus B

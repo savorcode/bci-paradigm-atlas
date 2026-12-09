@@ -25,6 +25,7 @@ description:
     place memory. Place learning in the virtual water maze is associated with hippocampal activity and theta oscillations.
   zh: 被试在四周有远端线索的虚拟圆形水池中，从不同起点出发寻找隐藏平台；之后进行无平台的探测试次，以在目标象限停留的时间衡量地点记忆。虚拟水迷宫中的地点学习与海马活动和 θ 振荡相关。
 trial_structure:
+  design: cue_action
   conditions:
   - hidden-platform trials
   - probe trial (no platform)

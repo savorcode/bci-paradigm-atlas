@@ -28,6 +28,7 @@ description:
     approach-avoidance tendencies.
   zh: 逐个呈现积极或消极的词语（或图片），被试将杠杆拉向身体（拉，趋近）或推离身体（推，回避）。相容组块中积极刺激拉、消极刺激推；不相容组块中映射相反。相容组块中反应更快，反映自动的趋近–回避倾向。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: stimulus
     duration_ms: until response

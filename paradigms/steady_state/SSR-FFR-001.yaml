@@ -22,6 +22,8 @@ description:
   en: Low-frequency pure tones are repeated many times. Phase-locked activity of the auditory brainstem follows the stimulus
     waveform, so that the averaged response reproduces the stimulus frequency.
   zh: 低频纯音重复呈现多次。听觉脑干的锁相活动跟随刺激波形，平均后的响应重现刺激频率。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

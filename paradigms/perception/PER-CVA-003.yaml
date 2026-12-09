@@ -22,6 +22,8 @@ description:
     lateralisation over parieto-occipital cortex appears for both modalities, with a modality-specific topography.
   zh: >-
     中央线索指示对即将出现的听觉或视觉目标向左或向右注意，按组块区分通道。两种通道都出现顶枕区 α 偏侧化，地形分布因通道而异。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 4
   classes:

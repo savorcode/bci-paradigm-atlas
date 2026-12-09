@@ -28,6 +28,7 @@ description:
     elicits a larger P3b than irrelevant items, and the probe-irrelevant difference is used to detect concealed recognition.'
   zh: 逐个呈现单个项目：与只有知情者才知道的信息（如模拟犯罪细节）相关的探测项、若干同样合理的无关项，以及所有被试都需以不同按键确认的靶项。探测项只对知情被试有意义，因而比无关项诱发更大的 P3b，以探测项与无关项之差检测被隐瞒的再认。
 trial_structure:
+  design: oddball_sequence
   conditions:
   - probe
   - irrelevant

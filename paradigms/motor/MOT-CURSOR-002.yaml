@@ -23,6 +23,8 @@ description:
     cursor velocity each driven by a weighted combination of mu/beta rhythm amplitudes. An adaptive algorithm selects the
     features users can modulate; continuous cursor feedback closes the loop.
   zh: 被试将光标从屏幕中央移向周边的目标，光标的水平和垂直速度分别由 mu/β 节律幅值的加权组合驱动。自适应算法选择用户能调节的特征；光标的连续反馈构成闭环。
+trial_structure:
+  design: closed_loop_control
 protocol:
   classes:
   - peripheral targets in two dimensions (number to be checked)

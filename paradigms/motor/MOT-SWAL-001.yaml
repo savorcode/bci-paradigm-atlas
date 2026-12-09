@@ -30,6 +30,7 @@ description:
     bilateral, often asymmetric, caudolateral sensorimotor cortex together with insula, premotor and cerebellar activation.
   zh: 向口腔内注入少量水，被试按视觉提示以固定频率吞咽，与静息扫描交替进行；以颏下肌电确认吞咽。将吞咽期与静息期活动比较，可见双侧（常不对称）中央沟下外侧感觉运动皮层以及岛叶、运动前区和小脑激活。
 trial_structure:
+  design: block_alternation
   phases:
   - name: rest scan
   - name: swallow scan

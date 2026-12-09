@@ -25,6 +25,8 @@ description:
     with increased prefrontal activity during anticipation.
   zh: >-
     在一处皮肤涂抹声称有镇痛作用的惰性药膏，另一处为对照；操纵阶段暗中降低安慰剂部位的热或电击强度，测试阶段两处给予相同刺激。安慰剂降低疼痛评分和丘脑、岛叶、前扣带的疼痛相关活动，预期阶段前额叶活动增强。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

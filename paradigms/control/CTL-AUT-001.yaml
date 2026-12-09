@@ -25,6 +25,8 @@ description:
     compared with a less creative control task. Creative idea generation is accompanied by task-related increases in alpha
     power at frontal and posterior sites.
   zh: 给被试一个日常物品，要求在限定时间内想出尽可能多的新颖用途，并与创造性较低的对照任务比较。创造性观点生成伴随额区和后部 α 功率的任务相关升高。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

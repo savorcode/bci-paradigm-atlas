@@ -25,6 +25,7 @@ description:
     classes produce distinct spatial patterns of sensorimotor mu/beta ERD/ERS; no feedback is given.
   zh: 警示音与注视十字之后出现指向左、右、下或上的箭头，提示被试想象左手、右手、双脚或舌头的运动，直到注视十字消失。四类想象产生空间分布不同的感觉运动 mu/β ERD/ERS；不给反馈。
 trial_structure:
+  design: cue_action
   phases:
   - name: fixation + warning tone
     duration_ms: 2000

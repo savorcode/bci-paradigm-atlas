@@ -28,6 +28,7 @@ description:
     Localization error and front-back confusions are the main outcome measures.
   zh: 从被试周围不同方位角（及仰角）的声源呈现声音，被试报告每个声音的感知方向。Rayleigh（1907）用此类听觉实验表明，低频声音方向取决于双耳相位（时间）差，高频声音方向取决于双耳强度差（双重理论）。主要指标为定位误差和前后混淆。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation / orienting
     duration_ms: self-paced

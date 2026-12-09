@@ -26,6 +26,7 @@ description:
     to electrical nerve stimulation, because only cutaneous mechanoreceptors are activated.
   zh: 以电磁机械刺激器在指尖或其他皮肤部位施加短暂叩击或皮肤压陷（不通电流），被试静息。平均头皮响应可见对侧体感皮层的早期成分及较晚的 P50、N140 等成分，因只激活皮肤机械感受器，其幅度较电刺激神经时小、潜伏期较长。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: mechanical tap
     duration_ms: 1-20

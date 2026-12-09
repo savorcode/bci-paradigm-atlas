@@ -23,6 +23,7 @@ description:
     is fitted to the time course, giving visual field maps together with receptive field size.
   zh: 在 fMRI 中呈现高对比图案孔径，典型为沿多个方向扫过视野的条带并穿插空白期（也可用环和楔形）。对每个体素的时间进程拟合群体感受野模型（位置与大小），同时得到视野图与感受野大小。
 trial_structure:
+  design: continuous_recording
   conditions:
   - bar sweeps in several directions
   - mean-luminance blank periods

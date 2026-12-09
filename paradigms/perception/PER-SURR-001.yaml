@@ -29,6 +29,7 @@ description:
     呈现闪烁的前景区域（如外周的光栅圆盘），带或不带周围背景图案，并在被试注视中央时改变前景对比度及前景与周边的关系（如方向平行或正交）。存在高对比度周边时，前景闪烁频率上的
     SSVEP 降低，且周边与前景相同时降低最多，构成情境（周边）抑制的电生理指标。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: fixation and flicker
     note: foreground flicker at a fixed frequency (25 Hz in the Healthy Brain Network implementation); trial durations not

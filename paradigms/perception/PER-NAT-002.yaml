@@ -24,6 +24,8 @@ description:
     activity pattern.
   zh: >-
     短暂呈现数千张自然照片，被试注视中心，拟合早期视皮层的体素级编码模型以预测对新图像的反应。模型可从活动模式识别看到的是哪张图像。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

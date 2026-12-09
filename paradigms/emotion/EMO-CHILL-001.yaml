@@ -24,6 +24,8 @@ description:
     and orbitofrontal cortex.
   zh: >-
     交替播放每位被试自选的战栗诱发音乐与另一位被试的选曲作为对照，每次扫描后评定战栗强度。战栗强度与腹侧纹状体、岛叶和眶额皮层活动相关。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

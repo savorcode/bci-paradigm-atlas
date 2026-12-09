@@ -24,6 +24,8 @@ description:
     attentional capture by word meaning rather than colour-word response conflict. Emotional words enhance the LPP and modulate
     the fronto-central N2.
   zh: 被试对情绪词和中性词的书写颜色进行命名；情绪词命名变慢反映了词义对注意的捕获，而非颜色—词义的反应冲突。情绪词增强 LPP，并调制额中央 N2。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

@@ -22,6 +22,8 @@ description:
     them, often reporting whether the solution came by insight. Insight solutions are preceded by changes in posterior alpha
     power.
   zh: 被试看到三个线索词，须找出能与每个词构成复合词或联想的第四个词，并常需报告答案是否通过顿悟获得。顿悟解答之前出现后部 α 功率的变化。
+trial_structure:
+  design: stimulus_response
 protocol:
   cue: three visually presented cue words; find a fourth word associated with each
   paradigm_timing: synchronous

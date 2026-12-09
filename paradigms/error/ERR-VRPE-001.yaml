@@ -25,6 +25,7 @@ description:
     negativity (prediction error negativity, ~100-200 ms), proposed as a passive-BCI signal of interaction errors.
   zh: 被试在虚拟现实中伸手触碰虚拟物体，少数试次中视觉/触觉的触碰反馈被提前给出，造成预测感觉反馈与实际反馈之间的失配。失配反馈诱发额中央负波（预测误差负波，约 100–200 ms），被提出可作为被动式脑机接口检测交互错误的信号。
 trial_structure:
+  design: choice_outcome
   conditions:
   - match
   - mismatch

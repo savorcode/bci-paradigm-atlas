@@ -24,6 +24,8 @@ description:
     during the task.
   zh: >-
     在 10 分钟中等强度骑行或静息前后完成 Stroop 任务，任务中用近红外测量前额叶氧合。运动缩短 Stroop 干扰时间并增强任务中左背外侧前额叶氧合。
+trial_structure:
+  design: pre_post_readout
 protocol:
   n_classes: 2
   classes:

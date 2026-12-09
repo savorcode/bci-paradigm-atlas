@@ -25,6 +25,7 @@ description:
     several days.
   zh: 两组不同颜色的点构成两个相互叠加、反向旋转的透明点面，并以不同频率闪烁。用户不移动眼睛，注意其中一个点面；在线分类被注意点面频率上的 SSVEP 增益，构成不依赖注视的二分类 BCI。用户经多日训练。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: cue
     note: durations not read in the source

@@ -26,6 +26,8 @@ description:
     the re-programming of action.
   zh: >-
     与停止信号任务一样，Go 反应偶尔被信号打断，但信号要求被试用另一种反应替换原计划反应，而不是撤回反应。该任务把停止与动作重编程分开。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

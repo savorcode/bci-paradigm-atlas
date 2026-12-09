@@ -23,6 +23,8 @@ description:
     lateral occipital sources.
   zh: >-
     碎片化线条图按完整度递增的序列呈现，被试报告识别出物体的那一帧。枕颞头皮的闭合负波在识别帧出现，源于外侧枕叶。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

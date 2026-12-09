@@ -25,6 +25,8 @@ description:
     strongly a cue causes the outcome, with the statistical contingency between them manipulated. In fMRI, prediction-error
     and contingency-related activity is reported in lateral prefrontal cortex.
   zh: 被试观察或自行产生线索与结果事件序列（如食物与过敏反应），并判断线索在多大程度上导致结果，二者之间的统计关联性被系统操纵。fMRI 研究报告外侧前额叶存在与预测误差和关联性相关的活动。
+trial_structure:
+  design: choice_outcome
 protocol:
   cue: sequences of cue or action and outcome events with manipulated contingency, followed by causal or contingency judgements
   paradigm_timing: synchronous

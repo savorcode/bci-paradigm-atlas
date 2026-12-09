@@ -25,6 +25,8 @@ description:
     evokes the obligatory long-latency N1-P2 complex over fronto-central sites, whose amplitude depends on stimulus intensity,
     rise time and inter-stimulus interval.
   zh: 被动呈现纯音或短声，刺激间隔约 1 秒或更长。每个声音在额中央区诱发必然出现的长潜伏期 N1–P2 复合波，其波幅随刺激强度、上升时间和刺激间隔变化。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

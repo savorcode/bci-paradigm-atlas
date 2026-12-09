@@ -28,6 +28,7 @@ description:
     每次呈现一个数字（阿拉伯数字或书写的数字词），被试判断其大于还是小于记住的标准数 5，以左键或右键反应，同时从 64 个头皮电极记录 ERP。设计交叉了记数法、与标准数的数值距离和反应手（加因素法），
     从而分离数字识别、数量比较、反应编程与错误纠正各阶段的头皮分布与时程；距离效应出现在约 200–300 ms 的顶区电极。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation
     note: duration not taken from the source

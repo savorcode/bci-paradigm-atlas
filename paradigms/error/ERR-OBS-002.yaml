@@ -20,6 +20,7 @@ description:
     on NoGo trials. Observed commission errors elicit an early medial frontal negativity in the observer.
   zh: 被试观看另一人完成 Go/NoGo 任务，监视其在 NoGo 试次上是否成功抑制反应。被观察到的误按错误在观察者身上诱发早期内侧额区负波。
 trial_structure:
+  design: stimulus_response
   conditions:
   - observed correct Go
   - observed correct NoGo

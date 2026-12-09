@@ -22,6 +22,7 @@ description:
     the command is selected from the image with the largest response. The interface was designed for disabled users.
   zh: 屏幕显示少量图像（六幅，电视、台灯、门等家居设备），每幅图像单独按随机顺序闪烁。用户注意目标指令的图像，其闪烁诱发 P300，响应最大的图像对应的指令被选中。该界面为残障用户设计。
 trial_structure:
+  design: oddball_sequence
   phases:
   - name: image flash
     duration_ms: 100

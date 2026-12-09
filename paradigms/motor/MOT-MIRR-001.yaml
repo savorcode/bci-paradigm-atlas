@@ -25,6 +25,8 @@ description:
     and improve over repeated trials. Visuomotor skill acquisition is accompanied by changes in motor network BOLD, including
     premotor, parietal and cerebellar regions.
   zh: 被试只能通过镜子看到自己的手，在视觉反馈左右或上下颠倒的条件下描摹图形（如星形），并随练习逐渐改善。视觉运动技能习得伴随运动网络 BOLD 的变化，涉及前运动区、顶叶和小脑。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 1
   classes:

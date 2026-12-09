@@ -24,6 +24,8 @@ description:
     differ between conditions.
   zh: >-
     注视点在周边目标出现前不久熄灭（间隙）、保持亮着（重叠）或与目标同时熄灭。间隙条件下眼跳潜伏期最短并出现快速眼跳，各条件的眼跳前电位不同。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

@@ -28,6 +28,7 @@ description:
     without an additional task for the operator.
   zh: 被试以低、高两种难度执行要求较高的主任务，同时播放由高频与低频出现的纯音组成的 oddball 序列，并被告知忽略这些声音。主任务越难，被忽略探测音诱发的事件相关电位（主要是早期成分）越小，因此探测响应可在不给操作者增加额外任务的情况下反映心理负荷。
 trial_structure:
+  design: oddball_sequence
   phases:
   - name: primary task block (low or high difficulty)
     note: probes are interleaved with the ongoing task; probe timing of the original was not read

@@ -24,6 +24,8 @@ description:
     non-painful stimulation, so that pain to self and observed pain to the other can be compared. Observed pain increases
     anterior insula BOLD.
   zh: 伴侣在场，符号线索提示即将接受疼痛或非疼痛刺激的是被试本人还是伴侣，从而比较自身疼痛与他人疼痛。观察他人疼痛增强前岛叶 BOLD。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 4
   classes:

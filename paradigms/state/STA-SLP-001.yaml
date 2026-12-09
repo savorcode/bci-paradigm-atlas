@@ -24,6 +24,8 @@ description:
     into wake, NREM stages 1-4 and REM according to the Rechtschaffen and Kales rules. NREM stages are defined by sleep spindles,
     K-complexes and the proportion of slow waves.
   zh: 整夜记录中央导联脑电及眼电、颏肌电，按 Rechtschaffen 与 Kales 规则以 30 秒为一帧判读为清醒、NREM 1–4 期与 REM 期。NREM 各期由睡眠纺锤波、K 复合波与慢波所占比例界定。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 6
   classes:

@@ -25,6 +25,7 @@ description:
     responses, and the selected character is displayed as feedback.
   zh: 屏幕显示字符矩阵（原始版本为 6×6），各行、各列以随机顺序逐一闪烁。用户注视目标字符并默数其闪烁次数；包含该字符的行与列是低频靶刺激并诱发 P300，响应最大的行与列交点即为选中字符，并显示为反馈。
 trial_structure:
+  design: oddball_sequence
   phases:
   - name: row/column flash sequence
     note: each row and column flashed once per sequence, sequences repeated

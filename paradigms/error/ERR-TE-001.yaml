@@ -23,6 +23,7 @@ description:
     feedback-related negativity, the paradigm in which this component was first described.
   zh: 被试在提示后按键以估计一个固定时间间隔（如 1 秒），并获得估计是否落在自适应容差窗口内的反馈。负性表现反馈诱发额中央的反馈相关负波；该成分最早正是在这一范式中被描述的。
 trial_structure:
+  design: choice_outcome
   conditions:
   - correct feedback
   - incorrect feedback

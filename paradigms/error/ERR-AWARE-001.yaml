@@ -23,6 +23,7 @@ description:
     errors, whereas the earlier ERN differs less between them.
   zh: 被试完成快速手动选择任务，并在每次反应后判断该反应是否正确，从而把错误分为觉察到的（被报告的）与未觉察的两类。错误正波（Pe）在觉察到的错误上大于未觉察的错误，而更早出现的 ERN 在两类错误间差异较小。
 trial_structure:
+  design: stimulus_response
   conditions:
   - correct response
   - aware error

@@ -24,6 +24,7 @@ description:
     generation from rest, so that the mental task can serve as a binary active-BCI command.
   zh: 在短的提示试次中呈现一个字母，被试默想以该字母开头的词；生词试次与休息（基线）试次交替。对前额血流动力学与 EEG 特征分类，区分生词与休息，使该心理任务可作为二分类主动式 BCI 指令。
 trial_structure:
+  design: cue_action
   conditions:
   - word generation
   - baseline (rest)

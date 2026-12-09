@@ -25,6 +25,8 @@ description:
     to reduce engagement, and the similarity of their neural responses is computed. Engagement is indexed by inter-subject
     correlation of EEG, accompanied by reduced posterior alpha power.
   zh: 多名被试观看相同的影片片段或教学视频，有时通过重复或时间打乱降低投入度，并计算其神经反应的相似性。投入度以脑电被试间相关为指标，并伴随后部 α 功率降低。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 1
   classes:

@@ -22,6 +22,8 @@ description:
     The colour contrast activates a region in the fusiform gyrus (V4) distinct from the motion-selective region.
   zh: >-
     彩色 Mondrian 图案与等亮度的无彩色版本交替，被试注视中心。颜色对比激活梭状回的一个区域（V4），与运动选择区不同。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

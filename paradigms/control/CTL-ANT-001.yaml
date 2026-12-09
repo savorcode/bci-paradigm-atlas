@@ -26,6 +26,7 @@ description:
     variation, and targets elicit a P3.
   zh: 一种带提示的 Flanker 任务：警示提示与空间提示先于被一致或不一致箭头包围的目标箭头出现，从而分别得到警觉、定向和执行控制的反应时指标。提示诱发视觉 N1 与关联性负变，目标诱发 P3。
 trial_structure:
+  design: cue_target
   conditions:
   - 4 cue conditions
   - 3 flanker conditions

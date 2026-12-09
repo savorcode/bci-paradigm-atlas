@@ -24,6 +24,8 @@ description:
     for whom the pitch patterns are linguistic.
   zh: >-
     中文和英语母语者辨别声调不同的汉语音节对、滤波后的音高模式对和辅音对。只有中文母语者在声调辨别时激活左额叶语言区，因为音高模式对他们是语言信息。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

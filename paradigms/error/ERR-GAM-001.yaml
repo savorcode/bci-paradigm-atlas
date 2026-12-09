@@ -28,6 +28,7 @@ description:
     to gain feedback (equivalently, gains elicit a reward positivity).
   zh: 被试做出简单选择（如在两扇门或两张牌中选一个），随后获得基本与表现无关的金钱得失反馈。与获益反馈相比，损失反馈诱发额中央的反馈相关负波（等价地说，获益诱发奖赏正波）。
 trial_structure:
+  design: choice_outcome
   conditions:
   - gain
   - loss

@@ -26,6 +26,7 @@ description:
     recordings mostly use single-trial versions (CTL-STR-002), in which incongruent trials elicit the N450.
   zh: 被试尽快口头命名一整张卡片或列表上颜色词的墨水颜色（词义与墨色不一致），与命名色块相比，多用的时间即为干扰量。神经记录多用单试次版本（CTL-STR-002），其中不一致试次诱发 N450。
 trial_structure:
+  design: block_alternation
   conditions:
   - incongruent colour words
   - colour patches

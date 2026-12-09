@@ -24,6 +24,8 @@ description:
     trials.
   zh: >-
     伴随两声蜂鸣的单次闪光常被知觉为两次闪光，试次按错觉是否发生分类。出现错觉的试次在枕区显示早期视听交互，未出现错觉的试次则没有。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

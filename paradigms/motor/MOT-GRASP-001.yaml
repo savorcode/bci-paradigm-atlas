@@ -30,6 +30,8 @@ description:
     electrocorticographic activity. Grasp-specific high-gamma patterns over sensorimotor cortex carry the information used
     for classification.
   zh: 被试按提示以不同的自然抓握方式抓取物体，离线从皮层脑电中解码抓握类型。感觉运动皮层上抓握特异的高 γ 活动模式提供分类所需信息。
+trial_structure:
+  design: cue_action
 protocol:
   classes:
   - precision grip

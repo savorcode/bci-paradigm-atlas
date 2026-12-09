@@ -22,6 +22,8 @@ description:
     visual areas.
   zh: >-
     交替闪现的两个方块在中等时间间隔下产生双稳的似动，知觉在运动与闪烁之间切换。被试报告知觉状态和切换，并与 MT/V5 及早期视觉区活动对应。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

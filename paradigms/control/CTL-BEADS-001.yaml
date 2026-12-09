@@ -28,6 +28,7 @@ description:
     and parietal cortex, and parietal activity tracks the amount of evidence sought.
   zh: 两个罐子装有两种颜色的珠子，比例相反（如 85:15 与 15:85）。从一个隐藏的罐子中逐颗取出珠子给被试看，每看一颗后被试选择再看一颗，或判定珠子来自哪个罐子。决定前的抽取次数衡量所寻求的证据量，次数少提示"过早下结论"偏差。与再抽一颗相比，判定罐子时脑岛、纹状体、前扣带回和顶叶活动增强，顶叶活动与寻求的证据量相关。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: bead presentation
     note: one bead from the hidden jar; self-paced

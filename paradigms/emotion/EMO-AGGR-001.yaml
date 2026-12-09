@@ -25,6 +25,8 @@ description:
     engages dorsal anterior cingulate and insula, and retaliatory punishment engages medial prefrontal and striatal regions.
   zh: >-
     与虚构对手的反应时竞赛包含被试为对手选择惩罚的决定阶段、结果阶段，以及对手不断升级的惩罚带来的挑衅。挑衅激活背侧前扣带与岛叶，报复性惩罚激活内侧前额叶与纹状体。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

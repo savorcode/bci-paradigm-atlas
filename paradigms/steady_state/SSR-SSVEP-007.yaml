@@ -21,6 +21,7 @@ description:
     as well as discriminate the frequencies. The configuration was used online with Riemannian classifiers.
   zh: 三个 LED 分别以 13、17、21 Hz 闪烁。听觉指令告诉用户注视哪一个 LED，或都不注视；静息试次构成明确的非控制类，分类器既要区分频率，也要拒识非意图时段。该配置用黎曼几何分类器进行了在线测试。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: trial
     duration_ms: 5000

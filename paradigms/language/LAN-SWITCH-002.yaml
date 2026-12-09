@@ -22,6 +22,7 @@ description:
     trials to examine language control during comprehension.
   zh: 双语被试阅读或聆听在两种语言之间可预测或不可预测地切换的词，执行基于理解的任务（如语义分类），而不是说话。ERP 比较切换与非切换试次，考察理解中的语言控制。
 trial_structure:
+  design: stimulus_response
   conditions:
   - language repeat
   - language switch

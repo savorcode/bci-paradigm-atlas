@@ -23,6 +23,7 @@ description:
     subjects.
   zh: 被试看到三个数字，报告与另两个不同的那个数字；干扰试次中目标数字的身份与其位置冲突，且两侧数字本身也是可选反应，从而合并了 Stroop、Flanker 与 Simon 型干扰。干扰试次在个体被试中稳定地增加背侧前扣带 BOLD 活动。
 trial_structure:
+  design: block_alternation
   conditions:
   - control
   - interference

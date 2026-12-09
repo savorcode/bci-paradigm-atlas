@@ -24,6 +24,7 @@ description:
     cell is shown as feedback.
   zh: 6×6 拼写矩阵的每个单元以各自的调制 Gold 码闪烁，这些伪随机序列彼此不是时间移位关系。将对某一编码的响应建模为对其长短闪光的瞬态响应的叠加（重卷积），从而用少量训练数据预测所有编码的模板；选中单元显示为反馈。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: cue
     duration_ms: 1000

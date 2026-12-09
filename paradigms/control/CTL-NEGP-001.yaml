@@ -27,6 +27,7 @@ description:
   zh: 每个试次由启动画面和探测画面组成。启动画面中两幅不同颜色的线条图重叠呈现，被试说出目标颜色的那一幅，忽略另一幅。若探测画面的目标正是启动画面中被忽略的物体（忽略重复），命名比无关启动后更慢；重复被注意的物体则使命名加快。脑电上，忽略重复的探测刺激诱发增大的
     N2。
 trial_structure:
+  design: cue_target
   phases:
   - name: prime display
     note: two overlapping drawings in different colours; name the target-coloured one

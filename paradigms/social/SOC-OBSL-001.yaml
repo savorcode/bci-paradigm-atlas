@@ -23,6 +23,8 @@ description:
     observed choices generate prediction errors in dorsolateral prefrontal cortex.
   zh: >-
     被试观看同谋者在两个带概率性金钱结果的抽象刺激间选择，然后自己在同样刺激间选择。观察到的结果在腹侧纹状体产生预测误差，观察到的选择在背外侧前额叶产生预测误差。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

@@ -23,6 +23,8 @@ description:
     at intermodulation frequencies (such as f1+f2) can only arise from neural populations that integrate both inputs, and
     therefore index integration of the parts.
   zh: 刺激的两部分（如面孔左右两半）分别以不同频率 f1、f2 闪烁。互调频率（如 f1+f2）处的响应只能来自同时整合两路输入的神经群体，因此反映对各部分的整合。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 2
   classes:

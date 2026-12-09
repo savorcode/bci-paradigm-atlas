@@ -24,6 +24,8 @@ description:
     of external stimuli and volitional responding during REM sleep.
   zh: >-
     在有信号的清醒 REM 睡眠中，实验者给出口头问题、光闪或触觉刺激，做梦者在梦中用眼动或面部肌肉收缩作答。这一交流证明 REM 睡眠中可感知外部刺激并作出自主反应。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

@@ -28,6 +28,7 @@ description:
     and posterior alpha power increase with memory load.
   zh: 先呈现包含一到数个项目的记忆集，经过保持期后呈现单个探测项，被试判断探测项是否属于记忆集。反应时随记忆集大小增加而延长；保持期内额中线 θ 与后部 α 功率随记忆负荷增加而增强。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - set size (parameter)
   - positive probe

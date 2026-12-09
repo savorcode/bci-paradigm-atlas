@@ -28,6 +28,7 @@ description:
     the concealed information test, the contrast is the act of lying itself, not recognition of hidden knowledge.
   zh: 被试回答关于自身或近期活动的简单是/否问题，每个试次由提示决定如实回答还是说谎。说谎反应比如实反应慢；与如实回答相比，说谎时腹外侧和背外侧前额叶、前扣带回及前脑岛的活动增强。与隐藏信息测验不同，这里对比的是说谎行为本身，而不是对隐藏知识的再认。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: question
     note: yes/no autobiographical question with an instruction cue (truth or lie)

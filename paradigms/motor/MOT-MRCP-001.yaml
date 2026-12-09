@@ -27,6 +27,8 @@ description:
     is averaged backwards from movement onset. A slowly rising negativity (Bereitschaftspotential) begins over central midline
     sites before the movement and steepens contralaterally just before onset.
   zh: 被试在自选时刻完成短暂的自主动作（如手指屈曲或踝背屈），以动作起始为零点向前平均脑电。动作前中央中线区出现缓慢上升的负电位（准备电位），临近起始时在对侧变陡。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 1
   classes:

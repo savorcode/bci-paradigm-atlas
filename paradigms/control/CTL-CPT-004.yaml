@@ -24,6 +24,8 @@ description:
     alpha.
   zh: >-
     指针在空白钟面上以固定步进移动，偶尔跳两步，被试须在长时间会话中检测。检测随时间下降（警觉衰减），由 P3 幅度和后部 α 跟踪。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

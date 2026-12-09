@@ -24,6 +24,8 @@ description:
     accumbens and amygdala activity during the transfer.
   zh: >-
     先把巴甫洛夫线索与奖赏配对，再训练获得同一奖赏的工具性反应，迁移测试中在消退反应期间呈现线索。线索增强工具性反应，迁移时伴伏隔核与杏仁核活动。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

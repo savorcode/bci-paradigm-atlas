@@ -25,6 +25,7 @@ description:
     reveals the somatotopic and temporal organisation of speech articulation that later speech neuroprostheses build on.
   zh: 植入电极的被试朗读或复述提示的辅音—元音音节，同时记录腹侧感觉运动皮层活动；解码离线进行（开环）。与发音器官对应的高 γ 活动揭示了言语发音的躯体定位与时间组织，是后来言语神经假体的基础。
 trial_structure:
+  design: cue_action
   conditions:
   - syllable identity (consonant, vowel)
 protocol:

@@ -24,6 +24,8 @@ description:
   en: A proposer offers a split of a sum of money and the responder accepts it, so both are paid, or rejects it, so neither
     is paid. Unfair offers increase anterior insula BOLD and elicit a larger medial frontal negativity (FRN) than fair offers.
   zh: 提议者提出一笔钱的分配方案，回应者接受则双方按方案获得报酬，拒绝则双方都得不到。不公平提议比公平提议引起更强的前岛叶 BOLD，并诱发更大的内侧额叶负波（FRN）。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

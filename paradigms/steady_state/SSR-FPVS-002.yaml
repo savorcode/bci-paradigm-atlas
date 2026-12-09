@@ -21,6 +21,8 @@ description:
     responses appear at the face frequency. The response quantifies generic face categorisation across widely varying images.
   zh: >-
     以快速固定速率呈现物体的自然图像，每第五张插入一张面孔，面孔选择性反应出现在面孔频率。该反应量化跨多样图像的一般面孔分类。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 2
   classes:

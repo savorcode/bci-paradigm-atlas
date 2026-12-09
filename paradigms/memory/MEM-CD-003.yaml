@@ -24,6 +24,7 @@ description:
     delay activity, CDA) increases with the number of items held, up to the individual capacity limit.
   zh: 每个试次开始时箭头线索指示被试只记忆双侧记忆阵列中一侧视野的项目；短暂保持期后呈现测试阵列，被试报告被提示一侧是否有项目变化。保持期内记忆一侧对侧后部电极的持续负波（对侧延迟活动，CDA）随所保持项目数增加，直至个体容量上限。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - attend left
   - attend right

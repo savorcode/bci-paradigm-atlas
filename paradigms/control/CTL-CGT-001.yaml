@@ -25,6 +25,7 @@ description:
     task is compared with control conditions.
   zh: 被试反复在高概率小奖励与低概率大奖励的两个赌局之间选择，每个试次都显示概率与金额；比较决策任务与控制条件的局部脑血流。
 trial_structure:
+  design: choice_outcome
   phases:
   - name: decision task scans
   - name: control task scans

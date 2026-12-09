@@ -23,6 +23,8 @@ description:
     accuracy and decision difficulty.
   zh: >-
     在多种信噪比的噪声中呈现口语词，听者逐试次识别。颞上活动跟随声学信号，而前颞叶与额下回活动跟随识别正确率和决策难度。
+trial_structure:
+  design: stimulus_response
 protocol:
   classes:
   - signal-to-noise ratio levels

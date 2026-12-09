@@ -1,0 +1,72 @@
+# 可执行规格回填：逐条核对后确认的试次阶段、条件概率、试次数，由 scripts/apply_executable_specs.py 写入各具体范式文件。
+# 每条必须写 source（查证过的出处）；没有查证到的字段不写，保持缺失。
+# verified_from：实际查阅的页面；数值与该页面逐项核对。
+specs:
+- id: PER-MMN-001
+  source: "ERP CORE: Kappenman ES, Farrens JL, Zhang W, Stewart AX, Luck SJ. ERP CORE: An open resource for human event-related potential research. NeuroImage. 2021;225:117465. doi:10.1016/j.neuroimage.2020.117465"
+  verified_from: https://github.com/nemarDatasets/nm000132
+  phases:
+  - {name: tone, duration_ms: 100, note: "1000 Hz pure tone incl. 5 ms rise/fall; standard 80 dB, deviant 70 dB (ERP CORE)"}
+  - {name: inter-stimulus interval, duration_ms: 450-550, note: "silent gap, rectangular jitter; participants watch a silent video"}
+  typical_trials: 1000
+  conditions: ["standard tone (p ≈ 0.8)", "deviant tone (p ≈ 0.2)"]
+  remark: "ERP CORE 的偏差是强度偏差（70 对 80 dB）；本具体范式写的是单一物理特征偏差，时序与概率可通用。序列以 15 个标准音开头，偏差音不连续出现。"
+- id: CTL-FLK-002
+  source: "ERP CORE (Kappenman et al., 2021, NeuroImage 225:117465, doi:10.1016/j.neuroimage.2020.117465)"
+  verified_from: https://github.com/nemarDatasets/nm000132
+  phases:
+  - {name: stimulus, duration_ms: 200, note: "central arrowhead with flanking arrowheads (ERP CORE)"}
+  - {name: inter-stimulus interval, duration_ms: 1200-1400, note: "rectangular jitter; response collected in this interval"}
+  remark: "总试次数与一致 / 不一致比例在已查阅页面中未写明，保持缺失，待查补充材料。"
+- id: PER-FACE-001
+  source: "ERP CORE (Kappenman et al., 2021, NeuroImage 225:117465, doi:10.1016/j.neuroimage.2020.117465)"
+  verified_from: https://github.com/nemarDatasets/nm000132
+  phases:
+  - {name: stimulus, duration_ms: 300, note: "face, car, scrambled face or scrambled car, presented centrally (ERP CORE)"}
+  - {name: inter-stimulus interval, duration_ms: 1100-1300, note: "rectangular jitter"}
+  typical_trials: 320
+  conditions: ["faces (p ≈ 0.25)", "non-face objects or scrambled images (p ≈ 0.75)"]
+  remark: "ERP CORE 为 4 类各 80 个试次（每类 40 张图各呈现 2 次）：面孔、汽车、打乱面孔、打乱汽车；被试判断是物体还是纹理。"
+- id: LAN-PRIME-001
+  source: "ERP CORE (Kappenman et al., 2021, NeuroImage 225:117465, doi:10.1016/j.neuroimage.2020.117465)"
+  verified_from: https://github.com/nemarDatasets/nm000132
+  phases:
+  - {name: prime word (cue), duration_ms: 200, note: "red prime word (ERP CORE word-pair judgement)"}
+  - {name: prime-target interval, duration_ms: 900-1100, note: "rectangular jitter"}
+  - {name: target word, duration_ms: 200, note: "green target word; related / unrelated judgement"}
+  - {name: inter-trial interval, duration_ms: 1400-1600, note: "rectangular jitter; response collected in this interval"}
+  typical_trials: 120
+  remark: "ERP CORE：相关与无关各 60 个试次，每个目标词出现两次（两种启动词各一次）。"
+- id: CTL-GNG-001
+  source: "HED task library, Go/No-Go task page (typical ratio 70-80% go, 20-30% no-go)"
+  verified_from: https://www.hedtags.org/hed-task/tasks/hedtsk_go_no_go.html
+  conditions: ["Go (p ≈ 0.7-0.8)", "NoGo (p ≈ 0.2-0.3)"]
+  remark: "视觉版的刺激时长与间隔尚未查证到可直接引用的出处，保持缺失。已查到的一个听觉版实例供参考：音长 80 ms、SOA 1250 ms、p(Go) = 0.7、每任务 300 个音（Fogarty, Barry & Steiner, 2020, Sci Rep 10:4041, doi:10.1038/s41598-020-61060-9）。"
+- id: LAN-N400-001
+  source: "Kutas M, Hillyard SA. Reading senseless sentences: brain potentials reflect semantic incongruity. Science. 1980;207(4427):203-205. doi:10.1126/science.7350657"
+  verified_from: https://compneurolinglab.github.io/Lecture_Slides/LT5903/Kutas&Hillyard_1980.pdf
+  phases:
+  - {name: warning, duration_ms: 2000, note: "forewarning slide (XXXXX) followed by a 2-s interval before the first word"}
+  - {name: sentence frame (words 1-6), duration_ms: 6000, note: "seven-word sentence shown one word at a time, each word flashed for 100 ms, one word per second; this phase covers the first six words"}
+  - {name: final word, duration_ms: 100, note: "seventh word, congruent or semantically anomalous; ERPs are time-locked to this word"}
+  - {name: post-word interval, duration_ms: 900, note: "remainder of the one-second word slot"}
+  typical_trials: 160
+  conditions: ["congruent (p ≈ 0.75)", "anomalous (p ≈ 0.25)"]
+  remark: "试次 = 一个句子（7 个词）；160 句分 16 组、每组 10 句，另有 10 句练习。被试默读，实验后回答关于句子的问题，逐句不按键。句间间隔原文未单独给出。"
+- id: PER-ODD-002
+  source: "Rodriguez Holguin S, Porjesz B, Chorlian DB, Polich J, Begleiter H. Visual P3a in male alcoholics and controls. Alcohol Clin Exp Res. 1999;23(4):582-591."
+  verified_from: https://www.downstate.edu/research/centers-departments/henri-begleiter-neurodynamics-laboratory/_documents/pdf/1999-Holguin-Visual%20P3a%20in%20Male%20Alcoholics%20and%20Controls.pdf
+  phases:
+  - {name: stimulus, duration_ms: 45, note: "white line on black: vertical = standard, tilted 2 deg = target, horizontal = infrequent non-target"}
+  - {name: inter-stimulus interval, duration_ms: 1600, note: "button press to targets only; responses later than 1000 ms excluded"}
+  typical_trials: 350
+  conditions: ["standard (frequent, p ≈ 0.8)", "target (infrequent, attended, p ≈ 0.1)", "distractor / novel (infrequent, non-target, p ≈ 0.1)"]
+  remark: "视觉三刺激版。最多 350 个试次，采满 200 个无伪迹试次（150 / 25 / 25）即可结束。此处的非靶是易分辨的普通刺激而非新异刺激。"
+- id: PER-ODD-004
+  source: "Marathe AR, Ries AJ, Lawhern VJ, Lance BJ, Touryan J, McDowell K, Cecotti H. The effect of target and non-target similarity on neural classification performance: a boost from confidence. Front Neurosci. 2015;9:270. doi:10.3389/fnins.2015.00270"
+  verified_from: https://frontiersin.org/articles/10.3389/fnins.2015.00270/pdf
+  phases:
+  - {name: image, duration_ms: 500, note: "images shown back to back at 2 Hz with no inter-stimulus interval (target-only condition)"}
+  typical_trials: 1440
+  conditions: ["target image (p ≈ 0.05)", "non-target image (p ≈ 0.95)"]
+  remark: "靶与干扰图之比 1:20（约 0.05）；6 个区组、每组 2 分钟，1440 = 6 × 120 s ÷ 0.5 s 为推算值，原文未直接给出图片数。看到靶即按键并默数。这是 2 Hz 的慢速版；图像筛查常用的 5-10 Hz 版本尚未查到可直接引用的参数。"

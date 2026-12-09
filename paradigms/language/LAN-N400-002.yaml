@@ -22,6 +22,7 @@ description:
     words to the expected word. N400 amplitude decreases graded with increasing cloze probability.
   zh: 句末词都在语义上可接受，但完形概率不同，即在常模研究中被用作该句框补全的频率不同；有的设计还改变意外词与预期词的语义关联。N400 波幅随完形概率升高而分级降低。
 trial_structure:
+  design: stimulus_response
   conditions:
   - high cloze
   - medium cloze

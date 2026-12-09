@@ -27,6 +27,8 @@ description:
     movement; incongruent observed actions slow responses. Imitation inhibition involves temporoparietal junction BOLD, and
     action observation modulates sensorimotor rhythms.
   zh: 被试根据提示执行手指动作，同时观看一只手做相同（一致）或不同（不一致）的动作；观察到不一致动作时反应变慢。模仿抑制涉及颞顶联合区 BOLD，动作观察则调制感觉运动节律。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

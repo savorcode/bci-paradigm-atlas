@@ -23,6 +23,8 @@ description:
     (level 2), compared with judgements from their own perspective. Taking another's perspective engages the temporoparietal
     junction and modulates posterior alpha power.
   zh: 被试判断场景中另一个体能看到什么（一级），或从其视角看场景是什么样子（二级），并与从自身视角作出的判断比较。采择他人视角激活颞顶联合区，并调制后部 α 功率。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

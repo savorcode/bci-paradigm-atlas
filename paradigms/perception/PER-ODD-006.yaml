@@ -22,6 +22,7 @@ description:
     together, which reduces adjacency errors and double flashes of the row/column speller.
   zh: 较大矩阵（原始版本为 8×9）的各项被分配到虚拟棋盘格的白格与黑格，形成两个 6×6 子矩阵，按随机顺序闪烁其行与列。相邻项因而不会同时闪烁，减少了行/列拼写器的相邻错误与连续闪烁。
 trial_structure:
+  design: oddball_sequence
   conditions:
   - flash group containing the target
   - flash groups without the target

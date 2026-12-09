@@ -26,6 +26,8 @@ description:
     hearing the notes without continuing them. Imagery of the melody activates right-lateralised secondary auditory cortex
     together with frontal and supplementary motor areas.
   zh: 被试听到一首熟悉的器乐曲调的前几个音，随后在想象中继续这段曲调，与只听而不续想的条件比较。对旋律的想象激活偏右侧的次级听皮层以及额叶和辅助运动区。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

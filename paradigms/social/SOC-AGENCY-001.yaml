@@ -25,6 +25,8 @@ description:
     departs from the own movement, and insular activity when the movement is attributed to oneself.
   zh: >-
     被试操纵摇杆并观看一只虚拟手，它或跟随自己的运动、或带角度偏差地跟随、或由实验者驱动，被试判断动作由谁引起。反馈越偏离自身运动右顶下小叶活动越强，动作归于自己时岛叶活动增强。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

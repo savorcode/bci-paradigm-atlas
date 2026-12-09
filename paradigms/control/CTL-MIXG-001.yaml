@@ -24,6 +24,7 @@ description:
     with potential gains and decreases with potential losses.
   zh: 被试接受或拒绝胜负各半的赌局，每个赌局包含大小独立变化的潜在收益与潜在损失，损失通常比收益权重更大。纹状体与腹内侧前额叶 BOLD 活动随潜在收益增加而升高，随潜在损失增加而降低。
 trial_structure:
+  design: stimulus_response
   conditions:
   - accept
   - reject

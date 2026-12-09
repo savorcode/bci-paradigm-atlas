@@ -23,6 +23,7 @@ description:
     measure of verbal learning and memory; neural studies use adapted versions to relate encoding activity to later recall.
   zh: 朗读 15 个词的列表，连续五次学习—回忆，然后呈现一次干扰列表，再进行第一列表的短延迟回忆、长延迟回忆与再认测试。这是临床评估言语学习与记忆的标准测验；神经研究用改编版本把编码期活动与之后的回忆联系起来。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - learning trials 1-5
   - interference list

@@ -23,6 +23,8 @@ description:
     vestibular cortex and decreased activity in visual motion areas.
   zh: >-
     被试连续观看旋转的光流图案，报告知觉为物体运动还是自身旋转，比较两种知觉时段。自身运动时段顶岛前庭皮层活动增强，视觉运动区活动降低。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

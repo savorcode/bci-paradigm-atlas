@@ -25,6 +25,8 @@ description:
     placebo in a within-subject design. The psychedelic state is accompanied by decreased posterior alpha power and reduced
     integrity of the default mode network.
   zh: 在被试内设计中，给予 LSD 或裸盖菇素等致幻剂后记录静息态脑活动，并与安慰剂比较。致幻状态伴随后部 α 功率降低和默认模式网络整合性下降。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

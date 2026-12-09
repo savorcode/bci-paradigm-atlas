@@ -23,6 +23,8 @@ description:
     that action decreases.
   zh: >-
     训练两个动作分别获得两种液态食物，通过进食至饱使其中一种贬值，再在消退中测试动作。对贬值结果的反应减少，选择该动作时腹内侧前额叶的反应下降。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

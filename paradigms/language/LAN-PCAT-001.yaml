@@ -26,6 +26,7 @@ description:
     phoneme category rather than the linear acoustic change, mirroring categorical perception.
   zh: 被试聆听取自两个音位之间声学连续体的音节（如 /ba/-/da/-/ga/），并识别每个刺激。以高 γ 响应测得的颞上回群体活动反映的是被知觉到的音位范畴，而非线性变化的声学参数，与范畴知觉相对应。
 trial_structure:
+  design: stimulus_response
   conditions:
   - continuum step (parameter)
 protocol:

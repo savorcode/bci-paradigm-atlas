@@ -22,6 +22,7 @@ description:
     as feedback. Because all symbols appear at fixation, the speller does not require eye movements.
   zh: 字母与符号在屏幕中央快速逐个呈现。用户注意要书写的字母，该字母出现时诱发 P300，经若干次重复后选定并显示为反馈。所有符号都出现在注视点，因而无需眼动。
 trial_structure:
+  design: rsvp
   conditions:
   - attended letter
   - other letters

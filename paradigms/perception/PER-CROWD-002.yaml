@@ -28,6 +28,7 @@ description:
     在周边视野呈现一个游标（两条有微小水平错位的竖线），其两侧为成列的竖线侧翼，被试报告错位方向。侧翼线与游标等长时，错位辨别严重受损；侧翼线更长时游标与侧翼分离，拥挤减弱。
     高密度脑电显示 P1 随侧翼的物理长度变化而不反映拥挤，拥挤表现为约 180 ms 后 N1 的抑制。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation
     note: duration not taken from the source

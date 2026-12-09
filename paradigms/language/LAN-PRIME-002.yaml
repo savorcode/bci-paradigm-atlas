@@ -22,6 +22,7 @@ description:
     to test whether the N400 reflects automatic lexical-semantic access or post-lexical integration.
   zh: 短暂呈现的启动词前后被掩蔽，几乎或完全不能被意识到，随后呈现相关或无关的目标词。比较掩蔽与非掩蔽启动的 N400 启动效应，用于检验 N400 反映的是自动的词汇—语义通达还是词汇后整合。
 trial_structure:
+  design: cue_target
   conditions:
   - related masked
   - unrelated masked

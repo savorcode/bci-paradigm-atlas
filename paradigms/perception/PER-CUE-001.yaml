@@ -26,6 +26,8 @@ description:
     the cued location, on invalid trials at the other location, with neutral cues as baseline. Validly cued targets are detected
     faster, and targets at attended locations elicit enlarged visual P1 and N1 components.
   zh: 中央符号线索（箭头）提示靶刺激可能出现的位置；有效试次中靶出现在被提示位置，无效试次中出现在另一位置，中性线索作为基线。被有效提示的靶检测更快，被注意位置的靶诱发更大的视觉 P1 与 N1。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 3
   classes:

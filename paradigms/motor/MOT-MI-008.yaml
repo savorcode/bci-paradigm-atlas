@@ -23,6 +23,8 @@ description:
     for several seconds, followed by a blank screen. The three classes combine the lateralised hand ERD with the midline foot
     pattern.
   zh: 预备提示音后，指向左、右或下方的箭头提示被试在数秒内想象左手、右手或双脚的运动，随后为黑屏。三类结合了偏侧化的手部 ERD 与中线的足部模式。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 3
   classes:

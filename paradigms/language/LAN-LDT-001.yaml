@@ -23,6 +23,7 @@ description:
     in the N400, whose amplitude is also modulated by lexical variables such as word frequency.
   zh: 逐个呈现字母串，被试尽快判断它是真词还是可发音的假词，同时操纵词频等词汇变量。真词与假词的 N400 不同，其波幅还受词频等词汇变量调制。
 trial_structure:
+  design: stimulus_response
   conditions:
   - 'word (frequency: parameter)'
   - pseudoword

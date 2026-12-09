@@ -28,6 +28,8 @@ description:
     task or elsewhere, and neural activity preceding on- and off-task reports is compared. Off-task periods show reduced P3b
     to task stimuli, increased posterior alpha and engagement of the default mode network.
   zh: 在单调的持续任务中，思维探测在随机时刻询问被试注意力是在任务上还是在别处，并比较“在任务”与“离任务”报告之前的神经活动。离任务期间任务刺激诱发的 P3b 减小，后部 α 增强，默认模式网络被激活。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

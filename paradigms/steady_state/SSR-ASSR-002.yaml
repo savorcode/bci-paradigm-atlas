@@ -22,6 +22,7 @@ description:
     with the other to make a binary, vision-free choice; the configuration has been run online.
   zh: 两路调制（拍）频率不同的短纯音串（如 37 Hz 与 43 Hz）同时从左右两侧扬声器播放。用户注意其中一路，比较被注意速率与另一速率上的 ASSR 作二元选择，完全不需要视觉；该配置已在线运行。
 trial_structure:
+  design: steady_state_stimulation
   conditions:
   - attend left stream (37 Hz)
   - attend right stream (43 Hz)

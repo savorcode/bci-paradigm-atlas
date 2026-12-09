@@ -22,6 +22,8 @@ description:
     sensation. Activity in the dorsal posterior insula increases linearly with the degree of cooling.
   zh: >-
     手部热电极在多个无害的凉温度上保持，分次扫描，被试评定感觉。背侧后岛叶活动随降温程度线性增强。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 4
   classes:

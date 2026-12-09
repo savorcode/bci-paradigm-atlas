@@ -29,6 +29,7 @@ description:
     revealed contributions of others, measure cooperation.
   zh: 小组中每名成员获得一笔初始资金，私下决定保留多少、向小组账户投入多少。小组账户金额被放大后在全体成员间平分，因此全员足额投入时小组收益最高，而个人搭便车时个人收益最高。投入额以及对他人投入结果的反应用于度量合作。
 trial_structure:
+  design: choice_outcome
   phases:
   - name: contribution decision
     duration_ms: self-paced

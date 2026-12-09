@@ -24,6 +24,8 @@ description:
     what the person is thinking or feeling, compared with a control judgement such as age or gender. Mental-state judgements
     engage the temporoparietal junction and medial prefrontal cortex.
   zh: 呈现面孔眼部区域的照片，被试从四个心理状态词中选出最能描述此人所想或所感的一个，并与年龄或性别判断等对照任务比较。心理状态判断激活颞顶联合区与内侧前额叶。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

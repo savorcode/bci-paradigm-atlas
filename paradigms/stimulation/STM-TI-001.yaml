@@ -24,6 +24,8 @@ description:
     the hippocampus). Target engagement is assessed with BOLD responses in the targeted region during a task, compared with
     control stimulation.
   zh: 通过两组独立的头皮电极施加频率略有差异的两路高频交流电，二者干涉在差频处形成包络，并在深部靶点（如海马）达到最大。通过任务期间靶区 BOLD 响应并与对照刺激比较，评估对靶点的作用。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

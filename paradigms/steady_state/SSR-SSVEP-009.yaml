@@ -22,6 +22,8 @@ description:
     many targets. The target is identified from the order of frequencies detected in successive time windows.
   zh: >-
     每个目标在一个试次内以两个或多个频率的序列闪烁，用少量频率编码多个目标。根据连续时间窗中检测到的频率顺序识别目标。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   classes:
   - one target per frequency sequence

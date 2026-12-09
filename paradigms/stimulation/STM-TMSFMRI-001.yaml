@@ -23,6 +23,8 @@ description:
     or sites (including sham). BOLD responses are measured at the stimulated cortex and in remote, connected regions, providing
     a measure of local and network effects of stimulation.
   zh: 在磁共振扫描仪内与图像采集交错施加 TMS 单脉冲或短串，变化刺激强度或部位（包括伪刺激）。测量受刺激皮层及远隔连接区域的 BOLD 响应，以评估刺激的局部与网络效应。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

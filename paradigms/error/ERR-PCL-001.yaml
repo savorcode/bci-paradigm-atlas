@@ -23,6 +23,7 @@ description:
     categories is accompanied by striatal BOLD activity.
   zh: 每个试次中，被试看到若干线索卡片的组合并预测两种结果之一（如下雨或晴天），每张卡片与结果之间只有概率性关联，被试依据反馈学习。概率性类别的学习伴随纹状体 BOLD 活动。
 trial_structure:
+  design: choice_outcome
   conditions:
   - rain
   - sunshine

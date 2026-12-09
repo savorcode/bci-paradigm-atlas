@@ -23,6 +23,8 @@ description:
     During the S1-S2 interval a slow negative shift, the contingent negative variation, develops over fronto-central scalp
     sites.
   zh: 警示刺激（S1）出现后经固定间隔呈现要求快速反应的命令刺激（S2）。在 S1–S2 间隔中，额中央头皮区逐渐形成一个缓慢的负向偏移，即关联性负变（CNV）。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 1
   classes:

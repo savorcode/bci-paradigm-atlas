@@ -22,6 +22,7 @@ description:
     from action selection.
   zh: 被试观看计算机生成的老虎机给出收益或损失结果，结果与自身任何选择无关。结果反馈仍诱发反馈相关负波，从而把结果评价与动作选择分开。
 trial_structure:
+  design: choice_outcome
   conditions:
   - gain outcome
   - loss outcome

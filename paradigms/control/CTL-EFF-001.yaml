@@ -27,6 +27,7 @@ description:
     with dorsal anterior cingulate BOLD activity.
   zh: 被试在低努力、低奖赏选项与高努力（如更多按键或更难的认知任务）、高奖赏选项之间选择，奖赏概率常被同时操纵。努力代价的评估与背侧前扣带 BOLD 活动相关。
 trial_structure:
+  design: choice_outcome
   conditions:
   - low effort
   - high effort

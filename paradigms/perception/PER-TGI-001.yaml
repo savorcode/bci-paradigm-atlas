@@ -24,6 +24,8 @@ description:
     to all thermal conditions.
   zh: >-
     手掌放在温（40 °C）与凉（20 °C）交错的栅条上，或分别只放在温条或凉条上，分次扫描。只有交错条件产生疼痛，也只有它激活前扣带皮层，而岛叶对所有温度条件都有反应。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

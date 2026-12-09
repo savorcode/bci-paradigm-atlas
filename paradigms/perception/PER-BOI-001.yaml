@@ -28,6 +28,8 @@ description:
     of ownership of the fake hand; asynchronous stroking serves as control. The illusion is associated with BOLD increases
     in premotor and posterior parietal cortex.
   zh: 在被试视野中的橡胶手或虚拟手与其被遮挡的真手同步受到刷触，诱发对假手的拥有感；异步刷触作为对照。该错觉与前运动皮层和后顶叶的 BOLD 增加相关。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

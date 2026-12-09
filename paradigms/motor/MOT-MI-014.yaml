@@ -24,6 +24,8 @@ description:
     visual imagery produces mainly posterior changes.
   zh: >-
     以动觉方式（感受动作）或视觉方式（看着自己动）想象右手动作，并与观察和执行比较。动觉想象产生 BCI 所用的感觉运动 ERD 模式，视觉想象主要引起后部变化。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 4
   classes:

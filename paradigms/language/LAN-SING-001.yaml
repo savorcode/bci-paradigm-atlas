@@ -23,6 +23,8 @@ description:
     to the bilateral speech network.
   zh: >-
     听到双音节词后出声说、唱、哼唱或吟诵，以仅聆听为对照，采用稀疏采样 fMRI 设计。歌唱在双侧言语网络之外激活右颞上回、运动前区与额下回。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 5
   classes:

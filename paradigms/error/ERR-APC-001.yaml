@@ -24,6 +24,7 @@ description:
     prediction-error signal that shifts from reward delivery to cue onset with learning.
   zh: 视觉条件刺激与愉快味觉（如果汁）的给予配对，偶尔省略或意外给予奖赏以产生奖赏预测误差。腹侧纹状体（及眶额）BOLD 活动遵循时间差分预测误差信号，随着学习从奖赏给予时刻转移到线索出现时刻。
 trial_structure:
+  design: cue_target
   conditions:
   - expected reward delivery
   - reward omission

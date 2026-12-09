@@ -25,6 +25,7 @@ description:
     including the hippocampus and medial prefrontal cortex, with some regions more active for future than past events.
   zh: 在词语线索提示下，被试回忆具体的个人过去事件，或想象具体而合理的未来事件，通常分为构建和细化两个阶段。回忆与想象都激活包括海马和内侧前额叶在内的共同核心网络，部分区域在想象未来时比回忆过去时更活跃。
 trial_structure:
+  design: cue_action
   conditions:
   - past
   - future

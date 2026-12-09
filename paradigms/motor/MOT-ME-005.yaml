@@ -23,6 +23,8 @@ description:
     (elbow flexion or extension, forearm supination or pronation, hand opening or closing) or to rest. The movements are decoded
     from low-frequency time-domain EEG.
   zh: 提示音与注视十字之后，视觉提示指示被试执行右上肢 6 种动作之一（肘屈/伸、前臂旋后/旋前、手张开/握拳）或休息。依据低频时域脑电解码这些动作。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 7
   classes:

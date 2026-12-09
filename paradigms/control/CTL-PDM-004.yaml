@@ -23,6 +23,8 @@ description:
     lowered decision threshold.
   zh: >-
     在每个试次由提示要求快速或准确反应的情况下判断随机点运动方向。速度指导语在刺激前提高纹状体与前辅助运动区活动，与降低决策阈值一致。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

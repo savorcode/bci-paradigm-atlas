@@ -26,6 +26,7 @@ description:
     called syntactic positive shift), and morphosyntactic violations are in some studies preceded by a left anterior negativity.
   zh: 逐词呈现句子，其中含句法违例（如一致性或短语结构错误），与合法的对照句比较。句法违例诱发中央—顶区晚期正波（P600，又称句法正漂移），部分研究中形态句法违例之前还有左前负波。
 trial_structure:
+  design: stimulus_response
   conditions:
   - well-formed
   - violation

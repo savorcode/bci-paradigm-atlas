@@ -22,6 +22,8 @@ description:
     rest. Sensorimotor beta power decreases during active pedalling and is modulated within the pedalling cycle.
   zh: >-
     被试以稳定节律主动踩踏功率车或被动带动，记录脑电并与静息比较。主动踩踏时感觉运动区 β 功率下降，并在踩踏周期内调制。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 3
   classes:

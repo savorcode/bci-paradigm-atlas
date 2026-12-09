@@ -32,6 +32,7 @@ description:
   zh: 被试在监督下保持一夜或多夜不睡，在长时间清醒的固定时间点重复进行简短静息脑电记录、警觉测试和困倦评分，并与正常睡眠条件比较。清醒脑电的
     θ 和低 α 功率随清醒时间逐渐升高，随后的恢复睡眠中慢波活动增加，反映稳态睡眠压力。
 trial_structure:
+  design: pre_post_readout
   phases:
   - name: baseline night
     note: normal sleep before the deprivation period (or a separate rested session)

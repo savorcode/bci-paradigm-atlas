@@ -30,6 +30,8 @@ description:
     Participants visualise simple learned visual patterns with their eyes closed, compared with seeing the same patterns.
     Imagery activates early visual cortex and modulates posterior alpha power.
   zh: 被试闭眼想象学过的简单视觉图案，与实际看到同样图案比较。想象激活早期视觉皮层，并调节后部 α 功率。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

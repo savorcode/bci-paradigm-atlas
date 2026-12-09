@@ -25,6 +25,7 @@ description:
     separates model-based from model-free control, and striatal BOLD prediction errors reflect both.
   zh: 被试在第一阶段做出选择，该选择按概率（常见或罕见转移）进入两个第二阶段状态之一，在第二阶段再做选择并以缓慢漂移的概率获得奖赏。罕见转移后的保持/转换行为可区分基于模型与无模型控制，纹状体 BOLD 预测误差同时反映二者。
 trial_structure:
+  design: choice_outcome
   conditions:
   - common transition
   - rare transition

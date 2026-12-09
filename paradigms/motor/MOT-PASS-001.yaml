@@ -29,6 +29,8 @@ description:
     are the main markers.
   zh: >-
     由实验者或（气动、机器人）装置被动移动放松被试的手指或肢体（常为节律性运动），同时记录运动学信号和 MEG/EEG。主要标记物为主要由本体感觉传入驱动的感觉运动皮层活动与运动学之间的相干（皮层-运动学相干）以及 β ERD/反弹。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 1
   classes:

@@ -31,6 +31,7 @@ description:
     在运动皮层以相对主动运动阈值较低的强度，施加由 3 个 50 Hz TMS 脉冲组成、以 5 Hz（θ 节律）重复的爆发。不间断施加（连续 TBS，cTBS）时运动诱发电位幅度被抑制，
     以短串加间歇施加（间歇 TBS，iTBS）时被易化，效应持续数十分钟；中间模式用作对照。使用兼容 TMS 的脑电时，同样的前后设计以 TMS 诱发电位读出。
 trial_structure:
+  design: pre_post_readout
   phases:
   - name: baseline read-out
     note: single-pulse MEP (or TEP) before conditioning

@@ -24,6 +24,8 @@ description:
     source lies in lateral Heschl's gyrus.
   zh: >-
     连续噪声在某一时刻变为频谱相同的迭代波纹噪声，音高出现而能量不变。该转变诱发音高起始响应，其潜伏期随音高显著度缩短，源位于外侧 Heschl 回。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

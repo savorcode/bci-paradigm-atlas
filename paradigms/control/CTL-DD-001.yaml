@@ -25,6 +25,7 @@ description:
     tracks the subjective value of the options.
   zh: 被试反复在较早可得的较小奖赏与延迟后可得的较大奖赏之间选择，由无差异点得到折扣函数。fMRI 中，腹侧纹状体与腹内侧前额叶的活动反映选项的主观价值。
 trial_structure:
+  design: stimulus_response
   conditions:
   - smaller-sooner
   - larger-later

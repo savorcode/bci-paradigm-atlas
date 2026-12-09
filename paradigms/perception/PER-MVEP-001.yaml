@@ -22,6 +22,8 @@ description:
     luminance change, evokes a transient VEP dominated by a motion-specific occipito-temporal N2. Because it requires no flicker
     and is robust to stimulus parameters, it is used in clinical testing of the visual motion pathway.
   zh: 短暂呈现的视觉运动起始（如移动条或扩张图案），对比度与亮度变化很小，诱发以运动特异的枕颞 N2 为主的瞬态 VEP。由于不需要闪烁、对刺激参数稳健，用于视觉运动通路的临床检查。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

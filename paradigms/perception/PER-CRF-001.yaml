@@ -22,6 +22,8 @@ description:
     response function.
   zh: >-
     按组块呈现一系列对比度水平的对比翻转光栅，测量 V1 与纹外区每个水平的 BOLD 幅度。响应随对比度上升并饱和，与神经元对比度响应函数一致。
+trial_structure:
+  design: block_alternation
 protocol:
   classes:
   - five contrast levels (e.g. 3-100%)

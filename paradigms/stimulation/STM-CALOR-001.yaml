@@ -23,6 +23,8 @@ description:
     lobule, mainly in the right hemisphere.
   zh: >-
     扫描中向左外耳道灌注冷水，产生眼震与眩晕，并与静息扫描比较。刺激激活顶岛前庭皮层、颞上回与顶下小叶，以右半球为主。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

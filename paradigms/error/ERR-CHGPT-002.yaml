@@ -22,6 +22,7 @@ description:
     change-point condition and negatively in the oddball condition.
   zh: 预测推断任务增加一种生成条件：结果均值缓慢漂移，偶尔从宽分布中抽出应被忽略的离群值（oddball），与"出乎意料即意味着变化"的变点条件对比。反馈锁时 P300 在变点条件下与信念更新正相关，在 oddball 条件下负相关。
 trial_structure:
+  design: choice_outcome
   conditions:
   - change-point condition
   - oddball condition

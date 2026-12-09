@@ -24,6 +24,8 @@ description:
     indexing memory-trace formation.
   zh: >-
     纯音按串呈现，频率在可变次数的重复后改变，每次改变都是偏差刺激并成为新的标准刺激。MMN 随之前标准刺激的次数增大，反映记忆痕迹的形成。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

@@ -31,6 +31,8 @@ description:
     regions and is accompanied by task-related changes in posterior alpha power and a parietal negativity that scales with
     rotation angle.
   zh: 被试判断两个视觉呈现的物体（或旋转后的物体与标准物体）是相同还是镜像；反应时随二者角度差增大而延长。旋转过程调用后顶叶与额叶区域，并伴随后部 α 功率的任务相关变化以及随旋转角度增大的顶叶负波。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

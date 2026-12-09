@@ -23,6 +23,8 @@ description:
     marking the capacity limit of subitizing.
   zh: >-
     在提示的半视野闪现 1–8 个项目，另一半视野有匹配项目，被试报告数量。对侧 ERP 成分随集合大小增大到约 3–4 个后趋于平台，反映感数的容量上限。
+trial_structure:
+  design: cue_target
 protocol:
   classes:
   - set sizes 1-8

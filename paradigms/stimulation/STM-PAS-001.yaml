@@ -28,6 +28,8 @@ description:
   zh: >-
     将外周神经电刺激（通常为正中神经）与对侧运动皮层 TMS 以固定刺激间隔反复配对，使传入冲动与皮层脉冲同时到达或错开。该方案诱导依赖时序的皮层兴奋性改变；同步记录脑电时，通过 TMS 诱发电位以及决定配对时序的正中神经 SEP N20
     评估其效应。
+trial_structure:
+  design: pre_post_readout
 protocol:
   n_classes: 1
   classes:

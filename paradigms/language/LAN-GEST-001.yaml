@@ -25,6 +25,7 @@ description:
     and verbal meaning.
   zh: 被试观看说话者的视频，说话时伴随的形象手势与言语内容一致或不一致，有时还改变手势与言语的时间关系。与一致手势相比，与言语语义不一致的手势诱发更大的 N400，表明手势意义与言语意义发生了整合。
 trial_structure:
+  design: stimulus_response
   conditions:
   - congruent
   - incongruent

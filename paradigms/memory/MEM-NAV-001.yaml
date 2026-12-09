@@ -34,6 +34,7 @@ description:
     hippocampal BOLD responses that relate to the use of place-based strategies.
   zh: 被试以第一人称视角学习虚拟城镇，随后导航到目标地点：或寻找新路线（寻路），或沿熟悉路线行进；测量空间记忆与导航准确性。导航与空间学习伴随颅内记录中的海马 θ 振荡，以及与使用基于地点策略相关的海马 BOLD 响应。
 trial_structure:
+  design: cue_action
   conditions:
   - wayfinding
   - route following

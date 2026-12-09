@@ -23,6 +23,7 @@ description:
     memory.
   zh: 被试执行进行中任务，同时须在指定时刻（如每隔一分钟）作出前瞻记忆反应，通常可以查看时钟；没有外部事件线索。fMRI 显示前部前额叶的短暂活动在查看时钟之前增加，与事件型前瞻记忆中报告的持续活动不同。
 trial_structure:
+  design: stimulus_response
   conditions:
   - ongoing trial
   - clock check

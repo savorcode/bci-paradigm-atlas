@@ -22,6 +22,7 @@ description:
     impose implicit prosodic phrasing.
   zh: 被试阅读逐词呈现的句子，其中逗号标记（或不标记）短语边界。逗号诱发与言语韵律边界相似的闭合正漂移，支持读者在阅读中施加隐性韵律切分的观点。
 trial_structure:
+  design: stimulus_response
   conditions:
   - comma boundary
   - no comma

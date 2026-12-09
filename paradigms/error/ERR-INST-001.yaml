@@ -25,6 +25,8 @@ description:
     contingencies shape choice. Reward prediction errors during instrumental learning are reflected in striatal BOLD, and
     outcome feedback elicits the FRN in EEG.
   zh: 被试通过试错学习哪些动作会带来奖赏（或避免厌恶结果），由动作–结果关联塑造选择。工具性学习中的奖赏预测误差反映在纹状体 BOLD 信号中，EEG 中结果反馈诱发 FRN。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

@@ -24,6 +24,7 @@ description:
     reward-related activity together with hippocampal activity predicts better subsequent memory.
   zh: 每个项目学习前，线索提示成功记住该项目将获得高奖赏或低奖赏，之后（常在延迟后）测试记忆。高奖赏线索提高中脑边缘奖赏系统的活动，预期性的奖赏相关活动与海马活动共同预测更好的后续记忆。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - high reward
   - low reward

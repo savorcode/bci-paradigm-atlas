@@ -25,6 +25,8 @@ description:
     multisensory vestibular cortex (posterior insula/parieto-insular regions) and is accompanied by signal decreases in visual
     and somatosensory areas.
   zh: 在双侧乳突电极之间施加弱电流，刺激前庭神经并产生倾斜或自身运动的感觉，并与伪刺激或皮肤对照刺激比较。刺激激活多感觉前庭皮层（后岛叶/顶-岛区域），并伴随视觉与体感区域的信号下降。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

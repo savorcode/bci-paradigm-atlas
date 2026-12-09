@@ -24,6 +24,8 @@ description:
     contacts while responses are recorded from all other contacts. Averaged responses at distant sites (an early N1 and a
     later N2 deflection) reveal effective connectivity from the stimulated cortex.
   zh: 在植入硬膜下或深部电极的患者中，向一对触点反复施加单个电脉冲，同时在其余所有触点记录响应。远隔部位的平均响应（早期 N1 和较晚的 N2 波）揭示从受刺激皮层出发的有效连接。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

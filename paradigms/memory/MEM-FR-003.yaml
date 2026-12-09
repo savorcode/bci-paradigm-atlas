@@ -25,6 +25,8 @@ description:
     task such as counting backwards, and the item is then recalled. Recall falls steeply with the length of the filled interval.
   zh: >-
     呈现一个短项目（如辅音三联体），几秒的保持间隔中填充倒数等干扰任务，然后回忆项目。回忆随填充间隔的延长急剧下降。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   classes:
   - retention intervals (e.g. 3, 6, 9, 18 s)

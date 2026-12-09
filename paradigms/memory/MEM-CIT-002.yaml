@@ -23,6 +23,7 @@ description:
     than in the three-stimulus protocol.'
   zh: 每个试次包含两个刺激：先是探测项或无关项，被试不论类型都按同一个键确认；随后是靶或非靶项目，需要区分性反应。这样把探测项与靶任务分开，目的是使探测项诱发的 P3b 比三刺激协议更能抵抗反测谎手段。
 trial_structure:
+  design: oddball_sequence
   conditions:
   - probe then target/non-target
   - irrelevant then target/non-target

@@ -21,6 +21,7 @@ description:
     by a sensory transient, the build-up of the centro-parietal positivity can be isolated from stimulus-evoked activity.
   zh: 被试持续观看无一致运动的随机点画面，在不可预测的时刻、没有任何突然起始地出现一段一致运动，被试一旦察觉即报告其方向。由于证据开始时没有感觉瞬变，中央顶正波的累积过程可与刺激诱发活动分离。
 trial_structure:
+  design: continuous_recording
   conditions:
   - coherent motion leftward
   - coherent motion rightward

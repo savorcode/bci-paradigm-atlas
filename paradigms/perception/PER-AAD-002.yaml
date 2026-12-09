@@ -22,6 +22,8 @@ description:
     softer targets. Tones in the attended ear evoke a larger N1 than the same tones when the other ear is attended.
   zh: >-
     向双耳快速给予音高不同的短纯音，被试注意一只耳以检测偶尔出现的较弱靶音。被注意耳的音比注意另一耳时的同一音诱发更大的 N1。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

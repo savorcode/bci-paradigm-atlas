@@ -22,6 +22,8 @@ description:
     sites after the pattern-specific components.
   zh: >-
     线条纹理交替呈现为均匀或含方向对比定义的图形，提取分割与均匀纹理的 VEP 差异。分割特异负波出现在模式特异成分之后的枕区。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

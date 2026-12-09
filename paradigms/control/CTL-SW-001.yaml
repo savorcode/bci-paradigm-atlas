@@ -26,6 +26,7 @@ description:
     a posterior switch-related positivity and increased frontal midline theta.
   zh: 被试按可预测的顺序（如两次任务甲、两次任务乙）在同一刺激上交替完成两个简单任务，切换试次的反应慢于重复试次。切换试次伴随后部切换相关正波与额中线 θ 增强。
 trial_structure:
+  design: stimulus_response
   conditions:
   - repeat
   - switch

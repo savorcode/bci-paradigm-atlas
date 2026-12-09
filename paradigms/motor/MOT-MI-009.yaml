@@ -24,6 +24,8 @@ description:
     periods of imagery of varying length alternate with idle periods, without trial demarcation. The decoder must output the
     imagery class or the idle state continuously.
   zh: 先以两类运动想象做提示驱动的校准；评估数据为连续脑电，长度不等的想象期与空闲期交替出现，没有试次分界。解码器须连续输出想象类别或空闲态。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 3
   classes:

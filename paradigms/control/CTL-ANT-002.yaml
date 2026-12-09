@@ -27,6 +27,7 @@ description:
     among alerting, orienting and executive control can be measured.
   zh: 注意网络测试的一个版本：警觉由听觉提示音操纵，定向由有效或无效的外周视觉线索操纵，再与一致或不一致的箭头 flanker 组合，从而测量警觉、定向与执行控制之间的交互。
 trial_structure:
+  design: cue_target
   conditions:
   - tone / no tone
   - valid / invalid / no cue

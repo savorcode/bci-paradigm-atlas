@@ -25,6 +25,8 @@ description:
     and cerebellar activity for obstacle walking.
   zh: >-
     被试在练习真实任务后，在不同扫描中想象站立、起步、行走和跨越障碍行走。想象行走激活辅助运动区、运动前区与楔前叶，跨越障碍时另有海马旁回与小脑活动。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 4
   classes:

@@ -22,6 +22,7 @@ description:
     a reward positivity relative to loss feedback; the task is widely used as a clinical biomarker paradigm.
   zh: 每个试次被试看到两扇门并选择其一，随后得到金钱收益（向上绿色箭头）或损失（向下红色箭头）的反馈，得失各占一半试次，收益约为损失的两倍。收益反馈相对损失反馈诱发奖赏正波；该任务被广泛用作临床生物标记范式。
 trial_structure:
+  design: choice_outcome
   conditions:
   - gain
   - loss

@@ -26,6 +26,7 @@ description:
     text continuously as the sentence is attempted, and some systems also synthesise speech or animate an avatar.
   zh: 瘫痪被试出声或无声地尝试说出提示的句子，同时用皮层内电极阵列或高密度 ECoG 记录言语运动皮层；音素或子词级解码器结合大词表语言模型在尝试说句时连续输出文字，部分系统还合成语音或驱动虚拟形象。
 trial_structure:
+  design: closed_loop_control
   conditions:
   - 'cued sentences (vocabulary: parameter)'
   - 'output: text / synthesised speech / avatar (variant)'

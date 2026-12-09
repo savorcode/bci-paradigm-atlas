@@ -33,6 +33,8 @@ description:
     the supplementary motor area (tennis) or of parahippocampal and parietal navigation regions (house) is taken as evidence
     of covert command following.
   zh: 意识障碍患者（及健康对照）在功能磁共振扫描中按口头指令，在休息与想象打网球或想象在家中各房间走动之间交替。辅助运动区（网球）或海马旁回与顶叶导航区（房屋）可靠的任务锁时激活，被视为隐蔽指令跟随的证据。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

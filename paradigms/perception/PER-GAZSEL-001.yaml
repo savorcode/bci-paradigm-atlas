@@ -28,6 +28,7 @@ description:
     intention to select, a way around the Midas touch problem of gaze interfaces.
   zh: 被试仅用眼睛玩电脑游戏，通过注视停留在游戏元素上来走棋，同时记录脑电与眼动。比较用于发出指令的注视（控制态）与浏览画面时的自发注视（非控制态）的注视相关电位；只有有意注视出现缓慢的顶枕负波，可在单试次水平检测选择意图，用以解决注视界面的"点石成金"（Midas touch）问题。
 trial_structure:
+  design: self_paced
   phases:
   - name: free visual inspection
     note: spontaneous fixations (control-off)

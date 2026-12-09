@@ -24,6 +24,7 @@ description:
     the word rate in addition to the syllable rate, a frequency-tagged index of segmentation.
   zh: 被试聆听连续的音节流，其中仅由转移概率界定的“词”反复出现，随后测试对嵌入词的识别。随着学习进行，神经反应除音节速率外还开始跟随词速率，这是一个频率标记的切分指标。
 trial_structure:
+  design: continuous_recording
   conditions:
   - structured
   - random

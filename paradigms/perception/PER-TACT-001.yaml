@@ -24,6 +24,8 @@ description:
     to detect infrequent targets. Stimuli at the attended location elicit an enhanced somatosensory N140, and attended targets
     additionally elicit a P3b.
   zh: 对左右手（或多个身体部位）给予触觉刺激，被试注意其中一个部位以检测低频靶刺激。被注意部位的刺激诱发增强的体感 N140，被注意的靶刺激还会诱发 P3b。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

@@ -23,6 +23,7 @@ description:
     activity tracks the value of searching and the average environmental value.
   zh: 被试决定是接受当前提供的选项，还是付出代价在环境中搜索其他选项，因而觅食的价值取决于环境的平均价值。背侧前扣带 BOLD 活动反映搜索的价值和环境平均价值。
 trial_structure:
+  design: choice_outcome
   conditions:
   - engage
   - search

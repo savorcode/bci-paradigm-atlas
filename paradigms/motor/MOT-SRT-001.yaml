@@ -28,6 +28,8 @@ description:
     sequence, and switching to a random sequence reveals implicit learning as a reaction-time cost. Sequence learning is reflected
     in earlier lateralized readiness potentials and in modulation of sensorimotor beta activity.
   zh: 被试按与视觉提示位置对应的键作答；提示位置在被试不知情的情况下遵循重复序列，切换为随机序列时出现的反应时代价揭示了内隐学习。序列学习表现为偏侧化准备电位提前以及感觉运动 β 活动的调制。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

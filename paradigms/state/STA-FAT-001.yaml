@@ -29,6 +29,7 @@ description:
   zh: 被试在不休息的情况下连续完成高要求认知任务约两小时或更久，同时记录脑电、作业表现和主观疲劳。比较各任务时段与开始时的反应和
     ERP：随着疲劳加重，准备与注意相关的 ERP 成分减弱，错误增加，θ 和低 α 功率升高。早期与晚期时段的对比用于训练检测心理疲劳的被动式脑机接口。
 trial_structure:
+  design: continuous_recording
   phases:
   - name: practice
   - name: continuous task performance

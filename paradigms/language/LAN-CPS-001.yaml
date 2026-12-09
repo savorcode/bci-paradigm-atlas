@@ -23,6 +23,7 @@ description:
     over centro-parietal sites, which indexes prosodic phrasing independently of the acoustic pause.
   zh: 被试聆听语调短语边界数量或位置不同、有时用词完全相同的自然语音句子。每个韵律边界在中央—顶区诱发正漂移（闭合正漂移，CPS），反映韵律切分，而不依赖于声学停顿本身。
 trial_structure:
+  design: stimulus_response
   conditions:
   - boundary
   - no boundary

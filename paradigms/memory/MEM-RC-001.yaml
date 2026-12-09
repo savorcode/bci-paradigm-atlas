@@ -24,6 +24,7 @@ description:
     to the cued location.
   zh: 被试编码记忆阵列，在保持期中出现线索，指示哪个项目或哪一侧视野将被测试；与无线索或无信息线索相比，被提示项目的成绩提高。指向内部表征一侧的回溯线索引起后部 α 偏侧化，表现为被提示位置对侧的 α 相对降低。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - retro-cue left
   - retro-cue right

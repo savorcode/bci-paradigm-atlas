@@ -23,6 +23,7 @@ description:
     parietal activation.'
   zh: 以颜色词为刺激的改良 Go/NoGo 任务：被试对一致颜色词按键，对两类 NoGo 试次（与上一试次重复的词、颜色不一致的词）抑制反应；若察觉自己误按，在下一试次按另一个"错误报告"键。被察觉的误按错误伴随前额与顶叶激活。
 trial_structure:
+  design: stimulus_response
   conditions:
   - Go
   - repeat NoGo

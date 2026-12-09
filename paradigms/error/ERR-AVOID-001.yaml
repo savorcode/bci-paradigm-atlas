@@ -23,6 +23,8 @@ description:
     signal similar to obtaining the reward.
   zh: >-
     每个试次呈现两个分形图案；奖赏试次中某一选择倾向于赢钱，回避试次中某一选择倾向于避免损失，概率由反馈习得。避免损失产生与获得奖赏相似的内侧眶额信号。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

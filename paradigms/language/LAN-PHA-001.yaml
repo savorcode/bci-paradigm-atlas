@@ -24,6 +24,7 @@ description:
     related to speech-sound mismatch negativity.
   zh: 被试判断视觉呈现的两个词（或字母、假词）是否押韵。押韵判断激活左侧颞顶与额下语言区，阅读障碍者激活较弱；语音技能与语音失匹配负波相关。
 trial_structure:
+  design: stimulus_response
   conditions:
   - rhyme
   - non-rhyme

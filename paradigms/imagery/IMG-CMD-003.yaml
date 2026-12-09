@@ -24,6 +24,8 @@ description:
     (tennis) for 'yes' and the other (spatial navigation) for 'no' in 30-s imagery periods alternating with rest. The answer
     is decoded by comparing SMA and parahippocampal activation with the localiser patterns.
   zh: 在定位扫描之后，被试回答口头提出的自传性是/否问题：用一种想象任务（打网球）表示“是”，用另一种（空间导航）表示“否”，30 秒想象期与休息交替。通过比较辅助运动区和海马旁回的激活与定位扫描的模式解码答案。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:
