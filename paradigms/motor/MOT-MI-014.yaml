@@ -58,7 +58,9 @@ datasets:
 interop:
   bids_task: motorimagery
 notes: >-
-  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03). content verified (library, 2026-12-06)
-status: draft
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03). content verified (library, 2026-12-06) Status reviewed (2026-12-09): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - maintainer
+reviewed_by:
+- lead

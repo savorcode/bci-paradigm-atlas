@@ -945,8 +945,8 @@
 - **兄弟复核**：`check_siblings.py` 的 56 对 REVIEW 逐对核对（`siblings_review.csv`），全部为准则 1/2/3 的实质差别（准则 2：23 对；1：14；1+2：6；3：5；2+3：4；1+3：4），无需合并。新建 `curation/registry/siblings_reviewed.csv`，脚本改为把已复核的对报告为 REVIEWED（现为 0 对待复核）。
 - **其他**：README 的规模数字改为 602 / 387 / 140 / 536，两张图片的数字同步改为 602 / 12 / 140（外圈刻度仍按旧数据绘制）；D-064–D-070、D-074、D-086–D-090 由负责人于 2026-12-04 一并确认。v0.2.0 发布按负责人意见推迟，本冲刺不打标签。
 
-### D-091 第十一冲刺：机构全文核实（第一批）、标记物关联补齐、OpenNeuro 事件文件抽查、遗留建档（草案，待负责人确认）
-> 状态：草案，待负责人确认；已执行（2026-12-06）。工作文件 `curation/work/sprint11/`。不改纳入标准、核实规则和标识符。
+### D-091 第十一冲刺：机构全文核实（第一批）、标记物关联补齐、OpenNeuro 事件文件抽查、遗留建档（已确认（负责人，2026-12-09）；已执行）
+> 状态：已确认（负责人，2026-12-09）；已执行（2026-12-06）。工作文件 `curation/work/sprint11/`。不改纳入标准、核实规则和标识符。
 - **内容核实（D-084）第一批**：负责人提供机构访问（CARSI），在 ScienceDirect 上读取 16 篇 Elsevier 全文（`fulltext/checks.csv`，`fulltext_access: library`）：pass 9（MOT-MI-001、IMG-CMD-002、IMG-SPI-001、MOT-ATT-001、MOT-GRASP-001、MOT-HW-002、MOT-MI-004、MOT-MI-012、MOT-MI-014）、fail_disputed 5、只有 PDF 2（MOT-CURSOR-001、PER-MMN-001，仍为 blocked）。14 行追加到 `curation/verification/content_check.csv`，pass 的出处置 `verified: true`。连续访问十余篇后出版社开始拒绝服务，自动读取已停止；其余 117 篇改由负责人按 DOI 清单下载 PDF 后再读（第二批）。
   1. **按原文更正 protocol**：4 个条目的 classes/cue/paradigm_timing 按首发文献的 Methods 更正（`fulltext/fixes.csv`；IMG-CMD-002、IMG-SPI-001 的占位 classes 改为原文类别；MOT-GRASP-001 改为自主节奏、精确握与全手握；MOT-MI-012 的 cue 写明校准与在线两阶段）。做法同第十冲刺 MOT-GRASP-004：条目本意即首发文献的配置，更正不改变与兄弟的区分，不给新号。**请负责人确认这一做法。**
   2. **fail_disputed 5 条**：EMO-IAPS-001（Palomba 等 1997 更早用 IAPS 三类图片记录 ERP）、MOT-MI-002（Schlögl 等 2005 更早发表同一 Graz 四类设计）、MOT-PASS-001（被动条件数据取自 Piitulainen 等 2013）——三条可按 D-090 就地换出处，待负责人核对候选后执行；MOT-MI-009、PER-CVA-002——首发文献描述的配置与条目不符（前者无空闲类且有连续反馈；后者为离线四方向），按 D-084 属 `fail_replace` 候选，**请负责人裁定作废换号还是换出处**。
@@ -958,3 +958,8 @@
   3. **MK.imagery_alpha_beta_suppression 不新建**：方向不一致（听觉皮层 α 降低见于错觉音乐，Müller 等 2013；内部注意与想象时后部 α 升高，Cooper 等 2003；视觉与言语/听觉想象的 α 分布不同，Villena-González 等 2016），给不出统一的读出窗与电极。
 - **规模**：范式类 387 → 390，有效具体范式 602 → 607，标记物 140（全部有关联），关联 515；数据集 536 个挂在 231 个范式上（不变）。注册表、网站数据（`website/catalog.json`、`story-data.json`）重生成；README 规模数字已改；封面动图与静态图的具体范式数已改为 607（12-07）。
 - **校验**：validate 0、lint --strict 0、check_siblings 0 待复核、verification_report 第 7 节不一致 0（pass 27）。
+- **负责人裁定（2026-12-09）**：
+  1. 按首发文献 Methods 更正 protocol 的做法确认（条目本意即首发文献配置、更正不改变与兄弟的区分时，不给新号；依据记入 `fixes.csv`）。第十二冲刺沿用。
+  2. **8 个 pass 转 `reviewed`**（IMG-CMD-002、IMG-SPI-001、MOT-ATT-001、MOT-GRASP-001、MOT-HW-002、MOT-MI-004、MOT-MI-012、MOT-MI-014；`approval/reviewed.csv`，`content_check.csv` 追加 `approver = lead` 行）。MOT-MI-001 内容核实通过，但其混合变体的出处仍为 `verified: false`，按 D-085 暂不转，留 draft。reviewed 18 → 26。
+  3. **MOT-MI-009、PER-CVA-002：换出处、保留编号**（不作废）。条目的配置（前者含空闲类的异步运动想象，后者为两方向在线反馈的隐蔽注意）保持不变；替换出处须是全文核实过、确实描述该配置的最早文献，在第二批全文核实中查找并核对后按 D-090 就地替换；找到之前首发文献保持现状、`verified: false`。
+  4. EMO-IAPS-001、MOT-MI-002、MOT-PASS-001 的更早候选（Palomba 等 1997、Schlögl 等 2005、Piitulainen 等 2013）加入第二批取全文清单，全文核对确认同配置后按 D-090 就地换出处。

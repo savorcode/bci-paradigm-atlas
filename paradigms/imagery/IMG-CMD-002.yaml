@@ -46,7 +46,9 @@ interop:
 notes: >-
   Leads: R0858 (first_source, title + PMID; memory lead Cruse et al. 2011 Lancet, unverified), R0870. Converted from the
   IMG-CMD-001 variant 'Bedside EEG motor-imagery command following'. Motor attempts instead of imagery are MOT-ATT-002.
-  bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-06)
-status: draft
+  bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-06) Status reviewed (2026-12-09): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

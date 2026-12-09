@@ -55,7 +55,9 @@ notes: >-
   motor imagery' (D-014, merged candidate MOT-GAIT-001; the ID MOT-GAIT-001 stays void, D-057 item 7). Cue type and class
   set taken from the variant note and title; check against the original. The exoskeleton-walking MI database was moved here
   from MOT-MI-001; its class set may differ (possible separate protocol). bibliography corrected (OpenAlex, 2026-10-05)
-  content verified (library, 2026-12-06)
-status: draft
+  content verified (library, 2026-12-06) Status reviewed (2026-12-09): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

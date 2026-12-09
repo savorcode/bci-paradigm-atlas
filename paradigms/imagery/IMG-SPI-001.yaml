@@ -68,7 +68,9 @@ notes: >-
   https://dblp.org/pid/95/7576. first_source found by search (S04, EEG vowel imagery); Suppes et al. 1997 PNAS remains an
   unverified earlier candidate. Attempted/overt speech decoding is LAN-OVS-001 (package D). Several review PMIDs (42198020,
   40490003, 40989443) are 2025-2026 records; check. Sprint 2 (D-057): 'Thinking out loud' dataset (four Spanish direction
-  words) moved to IMG-SPI-002. bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-06)
-status: draft
+  words) moved to IMG-SPI-002. bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-06) Status reviewed (2026-12-09): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

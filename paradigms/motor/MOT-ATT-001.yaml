@@ -57,7 +57,9 @@ notes: >-
   attempted-vs-passive foot configuration of the first source (class set taken from the title of R0922; to be checked
   against the original). Command following in disorders of consciousness moved to MOT-ATT-002; multi-class upper-limb
   attempts (BNCI2019_001) are MOT-ATT-003. Intracortical attempted-movement cursor control is MOT-CURSOR-003. bibliography
-  corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-06)
-status: draft
+  corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-06) Status reviewed (2026-12-09): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

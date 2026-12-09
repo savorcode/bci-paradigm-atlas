@@ -68,7 +68,9 @@ notes: >-
   background. Sprint 2 (D-057): narrowed to the ECoG grasp-type configuration. Hand gestures (R0943) moved to MOT-GRASP-002;
   reach-and-grasp EEG (R0885, BNCI2020_001) is MOT-GRASP-003; WAY-EEG-GAL (grasp-and-lift) moved to MOT-GRASP-004.
   bibliography corrected (OpenAlex, 2026-10-05) Scalp EEG marker added (D-088, 2026-12-03): MK.SMR_ERD - sensorimotor ERD
-  during grasp execution in scalp EEG. content verified (library, 2026-12-06)
-status: draft
+  during grasp execution in scalp EEG. content verified (library, 2026-12-06) Status reviewed (2026-12-09): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead
