@@ -23,8 +23,33 @@ description:
   en: Negative difference wave elicited when a complex sound is heard as two concurrent auditory objects (for example with
     a mistuned harmonic), present also when the sounds are ignored.
   zh: 当一个复合声音被听成两个同时存在的听觉客体（如含失谐谐波）时诱发的负性差异波，在忽略声音时也会出现。
-notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations
-  and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv.
+generators:
+- region: BR.A1
+  evidence: C
+  sources:
+  - citation: Dyson BJ, Alain C. Representation of concurrent acoustic objects in primary auditory cortex. J Acoust Soc Am.
+      2004;115(1):280-288.
+    doi: 10.1121/1.1631945
+    year: 2004
+    verified: false
+  note: 'method: MEG/EEG source; dipole modelling of the ORN places it in or near primary auditory cortex on the supratemporal
+    plane (single study)'
+indexes:
+- construct: CN.perceptual_organization
+  evidence: B
+  relation: present when a mistuned harmonic is heard as a separate auditory object and largely independent of attention,
+    so it indexes concurrent sound segregation
+  sources:
+  - citation: 'Alain C, Arnott SR, Picton TW. Bottom-up and top-down influences on auditory scene analysis: evidence from
+      event-related brain potentials. J Exp Psychol Hum Percept Perform. 2001;27(5):1072-1089.'
+    doi: 10.1037/0096-1523.27.5.1072
+    year: 2001
+    verified: false
+  - citation: 'Alain C. Breaking the wave: effects of attention and learning on concurrent sound perception. Hear Res. 2007;229(1-2):225-236.'
+    doi: 10.1016/j.heares.2007.01.011
+    year: 2007
+    verified: false
+notes: First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors:
 - curator_a

@@ -24,7 +24,34 @@ description:
   en: Sustained negativity over posterior sites for symmetrical or otherwise regular patterns relative to random patterns;
     its amplitude increases with the degree of regularity.
   zh: 对称或其他规则图案相对于随机图案在后部电极出现的持续负波；其波幅随规则程度增加。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): sustained.'
+generators:
+- region: BR.extrastriate
+  evidence: C
+  sources:
+  - citation: Sasaki Y, Vanduffel W, Knutsen T, Tyler C, Tootell R. Symmetry activates extrastriate visual cortex in human
+      and nonhuman primates. Proc Natl Acad Sci USA. 2005;102(8):3159-3163.
+    doi: 10.1073/pnas.0500319102
+    year: 2005
+    verified: false
+  note: 'method: fMRI localization; symmetry activates extrastriate visual areas (V3A, V4, V7, lateral occipital) in fMRI;
+    indirect for the ERP itself'
+indexes:
+- construct: CN.perceptual_organization
+  evidence: B
+  relation: amplitude scales with the regularity of the pattern (symmetry versus random) and appears even when regularity
+    is not task-relevant
+  sources:
+  - citation: 'Makin ADJ, Wilton MM, Pecchinenda A, Bertamini M. Symmetry perception and affective responses: a combined EEG/EMG
+      study. Neuropsychologia. 2012;50(14):3250-3261.'
+    doi: 10.1016/j.neuropsychologia.2012.10.003
+    year: 2012
+    verified: false
+  - citation: 'Jacobsen T, Hofel L. Descriptive and evaluative judgment processes: behavioral and electrophysiological indices
+      of processing symmetry and aesthetics. Cogn Affect Behav Neurosci. 2003;3(4):289-299.'
+    doi: 10.3758/cabn.3.4.289
+    year: 2003
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): sustained. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

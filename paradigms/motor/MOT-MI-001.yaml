@@ -62,7 +62,7 @@ first_source:
     Pfurtscheller G, Neuper C. Motor imagery activates primary sensorimotor area in humans. Neurosci Lett. 1997;239(2-3):65-68.
   doi: 10.1016/S0304-3940(97)00889-6
   year: 1997
-  verified: false
+  verified: true
 datasets:
 - name: BCI Competition IV, dataset 2b (screening sessions without feedback)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2014_004.html
@@ -332,16 +332,18 @@ variants:
 interop:
   bids_task: motorimagery
 notes: >-
-  Origin attribution under review; earlier work by the same group and others on imagery-related EEG changes should be assessed.
-  Trial timing above reflects a common cue-based design and varies across studies. Leads (pkg B first pass): R0996 (same title
-  as first_source; title-only lead), R0921, R0991, R0994, R0997, R0883, R0922, R0955. Datasets added from candidates.csv leads
-  (MOT-MI-001, MOT-GAIT-001); URLs to be added. Candidate note: action observation combined with imagery was proposed as a
-  variant; no lead yet. Sprint 2 (D-057): narrowed to the two-class configuration. Moved out: BCI Competition IV 2a -> MOT-MI-002;
-  dataset 1 -> MOT-MI-009; foot MI variant and the exoskeleton-walking MI database -> MOT-MI-004; feedback sessions of 2b
-  -> MOT-MI-005. 'BNCI Horizon 2020 database' removed as a non-specific entry (individual BNCI sets are now attached to the
-  matching concrete paradigms). Dataset 2b mixes screening and feedback sessions; only the screening sessions match this protocol
-  (MOABB BNCI2014_004 page). [maintainer, sprint 2] Lead registered as R1291 (literature.csv). [maintainer, sprint 2] Lead
-  registered as R1293 (literature.csv). bibliography confirmed (OpenAlex, 2026-10-05) [curator_b sprint 7, 2026-10-17] D-022 hybrid variant added (Allison et al. 2010, Crossref record); mirrored on SSR-SSVEP-001.
+  Origin attribution under review; earlier work by the same group and others on imagery-related EEG changes should be
+  assessed. Trial timing above reflects a common cue-based design and varies across studies. Leads (pkg B first pass): R0996
+  (same title as first_source; title-only lead), R0921, R0991, R0994, R0997, R0883, R0922, R0955. Datasets added from
+  candidates.csv leads (MOT-MI-001, MOT-GAIT-001); URLs to be added. Candidate note: action observation combined with
+  imagery was proposed as a variant; no lead yet. Sprint 2 (D-057): narrowed to the two-class configuration. Moved out: BCI
+  Competition IV 2a -> MOT-MI-002; dataset 1 -> MOT-MI-009; foot MI variant and the exoskeleton-walking MI database ->
+  MOT-MI-004; feedback sessions of 2b -> MOT-MI-005. 'BNCI Horizon 2020 database' removed as a non-specific entry
+  (individual BNCI sets are now attached to the matching concrete paradigms). Dataset 2b mixes screening and feedback
+  sessions; only the screening sessions match this protocol (MOABB BNCI2014_004 page). [maintainer, sprint 2] Lead
+  registered as R1291 (literature.csv). [maintainer, sprint 2] Lead registered as R1293 (literature.csv). bibliography
+  confirmed (OpenAlex, 2026-10-05) [curator_b sprint 7, 2026-10-17] D-022 hybrid variant added (Allison et al. 2010,
+  Crossref record); mirrored on SSR-SSVEP-001. content verified (library, 2026-12-06)
 status: draft
 contributors:
 - savorcode01

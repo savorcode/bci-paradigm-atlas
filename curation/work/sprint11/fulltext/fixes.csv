@@ -1,0 +1,10 @@
+entity_id,field,value,basis
+IMG-CMD-002,protocol.classes,"right-hand motor imagery; toe motor imagery",Cruse et al. 2011 Methods: Procedures
+IMG-CMD-002,protocol.n_classes,2,Cruse et al. 2011 Methods: Procedures
+IMG-SPI-001,protocol.classes,"imagined vowel /a/; imagined vowel /u/; control (no action)",DaSalla et al. 2009 2.2 Experimental paradigm
+IMG-SPI-001,protocol.n_classes,3,DaSalla et al. 2009 2.2 Experimental paradigm
+MOT-GRASP-001,protocol.classes,"precision grip; whole-hand grip",Pistohl et al. 2012 Methods: Motor task
+MOT-GRASP-001,protocol.n_classes,2,Pistohl et al. 2012 Methods: Motor task
+MOT-GRASP-001,protocol.cue,"none; self-paced reach to a cup at one of four positions, grip type chosen by the participant",Pistohl et al. 2012 Methods: Motor task
+MOT-GRASP-001,protocol.paradigm_timing,asynchronous,Pistohl et al. 2012 Methods: Motor task
+MOT-MI-012,protocol.cue,"cue-based calibration (right-hand versus foot imagery, 160 trials); online, each detected foot-imagery beta burst switches the FES to the next grasp phase at the patient's pace",Pfurtscheller et al. 2003 main text

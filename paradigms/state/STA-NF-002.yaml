@@ -65,6 +65,8 @@ datasets:
   retrieved: '2026-12-03'
   match: config
   note: medial prefrontal real-time fMRI neurofeedback in depression
+interop:
+  bids_task: neurofeedback
 notes: 'Former STA-NF-001 variants (D-020). Source: sprint-2 S2-08 [=R1336] (https://hdl.handle.net/21.11116/0000-0005-6A4C-0).
   Lead refs: R0940 [review], R0977 [review], R1028 [method] (amygdala rtfMRI neurofeedback; basis for MK.BOLD_amygdala as
   example marker), R0936 [review] (fNIRS). The feedback signal is the target region''s BOLD, which varies by study; a generic

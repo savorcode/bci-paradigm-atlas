@@ -1,0 +1,63 @@
+schema_version: '0.2'
+id: CTL-CGT-001
+class: CTL-CGT
+name:
+  en: Choice between likely small and unlikely large rewards (PET)
+  zh: 高概率小奖励与低概率大奖励之间的选择（PET）
+aliases:
+- Cambridge gamble task
+- CGT
+- risky choice with explicit probabilities
+family: control
+bci_category:
+- none
+recording_modality:
+- PET
+- fMRI
+stimulus_modality:
+- visual
+- cognitive_task
+markers:
+- MK.BOLD_vmPFC_value
+description:
+  en: Participants repeatedly choose between a gamble with a high probability of a small reward and one with a low probability
+    of a large reward, with probabilities and amounts displayed on each trial; regional cerebral blood flow during the decision
+    task is compared with control conditions.
+  zh: 被试反复在高概率小奖励与低概率大奖励的两个赌局之间选择，每个试次都显示概率与金额；比较决策任务与控制条件的局部脑血流。
+trial_structure:
+  phases:
+  - name: decision task scans
+  - name: control task scans
+  conditions:
+  - risky decision
+  - control
+protocol:
+  n_classes: 2
+  classes:
+  - risky decision
+  - control
+  cue: displayed probabilities and reward amounts of two options on each trial
+  stimulus_coding: explicit probability and magnitude of each option, no learning from feedback
+  paradigm_timing: block
+  feedback: none
+  distinguishing: 'Standard configuration (earliest published, i.e. first_source): choices between likely small and unlikely
+    large rewards with explicit odds during PET (Rogers et al. 1999); differs from CTL-IGT (learning from feedback) and CTL-AMBIG
+    (risk versus ambiguity).'
+first_source:
+  citation: Rogers RD, Owen AM, Middleton HC, Williams EJ, Pickard JD, Sahakian BJ, Robbins TW. Choosing between small, likely
+    rewards and large, unlikely rewards activates inferior and orbital prefrontal cortex. J Neurosci. 1999;19(20):9029-9038.
+  doi: 10.1523/JNEUROSCI.19-20-09029.1999
+  year: 1999
+  verified: false
+variants: []
+datasets: []
+interop:
+  bids_task: gamble
+notes: '[sprint 11, 2026-12-06] Built from the abstract and the Crossref record of the first source; full text not read, timing
+  and trial counts to be checked against the article (D-091). bibliography confirmed (Crossref, 2026-12-06). Sprint 8 proposal
+  CTL-CGT, kept as a separate class: the construct is risky choice with known odds, whereas CTL-IGT requires learning from
+  feedback and CTL-AMBIG contrasts risk with ambiguity. The behavioural task is described in Rogers et al. 1999 (Neuropsychopharmacology,
+  doi 10.1016/S0893-133X(98)00091-8).'
+status: draft
+contributors:
+- maintainer

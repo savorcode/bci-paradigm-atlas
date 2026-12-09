@@ -46,12 +46,7 @@ datasets:
   url: https://www.bbci.de/competition/iv/
 interop:
   bids_task: motorimagery
-notes: 'Lead: WF-B2-09 (BCI Competition IV page: 64-channel EEG, ''classification of continuous EEG without trial structure'',
-  evaluation data ''contains also periods of idle state'', 2 classes from left hand/right hand/foot). Moved from MOT-MI-001.
-  [curator_a, sprint 3] Former first_source: "TBD: earliest asynchronous two-class + idle MI protocol not identified; BCI
-  Competition IV dataset 1 (Berlin BCI group) seen, publication not displayed". candidate origin found by bibliographic search;
-  content unverified. bibliography corrected (OpenAlex, 2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate
-  recalled, record confirmed via OpenAlex.'
+notes: 'Lead: WF-B2-09 (BCI Competition IV page: 64-channel EEG, ''classification of continuous EEG without trial structure'', evaluation data ''contains also periods of idle state'', 2 classes from left hand/right hand/foot). Moved from MOT-MI-001. [curator_a, sprint 3] Former first_source: "TBD: earliest asynchronous two-class + idle MI protocol not identified; BCI Competition IV dataset 1 (Berlin BCI group) seen, publication not displayed". candidate origin found by bibliographic search; content unverified. bibliography corrected (OpenAlex, 2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content disputed (2026-12-06): Scherer R, Müller GR, Neuper C, Graimann B, Pfurtscheller G. An asynchronously controlled EEG-based virtual keyboard. IEEE Trans Biomed Eng. 2004'
 status: draft
 contributors:
 - curator_b

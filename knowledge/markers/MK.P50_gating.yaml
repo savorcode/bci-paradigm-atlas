@@ -24,7 +24,49 @@ description:
   en: Reduction of the vertex P50 to the second of two identical clicks presented about 500 ms apart, expressed as the S2/S1
     amplitude ratio and used as an index of sensory gating.
   zh: 约 500 ms 间隔呈现两个相同短声时，第二个短声诱发的顶部 P50 减小，以 S2/S1 波幅比表示，作为感觉门控指标。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): S2/S1 amplitude ratio in a paired-click design.'
+generators:
+- region: BR.STG
+  evidence: C
+  sources:
+  - citation: Korzyukov O, Pflieger ME, Wagner M, Bowyer SM, Rosburg T, Sundaresan K, Elger CE, Boutros NN. Generators of
+      the intracranial P50 response in auditory sensory gating. NeuroImage. 2007;35(2):814-826.
+    doi: 10.1016/j.neuroimage.2006.12.011
+    year: 2007
+    verified: false
+  note: 'method: intracranial; depth and subdural recordings show P50 generators in temporal (superior temporal) cortex (single
+    intracranial study)'
+- region: BR.frontal_cortex
+  evidence: B
+  sources:
+  - citation: Korzyukov O, Pflieger ME, Wagner M, Bowyer SM, Rosburg T, Sundaresan K, Elger CE, Boutros NN. Generators of
+      the intracranial P50 response in auditory sensory gating. NeuroImage. 2007;35(2):814-826.
+    doi: 10.1016/j.neuroimage.2006.12.011
+    year: 2007
+    verified: false
+  - citation: Grunwald T, Boutros NN, Pezer N, von Oertzen J, Fernandez G, Schaller C, Elger CE. Neuronal substrates of sensory
+      gating within the human brain. Biol Psychiatry. 2003;53(6):511-519.
+    doi: 10.1016/s0006-3223(02)01673-6
+    year: 2003
+    verified: false
+  note: 'method: intracranial; two intracranial studies find gating of the second response in prefrontal contacts, suggesting
+    a frontal contribution to the gating itself'
+indexes:
+- construct: CN.sensory_gating
+  evidence: B
+  relation: the response to the second click of a pair is smaller than to the first; the ratio indexes inhibitory filtering
+    of repeated input and is reduced in schizophrenia
+  sources:
+  - citation: Freedman R, Adler LE, Gerhardt GA, Waldo M, Baker N, Rose GM, Drebing C, Nagamoto H, Bickford-Wimer P, Franks
+      R. Neurobiological studies of sensory gating in schizophrenia. Schizophr Bull. 1987;13(4):669-678.
+    doi: 10.1093/schbul/13.4.669
+    year: 1987
+    verified: false
+  - citation: Grunwald T, Boutros NN, Pezer N, von Oertzen J, Fernandez G, Schaller C, Elger CE. Neuronal substrates of sensory
+      gating within the human brain. Biol Psychiatry. 2003;53(6):511-519.
+    doi: 10.1016/s0006-3223(02)01673-6
+    year: 2003
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): S2/S1 amplitude ratio in a paired-click design. [sprint 11, 2026-12-06] 2 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

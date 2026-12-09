@@ -23,7 +23,39 @@ description:
   en: Coherent frontal alpha oscillations that appear as GABAergic anaesthetics such as propofol induce unconsciousness, while
     occipital alpha decreases. The pattern reverses on emergence.
   zh: 在丙泊酚等 GABA 能麻醉药导致意识丧失时出现的额区相干 α 振荡，同时枕区 α 降低；苏醒时该模式逆转。
-notes: Signature values are textbook-level characteristics entered in the first pass and await source checking.
+generators:
+- region: BR.thalamus
+  evidence: B
+  sources:
+  - citation: Flores FJ, Hartnack KE, Fath AB, Kim SE, Wilson MA, Brown EN, Purdon PL. Thalamocortical synchronization during
+      induction and emergence from propofol-induced unconsciousness. Proc Natl Acad Sci USA. 2017;114(32):E6660-E6668.
+    doi: 10.1073/pnas.1700148114
+    year: 2017
+    verified: false
+  - citation: Ching S, Cimenser A, Purdon PL, Brown EN, Kopell NJ. Thalamocortical model for a propofol-induced alpha-rhythm
+      associated with loss of consciousness. Proc Natl Acad Sci USA. 2010;107(52):22665-22670.
+    doi: 10.1073/pnas.1017069108
+    year: 2010
+    verified: false
+  note: 'method: intracranial; thalamic recordings in patients with implanted electrodes show thalamocortical alpha synchrony
+    at loss of consciousness, consistent with a thalamocortical model of the rhythm'
+indexes:
+- construct: CN.consciousness_level
+  evidence: B
+  relation: coherent frontal alpha appears at loss of consciousness under propofol and disappears on recovery, together with
+    the loss of occipital alpha
+  sources:
+  - citation: Purdon PL, Pierce ET, Mukamel EA, Prerau MJ, Walsh JL, Wong KFK, Salazar-Gomez AF, et al. Electroencephalogram
+      signatures of loss and recovery of consciousness from propofol. Proc Natl Acad Sci USA. 2013;110(12):E1142-E1151.
+    doi: 10.1073/pnas.1221180110
+    year: 2013
+    verified: false
+  - citation: Flores FJ, Hartnack KE, Fath AB, Kim SE, Wilson MA, Brown EN, Purdon PL. Thalamocortical synchronization during
+      induction and emergence from propofol-induced unconsciousness. Proc Natl Acad Sci USA. 2017;114(32):E6660-E6668.
+    doi: 10.1073/pnas.1700148114
+    year: 2017
+    verified: false
+notes: Signature values are textbook-level characteristics entered in the first pass and await source checking. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors:
 - maintainer

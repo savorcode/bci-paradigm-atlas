@@ -25,9 +25,26 @@ description:
     Negative ERP deflection over occipito-parietal sites elicited by prospective-memory cues compared with ongoing-task
     stimuli. It is interpreted as reflecting detection of the cue that signals the intended action.
   zh: 与进行中任务刺激相比，前瞻记忆线索在枕顶区诱发的负向 ERP 成分，被解释为对提示执行意图动作的线索的检测。
+indexes:
+- construct: CN.prospective_memory
+  evidence: B
+  relation: more negative over occipito-parietal sites for prospective-memory cues than for ongoing-task stimuli, interpreted
+    as detection of the cue that signals the intended action
+  sources:
+  - citation: West R, Herndon RW, Crewdson SJ. Neural activity associated with the realization of a delayed intention. Cogn
+      Brain Res. 2001;12(1):1-9.
+    doi: 10.1016/s0926-6410(01)00014-3
+    year: 2001
+    verified: false
+  - citation: 'West R. The temporal dynamics of prospective memory: a review of the ERP and prospective memory literature.
+      Neuropsychologia. 2011;49(8):2233-2245.'
+    doi: 10.1016/j.neuropsychologia.2010.12.028
+    year: 2011
+    verified: false
 notes: >-
   First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
-  checking; generators and indexes will be added in the second pass.
+  checking; generators and indexes will be added in the second pass. [sprint 11, 2026-12-06] 0 generator and 1 index links
+  added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors:
 - maintainer

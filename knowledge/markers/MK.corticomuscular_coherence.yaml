@@ -17,6 +17,37 @@ signature:
   - CP4
 
 description: {en: 'Frequency-domain coherence between EEG/MEG over motor cortex and surface EMG of an active muscle, typically in the beta band during steady isometric contraction. It is interpreted as reflecting corticospinal coupling.', zh: 运动皮层上的 EEG/MEG 与活动肌肉表面肌电之间的频域相干，在稳定等长收缩时通常出现在 β 频段，被解释为反映皮层-脊髓耦合。}
-notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators and indexes to be added in the second pass. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral to the contracting muscle.'
+generators:
+- region: BR.M1
+  evidence: B
+  sources:
+  - citation: Salenius S, Portin K, Kajola M, Salmelin R, Hari R. Cortical control of human motoneuron firing during isometric
+      contraction. J Neurophysiol. 1997;77(6):3401-3405.
+    doi: 10.1152/jn.1997.77.6.3401
+    year: 1997
+    verified: false
+  - citation: Conway BA, Halliday DM, Farmer SF, Shahani U, Maas P, Weir AI, Rosenberg JR. Synchronization between motor cortex
+      and spinal motoneuronal pool during the performance of a maintained motor task in man. J Physiol. 1995;489(3):917-924.
+    doi: 10.1113/jphysiol.1995.sp021104
+    year: 1995
+    verified: false
+  note: 'method: MEG/EEG source; MEG and EEG locate beta-band coherence with EMG over the contralateral primary motor cortex'
+indexes:
+- construct: CN.motor_execution
+  evidence: B
+  relation: beta-band coherence between motor cortex and contracting muscle during steady isometric contraction, modulated
+    by force and precision demands
+  sources:
+  - citation: Conway BA, Halliday DM, Farmer SF, Shahani U, Maas P, Weir AI, Rosenberg JR. Synchronization between motor cortex
+      and spinal motoneuronal pool during the performance of a maintained motor task in man. J Physiol. 1995;489(3):917-924.
+    doi: 10.1113/jphysiol.1995.sp021104
+    year: 1995
+    verified: false
+  - citation: Kilner JM, Baker SN, Salenius S, Hari R, Lemon RN. Human cortical muscle coherence is directly related to specific
+      motor parameters. J Neurosci. 2000;20(23):8838-8845.
+    doi: 10.1523/jneurosci.20-23-08838.2000
+    year: 2000
+    verified: false
+notes: 'Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators and indexes to be added in the second pass. Scalp read-out window and electrodes (D-088, 2026-12-03): contralateral to the contracting muscle. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors: [maintainer, curator_b]

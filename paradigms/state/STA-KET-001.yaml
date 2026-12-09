@@ -50,8 +50,10 @@ datasets:
   - fMRI
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: NIMH ketamine mechanism of action
+  match: related
+  note: 'NIMH ketamine mechanism of action; events check 2026-12-07: placebo-controlled crossover with MRI sessions at baseline and 2-3 and 10-11 days after each infusion (rest, dot probe, emotional faces, n-back); no scanning during the infusion, so it is not the continuous pharmacological-MRI configuration'
+interop:
+  bids_task: ketamine
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

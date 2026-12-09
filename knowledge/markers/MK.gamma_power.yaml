@@ -26,10 +26,42 @@ description:
     to baseline. In working-memory tasks it increases during the delay depending on the memorised content and load;
     it is distinguished from intracranial high-gamma activity (MK.high_gamma).
   zh: 用 EEG 或 MEG 无创测得的 γ 频段功率，通常以相对基线的诱发活动表示。在工作记忆任务中，延迟期 γ 功率随记忆内容和负荷而增加；与颅内高 γ 活动（MK.high_gamma）相区分。
+indexes:
+- construct: CN.working_memory
+  evidence: B
+  relation: induced gamma power increases during the memory delay and scales with the number of items held (Tallon-Baudry
+    1998; Roux 2012); transient scalp gamma can be contaminated by miniature saccades (Yuval-Greenberg et al. 2008, doi 10.1016/j.neuron.2008.03.027)
+  sources:
+  - citation: Tallon-Baudry C, Bertrand O, Peronnet F, Pernier J. Induced gamma-band activity during the delay of a visual
+      short-term memory task in humans. J Neurosci. 1998;18(11):4244-4254.
+    doi: 10.1523/jneurosci.18-11-04244.1998
+    year: 1998
+    verified: false
+  - citation: Roux F, Wibral M, Mohr HM, Singer W, Uhlhaas PJ. Gamma-band activity in human prefrontal cortex codes for the
+      number of relevant items maintained in working memory. J Neurosci. 2012;32(36):12411-12420.
+    doi: 10.1523/jneurosci.0421-12.2012
+    year: 2012
+    verified: false
+- construct: CN.somatosensation
+  evidence: B
+  relation: 'gamma power tracks pain intensity: over primary somatosensory cortex for brief painful stimuli and over prefrontal
+    cortex for tonic pain'
+  sources:
+  - citation: Gross J, Schnitzler A, Timmermann L, Ploner M. Gamma oscillations in human primary somatosensory cortex reflect
+      pain perception. PLoS Biol. 2007;5(5):e133.
+    doi: 10.1371/journal.pbio.0050133
+    year: 2007
+    verified: false
+  - citation: Schulz E, May ES, Postorino M, Tiemann L, Nickel MM, Witkovsky V, Schmidt P, Gross J, Ploner M. Prefrontal gamma
+      oscillations encode tonic pain in humans. Cereb Cortex. 2015;25(11):4407-4414.
+    doi: 10.1093/cercor/bhv043
+    year: 2015
+    verified: false
 notes: >-
   First-pass skeleton (curator_d, 2026-10-03). Signature values are textbook-level approximations that await source
   checking; generators and indexes will be added in the second pass. Scalp read-out window and electrodes (D-088,
-  2026-12-03): site depends on the task; widespread estimate by default.
+  2026-12-03): site depends on the task; widespread estimate by default. [sprint 11, 2026-12-06] 0 generator and 2 index
+  links added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors:
 - maintainer

@@ -124,8 +124,8 @@ datasets:
   - EEG
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: large Spanish resting EEG
+  match: related
+  note: 'large Spanish resting EEG; events check 2026-12-06: sentence perception, preparation and production task with short rest segments'
 - name: 'A dataset of EEG recordings from: Alzheimer''s disease, Frontotemporal dementia and Heal... (OpenNeuro ds004504)'
   url: https://openneuro.org/datasets/ds004504
   identifier: openneuro:ds004504
@@ -196,6 +196,8 @@ datasets:
   retrieved: '2026-12-03'
   match: related
   note: Healthy Brain Network EEG release 1 (rest and tasks)
+interop:
+  bids_task: rest
 notes: 'Lead refs: R0362 [further_reference;method] (provisional first_source: alpha blocking on eye opening goes back to
   Berger 1929, which is not in leads), R0935 [method], R1046 [method]. LEMON moved here from STA-REST-001 on the assumption
   that its resting EEG alternates eyes-closed and eyes-open blocks (to be checked). New concrete paradigm (curator_e, sprint

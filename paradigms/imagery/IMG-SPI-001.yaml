@@ -32,7 +32,9 @@ description:
   zh: 被试按提示想象发出某个元音，但不动用发音器官、不发声，离线从头皮脑电中分类所想象的元音。该类的颅内研究报告言语皮层上项目特异的高 γ 活动。
 protocol:
   classes:
-  - imagined vowels (set to be checked against R1109)
+  - imagined vowel /a/
+  - imagined vowel /u/
+  - control (no action)
   cue: visual cue
   paradigm_timing: synchronous
   feedback: none
@@ -46,7 +48,7 @@ first_source:
     Neural Networks. 2009;22(9):1334-1339.
   doi: 10.1016/j.neunet.2009.05.008
   year: 2009
-  verified: false
+  verified: true
 datasets:
 - name: Nguyen2017_V (MOABB)
   url: https://doi.org/10.1088/1741-2552/aa8235
@@ -62,11 +64,13 @@ datasets:
 interop:
   bids_task: innerspeech
 notes: >-
-  Leads: R0884, R0887, R0956, R0957, R1045, R1051. Search sources (curation/work/pkg_B/search_log.md): S04 https://dblp.org/pid/95/7576.
-  first_source found by search (S04, EEG vowel imagery); Suppes et al. 1997 PNAS remains an unverified earlier candidate.
-  Attempted/overt speech decoding is LAN-OVS-001 (package D). Several review PMIDs (42198020, 40490003, 40989443) are 2025-2026
-  records; check. Sprint 2 (D-057): 'Thinking out loud' dataset (four Spanish direction words) moved to IMG-SPI-002. bibliography
-  corrected (OpenAlex, 2026-10-05)
-status: draft
+  Leads: R0884, R0887, R0956, R0957, R1045, R1051. Search sources (curation/work/pkg_B/search_log.md): S04
+  https://dblp.org/pid/95/7576. first_source found by search (S04, EEG vowel imagery); Suppes et al. 1997 PNAS remains an
+  unverified earlier candidate. Attempted/overt speech decoding is LAN-OVS-001 (package D). Several review PMIDs (42198020,
+  40490003, 40989443) are 2025-2026 records; check. Sprint 2 (D-057): 'Thinking out loud' dataset (four Spanish direction
+  words) moved to IMG-SPI-002. bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-06) Status reviewed (2026-12-09): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

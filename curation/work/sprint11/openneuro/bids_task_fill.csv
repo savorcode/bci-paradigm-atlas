@@ -1,0 +1,20 @@
+paradigm_id,bids_task,basis
+CTL-CURIO-001,curiosity,no interop block; label chosen for the configuration (ds004182 uses magictrickwatching for a related magic-trick task)
+ERR-AVOID-001,avoidance,no interop block; ds000249 uses genInstrAv
+ERR-DEVAL-002,devaluation,no interop block; ds004299 splits training / extinction / reacquisition runs
+LAN-PN-002,pwi,label of ds005279
+LAN-SIS-002,daf,label of ds005403
+MEM-NBK-002,nback,ds000115 uses letter0backtask / letter1backtask / letter2backtask
+MOT-MI-014,motorimagery,same label as the other motor-imagery configurations
+PER-CRF-001,crf,label of ds002522
+PER-HAPT-001,haptic,ds003466 uses motor
+PER-MOTLOC-001,motionlocalizer,ds003392 uses localizer
+PER-NAT-002,naturalimages,datasets use 5000scenes / ImageNet / things / perception
+PER-PLAC-001,placebo,ds004746 uses paingen
+PER-SCENE-001,scenelocalizer,ds000149 uses picturemanualresponse / picturenback
+PER-TIMING-001,intervaltiming,label of ds004579 (lower-cased)
+SSR-AV40-001,multisensoryflicker,ds003805 uses MultisensoryGammaEntrainment
+STA-KET-001,ketamine,ds005917 releases the task runs only
+STA-NF-002,neurofeedback,ds003770 uses emnfb
+STA-REST-002,rest,same label as the other resting-state configurations
+STA-SLP-002,sleep,label of ds004348 / ds005207 / ds005555

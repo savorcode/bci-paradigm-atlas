@@ -67,8 +67,8 @@ datasets:
   - fMRI
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: resting state and arithmetic task
+  match: related
+  note: 'resting state and arithmetic task; events check 2026-12-06: verification of already solved sums against a control condition, not self-paced mental calculation'
 - name: EEG During Mental Arithmetic Tasks (PhysioNet eegmat 1.0.0)
   url: https://doi.org/10.13026/C2JQ1P
   identifier: physionet:eegmat

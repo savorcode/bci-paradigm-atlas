@@ -55,8 +55,8 @@ datasets:
   - fMRI
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: concurrent deep-brain stimulation and whole-brain fMRI (es-fMRI)
+  match: related
+  note: 'concurrent deep-brain stimulation and whole-brain fMRI (es-fMRI); events check 2026-12-06: DBS with concurrent fMRI (BOLD), no evoked-potential recording'
 interop:
   bids_task: dbsep
 notes: >-

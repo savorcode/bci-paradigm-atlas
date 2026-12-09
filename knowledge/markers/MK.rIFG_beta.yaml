@@ -26,7 +26,41 @@ description:
   en: Increase in beta-band power over right inferior frontal cortex shortly after a stop signal, larger on successful than
     on failed stop trials. It is recorded with scalp EEG source analysis and with intracranial (ECoG) electrodes.
   zh: 停止信号后不久右额下回 β 频段功率升高，成功停止试次大于停止失败试次。可通过头皮 EEG 源分析及颅内（ECoG）电极记录。
-notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes not yet written. Used by (registry): CTL-SST-001. Scalp read-out window and electrodes (D-088, 2026-12-03): after the stop signal.'
+generators:
+- region: BR.IFG
+  evidence: B
+  sources:
+  - citation: Swann N, Tandon N, Canolty R, Ellmore TM, McEvoy LK, Dreyer S, DiSano M, Aron AR. Intracranial EEG reveals a
+      time- and frequency-specific role for the right inferior frontal gyrus and primary motor cortex in stopping initiated
+      responses. J Neurosci. 2009;29(40):12675-12685.
+    doi: 10.1523/jneurosci.3359-09.2009
+    year: 2009
+    verified: false
+  - citation: 'Wagner J, Wessel JR, Ghahremani A, Aron AR. Establishing a right frontal beta signature for stopping action
+      in scalp EEG: implications for testing inhibitory control in other task contexts. J Cogn Neurosci. 2018;30(1):107-118.'
+    doi: 10.1162/jocn_a_01183
+    year: 2018
+    verified: false
+  note: 'method: intracranial; ECoG shows increased right inferior frontal beta before the stop-signal reaction time on successful
+    stops; a scalp independent component with the same timing has a right frontal source'
+indexes:
+- construct: CN.response_inhibition
+  evidence: B
+  relation: right frontal beta rises early on successful stop trials and precedes the stop-signal reaction time, linking it
+    to stopping
+  sources:
+  - citation: Swann N, Tandon N, Canolty R, Ellmore TM, McEvoy LK, Dreyer S, DiSano M, Aron AR. Intracranial EEG reveals a
+      time- and frequency-specific role for the right inferior frontal gyrus and primary motor cortex in stopping initiated
+      responses. J Neurosci. 2009;29(40):12675-12685.
+    doi: 10.1523/jneurosci.3359-09.2009
+    year: 2009
+    verified: false
+  - citation: 'Aron AR, Robbins TW, Poldrack RA. Inhibition and the right inferior frontal cortex: one decade on. Trends Cogn
+      Sci. 2014;18(4):177-185.'
+    doi: 10.1016/j.tics.2013.12.003
+    year: 2014
+    verified: false
+notes: 'Signature values are textbook-level approximations and await checking against sources (pass 2). Generators and indexes not yet written. Used by (registry): CTL-SST-001. Scalp read-out window and electrodes (D-088, 2026-12-03): after the stop signal. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - maintainer

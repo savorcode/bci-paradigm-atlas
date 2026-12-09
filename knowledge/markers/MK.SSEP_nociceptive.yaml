@@ -21,7 +21,23 @@ description:
   en: Steady-state EEG response at the frequency of rapid periodic nociceptive (for example laser thermal) stimulation, with
     a topography distinct from non-nociceptive somatosensory steady-state responses.
   zh: 对快速周期性伤害性刺激（如激光热刺激）在刺激频率处产生的稳态脑电响应，其头皮分布不同于非伤害性体感稳态响应。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at the stimulation frequency.'
+indexes:
+- construct: CN.somatosensation
+  evidence: B
+  relation: frequency-tagged response to rapid periodic thermal stimulation of cutaneous nociceptors; it separates nociceptor-specific
+    activity from the transient response to stimulus onset
+  sources:
+  - citation: Mouraux A, Iannetti GD, Colon E, Nozaradan S, Legrain V, Plaghki L. Nociceptive steady-state evoked potentials
+      elicited by rapid periodic thermal stimulation of cutaneous nociceptors. J Neurosci. 2011;31(16):6079-6087.
+    doi: 10.1523/jneurosci.3977-10.2011
+    year: 2011
+    verified: false
+  - citation: Colon E, Nozaradan S, Legrain V, Mouraux A. Steady-state evoked potentials to tag specific components of nociceptive
+      cortical processing. NeuroImage. 2012;60(1):571-581.
+    doi: 10.1016/j.neuroimage.2011.12.015
+    year: 2012
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. New marker requested by package A (curation/work/pkg_A/marker_requests.csv); not yet in curation/registry/markers.csv. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at the stimulation frequency. [sprint 11, 2026-12-06] 0 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

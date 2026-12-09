@@ -67,11 +67,13 @@ datasets:
 interop:
   bids_task: motorimagery
 notes: >-
-  Leads: WS-B2-01 [=R1287] (search result linking doi 10.1016/J.NEUROIMAGE.2005.12.003) and WF-B2-16 (author PDF at pub.ista.ac.at:
-  four classes, arrow at second 3 for 1.25 s, imagery to second 7, no feedback, nine subjects, 60 repetitions per task). Dataset
-  timing from the MOABB BNCI2014_001 page (WF-B2-06: cue t=2-3.25 s, imagery t=2-6 s, 288 trials per session, 2 sessions).
-  Moved here from MOT-MI-001 (D-057 example). Earlier four-class reports by the same group are possible; origin not established.
-  bibliography corrected (OpenAlex, 2026-10-05)
+  Leads: WS-B2-01 [=R1287] (search result linking doi 10.1016/J.NEUROIMAGE.2005.12.003) and WF-B2-16 (author PDF at
+  pub.ista.ac.at: four classes, arrow at second 3 for 1.25 s, imagery to second 7, no feedback, nine subjects, 60
+  repetitions per task). Dataset timing from the MOABB BNCI2014_001 page (WF-B2-06: cue t=2-3.25 s, imagery t=2-6 s, 288
+  trials per session, 2 sessions). Moved here from MOT-MI-001 (D-057 example). Earlier four-class reports by the same group
+  are possible; origin not established. bibliography corrected (OpenAlex, 2026-10-05) content disputed (2026-12-06): Schlögl
+  A, Lee F, Bischof H, Pfurtscheller G. Characterization of four-class motor imagery EEG data for the BCI-competition 2005.
+  J Neural Eng. 2005
 status: draft
 contributors:
 - curator_b

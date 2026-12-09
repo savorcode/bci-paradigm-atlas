@@ -13,6 +13,22 @@ signature:
   - C4
 
 description: {en: 'Coherence between homologous regions of the two hemispheres, most often the left and right sensorimotor cortices, which changes with the demands of bimanual coordination.', zh: 两半球同源区域（最常见为左右感觉运动皮层）之间的相干，随双手协调的需求而变化。}
-notes: Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators and indexes to be added in the second pass.
+indexes:
+- construct: CN.motor_execution
+  evidence: B
+  relation: task-related coherence between left and right sensorimotor cortices increases during bimanual coordination and
+    early bimanual learning
+  sources:
+  - citation: Andres FG, Mima T, Schulman AE, Dichgans J, Hallett M, Gerloff C. Functional coupling of human cortical sensorimotor
+      areas during bimanual skill acquisition. Brain. 1999;122(5):855-870.
+    doi: 10.1093/brain/122.5.855
+    year: 1999
+    verified: false
+  - citation: Serrien DJ, Brown P. The functional role of interhemispheric synchronization in the control of bimanual timing
+      tasks. Exp Brain Res. 2002;147(2):268-272.
+    doi: 10.1007/s00221-002-1253-z
+    year: 2002
+    verified: false
+notes: Signature values are textbook-level characteristics and await source checking (first pass, curator_b). Generators and indexes to be added in the second pass. [sprint 11, 2026-12-06] 0 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).
 status: draft
 contributors: [maintainer, curator_b]

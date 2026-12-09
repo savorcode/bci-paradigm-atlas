@@ -444,7 +444,7 @@ MOT-BRAKE-001,MOT-BRAKE,MK.P3b;MK.MRCP,MK.P3b;MK.MRCP
 MOT-KMI-001,MOT-KMI,MK.MRCP;MK.SMR_ERD,MK.MRCP;MK.SMR_ERD
 MOT-KMI-002,MOT-KMI,MK.SMR_ERD,MK.MRCP;MK.SMR_ERD
 MOT-MI-012,MOT-MI,MK.SMR_ERD,MK.SMR_ERD;MK.low_freq_kinematics;MK.BOLD_motor_network;MK.BOLD_parahippocampal
-MOT-SATT-001,MOT-SATT,MK.N1_auditory;MK.P2_auditory,MK.N1_auditory;MK.P2_auditory
+MOT-SATT-001,MOT-SATT,MK.N1_auditory;MK.P2_auditory,MK.N1_auditory;MK.P2_auditory;MK.BOLD_somatosensory_cortex
 MOT-SWAL-001,MOT-SWAL,MK.BOLD_motor_network;MK.BOLD_anterior_insula;MK.SMR_ERD,MK.BOLD_motor_network;MK.BOLD_anterior_insula;MK.SMR_ERD
 MOT-SWAL-002,MOT-SWAL,MK.SMR_ERD,MK.BOLD_motor_network;MK.BOLD_anterior_insula;MK.SMR_ERD
 PER-CROWD-002,PER-CROWD,MK.N1_visual,MK.N1_visual

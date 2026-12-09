@@ -54,6 +54,8 @@ datasets:
   retrieved: '2026-12-03'
   match: config
   note: Magic, Memory and Curiosity
+interop:
+  bids_task: curiosity
 notes: >-
   [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
 status: draft

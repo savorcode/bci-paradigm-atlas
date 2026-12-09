@@ -61,8 +61,8 @@ datasets:
   - MEG
   source: OpenNeuro dataset_description.json / participants.tsv
   retrieved: '2026-12-03'
-  match: config
-  note: pitch and duration MMN in first-episode psychosis
+  match: related
+  note: 'pitch and duration MMN in first-episode psychosis; events check 2026-12-06: pitch and duration deviants in separate oddball runs, not the Optimum-1 multi-feature sequence'
 - name: Auditory oddball comparison (Optimum-1, Learning-oddball, and the local–global paradigm) (OpenNeuro ds005429)
   url: https://openneuro.org/datasets/ds005429
   identifier: openneuro:ds005429

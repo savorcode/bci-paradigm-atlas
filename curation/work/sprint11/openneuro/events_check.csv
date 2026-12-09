@@ -1,0 +1,223 @@
+ds,paradigm_id,bids_tasks,events_seen,verdict,match,reason,date
+ds000001,CTL-BART-001,balloonanalogrisktask,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000002,ERR-PCL-001,deterministicclassification;mixedeventrelatedprobe;probabilisticclassification,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000003,LAN-PHA-001,rhymejudgment,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000005,CTL-MIXG-001,mixedgamblestask,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000007,CTL-SST-001,stopmanual;stopvocal;stopword,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000008,CTL-SST-001,conditionalstopsignal;stopsignal,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000101,CTL-SIM-002,simon,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000102,CTL-FLK-002,flanker,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000105,PER-CAT-001,objectviewing,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000108,EMO-REG-001,Emotionregulation,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000109,SOC-TOM-001,theoryofmindwithmanualresponse,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000109,SOC-MORAL-001,theoryofmindwithmanualresponse,yes,removed,,the released dataset contains only the false-belief task (task-theoryofmindwithmanualresponse); the moral judgement runs are not included,2026-12-06
+ds000110,PER-CUE-001,IncidentalencodingtaskusingPosnercueingparadigmwithobjectvgreeblejudgment,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000113,PER-NAT-001,auditoryperception;coverage;forrestgump;movie;movielocalizer;objectcategories;orientation;retmapccw;retmapclw;retmapcon;retmapexp,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000115,MEM-NBK-002,letter0backtask;letter1backtask;letter2backtask,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000116,PER-ODD-001,auditoryoddballwithbuttonresponsetotargetstimuli;visualoddballwithbuttonresponsetotargetstimuli,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000117,PER-FACE-001,facerecognition;noise,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000149,PER-SCENE-001,picturemanualresponse;picturenback,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000158,PER-VOICE-001,passivelistening,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000164,CTL-STR-002,stroop,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000201,STA-SD-001,PVT;arrows;faces;hands;rest;sleepiness;workingmemorytest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000212,SOC-MORAL-001,dis;fb;tom;tomloc,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000214,SOC-CYB-001,Cyberball,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000217,MEM-NAV-001,localizer;picturetest;routelearning,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds000221,STA-REST-002,rest,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds000228,PER-NAT-001,pixar,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds000249,ERR-AVOID-001,genInstrAv,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001246,PER-NAT-002,imagery;perception,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001499,PER-NAT-002,5000scenes;localizer,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001506,PER-NAT-002,imagery;perception,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001619,CTL-SW-003,vtsreward,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001634,MEM-CD-001,WM,yes,downgraded,related,"number, position and fraction working-memory conditions, not a change-detection display",2026-12-06
+ds001635,MEM-CD-001,WM,yes,downgraded,related,"number, position, rotation and addition working-memory conditions, not a change-detection display",2026-12-06
+ds001734,CTL-MIXG-001,MGT,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001771,PER-VOICE-001,identification;localizer;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001787,STA-MED-001,meditation,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001810,PER-AB-001,attentionalblink,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001882,CTL-DD-001,SIC,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds001907,CTL-ANT-001,ANT;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002001,PER-BR-002,noise;rivalry,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds002034,PER-CVA-002,offline;offlinecatch;onlinereal;onlinesham,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002094,STM-TEP-001,rest;tmseeg1;tmseeg2,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002158,CTL-CONF-001,main;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002181,STA-REST-001,Baseline,yes,downgraded,related,"participants watched screen savers with target events, not a plain resting condition",2026-12-06
+ds002218,PER-OMIT-001,Experiment,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002322,LAN-NAT-001,alice,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002336,STA-NF-001,MIpost;MIpre;eeg;eegNF;eegfmri;eegfmriNF;fmri;fmriNF;motorloc,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002338,STA-NF-001,1dNF;2dNF;MIpost;MIpre,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002345,LAN-NAT-001,21styear;black;bronx;forgot;lucy;merlin;milkyway;notthefallintact;notthefalllongscram;notthefallshortscram;pieman;piemanpni;prettymouth;schema;shapesphysical;shapessocial;sherlock;slumlordreach;tunnel,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002422,IMG-MA-001,arithm;rest,yes,downgraded,related,"verification of already solved sums against a control condition, not self-paced mental calculation",2026-12-06
+ds002522,PER-CRF-001,CRF,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002578,PER-ODD-001,attention,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002680,CTL-GNG-001,gonogo,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002718,PER-FACE-001,FaceRecognition,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002731,MEM-DRM-001,encoding;retrieval,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002739,CTL-CONF-001,main,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002748,STA-REST-001,rest,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds002776,MOT-MSL-001,motorseq,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002778,STA-REST-002,rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002799,STM-DBSEP-001,es;rest,yes,downgraded,related,"DBS with concurrent fMRI (BOLD), no evoked-potential recording",2026-12-06
+ds002814,PER-CAT-001,categorySelectivity,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002837,PER-NAT-001,12yearsaslave;500daysofsummer;backtothefuture;citizenfour;littlemisssunshine;pulpfiction;split;theprestige;theshawshankredemption;theusualsuspects,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds002873,LAN-MUS-001,music,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds002886,CTL-SYLL-001,Syllogisms;Transitive,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002989,CTL-DD-001,DDbid,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds002995,PER-GEP-001,tastemap,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds003017,PER-NAT-001,movie,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003020,LAN-NAT-001,AudioMotorLocalizer;AuditoryLocalizer;CategoryLocalizer1;CategoryLocalizer2;CategoryLocalizer3;MotorLocalizer;adollshouse;adventuresinsayingyes;afatherscover;againstthewind;alternateithicatom;avatar;backsideofthestorm;becomingindian;beneaththemushroomcloud;birthofanation;bluehope;breakingupintheageofgoogle;buck;catfishingstrangerstofindmyself;cautioneating;christmas1940;cocoonoflove;comingofageondeathrow;exorcism;eyespy;firetestforlove;food;forgettingfear;fromboyhoodtofatherhood;gangstersandcookies;goingthelibertyway;goldiethegoldfish;golfclubbing;gpsformylostidentity;hangtime;haveyoumethimyet;howtodraw;ifthishaircouldtalk;inamoment;itsabox;jugglingandjesus;kiksuya;leavingbaghdad;legacy;life;lifeanddeathontheoregontrail;lifereimagined;listo;mayorofthefreaks;metsmagic;mybackseatviewofagreatromance;myfathershands;myfirstdaywiththeyankees;naked;notontheusualtour;odetostepfather;onlyonewaytofindout;penpal;quietfire;reachingoutbetweenthebars;shoppinginchina;singlewomanseekingmanwich;sloth;souls;stagefright;stumblinginthedark;superheroesjustforeachother;sweetaspie;swimmingwithastronauts;thatthingonmyarm;theadvancedbeginner;theclosetthatateeverything;thecurse;thefreedomridersandme;theinterview;thepostmanalwayscalls;theshower;thetiniestbouquet;thetriangleshirtwaistconnection;threemonths;thumbsup;tildeath;treasureisland;undertheinfluence;vixenandtheussr;waitingtogo;whenmothersbullyback;wheretheressmoke;wildwomenanddancingqueens,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003039,MOT-ME-003,neurCorrYoung,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003061,PER-ODD-001,P300,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003076,CTL-SYLL-001,Syllogisms;Transitive,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003145,LAN-VG-001,verbgen,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003171,STA-ANES-001,audio;audioawake;audiodeep;audiolight;audiorecovery;restawake;restdeep;restlight;restrecovery,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003190,PER-ODD-003,cnos;ctos,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003343,STM-VIB-001,fps,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003392,PER-MOTLOC-001,localizer;noise,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003454,CTL-RAVEN-001,rapm,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003458,ERR-BANDIT-001,ThreeArmedBandit,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003466,PER-HAPT-001,motor;rest,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds003470,PER-VS-001,multar,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003474,ERR-PSEL-001,ProbabilisticSelection,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003478,STA-REST-002,Rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003483,CTL-SYLL-001,deduction;induction,yes,downgraded,related,"separate deduction and induction MEG runs; trigger codes only (2, 8, 100), no README or stimulus description, syllogism format and valid/invalid classes not confirmable",2026-12-07
+ds003484,CTL-FORAGE-001,mos,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003565,MEM-SB-001,VerbalWorkingMemory,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003612,MOT-MI-014,execution;imagery,yes,downgraded,related,kinesthetic imagery and execution only; no visual-imagery condition to contrast,2026-12-06
+ds003620,PER-ODD-001,oddball,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003626,IMG-SPI-002,innerspeech,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds003633,PER-NAT-001,movie;noise,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003645,PER-FACE-001,FacePerception;FaceRecognition;noise,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003655,MEM-SB-001,VerbalWorkingMemory,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003688,PER-NAT-001,film;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003690,MOT-RT-001,gonogo;passive;simpleRT,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003703,LAN-HIER-001,listeningToSpeech;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003751,EMO-FILM-001,Emotion;emotion,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003763,PER-HBD-001,heart,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003768,STA-SLP-002,rest;sleep,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds003770,STA-NF-002,emnfb,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003772,ERR-CHGPT-001,changepoint,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003775,STA-REST-002,resteyesc,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds003782,CTL-EFF-001,effortmixedgambles;efforttraining;probabilitymixedgambles,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003787,PER-RET-002,prf,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003800,SSR-ASSR-001,AuditoryGammaEntrainment;Rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003801,LAN-NAT-001,NeuralTrackingToGo,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003805,SSR-AV40-001,MultisensoryGammaEntrainment,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds003816,STA-MED-001,LKMOther;LKMSelf;PostResting;PreResting;VisualizeOther;VisualizeSelf;Visualother;Visualself,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003825,PER-CAT-001,rsvp,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003838,MEM-DS-001,memory;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003858,EMO-MID-001,MID,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds003944,STA-REST-002,Rest,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds003969,STA-MED-001,med1breath;med2;think1;think2,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds003972,MOT-ME-001,bodymotor,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004000,SOC-UG-001,proposer;responder,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004015,PER-AAD-001,AttendedSpeakerParadigmcEEGridAttention,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004021,ERR-ADAPT-001,rest;rotation;washout,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004024,STM-PAS-001,ccPAS;rest;spTMS,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004078,LAN-NAT-001,RDR;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004080,STM-CCEP-001,SPESclin,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004117,MEM-SB-001,WorkingMemory,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004118,STA-DRV-001,Drive,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004120,STA-DRV-001,DriveWithSpeedChange,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004121,STA-MW-001,DriveWithTaskAudio,yes,downgraded,related,simulated driving with an auditory task; no thought probes,2026-12-06
+ds004148,STA-REST-002,eyesclosed;eyesopen;mathematic;memory;music,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004151,CTL-SST-001,stop,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004182,CTL-CURIO-001,magictrickwatching;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004192,PER-NAT-002,6cat;pRF;rest;things,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004196,IMG-SPI-002,inner,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004212,PER-CAT-001,main,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004279,STA-REST-002,sentences,yes,downgraded,related,"sentence perception, preparation and production task with short rest segments",2026-12-06
+ds004295,ERR-PRL-001,task,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004299,ERR-DEVAL-002,extinction;reacquisition;rest;training,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004327,IMG-OLF-001,odor,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004330,PER-CAT-001,main,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004347,PER-SPN-001,jacobsen,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004348,STA-SLP-002,sleep;wake,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004356,SSR-FFR-002,MusicvsSpeech,yes,downgraded,related,"continuous music and speech with deconvolved subcortical responses, not a repeated speech syllable",2026-12-06
+ds004362,MOT-MI-001,motion,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004367,CTL-PDM-001,rdk,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004369,PER-AAD-001,attendedSpeakerParadigm,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004381,STM-SEP-001,sepRate,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004395,MEM-FR-001,VFFR;ltpFR;ltpFR2,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004400,CTL-NUM-001,NumberComparison,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004408,LAN-NAT-001,listening,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004440,PER-RET-001,prf,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004444,MOT-MI-001,smrbmi,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004446,MOT-MI-001,smrbmi,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004447,MOT-MI-001,smrbmi,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004448,MOT-MI-001,smrbmi,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004475,MOT-ME-003,task,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004504,STA-REST-002,eyesclosed,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004532,ERR-PSEL-001,PST,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004541,STA-ANES-001,anesthesia,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004554,LAN-PN-001,picturenaming,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004562,ERR-ADAPT-001,adaptation,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004574,PER-ODD-001,Oddball,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004579,PER-TIMING-001,IntervalTiming,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004580,CTL-SIM-002,Simon,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004584,STA-REST-001,Rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004602,CTL-FLK-002,flanker;gonogo;stroop,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004625,MOT-ME-003,0p25;0p5;0p75;1p0;UnevenTerrain;flat;high;low;med;rest,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004698,PER-RET-001,all;fixedbar;logbar,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004718,LAN-NAT-001,lppHK;rest,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004746,PER-PLAC-001,paingen,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004789,MEM-FR-001,FR1,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004809,MEM-FR-001,catFR1,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004837,PER-MMN-003,attnmod,no,downgraded,related,"pitch and duration deviants in separate oddball runs, not the Optimum-1 multi-feature sequence",2026-12-06
+ds004865,MEM-FR-001,pyFR,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004883,CTL-FLK-002,ffa;ffb;ffc,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004892,EMO-FILM-001,AfterTheRain;BetweenViewing;BetweenViewings;BigBuckBunny;Chatter;Error;FirstBite;LessonLearned;Payload;Rest;Sintel;Spaceman;Superhero;TearsOfSteel;TheSecretNumber;ToClaireFromSonny;ToClairefromSonny;ToclaireFromSonny;YouAgain;mc;scan,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004902,STA-SD-001,eyesclosed;eyesopen;pvt,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds004917,CTL-AMBIG-001,pdm,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds004952,LAN-NAT-001,reading,yes,downgraded,related,"reading of a Chinese novel, not listening",2026-12-06
+ds005028,PER-ODD-003,cb;comb;rc,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005034,STM-TACS-001,memory;rest;thetatACSWorkingMemory,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005048,SSR-ASSR-001,40HzAuditoryEntrainment,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005059,MEM-PA-001,PAL1,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005113,CTL-FLK-002,Flankers,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005114,CTL-CPT-002,DPX,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005185,STA-SLP-002,ASSR;comfort;electrodeTestLab;sleep,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005207,STA-SLP-002,sleep,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005279,LAN-PN-002,PWI,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005280,STA-REST-002,223ByBP,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005292,STA-REST-002,142ByBiosemi,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005296,LAN-N400-001,sentencesemanticandsyntacticviolations,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005296,LAN-P600-001,sentencesemanticandsyntacticviolations,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005305,STA-REST-002,restingstate,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005307,PER-LEP-001,pain,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005340,SSR-FFR-002,peakypitch,yes,downgraded,related,"peaky speech and clicks for the ABR, not a repeated speech syllable",2026-12-06
+ds005346,PER-NAT-001,baba;question;quiz;replay;rest,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005366,MOT-ME-001,3dffe;3dtfe;Mapping3Fingers;Mapping5Fingers;Motor2Class;Motor2ClassKids;Motor3Class;Sensory2Class;juicedffe;mansfield;mp2rage;t1;t13d,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005385,STA-REST-002,EyesClosed;EyesOpen,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005403,LAN-SIS-002,daf,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005411,MEM-FR-001,RepFR1,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005418,STA-RESP-002,gas;restingstate,yes,downgraded,related,"CO2 inhalation challenge, not breath holding",2026-12-06
+ds005420,STA-REST-002,oa;oc,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005429,PER-MMN-003,LearningOddball;LocalGlobal;Optimum1,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005429,PER-LG-001,LearningOddball;LocalGlobal;Optimum1,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005479,EMO-MID-001,MID,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005498,STM-TMSFMRI-001,resting;stim;stim24x60xMinus2;stim30x50x26;stim34x6x62;stim40xMinus18x64;stim46x26x38;stim48xMinus54x46;stim50x10x28;stim6x2x70;stimMinus24x60xMinus2;stimMinus32x42x34;stimMinus38x22x48,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005520,STA-GAME-001,MOBAgame;restingeyeclosed;restingeyeopen,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005540,EMO-FILM-001,emotion,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005555,STA-SLP-002,Sleep,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005574,LAN-NAT-001,podcast,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005598,ERR-ADAPT-001,RLbaseline;RLlearning;leftbaseline;lefttransfer;rest;rightbaseline;rightlearning,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005598,ERR-ADAPT-002,RLbaseline;RLlearning;leftbaseline;lefttransfer;rest;rightbaseline;rightlearning,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005620,STA-DREAM-001,awake;sed;sed2,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005624,MEM-CD-001,CCDT,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds005697,IMG-VIS-001,PerceiveImagine,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005810,PER-NAT-002,ImageNet;noise,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005811,PER-NAT-002,ImageNet,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005866,CTL-FLK-002,FlankerNEAR,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005868,CTL-FLK-002,flankersFAR,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds005917,STA-KET-001,dotprobe;emoeval;nback;rest,yes,downgraded,related,"MRI sessions at baseline and 2-3 and 10-11 days after ketamine or placebo infusion (rest, dot probe, emotional faces, n-back); no scanning during the infusion",2026-12-07
+ds005935,MOT-OBS-001,MirrorNeuron,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds006036,SSR-SSVEP-003,photomark,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds006039,MEM-AI-001,aim;local,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds006040,CTL-CPT-003,CB;CBOFF;CBON;EC;ECOFF;ECON;ECONrun;EO;EOOFF;EOON;GRAD;GRADOFF;GRADON;IMAG;IMAGON;IMGRAD;IMGRADON,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds006095,MOT-ME-003,0p25;0p5;0p75;1p0;Rest;flat;high;low;med,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds006222,SSR-AV40-001,PVT,yes,confirmed,config,task labels and event codes consistent with the configuration,2026-12-06
+ds006233,LAN-PN-001,picture,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds006243,SOC-PAIN-001,empathy,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06
+ds006254,STM-CCEP-001,CCEP,no,confirmed,config,task label and task description consistent with the configuration; no events file (continuous recording or not released),2026-12-06

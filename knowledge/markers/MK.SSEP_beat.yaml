@@ -23,7 +23,34 @@ description:
   en: Steady-state EEG response at the frequency of the perceived beat (and metre) of a rhythm, measured as peaks in the frequency
     spectrum, including at metre frequencies that are imagined rather than acoustically present.
   zh: 节奏中被知觉节拍（及拍律）频率处的稳态脑电响应，以频谱峰值度量；即使拍律频率仅为想象而非声学上存在，也可出现。
-notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at beat and metre frequencies.'
+generators:
+- region: BR.A1
+  evidence: C
+  sources:
+  - citation: Nozaradan S, Mouraux A, Jonas J, Colnat-Coulbois S, Rossion B, Maillard L. Intracerebral evidence of rhythm
+      transform in the human auditory cortex. Brain Struct Funct. 2017;222(5):2389-2404.
+    doi: 10.1007/s00429-016-1348-0
+    year: 2017
+    verified: false
+  note: 'method: intracranial; depth recordings in Heschl''s gyrus and surrounding auditory cortex show the beat-related transformation
+    of the rhythm (single intracranial study)'
+indexes:
+- construct: CN.neural_entrainment
+  evidence: B
+  relation: steady-state peaks at the beat and meter frequencies of a rhythm, enhanced at frequencies corresponding to the
+    perceived meter, which indexes entrainment to the beat
+  sources:
+  - citation: Nozaradan S, Peretz I, Missal M, Mouraux A. Tagging the neuronal entrainment to beat and meter. J Neurosci.
+      2011;31(28):10234-10240.
+    doi: 10.1523/jneurosci.0411-11.2011
+    year: 2011
+    verified: false
+  - citation: Nozaradan S, Peretz I, Mouraux A. Selective neuronal entrainment to the beat and meter embedded in a musical
+      rhythm. J Neurosci. 2012;32(49):17572-17581.
+    doi: 10.1523/jneurosci.3203-12.2012
+    year: 2012
+    verified: false
+notes: 'First-pass skeleton by package A (2026-10-03). No generators/indexes yet. Signature values are textbook-level approximations and await source checking. Scalp read-out window and electrodes (D-088, 2026-12-03): spectral estimate at beat and metre frequencies. [sprint 11, 2026-12-06] 1 generator and 1 index links added; every source DOI checked against its Crossref record (D-091).'
 status: draft
 contributors:
 - curator_a

@@ -56,13 +56,7 @@ datasets:
   note: real-time EEG feedback on alpha power lateralisation
 interop:
   bids_task: covertattention
-notes: 'Lead: R0937 (Jensen & Mazaheri 2010, Front Hum Neurosci 4:186; read in S2A24): "The modulation of the posterior alpha
-  activity with covert attention is so robust even in single trials that it can be used as a control signal for brain-computer
-  interfaces (van Gerven and Jensen, 2009; Bahramisharif et al., 2010)". Both studies to be located (D-032). bci_category:
-  the user generates the attention shift (active) in response to visual stimuli (reactive); for review. New in sprint 2. [curator_e
-  sprint 3, 2026-10-05] candidate origin found by bibliographic search (OpenAlex, 2026-10-05); content unverified. [maintainer
-  sprint 3, 2026-10-07] bibliography confirmed (OpenAlex, 2026-10-05; origin candidate, content unverified). [maintainer sprint
-  3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex.'
+notes: 'Lead: R0937 (Jensen & Mazaheri 2010, Front Hum Neurosci 4:186; read in S2A24): "The modulation of the posterior alpha activity with covert attention is so robust even in single trials that it can be used as a control signal for brain-computer interfaces (van Gerven and Jensen, 2009; Bahramisharif et al., 2010)". Both studies to be located (D-032). bci_category: the user generates the attention shift (active) in response to visual stimuli (reactive); for review. New in sprint 2. [curator_e sprint 3, 2026-10-05] candidate origin found by bibliographic search (OpenAlex, 2026-10-05); content unverified. [maintainer sprint 3, 2026-10-07] bibliography confirmed (OpenAlex, 2026-10-05; origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content disputed (2026-12-06): Bahramisharif A, van Gerven MAJ, Heskes T, Jensen O. Covert attention allows for continuous control of brain-computer interfaces. Eur J Neurosci. 2010'
 status: draft
 contributors:
 - curator_a
