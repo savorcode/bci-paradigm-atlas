@@ -48,8 +48,9 @@ interop:
   bids_task: cursor
 notes: >-
   Leads: R0945 (first_source, title + PMID, earliest lead seen; not the origin of intracortical cursor control - memory lead
-  Hochberg et al. 2006, unverified), R0949 (home use), R1038 (review). Configuration details from the class description; check
-  against R0945. bibliography corrected (OpenAlex, 2026-10-05)
+  Hochberg et al. 2006, unverified), R0949 (home use), R1038 (review). Configuration details from the class description;
+  check against R0945. bibliography corrected (OpenAlex, 2026-10-05) content disputed (2026-12-08): Kim SP et al. 2011 IEEE
+  TNSRE 19(2):193-203 and Simeral JD et al. 2011 J Neural Eng 8:025027 (point-and-click intracortical cursor control)
 status: draft
 contributors:
 - curator_b

@@ -33,10 +33,11 @@ description:
 trial_structure:
   design: stimulus_response
 protocol:
-  n_classes: 2
+  n_classes: 3
   classes:
   - imagined song pitch comparison
   - perceived song pitch comparison
+  - visual control (word length judgement)
   cue: visually presented words from a familiar song
   paradigm_timing: block
   feedback: none
@@ -50,7 +51,7 @@ first_source:
     and perception. Journal of Cognitive Neuroscience. 1996;8(1):29-46.
   doi: 10.1162/jocn.1996.8.1.29
   year: 1996
-  verified: false
+  verified: true
 interop:
   bids_task: auditoryimagery
 notes: >-
@@ -58,7 +59,7 @@ notes: >-
   DOI in lead. R0133 is behavioural. Memory leads (unverified): OpenMIIR EEG music-imagery dataset. Sprint 2 (D-057): task
   description narrowed to the pitch-comparison configuration from the file text; check against R0131. The musical-imagery
   variant (D-006, tune continuation) moved to IMG-AUD-002. Intracranial high-gamma evidence remains a class-level marker.
-  bibliography corrected (Crossref, 2026-10-05)
+  bibliography corrected (Crossref, 2026-10-05) content verified (author, 2026-12-08)
 status: draft
 contributors:
 - curator_b

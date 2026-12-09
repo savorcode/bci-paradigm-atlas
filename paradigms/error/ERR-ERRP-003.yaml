@@ -41,13 +41,13 @@ first_source:
     Intelligence and Neuroscience. 2010;2010:307254.
   doi: 10.1155/2010/307254
   year: 2010
-  verified: false
+  verified: true
 datasets:
 - name: 'BCI Challenge @ NER 2015 (Kaggle): error potential detection in an online P300 speller'
   url: https://neuro.embs.org/2015/bci-challenge/
 interop:
   bids_task: errpspeller
-notes: 'Leads used: BCI Challenge @ NER 2015 page (online P300 speller, error potential detection with cross-subject generalisation; the page states 25 healthy subjects - number not entered pending the dataset paper). first_source TBD (D-032); candidate origins from memory (Perrin et al.; Dal Seno et al.; Spüler et al.) not seen. Hybrid-type configuration: the ErrP rides on a reactive P300 BCI (PER-ODD, package A); D-022 ''Hybrid:'' convention does not apply because the ErrP is the target signal. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-ERRP; numbering criterion 2 relative to ERR-ERRP-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1311 (literature.csv). bibliography corrected (OpenAlex, 2026-12-03): TBD resolved, earliest seen (first report of ErrP detection after P300-speller feedback; the earlier BCI Challenge dataset has no paper of its own).'
+notes: 'Leads used: BCI Challenge @ NER 2015 page (online P300 speller, error potential detection with cross-subject generalisation; the page states 25 healthy subjects - number not entered pending the dataset paper). first_source TBD (D-032); candidate origins from memory (Perrin et al.; Dal Seno et al.; Spüler et al.) not seen. Hybrid-type configuration: the ErrP rides on a reactive P300 BCI (PER-ODD, package A); D-022 ''Hybrid:'' convention does not apply because the ErrP is the target signal. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class ERR-ERRP; numbering criterion 2 relative to ERR-ERRP-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1311 (literature.csv). bibliography corrected (OpenAlex, 2026-12-03): TBD resolved, earliest seen (first report of ErrP detection after P300-speller feedback; the earlier BCI Challenge dataset has no paper of its own). content verified (PMC, 2026-12-08)'
 status: draft
 contributors:
 - curator_c

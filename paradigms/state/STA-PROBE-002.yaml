@@ -60,7 +60,7 @@ first_source:
     paradigm. Biological Psychology. 2008;77(3):277-283.
   doi: 10.1016/j.biopsycho.2007.10.014
   year: 2008
-  verified: false
+  verified: true
 variants:
 - name: Single ignored probes during the Multi-Attribute Task Battery (MATB-II), single-trial workload classification
   source:
@@ -74,12 +74,7 @@ variants:
     count differ, but probe coding and block structure are the same.
 interop:
   bids_task: irrelevantprobe
-notes: '[curator_e sprint 7, 2026-10-17] Second concrete paradigm of STA-PROBE. Protocol read from the open-access full
-  text of Allison & Polich 2008: 14 experienced male players, Rainbow Six Rogue Spear Black Thorn, counterbalanced difficulty
-  within ignore and count blocks; the largest ERP differences were between viewing and playing, smaller ones between difficulty
-  levels; the authors recommend the ignore condition for workload monitoring. Single-stimulus ERPs as an alternative to
-  the oddball were introduced by Mertens & Polich 1997 (cited there; not retrieved). Roy et al. 2016 is the passive-BCI
-  use (variant). The same study is also a key reference for STA-GAME. bibliography confirmed (Crossref, 2026-10-17)'
+notes: '[curator_e sprint 7, 2026-10-17] Second concrete paradigm of STA-PROBE. Protocol read from the open-access full text of Allison & Polich 2008: 14 experienced male players, Rainbow Six Rogue Spear Black Thorn, counterbalanced difficulty within ignore and count blocks; the largest ERP differences were between viewing and playing, smaller ones between difficulty levels; the authors recommend the ignore condition for workload monitoring. Single-stimulus ERPs as an alternative to the oddball were introduced by Mertens & Polich 1997 (cited there; not retrieved). Roy et al. 2016 is the passive-BCI use (variant). The same study is also a key reference for STA-GAME. bibliography confirmed (Crossref, 2026-10-17) content verified (PMC, 2026-12-08)'
 status: draft
 contributors:
 - curator_e

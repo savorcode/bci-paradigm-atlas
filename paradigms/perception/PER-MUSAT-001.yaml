@@ -68,7 +68,7 @@ first_source:
     using single-trial EEG classification. Journal of Neural Engineering. 2014;11(2):026009.
   doi: 10.1088/1741-2560/11/2/026009
   year: 2014
-  verified: false
+  verified: true
 variants:
 - name: Solo blocks (only the cued instrument plays)
   source:
@@ -86,10 +86,10 @@ notes: >-
   (attention to concurrent speech streams, decoded from envelope tracking); PER-ODD is a single stream and PER-STREAM
   measures segregation, not selective attention to an instrument. Protocol details (two music styles, 40 s clips, 3-7
   deviants per instrument, visual cue with preview, counting task, 210 clips, 11 participants, mean offline accuracy 91%)
-  were taken from the authors' accepted manuscript in the Aalborg University repository and the Cardiff ORCA abstract.
-  No public dataset of this study was found (no data statement in the manuscript); the related public set MAD-EEG uses a
-  different configuration (PER-MUSAT-002). MK.P3b is the main marker; the early auditory components reported in the
-  abstract are not separately indexed. bibliography confirmed (Crossref, 2026-10-17).
+  were taken from the authors' accepted manuscript in the Aalborg University repository and the Cardiff ORCA abstract. No
+  public dataset of this study was found (no data statement in the manuscript); the related public set MAD-EEG uses a
+  different configuration (PER-MUSAT-002). MK.P3b is the main marker; the early auditory components reported in the abstract
+  are not separately indexed. bibliography confirmed (Crossref, 2026-10-17). content verified (author, 2026-12-08)
 status: draft
 contributors:
 - curator_a

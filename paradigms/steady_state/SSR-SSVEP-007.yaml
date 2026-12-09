@@ -58,10 +58,7 @@ datasets:
   subjects: 12
 interop:
   bids_task: ssvep
-notes: 'Lead: MOABB dataset page Kalunga2016 (S2A06 [=R1268]): 4 classes (13, 17, 21 Hz, rest), 5 s trials, 3 s pause, 32
-  trials per session, auditory instructions, synchronous. Whether the rest class makes this a separate configuration or a
-  condition-level parameter is for the meeting (criterion 1 applied literally). New in sprint 2. [curator_e sprint 3, 2026-10-05]
-  bibliography corrected (OpenAlex, 2026-10-05).'
+notes: 'Lead: MOABB dataset page Kalunga2016 (S2A06 [=R1268]): 4 classes (13, 17, 21 Hz, rest), 5 s trials, 3 s pause, 32 trials per session, auditory instructions, synchronous. Whether the rest class makes this a separate configuration or a condition-level parameter is for the meeting (criterion 1 applied literally). New in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). content disputed (2026-12-08): the first source does not describe the configuration in protocol'
 status: draft
 contributors:
 - curator_a

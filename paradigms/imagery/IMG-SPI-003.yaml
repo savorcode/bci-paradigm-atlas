@@ -38,7 +38,7 @@ protocol:
   - pot
   - knew
   - gnaw
-  cue: visual prompt
+  cue: text prompt on the screen played aloud, followed by 2 s preparation
   paradigm_timing: synchronous
   feedback: none
   distinguishing: >-
@@ -50,7 +50,7 @@ first_source:
     on Acoustics, Speech and Signal Processing (ICASSP). 2015:992-996.
   doi: 10.1109/ICASSP.2015.7178118
   year: 2015
-  verified: false
+  verified: true
 datasets:
 - name: Nguyen2017_S (MOABB)
   url: https://doi.org/10.1088/1741-2552/aa8235
@@ -77,11 +77,11 @@ datasets:
 interop:
   bids_task: innerspeech
 notes: >-
-  Lead: WF-B2-23 [=R1303] (Varshney & Khan 2022, doi 10.3389/frsip.2022.760643: Zhao & Rudzicz 2015 'seven syllables/phonemes
-  (iy, uw, piy, tiy, diy, /m/, /n/) plus four phonologically similar words (pat, pot, knew, gnaw); 62-channel EEG from 12
-  subjects'). Secondary citation; cue type and trial structure must be checked in the original. Varshney & Khan's own six-word
-  set is a further candidate (not filed: one study). [maintainer, sprint 2] Lead registered as R1304 (literature.csv). bibliography
-  corrected (OpenAlex, 2026-10-05)
+  Lead: WF-B2-23 [=R1303] (Varshney & Khan 2022, doi 10.3389/frsip.2022.760643: Zhao & Rudzicz 2015 'seven
+  syllables/phonemes (iy, uw, piy, tiy, diy, /m/, /n/) plus four phonologically similar words (pat, pot, knew, gnaw);
+  62-channel EEG from 12 subjects'). Secondary citation; cue type and trial structure must be checked in the original.
+  Varshney & Khan's own six-word set is a further candidate (not filed: one study). [maintainer, sprint 2] Lead registered
+  as R1304 (literature.csv). bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-08)
 status: draft
 contributors:
 - curator_b

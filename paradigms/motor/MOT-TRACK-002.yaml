@@ -46,8 +46,9 @@ interop:
   bids_task: tracking
 notes: >-
   Lead: R1016 (title + PMID). Whether the displayed cursor was fully decoded or mixed with real movement must be checked.
-  BNCI2025_002 (MOABB; snakerun/freerun/eyerun, 3 sessions) may contain online sessions (check). bibliography corrected (OpenAlex,
-  2026-10-05)
+  BNCI2025_002 (MOABB; snakerun/freerun/eyerun, 3 sessions) may contain online sessions (check). bibliography corrected
+  (OpenAlex, 2026-10-05) content disputed (2026-12-08): Mondini V, Kobler RJ, Sburlea AI, et al. Continuous low-frequency
+  EEG decoding of arm movement for closed-loop, natural control of a robotic arm (J Neural Eng 2
 status: draft
 contributors:
 - curator_b

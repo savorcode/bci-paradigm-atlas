@@ -42,14 +42,14 @@ protocol:
   cue: four targets flickering with burst code sequences
   stimulus_coding: burst codes
   paradigm_timing: synchronous
-  feedback: discrete
+  feedback: none
   distinguishing: 'Criterion 2 (coding scheme): sparse burst codes replace the m-sequence circular shifts of -001 and the Gold codes of -002. Amplitude depth (100%/40%) is a parameter.'
 first_source:
   citation: 'Cabrera Castillos K, Ladouce S, Darmet L, Dehais F. Burst c-VEP based BCI: optimizing stimulus design for enhanced
     classification with minimal calibration data and improved user experience. NeuroImage. 2023;284:120446.'
   doi: 10.1016/j.neuroimage.2023.120446
   year: 2023
-  verified: false
+  verified: true
 variants:
 - name: Reduced amplitude depth (40 %)
   source:
@@ -70,9 +70,7 @@ datasets:
   identifier: CastillosBurstVEP40
 interop:
   bids_task: cvep
-notes: 'Lead: MOABB dataset page CastillosBurstVEP100 (S2A26 [=R1278]): burst codes vs m-sequences at 100 % and 40 % amplitude
-  depth, 4 targets, 0.5 s cue, 2.2 s stimulation, 0.7 s ITI, 12 subjects. Feedback mode not stated on the page (discrete assumed
-  for a BCI; to be checked). New in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05).'
+notes: 'Lead: MOABB dataset page CastillosBurstVEP100 (S2A26 [=R1278]): burst codes vs m-sequences at 100 % and 40 % amplitude depth, 4 targets, 0.5 s cue, 2.2 s stimulation, 0.7 s ITI, 12 subjects. Feedback mode not stated on the page (discrete assumed for a BCI; to be checked). New in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05). content verified (publisher, 2026-12-08)'
 status: draft
 contributors:
 - curator_a

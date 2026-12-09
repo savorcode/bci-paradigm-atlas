@@ -17,3 +17,6 @@ IMG-SAO-002,protocol.feedback,discrete,Yao et al. 2017 calibration and evaluatio
 IMG-SPI-003,protocol.cue,"text prompt on the screen played aloud, followed by 2 s preparation",Zhao and Rudzicz 2015 experimental protocol
 MOT-ME-002,protocol.cue,"visual cue naming the finger (2 s), then 2 s rest",Methods: data recording
 STA-DRV-001,protocol.classes,continuous driving error (deviation from the lane centre after random drifts),Lin et al. 2005 D. Drowsiness Measurement
+IMG-AUD-001,protocol.n_classes,3,follows the corrected classes
+MOT-ME-003,protocol.n_classes,3,follows the corrected classes
+STA-DRV-001,protocol.n_classes,1,follows the corrected classes (continuous index)

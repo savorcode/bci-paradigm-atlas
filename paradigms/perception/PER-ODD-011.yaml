@@ -43,7 +43,8 @@ first_source:
   year: 2009
   verified: false
 notes: >-
-  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03). content disputed (2026-12-08): the first
+  source does not describe the configuration in protocol
 status: draft
 contributors:
 - maintainer

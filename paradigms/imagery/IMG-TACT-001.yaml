@@ -31,7 +31,7 @@ protocol:
   n_classes: 2
   classes:
   - tactile imagery
-  - rest
+  - reference state (mental counting of visual objects)
   cue: visual cue after prior experience of the real vibration
   paradigm_timing: synchronous
   feedback: none
@@ -48,8 +48,10 @@ first_source:
 interop:
   bids_task: tactileimagery
 notes: >-
-  Search sources (curation/work/pkg_B/search_log.md): N05 https://www.eneuro.org/content/10/6/ENEURO.0455-22.2023. New candidate
-  (pkg B). Differs from IMG-SAO-001, where attention is directed to real stimulation. bibliography confirmed (Crossref, 2026-10-05)
+  Search sources (curation/work/pkg_B/search_log.md): N05 https://www.eneuro.org/content/10/6/ENEURO.0455-22.2023. New
+  candidate (pkg B). Differs from IMG-SAO-001, where attention is directed to real stimulation. bibliography confirmed
+  (Crossref, 2026-10-05) content disputed (2026-12-08): Yao L et al. 2018 IEEE TNSRE (multi-class BCI based on somatosensory
+  imagery, EEG)
 status: draft
 contributors:
 - curator_b

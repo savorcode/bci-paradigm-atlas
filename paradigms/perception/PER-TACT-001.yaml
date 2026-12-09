@@ -40,7 +40,7 @@ first_source:
     potentials during forced-paced cognitive tasks in man. J Physiol. 1977;271(3):761-782.
   doi: 10.1113/jphysiol.1977.sp012025
   year: 1977
-  verified: false
+  verified: true
 datasets:
 - name: Somatosensory phase-encoded bilateral full-body light touch stimulation (OpenNeuro ds003089)
   url: https://openneuro.org/datasets/ds003089
@@ -93,14 +93,7 @@ datasets:
   note: visual touch perception EEG
 interop:
   bids_task: tactileattention
-notes: 'Leads used: search SA31/SA35. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv).
-  D-012: scope limited to transient somatosensory ERPs; tactile P300 BCI is a variant of PER-ODD-001 and steady-state tactile
-  attention a variant of SSR-SSSEP-001. The candidate had no leads; one study was found in this sprint (SA31/SA35) but no
-  origin paper. [curator_a sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete
-  paradigm identified for this class in sprint 2. [curator_e sprint 3, 2026-10-05] candidate origin found by bibliographic
-  search (Crossref, 2026-10-05); content unverified. [maintainer sprint 3, 2026-10-07] bibliography confirmed (Crossref, 2026-10-05;
-  origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed
-  via Crossref.'
+notes: 'Leads used: search SA31/SA35. first_source: no origin source identified in this pass (blocker, see curation/work/pkg_A/status.csv). D-012: scope limited to transient somatosensory ERPs; tactile P300 BCI is a variant of PER-ODD-001 and steady-state tactile attention a variant of SSR-SSSEP-001. The candidate had no leads; one study was found in this sprint (SA31/SA35) but no origin paper. [curator_a sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete paradigm identified for this class in sprint 2. [curator_e sprint 3, 2026-10-05] candidate origin found by bibliographic search (Crossref, 2026-10-05); content unverified. [maintainer sprint 3, 2026-10-07] bibliography confirmed (Crossref, 2026-10-05; origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via Crossref. content verified (PMC, 2026-12-08)'
 status: draft
 contributors:
 - curator_a

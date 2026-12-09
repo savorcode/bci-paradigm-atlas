@@ -57,11 +57,7 @@ datasets:
   note: right hand vs feet cue-based MI without feedback, plus a rest class
 interop:
   bids_task: motorimagery
-notes: 'Lead: WF-B2-01 (MOABB dataset summary: BNCI2003_004, 5 subjects, 118 channels, 2 classes right_hand/feet, visual cue).
-  Commonly identified as BCI Competition III dataset IVa (memory, unverified). [curator_a, sprint 3] Former first_source:
-  "TBD: origin of the right-hand vs feet cue-based configuration not identified; public dataset BNCI2003_004 (MOABB) seen,
-  publication not displayed". candidate origin found by bibliographic search; content unverified. bibliography corrected (OpenAlex,
-  2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex.'
+notes: 'Lead: WF-B2-01 (MOABB dataset summary: BNCI2003_004, 5 subjects, 118 channels, 2 classes right_hand/feet, visual cue). Commonly identified as BCI Competition III dataset IVa (memory, unverified). [curator_a, sprint 3] Former first_source: "TBD: origin of the right-hand vs feet cue-based configuration not identified; public dataset BNCI2003_004 (MOABB) seen, publication not displayed". candidate origin found by bibliographic search; content unverified. bibliography corrected (OpenAlex, 2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content disputed (2026-12-08): the first source does not describe the configuration in protocol'
 status: draft
 contributors:
 - curator_b

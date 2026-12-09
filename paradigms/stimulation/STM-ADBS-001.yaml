@@ -49,9 +49,11 @@ first_source:
 interop:
   bids_task: adbs
 notes: >-
-  Search sources (curation/work/pkg_B/search_log.md): N10 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4217393/. New candidate
-  (pkg B). D-027: DBS lead LFP recorded as 'other'. Lead N10 is title+URL only; memory lead Little et al. 2013 Ann Neurol
-  not confirmed. Requests new marker MK.subthalamic_beta. bibliography corrected (OpenAlex, 2026-10-05)
+  Search sources (curation/work/pkg_B/search_log.md): N10 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4217393/. New
+  candidate (pkg B). D-027: DBS lead LFP recorded as 'other'. Lead N10 is title+URL only; memory lead Little et al. 2013 Ann
+  Neurol not confirmed. Requests new marker MK.subthalamic_beta. bibliography corrected (OpenAlex, 2026-10-05) content
+  disputed (2026-12-08): Little S, Pogosyan A, Neal S, et al. Adaptive deep brain stimulation in advanced Parkinson disease.
+  Ann Neurol. 2013
 status: draft
 contributors:
 - curator_b

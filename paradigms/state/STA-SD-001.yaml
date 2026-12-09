@@ -52,7 +52,7 @@ protocol:
   classes:
   - rested
   - sleep-deprived
-  cue: none (state manipulation); repeated resting EEG and vigilance tests
+  cue: none (state manipulation); physiological and psychological tests repeated every 6 h during about 90 h without sleep
   stimulus_coding: hours of continuous wakefulness
   paradigm_timing: block
   feedback: none
@@ -62,7 +62,7 @@ first_source:
     of loss of sleep. Psychological Review. 1896;3(5):469-483.'
   doi: 10.1037/h0075739
   year: 1896
-  verified: false
+  verified: true
 variants:
 - name: Sleep deprivation with spectral analysis of recovery sleep EEG
   source:
@@ -100,7 +100,7 @@ datasets:
   note: 'Stockholm Sleepy Brain Study: sleep deprivation vs normal sleep'
 interop:
   bids_task: rest
-notes: 'Sources: Patrick & Gilbert 1896 (first_source; commonly cited as the first experimental study of sleep loss; content not checked, no abstract in the Crossref or OpenAlex records); Borbély et al. 1981 (recovery-sleep EEG; basis of MK.slow_wave); Cajochen et al. 1995 (waking EEG theta/alpha increase; basis of MK.theta_drowsiness; abstract via the OpenAlex API). Bibliographic data from the Crossref API, except Cajochen 1995 (OpenAlex). Dataset: Xiang et al. 2024 (Crossref API record; eyes-open resting EEG in a sleep-deprivation session and a normal-sleep session, with PVT, PANAS and Stanford Sleepiness Scale); the OpenNeuro accession is taken from the article''s data citation, 71 subjects confirmed by the EEGDash listing of ds004902. The number of hours awake in that dataset was not available from the records. The same dataset is listed without URL under STA-REST-001; the maintainer may keep it there as well. Partial sleep restriction (several nights of shortened sleep) changes the condition set and would be a separate serial number (criterion 1); no source retrieved yet. Related: STA-PVT (vigilance test used as the outcome measure), STA-SLP (sleep staging), STA-DRV. [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03).'
+notes: 'Sources: Patrick & Gilbert 1896 (first_source; commonly cited as the first experimental study of sleep loss; content not checked, no abstract in the Crossref or OpenAlex records); Borbély et al. 1981 (recovery-sleep EEG; basis of MK.slow_wave); Cajochen et al. 1995 (waking EEG theta/alpha increase; basis of MK.theta_drowsiness; abstract via the OpenAlex API). Bibliographic data from the Crossref API, except Cajochen 1995 (OpenAlex). Dataset: Xiang et al. 2024 (Crossref API record; eyes-open resting EEG in a sleep-deprivation session and a normal-sleep session, with PVT, PANAS and Stanford Sleepiness Scale); the OpenNeuro accession is taken from the article''s data citation, 71 subjects confirmed by the EEGDash listing of ds004902. The number of hours awake in that dataset was not available from the records. The same dataset is listed without URL under STA-REST-001; the maintainer may keep it there as well. Partial sleep restriction (several nights of shortened sleep) changes the condition set and would be a separate serial number (criterion 1); no source retrieved yet. Related: STA-PVT (vigilance test used as the outcome measure), STA-SLP (sleep staging), STA-DRV. [curator_e sprint 6, 2026-10-16] bibliography confirmed (OpenAlex, 2026-12-03). content verified (archive, 2026-12-08)'
 status: draft
 contributors:
 - curator_e

@@ -32,7 +32,7 @@ protocol:
   - attend right hand
   cue: visual cue (no tactile stimulus)
   paradigm_timing: synchronous
-  feedback: none
+  feedback: discrete
   distinguishing: 'Criterion 2 vs IMG-SAO-001: attention is oriented to a body part without any vibrotactile stimulus.'
 first_source:
   citation: >-
@@ -41,13 +41,13 @@ first_source:
   doi: 10.1109/tnsre.2016.2572226
   pmid: '27244745'
   year: 2017
-  verified: false
+  verified: true
 interop:
   bids_task: sao
 notes: >-
   Lead: S06 from sprint 1 (https://read.qxmd.com/read/27244745/a-bci-system-based-on-somatosensory-attentional-orientation;
-  PMID taken from the URL). Body sites and feedback mode to be checked. [maintainer, sprint 2] Lead registered as R1305 (literature.csv).
-  bibliography corrected (OpenAlex, 2026-10-05)
+  PMID taken from the URL). Body sites and feedback mode to be checked. [maintainer, sprint 2] Lead registered as R1305
+  (literature.csv). bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-08)
 status: draft
 contributors:
 - curator_b

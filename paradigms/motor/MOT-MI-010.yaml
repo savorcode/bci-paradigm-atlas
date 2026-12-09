@@ -62,8 +62,9 @@ datasets:
 interop:
   bids_task: motorimagery
 notes: >-
-  Lead: WF-B2-04 [=R1291] (MOABB PhysionetMI page, verbatim task text; reference BCI2000 paper). The BCI2000 system paper
-  is the dataset reference, not necessarily the protocol origin. bibliography confirmed (Crossref, 2026-10-05)
+  Lead: WF-B2-04 [=R1291] (MOABB PhysionetMI page, verbatim task text; reference BCI2000 paper). The BCI2000 system paper is
+  the dataset reference, not necessarily the protocol origin. bibliography confirmed (Crossref, 2026-10-05) content disputed
+  (2026-12-08): the first source does not describe the configuration in protocol
 status: draft
 contributors:
 - curator_b

@@ -53,9 +53,11 @@ datasets:
 interop:
   bids_task: motorimagery
 notes: >-
-  Leads: WF-B2-07 [=R1289] (MOABB BNCI2015_001 page: 12 naive subjects, right hand vs feet, visual cursor feedback, reference
-  Faller et al. 2012) and WF-B2-01 (summary: BNCI2014_002, 14 subjects, right_hand/feet, bar graph feedback). First source
-  is the earliest of the two seen; origin of the configuration not established. bibliography confirmed (Crossref, 2026-10-05)
+  Leads: WF-B2-07 [=R1289] (MOABB BNCI2015_001 page: 12 naive subjects, right hand vs feet, visual cursor feedback,
+  reference Faller et al. 2012) and WF-B2-01 (summary: BNCI2014_002, 14 subjects, right_hand/feet, bar graph feedback).
+  First source is the earliest of the two seen; origin of the configuration not established. bibliography confirmed
+  (Crossref, 2026-10-05) content disputed (2026-12-08): the paper builds on the synchronous two-class Graz training paradigm
+  with bar feedback (its ref. 21)
 status: draft
 contributors:
 - curator_b

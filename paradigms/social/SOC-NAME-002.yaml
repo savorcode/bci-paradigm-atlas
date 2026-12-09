@@ -42,11 +42,7 @@ first_source:
   doi: 10.1080/13554790902724904
   year: 2009
   verified: false
-notes: 'Source: sprint-2 S2-12 [=R1341] (https://orbi.uliege.be/handle/2268/32997). An earlier group study by the same team
-  (searched as ''Voluntary brain processing in disorders of consciousness'', Neurology 2008) was not confirmed by any fetched
-  page; first_source is the earliest seen. Lead refs: R1185, R1264. New concrete paradigm (curator_e, sprint 2, 2026-10-03,
-  D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex, 2026-10-05): volume,
-  issue, pages added.'
+notes: 'Source: sprint-2 S2-12 [=R1341] (https://orbi.uliege.be/handle/2268/32997). An earlier group study by the same team (searched as ''Voluntary brain processing in disorders of consciousness'', Neurology 2008) was not confirmed by any fetched page; first_source is the earliest seen. Lead refs: R1185, R1264. New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex, 2026-10-05): volume, issue, pages added. content disputed (2026-12-08): Schnakers C, Perrin F, Schabus M, et al. Voluntary brain processing in disorders of consciousness. Neurology. 2008'
 status: draft
 contributors:
 - curator_e

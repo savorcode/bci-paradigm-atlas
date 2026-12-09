@@ -27,10 +27,9 @@ description:
 trial_structure:
   design: stimulus_response
 protocol:
-  n_classes: 2
+  n_classes: 1
   classes:
-  - alert (short response time)
-  - drowsy (long response time)
+  - continuous driving error (deviation from the lane centre after random drifts)
   cue: random lane-departure events in a driving simulator, corrected by steering
   paradigm_timing: synchronous
   feedback: none
@@ -42,7 +41,7 @@ first_source:
     independent component analysis. IEEE Transactions on Circuits and Systems I: Regular Papers 52(12):2726-2738. 2005.'
   doi: 10.1109/TCSI.2005.857555
   year: 2005
-  verified: false
+  verified: true
 datasets:
 - name: Multi-channel EEG recordings during a sustained-attention driving task (figshare)
 - name: BCIT Calibration Driving (OpenNeuro ds004118)
@@ -107,10 +106,7 @@ datasets:
   note: driving risk cognition in automated driving
 interop:
   bids_task: driving
-notes: 'Lead refs (curation/literature.csv): R0854 [method], R0907 [review]. Sources found by curator_e (curation/work/pkg_E/search_log.md):
-  S23 = https://opus.lib.uts.edu.au/handle/10453/123837. Existing leads R0854, R0907 are a method paper and a review. First-pass
-  skeleton (curator_e, 2026-10-03); all sources unverified. Sprint 2 (curator_e, 2026-10-03): protocol block added per D-057;
-  see curation/work/pkg_E/sprint2/split_log.csv. Sprint 3 (curator_d, 2026-10-05): bibliography confirmed (OpenAlex, 2026-10-05).'
+notes: 'Lead refs (curation/literature.csv): R0854 [method], R0907 [review]. Sources found by curator_e (curation/work/pkg_E/search_log.md): S23 = https://opus.lib.uts.edu.au/handle/10453/123837. Existing leads R0854, R0907 are a method paper and a review. First-pass skeleton (curator_e, 2026-10-03); all sources unverified. Sprint 2 (curator_e, 2026-10-03): protocol block added per D-057; see curation/work/pkg_E/sprint2/split_log.csv. Sprint 3 (curator_d, 2026-10-05): bibliography confirmed (OpenAlex, 2026-10-05). content verified (library, 2026-12-08)'
 status: draft
 contributors:
 - curator_e

@@ -25,11 +25,12 @@ description:
 trial_structure:
   design: continuous_recording
 protocol:
-  n_classes: 2
+  n_classes: 3
   classes:
-  - walking
   - standing
-  cue: instruction to start and stop walking
+  - walking (0.8 and 1.25 m/s)
+  - running (1.9 m/s)
+  cue: gait condition set per block on a treadmill (a visual oddball runs throughout)
   paradigm_timing: continuous
   feedback: none
   distinguishing: 'Criteria 1 and 3 vs MOT-ME-001: whole-body gait vs standing, recorded continuously rather than as cued
@@ -39,7 +40,7 @@ first_source:
     and running. Journal of Neurophysiology. 2010;103(6):3526-3534.
   doi: 10.1152/jn.00105.2010
   year: 2010
-  verified: false
+  verified: true
 datasets:
 - name: Audiocue walking study (OpenNeuro ds001971)
   url: https://openneuro.org/datasets/ds001971
@@ -113,12 +114,7 @@ datasets:
   note: 'Mind in Motion: walking over uneven terrain (older adults)'
 interop:
   bids_task: walking
-notes: 'Lead: R0955 (topical overview of lower-limb BCI tasks). Converted from the MOT-ME-001 variant ''Overground / treadmill
-  walking'' (D-014; MOT-GAIT-001 stays void). Class set and timing follow the variant description; the overview has not been
-  read for specific protocols. [curator_a, sprint 3] Former first_source: "TBD: origin of the EEG walking protocol not identified;
-  only the topical overview R0955 is available". candidate origin found by bibliographic search; content unverified. bibliography
-  corrected (OpenAlex, 2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via
-  OpenAlex.'
+notes: 'Lead: R0955 (topical overview of lower-limb BCI tasks). Converted from the MOT-ME-001 variant ''Overground / treadmill walking'' (D-014; MOT-GAIT-001 stays void). Class set and timing follow the variant description; the overview has not been read for specific protocols. [curator_a, sprint 3] Former first_source: "TBD: origin of the EEG walking protocol not identified; only the topical overview R0955 is available". candidate origin found by bibliographic search; content unverified. bibliography corrected (OpenAlex, 2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (PMC, 2026-12-08)'
 status: draft
 contributors:
 - curator_b

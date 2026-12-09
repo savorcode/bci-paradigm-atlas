@@ -55,3 +55,4 @@ SOC-TRUST,SOC-TRUST-001,SOC-TRUST-003,distinct,3,One-shot trust (investment) gam
 SOC-TRUST,SOC-TRUST-002,SOC-TRUST-003,distinct,1;3,simultaneous cooperate/defect choices vs sequential investor/trustee rounds with a fixed partner,maintainer,2026-12-04
 STA-SCP,STA-SCP-001,STA-SCP-002,distinct,1,SCP self-regulation training (binary) vs SCP-driven spelling device (Thought Translation Device): different condition set or stimulus type as stated in the distinguishing fields,maintainer,2026-12-04
 STM-ACUP,STM-ACUP-001,STM-ACUP-002,distinct,2,Electroacupuncture at acupoints (fMRI) vs Manual acupuncture needling (fMRI): different condition set or stimulus type as stated in the distinguishing fields,maintainer,2026-12-04
+MOT-ME,MOT-ME-003,MOT-ME-006,distinct,1,"Treadmill standing, walking and running vs pedalling: different movement set (classes corrected from the first source in sprint 12)",maintainer,2026-12-09

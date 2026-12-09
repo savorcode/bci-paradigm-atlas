@@ -980,3 +980,15 @@
 - **可执行规格回填**：8 个具体范式（PER-MMN-001、CTL-FLK-002、PER-FACE-001、LAN-PRIME-001、CTL-GNG-001、PER-ODD-002、PER-ODD-004、LAN-N400-001）按查证过的出处（ERP CORE、HED 任务页、Kutas & Hillyard 1980 等）写入 `trial_structure.phases / typical_trials / conditions`，出处追加到 notes；未查证到的字段保持缺失。清单与出处见 `curation/work/trial_design/executable_specs.yaml`，由 `scripts/apply_executable_specs.py` 写入。
 - **流程**：逐族标注，草稿在 `curation/work/trial_design/annotations.csv`（note 列写判定理由），由 `scripts/apply_trial_design.py` 写入各具体范式文件；负责人在分支上复核。
 - **影响**：只增加字段，不改动现有内容；范式工厂按该字段选择骨架。
+
+### D-093 第十二冲刺：机构全文核实（第二批，第一部分）（草案，待负责人确认）
+> 状态：草案，待负责人确认；已执行（2026-12-08/09）。工作文件 `curation/work/sprint12/fulltext/`。不改纳入标准、核实规则和标识符。
+- **范围**：第十一冲刺后仍为 blocked 的 117 个首发文献（含第十冲刺 6 条存疑候选）。按取得途径分：PMC 23、负责人 Zotero 中已有的开放版本 14、开放仓库 2、负责人经 CARSI 登录 IEEE Xplore 后逐篇下载 16（`fulltext_access` 依次记 PMC / author / preprint / publisher / archive / library）。出版社网站不做批量自动访问；Science、Springer、Wiley、APS、IOP 在会话中未取得全文，Elsevier 不自动访问，剩余 63 篇由负责人用 Zotero 保存后读取（第二部分）。
+- **结果（54 篇）**：pass 31，fail_disputed 23；54 行追加到 `curation/verification/content_check.csv`，pass 的出处置 `verified: true`（`verified: true` 27 → 58）。按首发文献 Methods 更正 protocol 21 处（17 个条目，`fixes.csv`，做法同 D-091 裁定 1；其中 3 处为 `n_classes` 随类别更正）。
+- **出处就地升级（D-090）**：MOT-MI-008 的第十冲刺候选 Scherer 等 2004（IEEE TBME 51:979）全文确认训练范式为同一提示式三类配置，首发文献由 Zhou 等 2016 换为该文，`literature.csv` +1（R2088），`sources_check.csv` +1。
+- **fail_disputed 分三类**：
+  1. **有更早来源**（17 条）：多为论文自己引用的同组或前人工作（如 STM-ADBS-001 → Little 等 2013 Ann Neurol；MOT-CURSOR-002 → Wolpaw & McFarland 1994；SSR-SSVEP-005 → Jia 等 2011；SOC-NAME-002 → Schnakers 等 2008；EMO-FILM-002 → Koelstra 等 2010），候选均写入 `earlier_candidate`，全文核对后按 D-090 就地换出处。
+  2. **原文没有写明条目的提示或反馈**（2 条）：SSR-SSVEP-007（Kalunga 等 2016 未写提示方式，在线分类用已录数据评估）、PER-ODD-011（区域式拼写器未描述在线反馈）；待找到写明该配置的文献。
+  3. **首发文献与条目配置不符**（4 条，**请负责人裁定**）：MOT-GRASP-003（Schwarz 等 2018 为提示式同步试次、掌握 / 捏 / 侧握三类；该出处是第十冲刺就地升级换上的，原出处 Frontiers 2020 待核是否为自定步调版本）；MOT-TRACK-001（Bradberry 等 2009 为自选目标的中心向外伸手，没有移动目标）；MOT-MI-006（Dornhege 等 2004 没有单独的右手对双脚二分类实验）；MOT-MI-010（BCI2000 系统论文没有双手 / 双脚 / 静息这组类别，该类别出自后来的 EEG Motor Movement/Imagery 数据集）。
+- **兄弟复核**：MOT-ME-003 的类别按原文更正后与 MOT-ME-006 的区分记入 `siblings_reviewed.csv`（动作集合不同）。
+- **校验**：validate 0、lint --strict 0、check_siblings 0 待复核、verification_report 内容核实问题 0（`curation/reports/verification_sprint12.md`）。

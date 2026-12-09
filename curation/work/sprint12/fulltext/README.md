@@ -13,3 +13,7 @@ Part 2 (2026-12-08): 16 sources read from PDFs (14 open copies already in the le
 The remaining sources are read from PDFs saved by the lead (open copies and institutional access); no automated access to publisher sites. Rows are appended to `curation/verification/content_check.csv` and the YAML updated with `sprint11/fulltext/apply_content.py` adapted to this folder once the batch is complete.
 
 Part 3 (2026-12-08): the 16 IEEE first sources, read from PDFs downloaded one at a time through the lead's institutional IEEE Xplore login (`fulltext_access: library`): pass 7, fail_disputed 9, 4 protocol corrections. MOT-TRACK-001 is a configuration mismatch (self-paced centre-out reaching, no moving target); MOT-MI-006 and MOT-MI-010 cite sources that do not run the entry's two-class or three-class set.
+
+Applied (2026-12-09): `apply_content.py` appended the 54 rows to `curation/verification/content_check.csv`, set `verified: true` for the 31 passes and wrote the protocol corrections (`fixes.csv`, including three `n_classes` that follow corrected class lists). MOT-MI-008's first source was replaced in place by its sprint 10 candidate (Scherer et al. 2004, D-090) before the check row was written. Decision D-093 (draft).
+
+Still to read (part 2): 63 sources, plus the earlier-source candidates of EMO-IAPS-001, MOT-MI-002 and MOT-PASS-001 (D-091 ruling 4) and the original source of MOT-GRASP-003 (Frontiers 2020).

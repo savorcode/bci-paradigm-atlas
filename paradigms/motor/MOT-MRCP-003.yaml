@@ -43,7 +43,7 @@ first_source:
     Engineering. 2012;20(4):595-604.
   doi: 10.1109/TNSRE.2012.2194309
   year: 2012
-  verified: false
+  verified: true
 interop:
   bids_task: mrcp
 notes: >-
@@ -53,7 +53,7 @@ notes: >-
   content_check.csv. first_source replaced (2026-12-04): Jochumsen M, Navid MS, Nedergaard RW, Signal N, Rashid MU, Hassan
   A, Haavik H, Taylor D, Niazi IK 2019 (doi 10.3390/brainsci9060127) -> Niazi IK, Mrachacz-Kersting N, Jiang N, Dremstrup K,
   Farina D 2012 (doi 10.1109/TNSRE.2012.2194309); the earlier paper describes the same configuration (D-090 in-place source
-  upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04).
+  upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04). content verified (library, 2026-12-08)
 status: draft
 contributors:
 - curator_b

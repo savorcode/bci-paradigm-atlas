@@ -57,7 +57,8 @@ notes: >-
   disputed (2026-12-03): earlier source candidate found, see content_check.csv. first_source replaced (2026-12-04): Schwarz
   A, Escolano C, Montesano L, Müller-Putz GR 2020 (doi 10.3389/fnins.2020.00849) -> Schwarz A, Ofner P, Pereira J, Sburlea
   AI, Müller-Putz GR 2018 (doi 10.1088/1741-2552/aa8911); the earlier paper describes the same configuration (D-090 in-place
-  source upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04).
+  source upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04). content disputed (2026-12-08):
+  the first source does not describe the configuration in protocol
 status: draft
 contributors:
 - curator_b

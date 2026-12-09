@@ -80,10 +80,12 @@ interop:
   bids_task: tracking
 notes: >-
   Leads: R0852, R0889, R1016, R1082, R1091. Memory lead: R1091 believed Bradberry, Gentili & Contreras-Vidal 2010 J Neurosci
-  (title truncated); R0889 has PMID only. No review lead yet. Sprint 2 (D-057): R0889 (first_source) may describe three-dimensional
-  centre-out reaching rather than pursuit tracking; if so it belongs to MOT-REACH and the origin of this protocol is R1082
-  or earlier (check). Online decoding (R1016) moved to MOT-TRACK-002. BNCI2020_002 contains pursuit (snakerun), free-movement
-  and oculomotor conditions; only the pursuit condition matches this protocol. bibliography corrected (OpenAlex, 2026-10-05)
+  (title truncated); R0889 has PMID only. No review lead yet. Sprint 2 (D-057): R0889 (first_source) may describe
+  three-dimensional centre-out reaching rather than pursuit tracking; if so it belongs to MOT-REACH and the origin of this
+  protocol is R1082 or earlier (check). Online decoding (R1016) moved to MOT-TRACK-002. BNCI2020_002 contains pursuit
+  (snakerun), free-movement and oculomotor conditions; only the pursuit condition matches this protocol. bibliography
+  corrected (OpenAlex, 2026-10-05) content disputed (2026-12-08): the first source does not describe the configuration in
+  protocol
 status: draft
 contributors:
 - curator_b
