@@ -22,6 +22,8 @@ description:
     ugly.
   zh: >-
     每位被试事先评为美、中性或丑的绘画在扫描仪中再次观看并分类。内侧眶额活动在判为美的绘画时最高，运动皮层活动在判为丑的绘画时最高。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

@@ -23,6 +23,8 @@ description:
   en: Emotional and neutral non-verbal vocalizations, environmental sounds or sentences spoken with emotional prosody are
     presented, with passive listening or emotion identification. Emotional prosody modulates the auditory P200 and later positivities.
   zh: 呈现情绪性与中性的非言语发声、环境声音或带情绪韵律的语句，任务为被动聆听或情绪识别。情绪韵律调制听觉 P200 及其后的晚期正成分。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

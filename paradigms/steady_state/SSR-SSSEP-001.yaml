@@ -22,6 +22,8 @@ description:
     rests. Primary somatosensory cortex responds at the stimulation frequency and its harmonics, giving the steady-state somatosensory
     evoked potential, whose amplitude depends on the stimulation frequency.
   zh: 在被试静息时，以恒定频率（通常 20–30 Hz）对手指或手腕施加振动刺激。初级体感皮层在刺激频率及其谐波上产生响应，即稳态体感诱发电位，其幅度依赖刺激频率。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 1
   classes:

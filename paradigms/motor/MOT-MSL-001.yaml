@@ -29,6 +29,8 @@ description:
     changes appear in motor network BOLD (M1, SMA, premotor cortex, striatum, cerebellum) and in sensorimotor beta modulation.
   zh: >-
     被试反复练习一个外显已知的手指动作序列（如拇指对指或按键序列），并在多个时段（常包括睡眠后复测）测量速度与准确性。学习相关变化表现为运动网络（M1、SMA、前运动皮层、纹状体、小脑）BOLD 的改变以及感觉运动 β 调制。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

@@ -25,6 +25,8 @@ description:
     re-rate the items. Conflict with the group elicits a prediction-error-like response, with increased posterior medial frontal
     (rostral cingulate) BOLD and decreased ventral striatal BOLD, which predicts later conformity.
   zh: 被试先对面孔等项目评分，随后看到与其一致或冲突的群体评分，之后再次评分。与群体意见冲突引发类似预测误差的反应：后内侧额叶（喙部扣带区）BOLD 增强、腹侧纹状体 BOLD 减弱，并可预测之后的从众。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

@@ -23,6 +23,8 @@ description:
     classify under time pressure; race-congruent errors index stereotype bias. Primes and targets modulate the visual P2 and
     the fronto-central N2 associated with control.
   zh: 短暂呈现某社会群体（如黑人或白人）的面孔启动刺激，随后呈现枪或工具图片，被试在时间压力下分类；与刻板印象一致的错误反映刻板偏差。启动刺激与靶刺激调制视觉 P2 以及与控制相关的额中央 N2。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

@@ -30,6 +30,7 @@ description:
     as a sign that the brain predicts the sensory consequences of its own actions.
   zh: 被试按键给自己呈现短促的咔嗒声（或闪光）；在另一条件中，由仪器以相同时序呈现同样的刺激。自给刺激诱发的电位小于外给刺激（对声音主要是 N1–P2 复合波），这一差异（感觉衰减）被视为大脑预测自身动作感觉后果的表现。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: self-delivered block
     note: participant presses a button that triggers the stimulus

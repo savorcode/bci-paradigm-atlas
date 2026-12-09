@@ -24,6 +24,7 @@ description:
     elicits a feedback-related negativity and a P300.
   zh: 被试做伸手运动时看不到手的位置，只获得成功/失败的二值反馈（目标变绿或变红），因而依据奖赏而非感觉误差调整运动。二值奖赏反馈诱发反馈相关负波与 P300。
 trial_structure:
+  design: choice_outcome
   conditions:
   - success feedback
   - failure feedback

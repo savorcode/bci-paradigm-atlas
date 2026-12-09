@@ -24,6 +24,8 @@ description:
     are recorded from the stimulating lead and stimulation is switched on or adjusted when a biomarker, usually beta-band
     power, exceeds a threshold. The subthalamic beta signal serves both as the control variable and as the outcome measure.
   zh: 在植入 DBS 电极的患者（通常为帕金森病丘脑底核）中，从刺激电极记录局部场电位，当生物标记物（通常为 β 频段功率）超过阈值时开启或调整刺激。丘脑底核 β 信号既是控制变量，也是结果指标。
+trial_structure:
+  design: closed_loop_control
 protocol:
   n_classes: 2
   classes:

@@ -24,6 +24,8 @@ description:
     beyond simple movement.
   zh: >-
     被试按组块对图片所示工具做出使用哑剧、模仿视频中实验者的工具使用手势或做无意义动作。哑剧与模仿在简单动作之外激活左顶内沟与腹侧运动前区。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

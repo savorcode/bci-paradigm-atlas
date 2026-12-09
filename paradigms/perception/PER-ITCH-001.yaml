@@ -23,6 +23,8 @@ description:
     rated during scanning. Itch intensity correlates with activity in anterior cingulate, insula, premotor and parietal cortex.
   zh: >-
     在前臂皮肤施加组胺产生逐渐增强的瘙痒，以生理盐水为对照，扫描中评定痒感。痒感强度与前扣带、岛叶、运动前区和顶叶活动相关。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

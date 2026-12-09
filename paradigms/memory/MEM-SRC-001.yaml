@@ -27,6 +27,7 @@ description:
     earlier recognition effects.
   zh: 项目在两种或以上的情境之一中学习（如呈现在左侧或右侧、由两种声音之一朗读、配合两种编码任务之一）；测试时被试再认项目并报告其学习情境。除较早的再认效应外，来源信息的提取还伴随晚期持续的右额新旧 ERP 效应。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - source correct
   - source incorrect

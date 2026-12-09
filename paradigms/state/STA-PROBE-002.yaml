@@ -26,6 +26,7 @@ description:
     stimulus type rather than an oddball sequence.
   zh: 玩家在难度递增（仅观看、易、中、难）的第一人称射击游戏中，以较长的随机间隔听到偶发的单一纯音，并被告知忽略它；在之后的轮次中改为默数这些声音。纯音诱发的 N1、P2、N2 与 P3 随游戏进行和难度升高而减小，从单一刺激类型（而非 oddball 序列）得到负荷指标。
 trial_structure:
+  design: oddball_sequence
   phases:
   - name: game run (one difficulty level)
     duration_ms: about 600000

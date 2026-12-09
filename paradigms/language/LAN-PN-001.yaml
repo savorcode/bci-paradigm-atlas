@@ -28,6 +28,7 @@ description:
     and sensorimotor cortex, which is used clinically for language mapping.
   zh: 被试尽快准确地出声命名物体或动作图片。命名在 fMRI 中激活左偏侧的语言与言语运动区；ECoG 显示高 γ 依次从视觉皮层扩展到颞、额与感觉运动皮层，临床上用于语言定位。
 trial_structure:
+  design: stimulus_response
   conditions:
   - naming
 protocol:

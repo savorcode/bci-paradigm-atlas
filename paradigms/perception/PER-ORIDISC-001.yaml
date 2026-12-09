@@ -22,6 +22,8 @@ description:
     component changes specifically at the trained location.
   zh: >-
     被试连续数天训练检测某一位置的周边纹理靶的细微方向差异，训练前后在训练位置和未训练位置记录对靶的 ERP。最早的视觉成分只在训练位置发生变化。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

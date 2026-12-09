@@ -20,6 +20,8 @@ description:
   en: Short sounds are presented at a fast fixed rate, with sounds of a target category (for example voices) inserted at a
     slower periodic rate. A response at the oddball frequency indicates category discrimination, analogous to visual FPVS.
   zh: 以较快的固定速率呈现短声，并以较慢的周期速率插入目标类别的声音（如人声）。oddball 频率处的响应表明类别辨别，与视觉 FPVS 相类似。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 2
   classes:

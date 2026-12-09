@@ -26,6 +26,8 @@ description:
     averaged over hundreds of stimuli. The earliest cortical response, the N20 over the contralateral parietal scalp, reflects
     activation of primary somatosensory cortex and is used clinically and as a timing reference.
   zh: 以低重复频率在腕部向正中神经施加短暂电脉冲，对数百次刺激的 EEG/MEG 响应进行平均。最早的皮层响应——对侧顶区头皮上的 N20——反映初级体感皮层的激活，用于临床评估并作为时间参照。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

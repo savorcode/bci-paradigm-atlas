@@ -27,6 +27,8 @@ description:
     right-hand responses according to stimulus identity (choice RT). The lateralized readiness potential, the contralateral-minus-ipsilateral
     difference over motor cortex, indexes the timing and direction of response preparation.
   zh: 被试对刺激尽快作出单一反应（简单反应时），或依据刺激身份在左右手反应之间选择（选择反应时）。偏侧化准备电位（运动皮层上对侧减同侧的差异波）反映反应准备的时间进程与方向。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

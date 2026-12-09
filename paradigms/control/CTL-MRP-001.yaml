@@ -24,6 +24,7 @@ description:
     effect).
   zh: 短暂呈现并被掩蔽的启动刺激（如向左或向右的箭头）先于需要左/右反应的可见目标出现，启动与目标相容或不相容。偏侧化准备电位显示启动刺激所对应的反应先被部分激活，在较长的启动–目标间隔下随后出现反转（负相容效应）。
 trial_structure:
+  design: cue_target
   conditions:
   - compatible
   - incompatible

@@ -26,6 +26,8 @@ description:
     attended stream is identified from enhanced auditory N1 responses and from cortical tracking of its speech envelope, which
     underlies auditory attention decoding for neuro-steered hearing devices.
   zh: 同时呈现两路或多路语音流（或音调序列），被试只注意其中一路。被注意语流引起更大的听觉 N1，皮层对其语音包络的跟踪更强，据此可识别注意对象，这是神经调控助听设备中听觉注意解码的基础。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

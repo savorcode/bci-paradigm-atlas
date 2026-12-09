@@ -25,6 +25,8 @@ description:
     to the cue is measured; in the associative version, peripheral (common peroneal) nerve stimulation is delivered at a fixed
     latency after the cue so that it coincides with the MRCP peak determined in calibration.
   zh: 视觉提示指示被试何时想象（或尝试）踝背屈，测量与提示锁时的运动相关皮层电位；在联合式版本中，于提示后按校准所得的 MRCP 峰潜伏期的固定延迟施加外周（腓总）神经电刺激，使二者同时到达。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 1
   classes:

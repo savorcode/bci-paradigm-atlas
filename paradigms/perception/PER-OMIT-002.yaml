@@ -23,6 +23,7 @@ description:
     when the identity of the sound is predictable, which shows sound-specific prediction.
   zh: 被试自定步调按键（约每秒一次），每次按键通常产生一个声音，偶尔按键后没有声音。自发产生的声音被遗漏时，诱发与听觉响应相似的遗漏响应；声音身份可预测时响应更大，表明存在声音特异的预测。
 trial_structure:
+  design: self_paced
   conditions:
   - press followed by sound
   - press followed by omission

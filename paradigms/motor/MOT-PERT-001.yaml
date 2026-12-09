@@ -25,6 +25,8 @@ description:
     or pulls, and respond to maintain stability. Each perturbation evokes a large fronto-central negativity (perturbation-evoked
     N1) about 100-200 ms after onset, together with theta-band power increases.
   zh: 站立（或坐位）被试受到突然、不可预测的平衡扰动（如支撑面平移或牵拉），并作出反应以维持稳定。每次扰动在起始后约 100-200 ms 诱发显著的额中央负波（扰动诱发 N1），并伴随 θ 频段功率增强。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

@@ -24,6 +24,8 @@ description:
     the ball to them. Exclusion is associated with dorsal anterior cingulate BOLD, and ball-receipt events in EEG elicit P3b
     differences between inclusion and exclusion.
   zh: 被试与名义上的其他玩家进行虚拟传球游戏，其他玩家先接纳被试，随后不再把球传给被试。排斥阶段伴随背侧前扣带 BOLD 变化；在脑电中，接球事件诱发的 P3b 在接纳与排斥条件间不同。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

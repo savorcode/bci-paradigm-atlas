@@ -24,6 +24,7 @@ description:
     confidence, linking confidence judgements and error detection.
   zh: 每次知觉决策后，被试在从“肯定错误”到“肯定正确”的量表上评定对决策正确性的信心。反应后错误正波（Pe）的波幅随信心连续变化，把信心判断与错误检测联系起来。
 trial_structure:
+  design: stimulus_response
   conditions:
   - correct
   - error

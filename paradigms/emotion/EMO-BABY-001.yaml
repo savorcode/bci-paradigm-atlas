@@ -22,6 +22,8 @@ description:
     scanner. Nucleus accumbens activity increases with baby-schema level in nulliparous women.
   zh: >-
     婴儿面孔经数字处理成高、原始或低婴儿图式特征，在扫描仪中评定可爱度。未生育女性的伏隔核活动随婴儿图式程度增强。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

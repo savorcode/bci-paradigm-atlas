@@ -22,6 +22,8 @@ description:
     within seconds.
   zh: >-
     固定翻转率的图形在单个试次内扫过一系列对比度，把稳态响应幅度外推到零以估计对比度阈值。该方法在数秒内客观测量对比敏感度。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 1
   classes:

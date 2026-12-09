@@ -23,6 +23,8 @@ description:
     deviant, without any explicit number task.
   zh: >-
     被试注视时反复呈现数量固定的点阵，偶尔出现数量或形状不同的偏差阵列。顶内沟活动从适应中恢复的程度与偏差的数值距离成比例，无需任何显式数量任务。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

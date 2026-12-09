@@ -23,6 +23,7 @@ description:
     hippocampal grey matter and activity to place learning.
   zh: 在第一人称虚拟环境中，被试从带有若干臂的中央平台出发，通过进入各臂收集奖励，避免再次进入已访问的臂（工作记忆错误）和从未放置奖励的臂（参考记忆错误）。远端地标支持基于地点的策略；考察策略的版本把海马灰质与活动和地点学习联系起来。
 trial_structure:
+  design: cue_action
   conditions:
   - working-memory errors
   - reference-memory errors

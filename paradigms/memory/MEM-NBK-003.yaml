@@ -25,6 +25,7 @@ description:
     activity in single and dual versions.
   zh: 同时呈现两个独立的刺激流，通常是屏幕上方块的空间位置与口语字母，被试同时监视两个流中的 n-back 匹配，并对视觉与听觉靶分别作出反应。两个流的结合使负荷超过单流 n-back；fMRI 研究比较单任务与双任务版本中随负荷变化的前额叶活动。
 trial_structure:
+  design: stimulus_response
   conditions:
   - visual target
   - auditory target

@@ -25,6 +25,7 @@ description:
     goes with A through the shared B (A-C). Hippocampal activation is greater for inference than for direct trials.'
   zh: 被试学习视觉项目配对，其中 A-B 与 B-C 共享项目 B，另有不重叠的 X-Y 配对。测试时呈现一个线索项目和两个选项：直接试次考查 A-B、B-C 与 X-Y，推理试次要求选出经共享 B 与 A 相联的项目（A-C）。推理试次的海马激活高于直接试次。
 trial_structure:
+  design: encode_retain_probe
   phases:
   - name: study pair
     duration_ms: 3000

@@ -26,6 +26,7 @@ description:
     and recollection-based contributions to true and false recognition.
   zh: 被试学习若干词表，每个词表中的词都是同一个未呈现的关键诱饵词的语义联想词，随后进行回忆或再认测试，关键诱饵词常被错误地“记起”。ERP 研究比较学过的词、关键诱饵词与无关新词，利用额中部（FN400）和左顶叶新旧效应区分熟悉性与回忆对真实再认和错误再认的贡献。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - studied
   - critical lure

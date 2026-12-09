@@ -23,6 +23,8 @@ description:
     with dorsolateral prefrontal modulation on self-control trials.
   zh: >-
     先对食物评定口味和健康程度，然后每个试次选择是否吃所示食物而非参照食物。腹内侧前额叶价值信号在所有人中反映口味，在自控者中还反映健康，自控试次伴背外侧前额叶调节。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

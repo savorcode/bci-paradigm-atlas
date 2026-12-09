@@ -24,6 +24,7 @@ description:
     activity correlates with expected reward.
   zh: 被试在确定收益与赌局之间选择，赌局结果概率或已知（风险）或未知（模糊），如 Ellsberg 罐子问题。模糊性增加杏仁核与眶额 BOLD 活动，而纹状体活动与期望奖赏相关。
 trial_structure:
+  design: stimulus_response
   conditions:
   - risk
   - ambiguity

@@ -18,6 +18,8 @@ description:
     single trial of several seconds. The amplitude of the steady-state VEP is plotted against spatial frequency and extrapolated
     to zero to estimate visual acuity, for example in infants.
   zh: 以固定速率翻转的图形刺激在数秒的单个试次中扫过一系列空间频率（或对比度）。将稳态 VEP 波幅对空间频率作图并外推至零，估计视敏度，例如用于婴儿。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 1
   classes:

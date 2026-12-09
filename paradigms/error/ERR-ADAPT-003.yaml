@@ -26,6 +26,8 @@ description:
     motor and premotor cortex.
   zh: >-
     用机器人操纵杆伸够时施加与速度相关的力场，被试逐渐学会补偿，撤去力场时出现后效。学习及其巩固激活小脑、运动与运动前皮层。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

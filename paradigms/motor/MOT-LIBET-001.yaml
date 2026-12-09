@@ -25,6 +25,8 @@ description:
     position at which they first felt the urge or intention to move (W) or actually moved (M). The readiness potential averaged
     to movement onset begins before the reported time of intention.
   zh: 被试一边观看旋转的时钟，一边做自发的手腕或手指动作，事后报告首次感到想动的冲动或意图（W）时、或实际动作（M）时时钟指针的位置。以动作起始为零点平均的准备电位早于所报告的意图时刻出现。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 2
   classes:

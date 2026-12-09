@@ -26,6 +26,7 @@ description:
     them, so errors add to the completion time, which is the score for each part.
   zh: A 部分中被试用一条线按升序连接 25 个圆圈中的数字；B 部分在 13 个数字和 12 个字母之间交替连接（1-A-2-B……13）。施测者当即指出错误，由被试改正，因此错误计入完成时间；每部分的得分即完成时间。
 trial_structure:
+  design: block_alternation
   phases:
   - name: Part A sample
     duration_ms: self-paced

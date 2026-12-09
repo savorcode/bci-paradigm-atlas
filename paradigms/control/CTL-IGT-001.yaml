@@ -25,6 +25,7 @@ description:
     activity relates to advantageous choice.
   zh: 被试反复从四副牌中抽牌，各牌组的得失安排不同，其中两副即时收益大但长期损失更大。损失和收益反馈诱发 FRN，腹内侧前额叶活动与有利选择相关。
 trial_structure:
+  design: choice_outcome
   conditions:
   - advantageous decks
   - disadvantageous decks

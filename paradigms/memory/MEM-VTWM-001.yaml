@@ -31,6 +31,7 @@ description:
   zh: 在指尖先后施加两个扑动范围（约 10–35 Hz）的振动触觉刺激，中间隔一段短延迟。被试记住第一个刺激（f1）的频率，判断第二个刺激（f2）更高还是更低。编码期激活初级体感皮层和腹侧运动前区，保持期涉及腹外侧前额叶；在脑电/脑磁上，所保持的频率以参数方式反映在前额叶
     β 频段功率中。
 trial_structure:
+  design: encode_retain_probe
   phases:
   - name: fixation
     duration_ms: 750-1250

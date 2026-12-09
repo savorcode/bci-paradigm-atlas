@@ -25,6 +25,8 @@ description:
     goal state, with problem difficulty set by the number of moves. Planning load increases dorsolateral prefrontal activity
     in fMRI and prefrontal oxygenated haemoglobin in fNIRS.
   zh: 被试规划以最少步数把木桩上的彩球从初始状态重排为目标状态，问题难度由所需步数决定。规划负荷增加 fMRI 中的背外侧前额叶活动，以及 fNIRS 中前额叶的氧合血红蛋白。
+trial_structure:
+  design: stimulus_response
 protocol:
   cue: start and goal arrangements of coloured balls on pegs of different capacity; problems graded by minimum number of moves
   classes:

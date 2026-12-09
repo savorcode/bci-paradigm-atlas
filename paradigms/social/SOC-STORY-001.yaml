@@ -24,6 +24,8 @@ description:
     including anticipatory listener activity, correlates with comprehension.
   zh: >-
     说者在扫描仪中讲述真实经历；录音随后在扫描仪中播放给听者，听者回答理解问题。听者的活动可由说者的活动带延迟地预测，耦合程度（含听者的预期性活动）与理解成绩相关。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

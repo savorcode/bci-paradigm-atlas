@@ -26,6 +26,7 @@ description:
     after stroke, with tongue-protrusion imagery as a companion task.
   zh: 提示音和注视十字之后，屏幕上的动画人物做吞咽动作（提示想象吞咽），或出现实心圆（提示保持空闲）；被试在 12 s 内不动地想象吞咽或保持静息。将想象期的单试次脑电与空闲试次分类；该范式为卒中后吞咽障碍的脑机接口康复而设计，并以伸舌想象作为配套任务。
 trial_structure:
+  design: cue_action
   phases:
   - name: rest (progress bar)
   - name: warning tone

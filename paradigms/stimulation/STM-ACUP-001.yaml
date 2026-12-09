@@ -24,6 +24,8 @@ description:
     beyond the non-acupoint response.
   zh: >-
     在功能磁共振中，通过置于传统穴位的针进行电刺激并与静息交替，再与非穴位刺激比较。穴位刺激在非穴位反应之外激活下丘脑、边缘区与体感皮层。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

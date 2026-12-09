@@ -27,6 +27,8 @@ description:
     EEG/MEG and surface EMG are recorded. Sustained contraction is accompanied by beta-band coherence between contralateral
     motor cortex and the active muscle, together with modulation of sensorimotor beta power.
   zh: 被试以等长收缩（如捏力或伸腕）维持或跟踪目标力，同时记录 EEG/MEG 和表面肌电。持续收缩期间，对侧运动皮层与活动肌肉之间出现 β 频段相干，并伴随感觉运动 β 功率的调制。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 1
   classes:

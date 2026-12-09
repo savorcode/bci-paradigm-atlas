@@ -21,6 +21,8 @@ description:
     laser-evoked potential is compared between sites. Placebo reduces the N2-P2 amplitude together with pain ratings.
   zh: >-
     条件化操纵后，向安慰剂处理部位和对照部位施加激光热脉冲，比较两部位的激光诱发电位。安慰剂降低 N2–P2 幅度和疼痛评分。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

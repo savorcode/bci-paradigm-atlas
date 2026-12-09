@@ -126,6 +126,10 @@
           "items": {
             "type": "string"
           }
+        },
+        "design": {
+          "type": "string",
+          "description": "Trial design term from taxonomy/trial_designs.yaml (D-092)"
         }
       }
     },

@@ -24,6 +24,8 @@ description:
     necessary to elicit it.
   zh: >-
     只在不可预测的间隔呈现靶刺激，没有标准刺激，被试对每个靶反应。得到的 P300 与 oddball 范式相当，说明标准刺激并非诱发所必需。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 1
   classes:

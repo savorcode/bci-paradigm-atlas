@@ -24,6 +24,8 @@ description:
     objects stop. Tracking load modulates contralateral delay activity in lateralised designs and BOLD in frontoparietal attention
     regions.
   zh: 若干相同物体独立运动，其中一部分短暂高亮作为靶，被试需追踪至物体停止。追踪负荷调制偏侧设计中的对侧延迟活动（CDA）以及额顶注意区域的 BOLD。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   classes:
   - number of tracked targets (load levels)

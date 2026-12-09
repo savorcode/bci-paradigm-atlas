@@ -26,6 +26,7 @@ description:
     fNIRS), and feedback signalling a shift elicits a P3.
   zh: 被试按颜色、形状或数量对卡片分类，分类规则须从对/错反馈中推断，连续正确若干次后规则会无提示地改变。规则转换激活背外侧前额叶（fMRI、fNIRS），提示需要转换的反馈诱发 P3。
 trial_structure:
+  design: choice_outcome
   conditions:
   - colour
   - shape

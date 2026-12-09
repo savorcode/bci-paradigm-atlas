@@ -22,6 +22,8 @@ description:
     anything, and EEG preceding awakenings with and without dream reports is compared. Dream experience is associated with
     local decreases in low-frequency (slow-wave) activity over posterior cortex.
   zh: 被试在不同睡眠阶段被声音反复唤醒，并被询问醒前是否有任何体验，比较有梦与无梦报告之前的脑电。梦境体验与后部皮层局部低频（慢波）活动降低有关。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

@@ -30,6 +30,7 @@ description:
   zh: 被试观看愉快、中性和不愉快的图片，部分试次在图片呈现期间给出短促而响亮的白噪声（惊跳探测刺激）。以眼轮匝肌肌电测量的惊跳眨眼反射在不愉快图片时比中性图片大、在愉快图片时比中性图片小；在脑电中，探测刺激诱发的
     P3 在两种效价的高唤醒图片期间均减小。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: picture viewing
     duration_ms: 6000

@@ -25,6 +25,8 @@ description:
     the local (within-sequence) regularity and elicits an MMN, whereas a rare sequence that violates the global (across-sequence)
     regularity elicits a P3b that is linked to conscious processing.
   zh: 以组块呈现五音序列，每组块中某一序列类型高频出现。末音偏离违反局部（序列内）规律时诱发 MMN；而违反全局（序列间）规律的低频序列诱发 P3b，后者与有意识加工相关。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 4
   classes:

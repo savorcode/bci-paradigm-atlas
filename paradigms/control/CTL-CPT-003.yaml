@@ -23,6 +23,7 @@ description:
     'in the zone' and 'out of the zone' attentional states, which are associated with differing default-mode activity.
   zh: 场景图片（如城市与山景）逐张渐变过渡，没有突然出现；被试对常见类别作反应、对罕见类别抑制。反应时变异性的逐刻波动划分出"专注"与"走神"两种注意状态，二者伴随不同的默认模式网络活动。
 trial_structure:
+  design: continuous_recording
   conditions:
   - frequent category (respond)
   - rare category (withhold)

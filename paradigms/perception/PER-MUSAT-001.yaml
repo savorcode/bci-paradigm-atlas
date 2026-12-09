@@ -29,6 +29,7 @@ description:
     播放多声部音乐短片：三件乐器各自重复其标准乐句，并在随机时刻演奏一小节长的偏差乐句，不同乐器的偏差互不重叠。屏幕提示目标乐器，被试数该乐器的偏差次数，忽略另外两件乐器。被注意乐器的偏差诱发的
     ERP（P300 及更早的听觉成分）不同于未注意乐器的偏差，因此可用单试次脑电解码被注意的乐器。
 trial_structure:
+  design: oddball_sequence
   phases:
   - name: cue and preview
     duration_ms: 2000

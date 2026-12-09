@@ -31,6 +31,8 @@ description:
     button presses or ensemble playing, often while both brains are recorded simultaneously. Coordination modulates sensorimotor
     rhythms and is accompanied by inter-brain synchrony between partners.
   zh: 两名或多名被试为共同目标协调动作，例如同步手指敲击、联合按键或合奏，通常同时记录双方的脑活动。协调过程调制感觉运动节律，并伴随同伴之间的脑间同步。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

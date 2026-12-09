@@ -20,6 +20,8 @@ description:
   en: Brief occlusions of the airway at inspiration onset (or inspiratory resistive loads) are delivered through a mouthpiece.
     The interruption evokes a respiratory-related evoked potential over centro-parietal sites, used to study respiratory interoception.
   zh: 通过口器在吸气起始时短暂阻断气道（或施加吸气阻力负荷）。气流中断在中央—顶区诱发呼吸相关诱发电位，用于研究呼吸内感受。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

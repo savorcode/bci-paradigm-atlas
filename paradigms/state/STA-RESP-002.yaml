@@ -27,6 +27,7 @@ description:
     regional cerebrovascular reactivity without inhaled gases.
   zh: 正常呼吸组块与按提示进行的固定时长屏气（常在呼气后）交替，在功能扫描中重复数次。每次屏气时动脉二氧化碳升高使脑血管扩张，产生广泛的 BOLD（或氧合血红蛋白）信号升高，其幅度与延迟可在不吸入气体的情况下绘制区域脑血管反应性。
 trial_structure:
+  design: block_alternation
   phases:
   - name: paced or normal breathing
     duration_ms: 30000-60000

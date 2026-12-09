@@ -25,6 +25,8 @@ description:
     feedback and a display comparing their performance with an average. Social evaluation is added by investigator feedback
     between runs.'
   zh: 被试在扫描仪内完成心算，分三个条件：休息；无时间限制的控制条件；难度与时限自适应调整、使正确率保持较低的实验条件，并给出“正确／错误／超时”反馈及与平均成绩比较的显示。各轮之间研究者的反馈增加社会评价成分。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

@@ -22,6 +22,8 @@ description:
     while eye-tracking glasses compute PERCLOS (percentage of eyelid closure) as a continuous vigilance label for the simultaneous
     EEG. EEG band power, notably theta and alpha, is regressed on the continuous vigilance index.
   zh: 被试在虚拟驾驶系统中进行长时间单调驾驶，不设离散的车道偏移事件；眼动眼镜计算 PERCLOS（眼睑闭合百分比），作为同步脑电的连续警觉标注。将脑电频段功率（尤其 θ 与 α）对连续警觉指标进行回归。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 1
   classes:

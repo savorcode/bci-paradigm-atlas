@@ -25,6 +25,8 @@ description:
     and striatum.
   zh: >-
     以延迟程序把纯音与角膜吹气配对直到出现条件性眨眼，比较条件化过程与非配对的假条件化会话的脑活动。学习相关变化出现在小脑、海马与纹状体。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

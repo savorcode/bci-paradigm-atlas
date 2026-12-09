@@ -22,6 +22,8 @@ description:
     are more active for the spatial judgement.
   zh: >-
     呈现预先二分的横线，被试判断刻痕是否在中心，与对同样线段的对照判断（如刻痕是否存在）比较。空间判断更强激活右后顶叶与小脑。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

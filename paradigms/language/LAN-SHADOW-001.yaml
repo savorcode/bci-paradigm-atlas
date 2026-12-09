@@ -23,6 +23,8 @@ description:
     and premotor cortex.
   zh: >-
     听到假词后立即出声复述（跟读）或延迟复述，与被动聆听比较。立即复述激活包括左后颞叶、顶盖与运动前区的背侧听觉–运动通路。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

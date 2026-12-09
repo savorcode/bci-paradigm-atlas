@@ -21,6 +21,8 @@ description:
   en: Two targets are embedded in a rapid serial visual presentation stream. When the second target follows the first within
     roughly 200-500 ms it is often missed, and missed second targets show a reduced or absent P3b compared with reported ones.
   zh: 在快速序列视觉呈现流中嵌入两个靶刺激。当第二个靶刺激在第一个之后约 200–500 ms 内出现时常被漏报，被漏报的第二靶刺激所诱发的 P3b 较被报告者明显减小或消失。
+trial_structure:
+  design: rsvp
 protocol:
   n_classes: 2
   classes:

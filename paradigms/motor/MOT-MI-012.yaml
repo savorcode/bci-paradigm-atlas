@@ -29,6 +29,7 @@ description:
     四肢瘫被试通过想象足部动作在脑电中产生 β 振荡爆发。当 β 活动的频带功率超过阈值时，向瘫痪前臂与手部的功能性电刺激系统发送触发信号，每次触发使刺激进入抓握序列的下一阶段，
     使患者能用瘫痪的手抓取物体。由 FES 产生的手部动作即为每次检测的反馈。
 trial_structure:
+  design: self_paced
   conditions:
   - foot motor imagery (beta burst)
   - no imagery

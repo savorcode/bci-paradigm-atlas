@@ -26,6 +26,8 @@ description:
     other, hidden hand, creating the illusion that the hidden hand moves. Mirror feedback modulates mu and beta ERD over the
     sensorimotor cortex ipsilateral to the moving hand, which is used in post-stroke rehabilitation studies.
   zh: 被试移动一只手，同时在另一只被遮挡的手的位置看到该手的镜像（或数字镜像视频），产生被遮挡的手在运动的错觉。镜像反馈调制运动手同侧感觉运动皮层上的 mu 与 β ERD，相关研究用于卒中后康复。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

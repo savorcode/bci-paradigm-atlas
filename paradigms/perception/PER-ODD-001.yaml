@@ -29,6 +29,7 @@ description:
     P3b whose amplitude grows as target probability falls.'
   zh: 两类刺激随机呈现：高频标准刺激与低频靶刺激（如两种音高的纯音，或两种视觉符号）。被试对靶刺激计数或按键。靶刺激诱发顶区 P3b，靶概率越低，P3b 越大。
 trial_structure:
+  design: oddball_sequence
   phases:
   - name: stimulus
     duration_ms: 50-200

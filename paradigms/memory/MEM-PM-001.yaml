@@ -26,6 +26,7 @@ description:
     sites relative to ongoing-task stimuli, and maintaining the intention engages anterior prefrontal (frontopolar) cortex.
   zh: 被试执行进行中任务，同时保持一个意图：当进行中任务的刺激中出现特定事件线索时作出另一反应（事件型前瞻记忆）。前瞻记忆线索比进行中任务刺激在枕顶部诱发 N300，保持意图激活前部前额叶（额极）皮层。
 trial_structure:
+  design: stimulus_response
   conditions:
   - ongoing trial
   - PM cue trial

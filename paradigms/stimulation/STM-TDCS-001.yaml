@@ -27,6 +27,8 @@ description:
     through band-power changes in EEG (for example of sensorimotor mu ERD) and haemodynamic responses under the stimulated
     region.
   zh: 在头皮电极之间施加数分钟的弱恒定电流（阳极或阴极），在刺激前、刺激中或刺激后记录脑活动，并与伪刺激比较。通过脑电频段功率变化（如感觉运动 mu ERD）以及受刺激区域下方的血流动力学响应评估依极性而定的兴奋性改变。
+trial_structure:
+  design: pre_post_readout
 protocol:
   n_classes: 3
   classes:

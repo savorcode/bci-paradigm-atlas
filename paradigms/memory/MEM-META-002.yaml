@@ -23,6 +23,7 @@ description:
     recall, and delayed judgments are typically more accurate than immediate ones.
   zh: 被试学习词对等项目，每项学完后（立即或延迟）预测自己在之后测试中记住它的可能性，随后进行线索回忆测试。以回忆成绩衡量预测准确性，延迟判断通常比立即判断更准确。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - immediate JOL
   - delayed JOL

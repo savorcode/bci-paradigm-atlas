@@ -24,6 +24,8 @@ description:
     elicit selective BOLD responses in the extrastriate body area of lateral occipito-temporal cortex and an occipito-temporal
     negativity in the N170 range.
   zh: 将人体及身体部位图像（不含面孔）与物体、面孔或打乱图像对比。身体图像在外侧枕颞皮层的纹外身体区引起选择性 BOLD 响应，并在 N170 时程诱发枕颞负波。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

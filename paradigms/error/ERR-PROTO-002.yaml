@@ -24,6 +24,7 @@ description:
     frontal cortex.
   zh: 被试先观看一组均由同一原型扭曲而成的点阵，既不提及范畴也不给反馈；随后判断新点阵是否属于该范畴。与非成员相比，范畴成员使后部枕叶皮层活动降低，前额极和右侧额下回活动增强。
 trial_structure:
+  design: encode_retain_probe
   phases:
   - name: exposure
     note: 40 distortions of a single prototype studied without feedback

@@ -24,6 +24,7 @@ description:
     of frequency characterise the steady-state visual evoked potential.
   zh: 被试被动观看以恒定频率调制的单一光源，各次运行改变频率。平均的枕区响应跟随刺激频率及其谐波；其幅度与相位随频率的变化刻画了稳态视觉诱发电位。
 trial_structure:
+  design: steady_state_stimulation
   conditions:
   - one modulation frequency per run
 protocol:

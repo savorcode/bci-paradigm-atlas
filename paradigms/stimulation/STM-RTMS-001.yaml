@@ -31,6 +31,7 @@ description:
     以固定频率（低频约 1 Hz，或 5 Hz 及以上的高频）向皮层靶点（通常为运动皮层手区）施加 TMS 脉冲串，强度按运动阈值设定。在刺激串之前及之后若干时间点测量皮层兴奋性：
     经典方法为单脉冲运动诱发电位幅度，使用兼容 TMS 的脑电时为 TMS 诱发电位幅度，并与伪刺激或对照部位比较。超出刺激串持续的效应被视为类可塑性改变。
 trial_structure:
+  design: pre_post_readout
   phases:
   - name: baseline read-out
     note: single TMS pulses (MEP and/or TEP) before conditioning

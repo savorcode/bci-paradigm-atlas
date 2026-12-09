@@ -23,6 +23,8 @@ description:
     function used to estimate stimulation thresholds.
   zh: >-
     通过人工耳蜗电极以一系列电流水平给予双相电流脉冲，去除伪迹后从头皮脑电平均得到脑干响应。波幅随电流水平增大，形成用于估计刺激阈值的生长函数。
+trial_structure:
+  design: stimulus_response
 protocol:
   classes:
   - current levels

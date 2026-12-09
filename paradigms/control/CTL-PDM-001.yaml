@@ -28,6 +28,7 @@ description:
     proportional to motion coherence and peaks around the decision.
   zh: 被试观看随机点运动图，其中一部分（比例可变）点一致运动，被试报告整体运动方向。感觉证据的累积反映在中央顶区正波（CPP）上，其上升速率与运动一致性成正比，并在决策时刻前后达到峰值。
 trial_structure:
+  design: stimulus_response
   conditions:
   - coherence levels
   - two motion directions

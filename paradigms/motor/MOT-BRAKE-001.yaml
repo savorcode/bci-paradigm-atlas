@@ -28,6 +28,7 @@ description:
     before the foot moves.
   zh: 被试在模拟器中驾驶汽车，紧跟一辆由计算机控制的前车行驶。前车在不可预测的时刻突然制动，被试须尽快踩下制动踏板以避免碰撞。分析前车开始制动至驾驶者踩踏板之间的脑电（同步记录腿部肌电与踏板信号），并与正常驾驶时段比较分类，以便在脚部动作之前检测出制动意图。
 trial_structure:
+  design: continuous_recording
   phases:
   - name: car following (normal driving)
     note: continuous driving behind the lead vehicle; interval between braking events is irregular (not stated in the dataset

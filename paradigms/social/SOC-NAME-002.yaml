@@ -23,6 +23,8 @@ description:
     name is larger than during passive listening, which is used to detect command following in patients with disorders of
     consciousness.
   zh: 呈现包含被试自身名字的口语名字序列；在不同组块中，指示被试数自己的名字、数另一个目标名字或被动聆听。被主动计数的名字所诱发的 P3 大于被动聆听，可用于检测意识障碍患者能否执行指令。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 3
   classes:

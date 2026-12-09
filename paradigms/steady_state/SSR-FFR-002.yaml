@@ -25,6 +25,7 @@ description:
     development, ageing, musicians and language disorders.
   zh: 短辅音–元音音节（如 /da/）或其他复杂声重复呈现数千次，常采用交替极性。平均后的脑干反应包含对辅音的起始响应，以及重现元音基频与谐波的频率跟随成分；其保真度用于研究发育、老化、音乐训练和语言障碍中的语音编码。
 trial_structure:
+  design: stimulus_response
   conditions:
   - speech syllable (e.g. /da/)
   - alternating stimulus polarity

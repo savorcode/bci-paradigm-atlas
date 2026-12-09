@@ -25,6 +25,7 @@ description:
     the groups differed mainly for pseudowords.
   zh: 被试逐个听到口语真词与假词并大声复述。比较假词与真词复述时的局部脑血流；首个研究比较了识字与不识字的成人，两组差异主要见于假词。
 trial_structure:
+  design: block_alternation
   phases:
   - name: word repetition scans
   - name: pseudoword repetition scans

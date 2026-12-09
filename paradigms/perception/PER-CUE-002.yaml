@@ -24,6 +24,7 @@ description:
     responses are slower (inhibition of return); the ERP effects on P1 and N1 follow the same time course.
   zh: 在外周某一靶位置给出短暂、无预测性的闪光或增亮作为线索。线索–靶间隔短时，被提示位置的靶检测更快（注意被反射性捕获）；间隔较长时反应变慢（返回抑制）；P1、N1 的 ERP 效应也呈相同的时程。
 trial_structure:
+  design: cue_target
   conditions:
   - cued location
   - uncued location

@@ -28,6 +28,7 @@ description:
     with temporal response functions or stimulus reconstruction.
   zh: 被试聆听有声书、故事或播客等连续自然语音，除理解外通常不执行其他任务。神经活动跟随语音的慢幅度包络，可用时间响应函数或刺激重建来估计这种包络跟踪。
 trial_structure:
+  design: continuous_recording
   conditions:
   - speech (no task other than comprehension)
 protocol:

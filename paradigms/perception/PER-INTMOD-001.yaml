@@ -25,6 +25,8 @@ description:
     (auditory N1, visual N1/P1) and modulates posterior alpha.
   zh: >-
     随机顺序呈现偏侧的纯音和视觉闪光，被试注意一侧的一种通道以检测罕见靶，忽略另一通道。注意增强被注意通道的早期成分（听觉 N1、视觉 N1/P1），并调节后部 α。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

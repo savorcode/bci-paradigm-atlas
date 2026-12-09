@@ -25,6 +25,7 @@ description:
     outcomes elicit a feedback-locked P300 whose amplitude relates to subsequent belief updating.
   zh: 每个试次被试预测下一个结果的位置，然后观察实际结果；结果分布的均值会在无提示的变点处突变，因而可测量逐试次学习率。出乎意料的结果诱发反馈锁时的 P300，其幅度与随后的信念更新有关。
 trial_structure:
+  design: choice_outcome
   conditions:
   - change-point condition
 protocol:

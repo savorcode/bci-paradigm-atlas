@@ -24,6 +24,8 @@ description:
     or reinterpret its meaning to reduce their emotional response, then rate their affect. Reappraisal of unpleasant pictures
     reduces the late positive potential relative to the attend condition.
   zh: 每个试次先出现指导语（注视或重评），随后呈现负性图片；被试或自然观看，或重新解释图片含义以减弱情绪反应，然后评定情绪。与注视条件相比，对不愉快图片的重评降低晚期正电位。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

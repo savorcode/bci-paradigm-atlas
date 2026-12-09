@@ -23,6 +23,8 @@ description:
     only during the explicit judgement.
   zh: >-
     呈现可信度评分跨越整个范围的面孔，被试判断可信度或判断年龄。两种任务中杏仁核与岛叶活动都随不可信程度增强，颞上沟活动只在显式判断中出现。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

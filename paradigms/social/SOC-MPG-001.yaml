@@ -23,6 +23,8 @@ description:
     (medial prefrontal) cortex.
   zh: >-
     与被告知是真人对手、按规则运行的电脑或随机电脑进行石头剪刀布，对手出招序列完全相同。只有假定的真人对手激活前旁扣带（内侧前额叶）皮层。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 3
   classes:

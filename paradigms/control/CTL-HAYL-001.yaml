@@ -24,6 +24,8 @@ description:
     frontal cortex beyond initiation.
   zh: >-
     向被试读出缺末词的句子，启动组块用合适的词补全，抑制组块用无关的词补全，并设复述对照。抑制在启动之外激活左额下回。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

@@ -24,6 +24,7 @@ description:
     which can be compared with ERPs from serial word-by-word presentation.
   zh: 被试自由阅读句子或文本，同时记录 EEG 和眼动，EEG 以注视词语的起始时刻为锁时点进行分段。注视相关电位可揭示可预测性等词汇层面的效应，并可与逐词序列呈现所得的 ERP 相比较。
 trial_structure:
+  design: continuous_recording
   conditions:
   - 'fixation on word (lexical variables: parameter)'
 protocol:

@@ -23,6 +23,7 @@ description:
     photoparoxysmal responses are screened for.
   zh: 临床脑电检查中，置于患者前方的频闪灯以一系列固定频率给出闪光串，分别在睁眼和闭眼时进行。记录枕区节律在闪光频率及其谐波上的驱动，并筛查光阵发性反应。
 trial_structure:
+  design: steady_state_stimulation
   conditions:
   - flash train at each frequency of a stepped series
   - eyes open

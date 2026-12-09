@@ -26,6 +26,8 @@ description:
     to the up-states of slow oscillations. In-phase stimulation enhances the slow oscillation rhythm and phase-coupled spindle
     activity.
   zh: 在 NREM 睡眠期间实时监测脑电，并将短暂声音（如粉红噪声脉冲）锁相于慢振荡的上升态呈现。同相刺激增强慢振荡节律及与其相位耦合的纺锤波活动。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

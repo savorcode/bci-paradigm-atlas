@@ -25,6 +25,8 @@ description:
     or with rest. Odour imagery activates primary olfactory (piriform) cortex and related regions in a way that partly mirrors
     odour perception.
   zh: 以提示（如气味名称）让被试想象闻到某种气味，并与想象其视觉外观或休息条件比较。气味想象激活初级嗅觉（梨状）皮层及相关区域，部分类似于气味知觉。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

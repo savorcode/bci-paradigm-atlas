@@ -22,6 +22,7 @@ description:
     like new items.
   zh: 呈现日常物体图片：有的只出现一次，有的重复，有的之后出现相似诱饵，被试只做与记忆无关的偶然判断（如室内或室外），不需要再认决策。以海马对诱饵的 BOLD 反应是像重复项那样出现重复抑制、还是像新项目那样恢复，推断模式分离。
 trial_structure:
+  design: stimulus_response
   conditions:
   - first presentation
   - repeat

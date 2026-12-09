@@ -29,6 +29,7 @@ description:
     elicits a fronto-central stop-P3 and is accompanied by right inferior frontal beta-band activity.
   zh: 被试对 Go 刺激反应；在少数试次中，Go 刺激之后以可变延迟出现停止信号，要求被试取消已启动的反应，并依据竞赛模型估计停止信号反应时。成功停止诱发额中央的停止 P3，并伴随右额下回 β 频段活动。
 trial_structure:
+  design: stimulus_response
   conditions:
   - go
   - stop

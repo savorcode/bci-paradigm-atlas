@@ -24,6 +24,8 @@ description:
     recorded, and rate their emotion after each clip. EEG band-power and eye-movement features are used to classify the four
     classes.
   zh: 被试观看用于诱发快乐、悲伤、恐惧或中性状态的影片片段，同时记录脑电与眼动，每段后评定情绪。利用脑电各频段功率与眼动特征对四类情绪进行分类。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 4
   classes:

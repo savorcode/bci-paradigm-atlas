@@ -24,6 +24,7 @@ description:
     to natural-language syntactic violations, including a late positivity (P600) and an early anterior negativity.
   zh: 被试先接触由有限状态人工语法生成的字母串，随后对新的字母串做合乎/不合语法的分类。学习后，违反语法的串诱发与自然语言句法违例相似的 ERP，包括晚期正波（P600）和早期前部负波。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - grammatical
   - ungrammatical

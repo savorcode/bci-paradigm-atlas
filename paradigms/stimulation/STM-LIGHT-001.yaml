@@ -24,6 +24,8 @@ description:
     regions, with a time course that decays after light offset.
   zh: >-
     在扫描仪中执行听觉工作记忆任务时开启约 20 分钟的白色强光，与黑暗交替。光增强丘脑及前额叶、顶叶的任务相关反应，其时程在光关闭后衰减。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

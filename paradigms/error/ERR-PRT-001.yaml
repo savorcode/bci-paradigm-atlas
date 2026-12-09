@@ -25,6 +25,7 @@ description:
     bias.
   zh: 被试对短暂呈现、差异细微的刺激（如卡通脸上较短或较长的嘴）进行分类，其中一类刺激的正确判断获得奖赏的频率高于另一类，从而形成偏向高奖赏类别的反应偏向。奖赏反馈诱发 FRN，其波幅与反应偏向的形成相关。
 trial_structure:
+  design: choice_outcome
   conditions:
   - short mouth (rich or lean)
   - long mouth (rich or lean)

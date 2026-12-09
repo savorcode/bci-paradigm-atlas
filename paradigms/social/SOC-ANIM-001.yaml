@@ -24,6 +24,8 @@ description:
     mocking), goal-directed actions or random movement, and participants describe or classify them. Mental-state animations
     increase activity in the temporoparietal junction and medial prefrontal cortex.
   zh: 短动画中移动的几何图形表现出诱发心理状态归因的互动（如哄骗、嘲弄）、目标导向动作或随机运动，被试对其进行描述或分类。心理状态类动画增强颞顶联合区与内侧前额叶的活动。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

@@ -24,6 +24,8 @@ description:
     entrains a 40-Hz response over occipital and frontal sites.
   zh: >-
     设备每天同步给予 40 Hz 光闪烁与 40 Hz 咔嗒声串一小时，持续数周，在干预开始及过程中用脑电测量 40 Hz 稳态响应。联合刺激在枕区与额区夹带 40 Hz 响应。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 2
   classes:

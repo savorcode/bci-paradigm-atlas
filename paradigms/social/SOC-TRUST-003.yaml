@@ -21,6 +21,8 @@ description:
     build a reputation that shapes the partner's later choices; in hyperscanning versions both players are scanned. Reciprocity
     signals in the trustee's caudate come to anticipate the investor's decisions over rounds.
   zh: 同一对投资者与受托人连续进行多轮投资博弈，双方的决策逐渐形成声誉，影响对方之后的选择；超扫描版本同时记录两名玩家。受托人尾状核中的互惠信号随轮次推进而提前出现。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

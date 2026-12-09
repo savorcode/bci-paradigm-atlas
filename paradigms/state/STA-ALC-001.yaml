@@ -23,6 +23,8 @@ description:
     Alcohol activates striatal reward regions and reduces the amygdala and insula response to fearful faces.
   zh: >-
     静脉输注酒精至固定呼气酒精浓度或输注安慰剂，同时观看情绪面孔。酒精激活纹状体奖赏区，并降低杏仁核与岛叶对恐惧面孔的反应。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

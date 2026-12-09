@@ -22,6 +22,8 @@ description:
     attends to one. The decoded orientation follows the attended grating.
   zh: >-
     按组块呈现八个方向的光栅，被试注视中心，用早期视皮层活动模式训练分类器预测方向；第二轮叠加两个光栅，被试注意其一。解码出的方向跟随被注意的光栅。
+trial_structure:
+  design: block_alternation
 protocol:
   classes:
   - eight grating orientations

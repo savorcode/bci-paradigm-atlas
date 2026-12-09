@@ -25,6 +25,7 @@ description:
     targets are later remembered less well.
   zh: 被试先学习线索—目标词对，之后每个试次呈现线索并指示其回忆相应目标（想）或阻止目标进入意识（不想），最后测试全部目标的记忆。“不想”试次伴随海马 BOLD 活动降低和额中央类 N2 负波增强，被抑制的目标随后记忆成绩较差。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - think
   - no-think

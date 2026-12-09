@@ -30,6 +30,8 @@ description:
     either while hearing the song or while imagining it. Imagery activates secondary auditory cortex together with frontal
     and supplementary motor regions.
   zh: 被试看到一首熟悉歌曲歌词中的词，判断其中两个词之间音高是升还是降，条件为听到歌曲或在想象中重现歌曲。想象激活次级听皮层以及额叶和辅助运动区。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

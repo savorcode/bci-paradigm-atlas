@@ -24,6 +24,7 @@ description:
     from brain activity, with or without the participant's report.
   zh: 两幅竞争图像以不同频率闪烁，从而标记每只眼的输入。各标记频率上的稳态响应随相应图像的主导而起伏，因此无论被试是否报告，都可以从脑活动中追踪知觉。
 trial_structure:
+  design: steady_state_stimulation
   conditions:
   - image tagged at f1 dominant
   - image tagged at f2 dominant

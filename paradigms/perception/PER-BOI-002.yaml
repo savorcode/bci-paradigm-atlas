@@ -24,6 +24,8 @@ description:
     accompanied by premotor and intraparietal activity.
   zh: >-
     被试通过头戴显示器从人体模型的第一人称视角观看其身体，同时同步或异步刷模型和自己的腹部。拥有整个人造身体的错觉伴随运动前区与顶内沟活动。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

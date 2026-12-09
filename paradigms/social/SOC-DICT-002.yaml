@@ -21,6 +21,8 @@ description:
     compared with trials in which they receive money for themselves or in which transfers to the charity are mandatory. Donation
     decisions engage the mesolimbic reward system and ventromedial prefrontal value signals.
   zh: 被试在多个试次中决定是否从自己的本金中向真实慈善机构捐款，并与自己获得金钱或强制向慈善机构转移的试次比较。捐赠决策激活中脑边缘奖赏系统与腹内侧前额叶价值信号。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

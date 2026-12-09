@@ -23,6 +23,8 @@ description:
   en: The participant's own first name is presented infrequently among other names while the participant listens passively.
     The own name elicits a larger P3b than other names, a response also probed in patients with disorders of consciousness.
   zh: 被试被动聆听，自己的名字以较低概率夹在其他名字中出现。自身名字比其他名字诱发更大的 P3b，这一反应也用于意识障碍患者的检测。
+trial_structure:
+  design: oddball_sequence
 protocol:
   n_classes: 2
   classes:

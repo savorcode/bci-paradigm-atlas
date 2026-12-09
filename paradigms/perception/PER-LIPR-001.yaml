@@ -23,6 +23,8 @@ description:
     speech.
   zh: >-
     面孔在部分组块中无声地说出数字，在其他组块中保持静止，被试默念数字。无声视觉言语激活颞上回的听觉皮层和后颞上沟。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

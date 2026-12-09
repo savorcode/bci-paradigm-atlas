@@ -26,6 +26,7 @@ description:
     shifts elicit auditory N1 and P2 responses whose amplitudes are reduced when the timing of the shift is predictable.
   zh: 被试持续发元音或说话，同时通过耳机听到自己的声音，反馈的音高被短暂上调或下调，形成感觉预测误差并引发代偿性发声反应。音高偏移诱发听觉 N1 与 P2，当偏移时间可预测时其波幅降低。
 trial_structure:
+  design: cue_action
   conditions:
   - upward pitch shift
   - downward pitch shift

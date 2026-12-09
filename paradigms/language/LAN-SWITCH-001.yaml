@@ -25,6 +25,7 @@ description:
     N2 on switch trials that is interpreted as inhibition of the non-target language.
   zh: 双语被试根据线索用其中一种语言命名图片或数字，语言在相邻试次间重复或切换。切换试次有反应时代价，ERP 研究报告切换试次的额中央 N2 增强，被解释为对非目标语言的抑制。
 trial_structure:
+  design: cue_target
   conditions:
   - repeat L1
   - repeat L2

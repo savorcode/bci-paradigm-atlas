@@ -22,6 +22,7 @@ description:
     cues.
   zh: 被试在每个试次上自由选择完成两个任务中的哪一个，通常被要求两任务大致同样频繁、顺序随机，因而任务选择与切换代价反映内部产生的控制，而非外部线索。
 trial_structure:
+  design: stimulus_response
   conditions:
   - voluntary repeat
   - voluntary switch

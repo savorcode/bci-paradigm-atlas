@@ -23,6 +23,8 @@ description:
     occipital and superior parietal cortex is separated from the spatial judgement itself.
   zh: >-
     呈现 Müller-Lyer 图形和同样线段的对照图形，被试判断刻痕相对中点的位置（地标判断）或做非空间对照判断。外侧枕叶与顶上小叶的错觉相关活动与空间判断本身分开。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 4
   classes:

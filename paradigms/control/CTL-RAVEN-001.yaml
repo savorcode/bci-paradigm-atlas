@@ -25,6 +25,8 @@ description:
     to the underlying relational rules. Solving matrix problems engages a lateral frontoparietal network in fMRI, increasing
     with the number of relations to integrate.
   zh: 被试观看一个缺失一格的几何图案矩阵，依据其中的关系规则选出能补全矩阵的图块。解答矩阵问题激活 fMRI 中的外侧额顶网络，且随需要整合的关系数量增加而增强。
+trial_structure:
+  design: stimulus_response
 protocol:
   cue: matrix of geometric patterns with one missing cell and response options
   classes:

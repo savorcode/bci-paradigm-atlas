@@ -23,6 +23,8 @@ description:
     concurrent sounds and elicits the object-related negativity, a negative difference at about 150-250 ms, which is present
     even when the sounds are ignored.
   zh: 呈现复合音，其中某个谐波或调谐或失谐。失谐使听者感知到两个同时存在的声音，并诱发客体相关负波（ORN），即约 150–250 ms 的负性差异波，在忽略声音时也会出现。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

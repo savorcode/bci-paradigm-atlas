@@ -23,6 +23,8 @@ description:
     It contains the Na, Pa, Nb and Pb waves, thought to arise from thalamo-cortical and primary auditory cortex activity,
     and is used in audiology and anaesthesia monitoring.
   zh: 以中等速率呈现短声或短纯音，分析约 10–80 ms 之间的平均响应。其中包含 Na、Pa、Nb、Pb 波，被认为来自丘脑—皮层及初级听皮层活动，用于听力学和麻醉监测。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

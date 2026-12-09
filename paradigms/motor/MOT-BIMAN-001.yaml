@@ -28,6 +28,8 @@ description:
     whose rate is increased until anti-phase coordination becomes unstable. Coordination demands are reflected in sensorimotor
     rhythm modulation and in coherence between left and right sensorimotor cortices.
   zh: 被试以同相（镜像对称）或反相模式有节律地移动双手，通常由节拍器定速，并逐步加快直至反相协调失稳。协调需求反映在感觉运动节律的调制以及左右感觉运动皮层之间的相干上。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

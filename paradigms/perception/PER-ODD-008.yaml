@@ -23,6 +23,7 @@ description:
     a P300, which allows multi-class selection and spelling without any visual stimulation.
   zh: 短促声音以随机顺序从被试周围的多个扬声器播放（公开数据集中为环形排列的 8 个扬声器）。用户注意与目标选项对应的方向，该方向的声音诱发 P300，从而在完全没有视觉刺激的情况下实现多类选择与拼写。
 trial_structure:
+  design: oddball_sequence
   conditions:
   - sound from attended direction
   - sounds from other directions

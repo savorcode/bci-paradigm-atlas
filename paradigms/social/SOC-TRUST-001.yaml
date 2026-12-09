@@ -30,6 +30,8 @@ description:
     decides how much to return; each pair plays once. Partner decisions elicit the feedback-related negativity in EEG and
     striatal reward BOLD in fMRI.
   zh: 投资者决定把多少本金转给匿名受托人，转出金额被放大，受托人再决定返还多少；每对被试只进行一次。对方的决策在脑电中诱发反馈相关负波，在 fMRI 中引起纹状体奖赏 BOLD。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

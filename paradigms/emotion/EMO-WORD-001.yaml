@@ -23,6 +23,8 @@ description:
     or evaluative task. Emotional words elicit an enhanced early posterior negativity about 200-300 ms after onset and a larger
     late positive potential.
   zh: 在默读或词汇、评价任务中呈现正性、负性和中性情绪词，常以快速序列呈现。情绪词在出现后约 200–300 毫秒诱发增强的早期后部负波，并诱发更大的晚期正电位。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

@@ -23,6 +23,8 @@ description:
     alternate between movement attempts and rest, while EEG is recorded at the bedside. Reliable command-locked sensorimotor
     rhythm changes are taken as evidence of covert command following.
   zh: 意识障碍患者在床旁脑电记录中按口头指令尝试活动某一身体部位，试次在尝试运动与休息之间交替。与指令锁时、可靠的感觉运动节律变化被视为隐蔽指令跟随的证据。
+trial_structure:
+  design: cue_action
 protocol:
   classes:
   - attempt to move the right hand

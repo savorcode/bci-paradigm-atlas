@@ -24,6 +24,7 @@ description:
     suppressed in category-selective visual cortex across retrieval practice.
   zh: 被试学习类别—样例词对，然后对部分类别中的部分样例反复进行提取练习，最后回忆全部项目。被练习类别中未被练习的样例，其回忆成绩低于未被练习类别的项目；fMRI 显示，在提取练习过程中，竞争记忆在类别选择性视觉皮层中的激活模式逐渐受到抑制。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - Rp+
   - Rp-

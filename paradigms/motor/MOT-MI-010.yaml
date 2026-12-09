@@ -23,6 +23,8 @@ description:
     or both feet (bottom) until the target disappears, alternating with rest. Bilateral hand imagery and foot imagery are
     separated by their lateral vs midline ERD patterns.
   zh: 屏幕上方或下方出现目标，被试想象双手握拳张开（上方）或双脚动作（下方），直到目标消失，并与休息交替。双手想象与双脚想象依据外侧与中线 ERD 模式区分。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 3
   classes:

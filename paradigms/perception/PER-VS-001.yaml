@@ -26,6 +26,8 @@ description:
     Lateralised targets elicit the N2pc, a negativity over posterior sites contralateral to the attended item at about 200-300
     ms that indexes attentional selection.
   zh: 被试在干扰项中搜索由单一特征或特征结合定义的靶刺激。偏侧呈现的靶刺激诱发 N2pc，即约 200–300 ms 在被注意项目对侧后部电极出现的负波，反映注意选择。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

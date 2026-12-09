@@ -25,6 +25,8 @@ description:
     prefrontal cortex and reversals orbitofrontal cortex.
   zh: >-
     通过反馈辨别由形状与线条组成的复合刺激，相关维度在维度内（新样例）或向另一维度转换，并穿插反转。维度外转换激活外侧前额叶，反转激活眶额皮层。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 3
   classes:

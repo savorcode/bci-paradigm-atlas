@@ -25,6 +25,8 @@ description:
     images, and participants report each switch by key press; neural activity, for example visual cortex BOLD, is time-locked
     to the reported switches or sorted by the reported dominant percept.
   zh: 双眼分别呈现不同图像。虽然输入不变，知觉在两幅图像之间交替，被试按键报告每次切换；神经活动（如视觉皮层 BOLD）与报告的切换锁时，或按报告的主导知觉分类。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

@@ -27,6 +27,7 @@ description:
     to ensure the processing task is performed.
   zh: 每个单元由一道待核对的简单算式（如“(2×3)+1=8 是否正确？”）和一个待记项目（原版为单词，自动化版为字母）组成。一组算式–项目单元结束后按顺序回忆项目。广度分数为在正确位置回忆的项目数，同时监测算式正确率以确保完成加工任务。
 trial_structure:
+  design: encode_retain_probe
   phases:
   - name: equation verification
     duration_ms: individual limit

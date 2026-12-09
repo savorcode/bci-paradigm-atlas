@@ -23,6 +23,7 @@ description:
     pre-stimulus posterior alpha power relates to attentional lapses.
   zh: 数字以固定的快速节奏呈现，被试对除罕见目标（如 3）以外的每个数字都要反应，因此抑制反应依赖于对原本自动化反应的持续注意。成功抑制的目标诱发 NoGo-P3，刺激前后部 α 功率与注意失误相关。
 trial_structure:
+  design: stimulus_response
   conditions:
   - non-target
   - target

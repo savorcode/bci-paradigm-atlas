@@ -27,6 +27,7 @@ description:
     stimulation is used in MEG and fMRI for somatotopic mapping.
   zh: 经喷嘴或气动膜向面部、手部或其他身体部位的皮肤施加短暂压缩空气脉冲，在电极附近没有金属探头和电流的情况下施加触觉。记录头皮平均皮层响应；由于皮肤处的装置不含电磁部件，同样的刺激也用于 MEG 和 fMRI 的躯体定位。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: air pulse
     note: pulse duration and pressure not read in the source

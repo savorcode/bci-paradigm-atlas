@@ -23,6 +23,8 @@ description:
     at a slower periodic rate (for example every fifth image). A response at the oddball frequency and its harmonics, separate
     from the base-frequency response, indicates that the brain discriminates the oddball category.
   zh: 以较快的固定速率（如 6 Hz）呈现图像，并以较慢的周期速率（如每第五张）插入不同类别或身份的图像。在 oddball 频率及其谐波处出现、区别于基频响应的反应，表明大脑对 oddball 类别进行了辨别。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 2
   classes:

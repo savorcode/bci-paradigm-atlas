@@ -29,6 +29,8 @@ description:
     modulation of the sensorimotor mu rhythm, which an online decoder converts into cursor velocity. Continuous visual feedback
     of the cursor closes the loop.
   zh: 被试通过自主调节感觉运动 mu 节律，使光标从屏幕中央垂直移向上缘或下缘的目标，在线解码器将节律幅值转换为光标速度。光标的连续视觉反馈构成闭环。
+trial_structure:
+  design: closed_loop_control
 protocol:
   n_classes: 2
   classes:

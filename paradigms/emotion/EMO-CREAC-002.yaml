@@ -25,6 +25,7 @@ description:
     minus rest). Feedback-guided reduction of the cue response is accompanied by lower reported craving.
   zh: 吸烟者在扫描仪中观看吸烟相关图片与中性图片组块。先由一个线索序列确定前扣带回与内侧前额叶的渴求相关感兴趣区；在之后的序列中，被试尝试降低渴求，每个组块之后看到显示该区域当前活动（吸烟线索减静息）的温度计。在反馈引导下线索反应降低，自评渴求也随之下降。
 trial_structure:
+  design: block_alternation
   phases:
   - name: rest baseline
     duration_ms: 132000

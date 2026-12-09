@@ -25,6 +25,7 @@ description:
     over rounds, whereas contributions decline in the same game without punishment.
   zh: 小组进行多轮公共物品博弈；所有成员的投入额公布后，每名玩家可以花费自己的部分收益来减少其他成员的收益。惩罚阶段使投入额在多轮中保持较高水平，而无惩罚时投入额逐轮下降。
 trial_structure:
+  design: choice_outcome
   phases:
   - name: contribution decision
     duration_ms: self-paced

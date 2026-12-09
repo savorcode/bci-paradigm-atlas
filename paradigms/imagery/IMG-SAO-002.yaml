@@ -23,6 +23,8 @@ description:
     Somatosensory attentional orientation alone produces lateralised sensorimotor rhythm ERD that can be classified like motor
     imagery.
   zh: 在没有任何触觉刺激的情况下，被试按提示将注意定向到一只手（左或右）的感觉上。仅凭体感注意定向即可产生偏侧化的感觉运动节律 ERD，可像运动想象一样分类。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

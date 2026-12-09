@@ -22,6 +22,7 @@ description:
     a P300 that identifies the chosen location.
   zh: 放置在身体多个部位（如腰部一圈）的振动器按随机顺序逐一振动。用户在干扰振动中注意目标振动器，目标振动诱发 P300，据此识别所选位置。
 trial_structure:
+  design: oddball_sequence
   conditions:
   - vibration of attended tactor
   - vibration of other tactors

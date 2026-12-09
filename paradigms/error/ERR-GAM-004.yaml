@@ -24,6 +24,8 @@ description:
     and increase the motivation to continue.
   zh: >-
     双转轮老虎机给出赢、完全未中和险胜（图标停在距匹配一格处）三种结果，部分试次由被试选择图标。险胜激活与赢相关的纹状体和岛叶，并增强继续玩的动机。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 3
   classes:

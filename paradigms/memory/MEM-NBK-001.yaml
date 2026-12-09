@@ -30,6 +30,7 @@ description:
     P3b to probes and load-dependent prefrontal and frontoparietal hemodynamic responses.
   zh: 被试监视单一序列刺激流，每当当前项目与 n 个位置之前的项目相同时作出反应，每轮 n 固定。n-back 负荷在刺激不变的情况下提高工作记忆需求；负荷越高，额中线 θ 越强、后部 α 越弱、探测刺激的 P3b 越小，前额与额顶血流动力学响应也随负荷变化。
 trial_structure:
+  design: stimulus_response
   conditions:
   - target
   - non-target

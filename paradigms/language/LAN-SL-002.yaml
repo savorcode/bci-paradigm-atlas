@@ -23,6 +23,8 @@ description:
     more than random streams, without awareness of the regularities.
   zh: >-
     抽象形状流中含有总以相同顺序出现的三联组（结构化）或随机顺序，被试做掩盖任务。结构化流比随机流更强地激活海马、纹状体与外侧枕叶，被试并未察觉规律。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

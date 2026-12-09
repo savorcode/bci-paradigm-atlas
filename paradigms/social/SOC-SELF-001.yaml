@@ -21,6 +21,8 @@ description:
   en: Participants view or classify their own face, familiar faces and unfamiliar faces, sometimes as morphs between self
     and other. The own face modulates the N170 and elicits a larger P3b than other faces.
   zh: 被试观看或分类自己的面孔、熟悉面孔和陌生面孔，有时使用自我与他人之间的形变面孔。自我面孔调制 N170，并比他人面孔诱发更大的 P3b。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

@@ -23,6 +23,8 @@ description:
     blind, where it is deactivated in the sighted.
   zh: >-
     早盲盲文读者在不同扫描中阅读盲文词、对点阵作非盲文触觉辨别以及静息；明眼对照做触觉任务。盲文阅读在盲人中激活初级视皮层，而在明眼者中该区域抑制。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

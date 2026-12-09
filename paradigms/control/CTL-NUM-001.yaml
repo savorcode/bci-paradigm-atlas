@@ -27,6 +27,7 @@ description:
     which suggests that digits are converted to an analogue magnitude before comparison.
   zh: 并排呈现两个 1–9 的数字，被试按下较大数字一侧的按键。反应时随两数差值增大而缩短，与物理量比较类似，提示数字在比较前被转换为模拟量表征。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation / warning
     duration_ms: 500-1000

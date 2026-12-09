@@ -25,6 +25,7 @@ description:
     trials are slower than repeat trials and elicit a cue-locked switch positivity and increased frontal midline theta.
   zh: 每个刺激前呈现一个显式线索，告诉被试本试次完成两个任务中的哪一个，任务顺序随机，因而可分离线索加工、准备（线索–刺激间隔）与任务重构。切换试次慢于重复试次，并诱发线索锁时的切换正波与额中线 θ 增强。
 trial_structure:
+  design: cue_target
   conditions:
   - task repeat
   - task switch

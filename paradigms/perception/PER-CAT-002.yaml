@@ -21,6 +21,8 @@ description:
     the lateral occipital complex, which responds to object shape regardless of category.
   zh: >-
     物体照片组块与同一图像的打乱版本或纹理组块交替。该对比定义外侧枕叶复合体，它对物体形状反应而不区分类别。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

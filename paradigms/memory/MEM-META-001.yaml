@@ -28,6 +28,7 @@ description:
     cortex in fMRI studies.
   zh: 在知晓感（FOK）程序中，被试先尝试回忆问题答案或线索词的目标；对未能回忆的项目评定自己之后能认出答案的可能性，随后进行再认测试。以再认成绩评估 FOK 的准确性；fMRI 研究显示元记忆判断激活额极（前部前额叶）皮层。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - recalled
   - 'not recalled: high FOK'

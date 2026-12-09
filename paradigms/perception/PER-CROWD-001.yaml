@@ -27,6 +27,7 @@ description:
   zh: 被试注视中央，识别短暂呈现于周边某一离心度的字母；目标字母单独呈现，或两侧以不同间距放置其他字母。当侧翼字母距目标小于约一半离心度时识别率下降（Bouma 1970）。随离心度测得的临界间距界定了物体识别的“非拥挤窗口”（Pelli
     与 Tillman 2008）。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation
     duration_ms: 500-1000

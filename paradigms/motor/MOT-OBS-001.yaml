@@ -28,6 +28,8 @@ description:
     or non-biological control stimuli. Observation suppresses mu/beta rhythms over sensorimotor cortex and activates premotor
     and parietal regions of the action observation network.
   zh: 被试在不运动的情况下观看动作视频或现场示范（通常为手部动作），并与静态或非生物运动对照刺激比较。动作观察使感觉运动皮层上的 mu/β 节律受抑制，并激活动作观察网络中的前运动区与顶叶区域。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

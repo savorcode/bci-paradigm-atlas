@@ -24,6 +24,8 @@ description:
     tones after the onset of regularity and the latency scales with cycle length.
   zh: >-
     50 ms 音调序列在随机时刻由随机频率转为循环重复的频率序列，或由规则转为随机，被试观看无声影片。规则出现后几个音内 MEG/EEG 持续响应上升，潜伏期随循环长度变化。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

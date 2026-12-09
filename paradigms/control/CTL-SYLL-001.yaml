@@ -23,6 +23,7 @@ description:
     and parietal network, including rostral prefrontal cortex.
   zh: 被试判断三段论或其他演绎论证的结论是否在逻辑上由前提推出，论证内容可为具体、抽象或与信念相关。演绎推理激活分布式、偏左侧的额叶与顶叶网络，包括喙部前额叶。
 trial_structure:
+  design: stimulus_response
   conditions:
   - valid
   - invalid

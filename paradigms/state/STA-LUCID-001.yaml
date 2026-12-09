@@ -24,6 +24,8 @@ description:
     episodes for EEG analysis.
   zh: >-
     清醒梦者在实验室睡眠，在 REM 睡眠中意识到做梦时执行预先约定的左右眼动序列，可在眼电中看到。该信号在 REM 睡眠内验证清醒状态，并为脑电分析划定清醒片段。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 2
   classes:

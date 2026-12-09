@@ -22,6 +22,7 @@ description:
     that can be detected on single trials and used to teach the device by reinforcement.
   zh: 用户不发出指令，只观看设备（如光标）自主向目标移动；部分步骤中设备朝错误方向移动。错误移动诱发额中央错误相关电位，可在单试次上检测，并作为强化信号让设备学习。
 trial_structure:
+  design: stimulus_response
   conditions:
   - correct device movement
   - erroneous device movement

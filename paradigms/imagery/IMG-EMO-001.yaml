@@ -25,6 +25,8 @@ description:
     regions and decreases it in left inferior frontal cortex.
   zh: >-
     在不同扫描中朗读被试亲身的创伤与中性经历脚本，随后各想象 30 s，同时记录心率。创伤想象增加右侧边缘、旁边缘与视觉区的血流，降低左额下回的血流。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

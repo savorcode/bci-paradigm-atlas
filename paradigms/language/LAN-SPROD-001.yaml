@@ -23,6 +23,8 @@ description:
     Activity in the left inferior frontal gyrus increases with the amount of syntactic encoding required.
   zh: >-
     在不同扫描中用完整句子、名词短语序列或单个词出声描述动画场景。左额下回活动随所需句法编码的多少而增强。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

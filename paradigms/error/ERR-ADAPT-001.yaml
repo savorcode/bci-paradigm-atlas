@@ -26,6 +26,7 @@ description:
     revealing the sensory prediction error elicits feedback-locked ERPs such as error-related potentials and a P300.
   zh: 被试向视觉目标做伸手或光标运动，代表手位置的光标相对实际运动方向被旋转，被试逐渐调整运动以抵消施加的感觉误差。揭示感觉预测误差的反馈诱发反馈锁时的事件相关电位，如错误相关电位与 P300。
 trial_structure:
+  design: choice_outcome
   conditions:
   - veridical cursor feedback
   - rotated cursor feedback

@@ -26,6 +26,8 @@ description:
     at the stimulation frequency (entrainment) and is followed by an increase in power in the stimulated band after stimulation
     ends.
   zh: 通过头皮电极施加选定频率（常为个体 α 频率）的弱正弦电流，在刺激前、刺激中和刺激后记录脑电，并与伪刺激比较。刺激可使进行中的节律与刺激频率相位对齐（夹带），刺激结束后该频段功率升高。
+trial_structure:
+  design: pre_post_readout
 protocol:
   n_classes: 2
   classes:

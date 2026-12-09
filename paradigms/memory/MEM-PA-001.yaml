@@ -29,6 +29,7 @@ description:
     oscillations in intracranial recordings.
   zh: 被试学习词—词配对，随后以每对的第一个词为线索回忆（或再认）其配对词。成功的联想编码与提取伴随海马 BOLD 活动以及颅内记录中的海马 θ 振荡。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - recalled
   - not recalled

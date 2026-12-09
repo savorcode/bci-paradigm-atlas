@@ -24,6 +24,8 @@ description:
     later recall.
   zh: >-
     呈现常识问题，评定对答案的好奇心，延迟后出现答案，随后进行意外记忆测试。高好奇心问题在答案出现前增强尾状核与额下回活动，并改善后来的回忆。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

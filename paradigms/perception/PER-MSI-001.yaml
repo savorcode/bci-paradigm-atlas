@@ -27,6 +27,8 @@ description:
     example visual /ga/ with auditory /ba/), together with unimodal controls. Incongruent stimuli often produce a fused percept
     (the McGurk illusion), and neural responses are compared between congruent, incongruent and unimodal speech.
   zh: 呈现视听音节，口型与语音一致或冲突（如视觉 /ga/ 配听觉 /ba/），并设单通道对照。不一致刺激常产生融合知觉（McGurk 错觉），比较一致、不一致与单通道语音条件下的神经响应。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

@@ -24,6 +24,7 @@ description:
     activates a left-lateralised network of frontal, temporal and parietal regions and is used for presurgical language lateralisation.
   zh: 被试听或读词语（通常为动物名称），判断其是否满足某个语义标准，并与对照任务（如判断音调序列中是否包含目标音高）比较。“语义减音调”对比激活左侧化的额、颞、顶区网络，用于术前语言偏侧化评估。
 trial_structure:
+  design: block_alternation
   conditions:
   - semantic
   - tone

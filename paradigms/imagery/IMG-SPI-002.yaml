@@ -25,6 +25,8 @@ description:
     which the participant then says silently in inner speech; some datasets add pronounced or visualised conditions as comparisons.
     The word is classified from EEG.
   zh: 每个试次由视觉提示指示一组少量指令词之一（如西班牙语的上、下、左、右），被试随后以内部言语默念该词；部分数据集另设出声或视觉化条件作比较。依据脑电对词分类。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 4
   cue: visual cue

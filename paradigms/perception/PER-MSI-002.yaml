@@ -25,6 +25,7 @@ description:
     response and the sum of the unisensory responses (AV - [A + V]), which shows deviations within the first 200 ms.
   zh: 随机呈现简单听觉刺激（纯音）、视觉刺激（闪光或图形）及其组合，常伴随检测或辨认任务。以视听响应与单通道响应之和的差值（AV −［A + V］）估计多感觉交互，在 200 ms 内即出现偏离。
 trial_structure:
+  design: stimulus_response
   conditions:
   - auditory only
   - visual only

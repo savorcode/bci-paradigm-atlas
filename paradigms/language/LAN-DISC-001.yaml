@@ -25,6 +25,7 @@ description:
     as sentence-level anomalies; the same sentences without the story context give a much smaller effect.
   zh: 被试逐词阅读由几句话组成的短篇故事。最后一句中的关键词或与故事一致，或在故事背景下异常、但在本句之内仍可接受。语篇异常词在词出现后约 200–250 ms 起诱发较大的 N400 效应，其时程与头皮分布与句内异常相同；去掉故事背景后，同样的句子效应明显减小。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: context sentences
     note: story context presented word by word

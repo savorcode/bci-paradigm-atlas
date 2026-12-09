@@ -24,6 +24,8 @@ description:
     continuously from EEG (e.g. with a matched filter); each detection immediately triggers electrical stimulation of the
     common peroneal nerve, closing the loop between movement intention and afferent input.
   zh: 没有外部提示，被试在自选时刻想象踝背屈，同时从脑电中连续检测 MRCP（如用匹配滤波器）；每次检测到即触发腓总神经电刺激，在运动意图与传入输入之间形成闭环。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 2
   classes:

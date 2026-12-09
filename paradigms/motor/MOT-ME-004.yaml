@@ -29,6 +29,8 @@ description:
     Participants tap a finger at a rate set by a visual or auditory pacing stimulus in blocks alternating with rest, as a
     standard motor localizer. Tapping blocks activate contralateral M1, SMA, premotor cortex and cerebellum.
   zh: 被试按视觉或听觉节律刺激设定的频率敲击手指，敲击组块与休息组块交替，是标准的运动定位任务。敲击组块激活对侧 M1、辅助运动区、前运动区和小脑。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

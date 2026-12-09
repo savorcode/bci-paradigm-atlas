@@ -27,6 +27,7 @@ description:
   zh: 被试从多个视角学习陌生面孔，然后在难度递增的三选一强迫选择试次中（包括新视角和加噪声的图片）从干扰面孔中识别学过的面孔。该测验用于刻画个体的面孔识别能力，其成绩与面孔选择性的神经响应（如 N170 和腹侧视觉皮层面孔选择区的 BOLD
     活动）相关。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - same images
   - novel views

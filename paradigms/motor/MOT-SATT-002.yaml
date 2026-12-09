@@ -26,6 +26,7 @@ description:
     cancelled.
   zh: 触觉刺激在一只手的掌心上划过：或由被试用另一只手操作产生，或由实验者产生；另设只做同样动作而无触觉的条件，以控制动作本身。自产触觉主观上较弱，在次级体感皮层与前扣带皮层引起的活动小于外产触觉，被视为大脑抵消自身动作可预测感觉后果的证据。
 trial_structure:
+  design: block_alternation
   phases:
   - name: self-produced tactile stimulation block
     note: participant moves the stimulus across the other palm

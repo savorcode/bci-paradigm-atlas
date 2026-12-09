@@ -24,6 +24,8 @@ description:
     with cheaper equipment.
   zh: >-
     插入表皮浅层的针电极给予微弱电脉冲，优先兴奋 A-δ 伤害感受器，记录诱发电位。响应与激光诱发电位相似，设备更廉价。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

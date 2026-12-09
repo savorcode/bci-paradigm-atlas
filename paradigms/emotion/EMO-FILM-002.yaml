@@ -25,6 +25,8 @@ description:
     familiarity; the continuous ratings are usually split into high and low classes for EEG decoding. Valence and arousal
     relate to frontal alpha asymmetry and band-power patterns.
   zh: 被试观看一分钟的音乐视频片段，每段之后评定唤醒度、效价、优势度、喜爱度与熟悉度；连续评分通常被划分为高、低两类用于脑电解码。效价与唤醒度与额叶 α 不对称及各频段功率模式有关。
+trial_structure:
+  design: block_alternation
 protocol:
   classes:
   - valence rating

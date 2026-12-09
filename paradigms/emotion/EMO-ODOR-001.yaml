@@ -23,6 +23,8 @@ description:
     independently of intensity.
   zh: >-
     通过嗅觉仪分别以低浓度和高浓度给予一种愉快和一种不愉快气味，并评定效价和强度。杏仁核反应随强度而与效价无关，眶额反应随效价而与强度无关。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 4
   classes:

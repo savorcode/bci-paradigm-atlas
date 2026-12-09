@@ -24,6 +24,8 @@ description:
     shocks to test recall of extinction. Extinction recall involves ventromedial prefrontal and amygdala activity and frontomedial
     theta.
   zh: 第一天，CS+ 与厌恶刺激配对并随后消退；在之后的某一天再次呈现 CS（不给电击），检验消退记忆的回忆。消退回忆涉及腹内侧前额叶与杏仁核活动及额中线 θ。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

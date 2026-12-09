@@ -26,6 +26,7 @@ description:
     cortex for the higher load is classified, and in online sessions the decoded class is announced after each trial.
   zh: 被试先实际完成同样的收缩，再想象右手以高负荷（最大随意收缩的 30%）或低负荷（10%）做等长握拳，或保持放松。各类别的手和动作相同，只在想象的力量上不同；对侧感觉运动皮层 mu/β ERD 在高负荷时更强，据此分类；在线会话中每个试次后以语音告知解码结果。
 trial_structure:
+  design: cue_action
   phases:
   - name: word cue (load)
     duration_ms: 2000

@@ -25,6 +25,7 @@ description:
     faster with the left hand and large numbers with the right hand (spatial-numerical association of response codes).
   zh: 逐个呈现数字，被试用左键或右键判断其奇偶；奇偶与左右手的对应在组块之间互换。尽管数量与任务无关，小数用左手、大数用右手反应更快（空间–数字反应编码联合，SNARC）。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation
     duration_ms: 500-1000

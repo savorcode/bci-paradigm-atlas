@@ -22,6 +22,8 @@ description:
     Participants track a moving target while a cursor driven by online decoding of low-frequency EEG is displayed, so that
     the decoded trajectory, rather than the real hand, provides continuous visual feedback.
   zh: 被试追踪移动的目标，同时屏幕显示由低频脑电在线解码驱动的光标，即由解码轨迹而非真实的手提供连续视觉反馈。
+trial_structure:
+  design: closed_loop_control
 protocol:
   n_classes: 1
   classes:

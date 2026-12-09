@@ -22,6 +22,8 @@ description:
     with the sentence. Incongruent pictures elicit an N400 with a more frontal distribution than incongruent words.
   zh: >-
     逐词阅读句子，结尾是书面词或线条图，与句子一致或不一致。不一致的图片诱发分布更偏额部的 N400。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 4
   classes:

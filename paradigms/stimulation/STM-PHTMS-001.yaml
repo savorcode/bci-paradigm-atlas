@@ -24,6 +24,8 @@ description:
     the sensorimotor mu rhythm (e.g. negative peak vs positive peak), compared with random-phase stimulation. Excitability
     and plasticity effects depend on the phase of the mu rhythm at which pulses are delivered.
   zh: 实时分析进行中的脑电，在目标节律（通常为感觉运动 mu 节律）的预设相位（如负峰与正峰）触发 TMS 脉冲，并与随机相位刺激比较。兴奋性与可塑性效应取决于脉冲施加时 mu 节律的相位。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 3
   classes:

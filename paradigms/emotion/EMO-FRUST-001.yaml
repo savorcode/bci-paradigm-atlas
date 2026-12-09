@@ -24,6 +24,7 @@ description:
     cortex.
   zh: 在金钱奖励任务中，被试预期正确反应会获得奖励，但部分试次中预期的奖励被扣下。比较预期奖励缺失（挫折）与奖励兑现的试次。奖励缺失使右侧前脑岛和右侧腹侧前额叶活动增强。
 trial_structure:
+  design: choice_outcome
   phases:
   - name: reward cue
     note: signals that a correct response will be rewarded

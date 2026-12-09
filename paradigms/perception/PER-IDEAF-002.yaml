@@ -28,6 +28,7 @@ description:
     and the parietal P300 to the alarm shrinks with load and predicts the miss rate.
   zh: 每个试次中，被试观看简化飞行显示器上一段着陆进近视频，并决定是否着陆；显示器提示低负荷（指示正常）或高负荷（飞机性能下降）。视频期间播放标准音，或较少出现的略高的偏差音（警报），被试须在着陆反应之后报告警报。漏报警报的比例从仅听警报对照条件的约 3% 升至低、高负荷下的约 22% 与 32%；警报诱发的顶区 P300 随负荷减小，并可预测漏报率。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: landing video
     duration_ms: 2000-4500

@@ -23,6 +23,7 @@ description:
     decode the attempted words in real time and display them to the participant.
   zh: 严重瘫痪、构音不能的被试根据屏幕提示尝试说出固定小词表中的词，同时记录言语感觉运动皮层的 ECoG。单词分类器结合语言模型组成句子，实时解码所尝试的词并显示给被试。
 trial_structure:
+  design: cue_action
   conditions:
   - isolated attempted words
   - attempted sentences from the vocabulary

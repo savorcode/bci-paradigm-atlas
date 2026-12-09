@@ -22,6 +22,7 @@ description:
     are issued at self-chosen times without cue-paced trials.
   zh: 频率编码的目标持续闪烁，用户自行决定何时注视某个目标。系统先判断用户处于控制状态还是空闲状态，再判别被注视的频率，因此指令在用户自选的时刻发出，没有提示驱动的试次。
 trial_structure:
+  design: steady_state_stimulation
   conditions:
   - idle state
   - 'control state: one class per target frequency'

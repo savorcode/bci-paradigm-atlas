@@ -28,6 +28,8 @@ description:
     sometimes continuing after the metronome stops. Timing demands modulate sensorimotor beta activity and engage the motor
     network, including premotor cortex, SMA and cerebellum.
   zh: 被试跟随听觉节拍器用手指敲击，或敲在拍上（同步），或敲在拍间（切分），有时在节拍器停止后继续敲击。计时需求调制感觉运动 β 活动，并调用包括前运动皮层、辅助运动区和小脑在内的运动网络。
+trial_structure:
+  design: continuous_recording
 protocol:
   n_classes: 2
   classes:

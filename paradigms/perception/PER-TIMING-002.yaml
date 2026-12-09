@@ -23,6 +23,8 @@ description:
     and decision processes of timing.
   zh: >-
     被试先学习长短两个锚定时距，再把中间的探测时距归为更接近短锚还是长锚。短锚时长到达点的 CNV 幅度及其随后的消退反映计时的累积与决策过程。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

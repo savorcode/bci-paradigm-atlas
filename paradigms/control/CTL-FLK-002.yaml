@@ -27,6 +27,14 @@ description:
     hand.
   zh: 被试判断中央箭头的方向，两侧箭头指向相同（一致）或相反（不一致）方向。箭头版是目前 ERP 研究的标准形式：错误诱发 ERN 与 Pe，不一致试次诱发额中央 N2，干扰箭头引起先偏向错误手的偏侧化准备电位。
 trial_structure:
+  design: stimulus_response
+  phases:
+  - name: stimulus
+    duration_ms: 200
+    note: central arrowhead with flanking arrowheads (ERP CORE)
+  - name: inter-stimulus interval
+    duration_ms: 1200-1400
+    note: rectangular jitter; response collected in this interval
   conditions:
   - congruent
   - incongruent
@@ -38,7 +46,8 @@ protocol:
   cue: central arrow flanked by arrows pointing in the same or opposite direction
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 'Criterion 2: stimuli are arrows (direction judgement) and the stimulus-response mapping is given directly by arrow direction (CTL-FLK-001 uses target and flanker letters whose mapping must be learned).'
+  distinguishing: 'Criterion 2: stimuli are arrows (direction judgement) and the stimulus-response mapping is given directly
+    by arrow direction (CTL-FLK-001 uses target and flanker letters whose mapping must be learned).'
 first_source:
   citation: Kopp B, Rist F, Mattler U. N200 in the flanker task as a neurobehavioral tool for investigating executive control.
     Psychophysiology. 1996;33(3):282-294.
@@ -110,7 +119,14 @@ datasets:
   note: flankers FAR (48)
 interop:
   bids_task: flanker
-notes: 'Leads used: HED task page (variant list fetched in sprint 2); ERP CORE (https://erpinfo.org/erp-core: flankers paradigm for LRP and ERN; preprint Kappenman et al. 2020, doi 10.31234/osf.io/4azqm; data doi 10.18115/D5JW4R). The ERP CORE page did not state the stimulus type: assignment of ERP CORE to the arrow version is from memory and must be checked (if letters, move the dataset back to CTL-FLK-001). first_source TBD (D-032). The ANT (CTL-ANT) also uses arrow flankers. Sprint 2 (D-057, curator_c, 2026-10-03): new concrete paradigm of class CTL-FLK; numbering criterion 2 relative to CTL-FLK-001; all sources unverified. [maintainer, sprint 2] Lead registered as R1317 (literature.csv). bibliography corrected (Crossref, 2026-12-03): TBD resolved, earliest seen.'
+notes: 'Leads used: HED task page (variant list fetched in sprint 2); ERP CORE (https://erpinfo.org/erp-core: flankers paradigm
+  for LRP and ERN; preprint Kappenman et al. 2020, doi 10.31234/osf.io/4azqm; data doi 10.18115/D5JW4R). The ERP CORE page
+  did not state the stimulus type: assignment of ERP CORE to the arrow version is from memory and must be checked (if letters,
+  move the dataset back to CTL-FLK-001). first_source TBD (D-032). The ANT (CTL-ANT) also uses arrow flankers. Sprint 2 (D-057,
+  curator_c, 2026-10-03): new concrete paradigm of class CTL-FLK; numbering criterion 2 relative to CTL-FLK-001; all sources
+  unverified. [maintainer, sprint 2] Lead registered as R1317 (literature.csv). bibliography corrected (Crossref, 2026-12-03):
+  TBD resolved, earliest seen. Executable spec (phases) from: ERP CORE (Kappenman et al., 2021, NeuroImage 225:117465, doi:10.1016/j.neuroimage.2020.117465)
+  [D-092].'
 status: draft
 contributors:
 - curator_c

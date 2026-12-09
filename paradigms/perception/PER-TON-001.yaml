@@ -22,6 +22,8 @@ description:
     frequency of the auditory cortex BOLD response at each voxel reveals the tonotopic gradients of primary and surrounding
     auditory fields.
   zh: 按频率递进（或随机顺序）呈现纯音或窄带声。拟合每个体素听皮层 BOLD 响应的最佳频率，可显示初级听皮层及周边听区的音调拓扑梯度。
+trial_structure:
+  design: continuous_recording
 protocol:
   classes:
   - tone frequency bands

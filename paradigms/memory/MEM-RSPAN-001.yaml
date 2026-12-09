@@ -24,6 +24,8 @@ description:
     network.
   zh: >-
     呈现长度不可预测的口语辅音列表，须报告最后四项，与固定长度的广度任务比较。持续更新的要求在保持网络之外激活背外侧前额叶。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   n_classes: 2
   classes:

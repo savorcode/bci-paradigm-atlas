@@ -20,6 +20,8 @@ description:
   en: An unaffected third party observes a distribution decision between two other players, for example a dictator and a recipient,
     and can spend own resources to punish unfair behaviour. Punishment decisions engage dorsolateral prefrontal BOLD.
   zh: 未受影响的第三方观察另外两名玩家之间的分配决策（如独裁者与接受者），并可花费自己的资源惩罚不公平行为。惩罚决策激活背外侧前额叶 BOLD。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

@@ -30,6 +30,8 @@ description:
     radially around the centre. Firing rates of motor cortical neurons are broadly tuned to movement direction, and population
     activity or high-gamma features are used to decode reach direction.
   zh: 被试从中央起始位置伸手（或移动光标/操纵杆）指向环绕中心径向排列的若干目标之一。运动皮层神经元放电率对运动方向呈宽调谐，群体活动或高 γ 特征用于解码伸够方向。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 8
   classes:

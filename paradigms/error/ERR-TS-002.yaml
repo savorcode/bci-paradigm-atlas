@@ -25,6 +25,7 @@ description:
     in the original task.
   zh: 改良的两阶段任务：每个第一阶段选择确定地通向某个第二阶段状态，试次从两种不同的第一阶段状态之一开始，第二阶段奖赏以分数形式漂移。基于模型的控制表现为奖赏在不同起始状态间的泛化；该设计使基于模型的控制比原任务更有收益。
 trial_structure:
+  design: choice_outcome
   conditions:
   - same start state as previous trial
   - different start state

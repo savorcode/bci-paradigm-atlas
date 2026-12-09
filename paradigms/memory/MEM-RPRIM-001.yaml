@@ -29,6 +29,7 @@ description:
   zh: 词语、图片或面孔等刺激先呈现一次，之后（通常在附带任务中）重复呈现，在不要求有意识回忆的情况下测量重复项目的行为易化。与首次呈现相比，重复项目在腹侧视觉皮层和前额叶诱发较弱的 BOLD 响应（重复抑制），对于词语还表现为 N400
     减弱。
 trial_structure:
+  design: stimulus_response
   conditions:
   - first
   - repeat

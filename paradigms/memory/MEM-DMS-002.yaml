@@ -23,6 +23,8 @@ description:
     activity.
   zh: >-
     抽象图案在短或长延迟后保持，被试按组块交替选择与样本匹配或不匹配的图案。非匹配规则和更长的延迟增强背外侧前额叶活动。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   n_classes: 4
   classes:

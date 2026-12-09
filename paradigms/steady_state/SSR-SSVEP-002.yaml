@@ -23,6 +23,7 @@ description:
     stimulation period of a few seconds.
   zh: 多个目标同时闪烁，各有自己的频率。用户注视目标，枕区脑电频谱中占优势的频率对应的目标被选中并反馈给用户，通常在提示后经数秒刺激完成一次选择。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: cue
     duration_ms: 500

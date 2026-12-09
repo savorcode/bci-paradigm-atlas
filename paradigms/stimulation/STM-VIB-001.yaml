@@ -24,6 +24,8 @@ description:
     afferents and produces an illusion that the limb is moving, compared with vibration of a nearby skin site that does not
     induce the illusion. Illusory movement activates motor network regions including primary motor cortex, SMA and cerebellum.
   zh: 对静止肢体的肌腱施加高频振动（约 80-110 Hz），激活肌梭传入并产生肢体在运动的错觉，并与不引起错觉的邻近皮肤部位振动比较。运动错觉激活包括初级运动皮层、辅助运动区和小脑在内的运动网络。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

@@ -23,6 +23,8 @@ description:
     the same site.
   zh: >-
     快速升温的热电极向皮肤施加短暂热脉冲并记录诱发的 N2–P2 复合波，与激光脉冲类似但无皮肤损伤风险。同一部位的潜伏期比激光刺激长、幅度低。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

@@ -23,6 +23,7 @@ description:
     (frontopolar) prefrontal cortex, whereas retrieval engages anterior inferior frontal cortex.'
   zh: '被试判断两组词对是否具有相同关系（A:B :: C:D），并与只判断语义联想的条件比较，以区分关系整合与语义提取。类比整合激活前额叶喙外侧（额极）区，而语义提取激活前部额下回。'
 trial_structure:
+  design: stimulus_response
   conditions:
   - analogy
   - semantic

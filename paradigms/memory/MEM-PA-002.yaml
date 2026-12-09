@@ -23,6 +23,7 @@ description:
     of memory impairment, and fMRI versions show hippocampal activity during encoding and retrieval of object-location pairs.
   zh: 图案或物体逐一呈现在不同位置，随后被试指出每个图案或物体出现过的位置；配对数逐级增加。该任务用于记忆障碍的临床评估，fMRI 版本显示编码与提取物体—位置配对时的海马活动。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - number of pairs (parameter)
   - correct location

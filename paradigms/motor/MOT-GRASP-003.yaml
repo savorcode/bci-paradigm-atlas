@@ -24,6 +24,8 @@ description:
     jar) or a lateral grasp (e.g. a spoon in a jar), contrasted with rest. EEG is analysed relative to movement onset to decode
     the grasp type.
   zh: 坐姿被试在自选时刻伸手抓取桌上的物体，用掌握（如空罐）或侧捏（如罐中的勺子），并与休息对照。以动作起始为参照分析脑电，解码抓握类型。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 3
   classes:

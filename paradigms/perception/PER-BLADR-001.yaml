@@ -24,6 +24,8 @@ description:
     anterior cingulate.
   zh: >-
     被试在膀胱充盈并憋尿、排尿中以及膀胱排空三种状态下扫描。排尿激活脑桥排尿中枢、中脑导水管周围灰质、下丘脑和右前额叶；憋尿激活前扣带。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 3
   classes:

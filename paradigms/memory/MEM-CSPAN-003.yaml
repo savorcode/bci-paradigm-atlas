@@ -30,6 +30,7 @@ description:
     任务完全由计算机施测。先分别练习字母广度、单独的算术（据此确定每人的算式时限）以及组合试次；正式任务中每个单元先呈现一道需求解并核对的算式，再呈现一个待记字母（800 ms）。
     一组 3 至 7 个单元结束后，被试在 4×3 字母矩阵中按顺序点击回忆字母。每组结束后计算机显示本组正确回忆的字母数，回忆时同时显示累计算式正确率，并要求算式正确率保持在 85% 以上。
 trial_structure:
+  design: encode_retain_probe
   phases:
   - name: equation (solve, then verify the presented answer)
     duration_ms: individual limit

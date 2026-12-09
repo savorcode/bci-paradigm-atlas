@@ -27,6 +27,7 @@ description:
     and normal blocks, both as an affective state and as a source of change in movement-related (ERD) BCI features.
   zh: 被试玩 Pacman 游戏，以左、右食指按键使持续移动的 Pacman 转向 90°。在挫折组块中，部分按键被随机忽略，游戏迟滞、失去控制；正常组块中每次按键都有响应。组块之间自评效价、唤醒度和支配感。比较挫折组块与正常组块的脑电，既作为情绪状态，也考察其对运动相关（ERD）脑机接口特征的影响。
 trial_structure:
+  design: block_alternation
   phases:
   - name: normal game block
   - name: frustration game block

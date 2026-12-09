@@ -28,6 +28,8 @@ description:
     in rapid succession. Category information is read out from the occipito-temporal N170/M170 and from category-selective
     BOLD responses in ventral visual cortex, and is the basis of image-category decoding datasets.
   zh: 呈现不同类别物体的图像（如面孔、身体、场景、工具、动物），常以快速序列呈现。可从枕颞 N170/M170 和腹侧视觉皮层类别选择性 BOLD 响应中读出类别信息，这也是图像类别解码数据集的基础。
+trial_structure:
+  design: stimulus_response
 protocol:
   classes:
   - object categories (e.g. faces, bodies, places, tools, animals)

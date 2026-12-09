@@ -25,6 +25,8 @@ description:
     addition to parietal regions.
   zh: >-
     呈现不同朝向的左手或右手图片，被试判断是哪只手，这需要在心里把自己的手转到图示姿势。该判断在顶叶之外激活运动与运动前皮层。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

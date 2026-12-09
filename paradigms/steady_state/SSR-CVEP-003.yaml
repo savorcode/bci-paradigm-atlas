@@ -22,6 +22,7 @@ description:
     public dataset uses four targets with a 2.2 s stimulation period, at full and at 40 % amplitude depth.
   zh: 目标以由短促闪光突发组成的稀疏序列编码，而不是致密的 m 序列。目的是诱发更大、更易区分的瞬态响应，减少所需校准数据，并减轻刺激带来的疲劳；公开数据集使用 4 个目标、2.2 s 刺激期，并有 100% 与 40% 两种幅度深度。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: cue
     duration_ms: 500

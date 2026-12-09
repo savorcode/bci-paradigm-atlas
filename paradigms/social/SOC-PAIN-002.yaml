@@ -22,6 +22,8 @@ description:
     felt by the depicted person or simply observe. Painful pictures increase anterior insula and anterior cingulate BOLD and
     enhance the late positive potential.
   zh: 被试观看手或脚处于疼痛或非疼痛日常情境中的照片，评定画中人的疼痛强度或仅观看。疼痛图片增强前岛叶与前扣带 BOLD，并增大晚期正电位。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

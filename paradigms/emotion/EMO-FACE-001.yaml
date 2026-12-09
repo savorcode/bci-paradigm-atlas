@@ -26,6 +26,8 @@ description:
     task such as detecting a repeated or target stimulus. Emotional expressions modulate the N170 and the early posterior
     negativity in EEG and increase amygdala BOLD.
   zh: 逐张呈现带有情绪或中性表情的面孔照片，被试被动观看或完成与表情无关的任务（如检测重复或靶刺激）。情绪表情调制脑电中的 N170 与早期后部负波，并增强杏仁核 BOLD。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

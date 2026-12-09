@@ -22,6 +22,8 @@ description:
     top (angry or fearful faces), alternating with blocks in which they match geometric shapes. Face blocks increase amygdala
     BOLD relative to shape blocks.
   zh: 以组块形式进行：被试从屏幕下方两张面孔中选出与上方面孔表情（愤怒或恐惧）相同的一张，与匹配几何图形的组块交替进行。与图形组块相比，面孔组块增强杏仁核 BOLD。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

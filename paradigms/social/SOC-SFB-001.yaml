@@ -22,6 +22,8 @@ description:
     that is consistent or inconsistent with their expectations. Dorsal anterior cingulate BOLD tracks expectancy violation,
     whereas ventral anterior cingulate responds to the valence of the social feedback.
   zh: 被试被告知同伴已判断是否喜欢他们，并接收与其预期一致或不一致的接纳或拒绝反馈。背侧前扣带 BOLD 反映预期违背，腹侧前扣带则对社会反馈的效价作出反应。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 4
   classes:

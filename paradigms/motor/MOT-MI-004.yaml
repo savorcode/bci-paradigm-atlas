@@ -25,6 +25,8 @@ description:
     rebound (beta ERS) over the vertex is detected as a single switch-like command. The single imagery class against rest
     is intended for a 'brain switch' that can later be operated in self-paced mode.
   zh: 被试按提示短暂想象双脚动作，与休息对照；检测想象结束后头顶区的 β 反弹（β ERS），作为一个开关式指令。单一想象类对休息的设计用于可在自定步调模式下操作的“脑开关”。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

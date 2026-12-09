@@ -22,6 +22,8 @@ description:
     response to the physical deviance.
   zh: >-
     听到的句子末词在语义上一致或不一致，部分条件下还在物理上偏离（如换声音）。语义不一致在听觉通道诱发 N400，与对物理偏离的反应不同。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

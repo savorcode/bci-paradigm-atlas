@@ -29,6 +29,7 @@ description:
     and exploratory choices engage frontopolar cortex in fMRI.
   zh: 每个试次中，被试在若干个回报会漂移或不确定的选项（摇臂）之间选择，在利用已知最佳选项与探索其他选项之间权衡。结果反馈诱发 FRN/奖赏正波，fMRI 中探索性选择激活额极皮层。
 trial_structure:
+  design: choice_outcome
   conditions:
   - arm 1
   - arm 2

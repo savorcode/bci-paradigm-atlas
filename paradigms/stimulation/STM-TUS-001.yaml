@@ -29,6 +29,8 @@ description:
     evoked potentials (e.g. to median-nerve stimulation when targeting S1) or as BOLD responses at and connected to the sonicated
     region.
   zh: 经颅骨向皮层或深部靶点施加低强度聚焦超声，可单独施加或与感觉刺激锁时，并与伪刺激或非靶点刺激比较。效应以体感诱发电位的变化（如靶向 S1 时对正中神经刺激的响应）或受刺激区域及其连接区域的 BOLD 响应来测量。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

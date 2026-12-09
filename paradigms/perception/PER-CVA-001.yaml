@@ -23,6 +23,8 @@ description:
     follows after a delay. In the cue-target interval, posterior alpha power decreases over the hemisphere contralateral to
     the attended side and increases ipsilaterally; this alpha lateralization indexes the spatial bias of attention.
   zh: 中央线索指引被试在保持注视的同时将隐蔽注意转向左或右视野，延迟后出现靶刺激。在线索–靶间期，与被注意侧对侧的后部 α 功率降低、同侧升高；这种 α 偏侧化反映注意的空间偏向。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

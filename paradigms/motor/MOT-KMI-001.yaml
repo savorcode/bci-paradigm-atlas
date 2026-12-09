@@ -25,6 +25,7 @@ description:
     speed; single-trial EEG, mainly the movement-related cortical potential, is used to tell the two speeds apart.
   zh: 被试以随机顺序反复想象同一关节的同一动作（首个研究为伸腕），速度为快或慢。肢体和动作不变，类别只在想象的速度上不同；用单试次脑电（主要是运动相关皮层电位）区分两种速度。
 trial_structure:
+  design: cue_action
   phases:
   - name: cue
     note: cue indicating the speed to imagine; timing not stated in the record that was read

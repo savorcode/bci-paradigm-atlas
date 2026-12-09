@@ -22,6 +22,8 @@ description:
     matched false-photograph stories describe an outdated physical representation such as a photograph or map, each followed
     by a true/false question. The contrast isolates belief attribution and increases BOLD in the temporoparietal junction.
   zh: 被试以组块方式阅读简短文字故事：错误信念故事描述人物过时的信念，与之匹配的错误照片故事描述照片或地图等过时的物理表征，每个故事后回答判断题。二者之差分离出信念归因，增强颞顶联合区 BOLD。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

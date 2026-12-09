@@ -23,6 +23,7 @@ description:
     which can be detected to cancel or correct the selection.
   zh: 用户使用在线 P300 拼写器，每次选择后看到拼写器选出的字符。与目标字符不符的选择是真实的 BCI 错误，在反馈后诱发错误相关电位，检测它可撤销或纠正该选择。
 trial_structure:
+  design: choice_outcome
   conditions:
   - correct character feedback
   - erroneous character feedback

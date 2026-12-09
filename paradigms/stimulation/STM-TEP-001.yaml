@@ -23,6 +23,8 @@ description:
     are averaged across pulses. The resulting TMS-evoked potential, a series of deflections over the first few hundred milliseconds
     that spreads from the stimulated site, indexes local cortical reactivity and effective connectivity.
   zh: 在使用兼容 TMS 的放大器记录脑电的同时，向皮层靶点施加单个 TMS 脉冲，并对多次脉冲的响应进行平均。由此得到的 TMS 诱发电位是刺激后数百毫秒内由受刺激部位向外扩散的一系列波，反映局部皮层反应性与有效连接。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

@@ -24,6 +24,8 @@ description:
     gyrus from subvocal rehearsal in Broca's area.
   zh: >-
     英文字母或陌生的韩文字母在延迟后与探测匹配，第三个任务只对字母作押韵判断而不存储。任务相减把左缘上回的语音存储与 Broca 区的默读复述分开。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   n_classes: 3
   classes:

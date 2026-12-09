@@ -27,6 +27,7 @@ description:
     is delayed by roughly 300 ms or more.
   zh: 短暂闪现 3×4 字母阵列。部分报告试次中，阵列消失后立即出现高、中或低音，指示报告哪一行；整体报告试次中报告全部字母。整体报告约能报告 4.3 个字母，而部分报告推算约有 9 个字母可用；当提示音延迟约 300 ms 或以上时，这一优势消失。
 trial_structure:
+  design: encode_retain_probe
   phases:
   - name: fixation
     duration_ms: self-paced

@@ -21,6 +21,8 @@ description:
     compared with a control without judgement. Parietal operculum and posterior insula activity increase with roughness.
   zh: >-
     不同空间周期的光栅表面在指尖下移动，被试估计粗糙度，并与不作判断的对照比较。顶盖与后岛叶活动随粗糙度增强。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

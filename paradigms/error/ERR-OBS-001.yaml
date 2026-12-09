@@ -25,6 +25,7 @@ description:
     sites.
   zh: 被试观看另一人完成快速选择任务（如 flanker 任务），只监视其反应而不亲自操作。被观察到的错误在内侧额区诱发观察性错误相关负波（oERN）。
 trial_structure:
+  design: stimulus_response
   conditions:
   - observed correct response
   - observed error

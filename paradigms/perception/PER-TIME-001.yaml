@@ -29,6 +29,7 @@ description:
   zh: 在同一或不同感觉通道呈现两个短暂刺激（闪光、咔嗒声、振动触觉脉冲），二者间隔可变的 SOA。被试报告哪个刺激先出现（二选一迫选）。“先出现”反应比例随 SOA 的变化给出最小可觉差和主观同时点；Hirsh 与 Sherrick 发现不同通道组合的顺序阈值相近，约
     20 ms。
 trial_structure:
+  design: stimulus_response
   phases:
   - name: fixation / warning
     duration_ms: 500-1000

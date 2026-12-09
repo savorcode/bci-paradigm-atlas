@@ -25,6 +25,8 @@ description:
     sensation in its absence. Tactile imagery produces mu-band ERD over the contralateral somatosensory cortex that can be
     classified, in a way comparable to motor imagery.
   zh: 被试先体验触觉刺激（如腕部振动），随后在提示试次中在无刺激时想象该感觉。触觉想象在对侧体感皮层引起可被分类的 mu 频段 ERD，方式与运动想象相似。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

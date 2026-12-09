@@ -26,6 +26,7 @@ description:
     alpha and increases of scalp gamma power that depend on the memorized content.
   zh: 先呈现样本刺激，经过空白延迟后呈现探测刺激，被试判断探测是否与样本相同。延迟期分离出保持过程；人类 EEG/MEG 研究报告延迟期后部 α 的调制以及随记忆内容变化的头皮 γ 功率增加。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - match probe
   - non-match probe

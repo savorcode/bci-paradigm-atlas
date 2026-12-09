@@ -22,6 +22,8 @@ description:
   en: A black-and-white checkerboard reverses contrast at a fixed rate while the participant fixates its centre. Each reversal
     evokes a VEP with a robust occipital P100, whose latency is the standard clinical measure of optic nerve conduction.
   zh: 被试注视棋盘格中心，棋盘格以固定速率进行黑白翻转。每次翻转诱发一个 VEP，其稳定的枕区 P100 潜伏期是临床评估视神经传导的标准指标。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

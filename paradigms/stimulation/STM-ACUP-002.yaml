@@ -23,6 +23,8 @@ description:
     amygdala and hippocampus.
   zh: >-
     按组块对穴位上的针进行手法捻转，与浅表触觉刺激比较，同时采集功能磁共振。产生特征性针感的手法针刺抑制包括杏仁核与海马在内的边缘和皮层下结构。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

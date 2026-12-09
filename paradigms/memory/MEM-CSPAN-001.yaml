@@ -25,6 +25,7 @@ description:
     span.
   zh: 被试逐句朗读一系列互不相关的句子，在一组结束时按顺序回忆每句的最后一个词。每组句子数从 2 增至 6；阅读广度为能稳定正确回忆的最大组大小。与简单词语广度不同，阅读广度与阅读理解高度相关。
 trial_structure:
+  design: encode_retain_probe
   phases:
   - name: sentence (read aloud)
     duration_ms: self-paced

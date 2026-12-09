@@ -27,6 +27,8 @@ description:
     a data glove, and the moving finger (or its flexion trajectory) is decoded from electrocorticography. Focal high-gamma
     increases with fine somatotopy over hand sensorimotor cortex distinguish the fingers.
   zh: 被试按视觉提示屈曲一只手的单个手指，同时用数据手套测量手指位置，从皮层脑电中解码运动的手指（或其屈曲轨迹）。手部感觉运动皮层上具有精细躯体定位的局灶高 γ 增强可区分各手指。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 5
   classes:

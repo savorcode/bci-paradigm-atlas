@@ -28,6 +28,7 @@ description:
     encoding and retrieval are the main neural measures.
   zh: 被试逐个学习词表中的词，经过延迟或分心任务后以任意顺序尽可能多地回忆；每个学习—测试循环使用新词表。编码期之后被回忆与被遗忘词之间的活动差异（后续记忆效应，Dm）以及成功编码和提取时颅内高 γ 功率的增加是主要神经指标。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - serial position (parameter)
   - later recalled

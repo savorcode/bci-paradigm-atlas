@@ -27,6 +27,8 @@ description:
     precede saccade onset, and saccade generation activates the frontal and supplementary eye fields and the intraparietal
     sulcus.
   zh: 被试注视中央，周边目标一出现即快速将眼睛移向目标。眼跳起始前出现皮层电位，眼跳产生激活额叶眼区、辅助眼区和顶内沟。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 1
   classes:

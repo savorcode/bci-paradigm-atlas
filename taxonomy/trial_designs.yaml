@@ -1,0 +1,20 @@
+# Trial design (organisation of one trial or recording segment) / 试次设计类型（D-092）
+# One term per concrete paradigm, written to trial_structure.design. Families stay the primary grouping;
+# protocol.paradigm_timing and protocol.feedback are unchanged and remain independent of this term.
+# 每个具体范式标一个，写在 trial_structure.design。范式族仍是主要分组；
+# protocol.paradigm_timing 与 protocol.feedback 不变，与本词表相互独立。
+version: 0.1
+terms:
+  - {id: stimulus_response, en: Stimulus-response, zh: 刺激—反应, skeleton: fixation > stimulus (response during or right after) > inter-trial interval}
+  - {id: oddball_sequence, en: Rare-stimulus sequence (oddball), zh: 稀有刺激序列（oddball）, skeleton: short-SOA stream of standards with rare deviants or targets}
+  - {id: rsvp, en: Rapid serial presentation, zh: 快速序列呈现（RSVP）, skeleton: several items per second with embedded targets}
+  - {id: cue_target, en: Cue-target, zh: 线索—目标, skeleton: cue > delay > target > response}
+  - {id: cue_action, en: Cued execution or imagery, zh: 提示—执行/想象, skeleton: cue > sustained execution or imagery for seconds > rest}
+  - {id: choice_outcome, en: Choice-outcome, zh: 选择—结果, skeleton: options > response > delay > outcome feedback}
+  - {id: encode_retain_probe, en: Encode-retain-probe, zh: 编码—保持—探测, skeleton: memory items > retention > probe > response}
+  - {id: steady_state_stimulation, en: Steady-state stimulation, zh: 稳态刺激, skeleton: cue > sustained periodic or coded stimulation for seconds > rest}
+  - {id: block_alternation, en: Block alternation, zh: 区组交替, skeleton: task blocks alternating with rest or control blocks of tens of seconds}
+  - {id: continuous_recording, en: Continuous recording, zh: 连续记录, skeleton: no trials; one long recording segmented afterwards}
+  - {id: self_paced, en: Self-paced, zh: 自定步调, skeleton: participant decides when to act; segments locked to the act}
+  - {id: closed_loop_control, en: Closed-loop continuous control, zh: 闭环连续控制, skeleton: cue > sustained control with real-time feedback driven by the recorded signal}
+  - {id: pre_post_readout, en: Pre-post stimulation readout, zh: 刺激前后读出, skeleton: baseline read-out > intervention > post read-out}

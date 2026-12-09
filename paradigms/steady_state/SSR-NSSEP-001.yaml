@@ -21,6 +21,8 @@ description:
     shows a steady-state response at the stimulation frequency with a topography different from non-nociceptive vibrotactile
     steady-state responses.
   zh: 以快速周期性热（激光）刺激皮肤（如 7 Hz），反复激活伤害感受器。脑电在刺激频率处出现稳态响应，其头皮分布不同于非伤害性振动触觉稳态响应。
+trial_structure:
+  design: steady_state_stimulation
 protocol:
   n_classes: 1
   classes:

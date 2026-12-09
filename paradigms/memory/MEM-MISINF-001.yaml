@@ -22,6 +22,8 @@ description:
     cortex during both phases predicts whether the original or the misinformation is later remembered.
   zh: >-
     在扫描仪中编码幻灯片事件，稍后第二组幻灯片把部分细节改变（误导信息），来源记忆测试询问哪个版本出现在原事件中。两个阶段中海马与鼻周皮层的编码活动预测后来记住的是原信息还是误导信息。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   n_classes: 2
   classes:

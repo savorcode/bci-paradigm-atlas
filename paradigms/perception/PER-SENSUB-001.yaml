@@ -22,6 +22,8 @@ description:
     occipital cortex responds to object shape conveyed by the soundscapes.
   zh: >-
     经训练的盲人和明眼被试聆听由视觉到听觉替代算法从物体图像生成的声景并识别物体，与打乱的声景以及看到或摸到同一物体比较。外侧枕叶对声景传递的物体形状有反应。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

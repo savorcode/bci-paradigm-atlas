@@ -25,6 +25,7 @@ description:
     in a short recording, giving a profile of auditory discrimination abilities.
   zh: 在同一序列中呈现多种偏差类型（频率、强度、时长、声源位置和无声间隙），每个偏差与一个标准刺激交替，而不是分组块分别做 oddball。短时间记录即可得到所有偏差类型的 MMN，形成听觉辨别能力的剖面。
 trial_structure:
+  design: oddball_sequence
   conditions:
   - standard
   - frequency deviant

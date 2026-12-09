@@ -26,6 +26,7 @@ description:
     of rehearsal or active suppression.
   zh: 被试逐个学习项目，每个项目后出现记住或遗忘的指示（逐项法），随后测试全部项目的记忆。被指示遗忘的项目记得较差；项目后指示期伴随后部 α 功率与背外侧前额叶活动的变化，被解释为停止复述或主动抑制。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - remember-cued item
   - forget-cued item

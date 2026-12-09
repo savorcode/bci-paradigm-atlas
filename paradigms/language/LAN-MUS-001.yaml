@@ -22,6 +22,7 @@ description:
     with ERP responses to syntactic violations in language.
   zh: 被试聆听和弦序列或旋律，其中部分和弦在和声上出乎预期，如在应出现主和弦的位置出现离调和弦或那不勒斯和弦。音乐句法不规则的和弦诱发早期右前负波（ERAN），在某些设计中还诱发随后的正波，这些响应常与语言句法违例的 ERP 相比较。
 trial_structure:
+  design: stimulus_response
   conditions:
   - regular
   - 'irregular (distance: parameter)'

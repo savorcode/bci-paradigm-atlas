@@ -24,6 +24,8 @@ description:
     A participant with paralysis attempts to handwrite cued letters or sentences as if holding a pen. Motor cortical spiking
     during each attempted character is decoded into pen trajectories or character identities to produce text.
   zh: 瘫痪被试仿佛握笔一样尝试书写提示的字母或句子。解码每个尝试书写字符期间的运动皮层神经元放电，得到笔迹轨迹或字符身份，从而输出文本。
+trial_structure:
+  design: cue_action
 protocol:
   classes:
   - 26 lowercase letters

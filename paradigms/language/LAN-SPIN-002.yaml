@@ -22,6 +22,8 @@ description:
     of the speech envelope remains robust until the noise exceeds the speech, and the tracking strength predicts intelligibility.
   zh: >-
     在多个水平的平稳噪声下呈现连续叙事，听者注意聆听。皮层对言语包络的跟踪在噪声超过言语之前保持稳健，跟踪强度预测可懂度。
+trial_structure:
+  design: continuous_recording
 protocol:
   classes:
   - noise levels (quiet to speech-dominated)

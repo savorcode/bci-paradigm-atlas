@@ -25,6 +25,8 @@ description:
     spatial working memory and its prefrontal control.
   zh: >-
     屏幕上显示若干方格，被试逐个打开寻找隐藏的代币，不得回到已找到代币的方格。回到已搜索方格的错误和搜索顺序策略反映空间工作记忆及其前额叶控制。
+trial_structure:
+  design: choice_outcome
 protocol:
   classes:
   - search set sizes (e.g. 4, 6, 8 boxes)

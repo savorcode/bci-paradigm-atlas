@@ -25,6 +25,7 @@ description:
     mainly from low-frequency time-domain EEG; the same session design also records executed movements (MOT-ME-005).
   zh: 提示音与注视十字之后，视觉提示指示被试想象右上肢 6 种动作之一（肘屈/伸、前臂旋后/旋前、手张开/握拳）或休息。各类主要依据低频时域脑电解码；同一实验设计也记录了实际执行的动作（MOT-ME-005）。
 trial_structure:
+  design: cue_action
   phases:
   - name: beep + fixation
     duration_ms: 2000

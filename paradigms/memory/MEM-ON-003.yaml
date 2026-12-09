@@ -23,6 +23,8 @@ description:
     judges every item as old or new. Study and test are interleaved, so lag can be varied within the stream.
   zh: >-
     项目在单一连续流中呈现，每个项目在可变间隔后重复，被试对每个项目作新旧判断。学习与测试交错，间隔可在流内变化。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   n_classes: 2
   classes:

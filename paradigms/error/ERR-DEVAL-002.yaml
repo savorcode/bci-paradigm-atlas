@@ -24,6 +24,8 @@ description:
     activity shifts to the posterior putamen.
   zh: >-
     对食物结果的工具性反应训练一天或连续三天大量训练，随后选择性贬值并在消退中测试。大量训练的被试对贬值结果仍持续反应，任务相关活动转移到后壳核。
+trial_structure:
+  design: self_paced
 protocol:
   n_classes: 2
   classes:

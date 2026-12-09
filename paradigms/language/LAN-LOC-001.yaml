@@ -23,6 +23,7 @@ description:
     a left-lateralised frontotemporal language network whose BOLD response is then examined in other conditions.
   zh: 被试阅读逐词呈现的句子组块与可发音非词序列组块，以“句子 > 非词”对比在每个个体中界定语言响应区。该对比识别出左偏侧的额颞语言网络，再考察其在其他条件下的 BOLD 响应。
 trial_structure:
+  design: block_alternation
   conditions:
   - sentences
   - nonwords

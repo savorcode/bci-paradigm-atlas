@@ -25,6 +25,7 @@ description:
     engages dorsolateral prefrontal cortex in fMRI.
   zh: 被试为虚拟气球充气，每充一次获得一定金钱，并可随时存入收益；若气球在其随机爆破点爆炸，该气球的收益全部损失。结果反馈诱发 FRN，fMRI 中冒险行为激活背外侧前额叶。
 trial_structure:
+  design: choice_outcome
   conditions:
   - pump
   - cash out

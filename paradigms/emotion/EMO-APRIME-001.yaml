@@ -21,6 +21,8 @@ description:
     responses are faster when prime and target share valence. Valence-incongruent targets elicit a larger N400 and modulate
     the late positive potential.
   zh: 短暂呈现的启动词或图片之后出现靶刺激，被试判断其为正性或负性；启动与靶刺激效价一致时反应更快。效价不一致的靶刺激诱发更大的 N400，并调制晚期正电位。
+trial_structure:
+  design: cue_target
 protocol:
   n_classes: 2
   classes:

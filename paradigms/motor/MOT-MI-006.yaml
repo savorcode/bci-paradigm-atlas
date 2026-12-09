@@ -22,6 +22,8 @@ description:
     feedback. Hand imagery produces ERD over the left hand area and foot imagery ERD/ERS at the vertex, so the two classes
     are separated mainly along the medial-lateral axis rather than by hemisphere.
   zh: 视觉提示指示被试想象右手或双脚的运动，按提示分试次进行，不给反馈。手的想象在左侧手区引起 ERD，脚的想象在头顶区引起 ERD/ERS，因此两类主要沿内外侧方向而非左右半球区分。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

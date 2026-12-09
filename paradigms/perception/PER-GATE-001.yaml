@@ -23,6 +23,8 @@ description:
   en: Pairs of identical clicks are presented about 500 ms apart, with several seconds between pairs. The P50 to the second
     click is normally smaller than to the first, and the S2/S1 amplitude ratio is used as an index of sensory gating.
   zh: 以约 500 ms 间隔呈现成对的相同短声，每对之间间隔数秒。第二个短声诱发的 P50 通常小于第一个，S2/S1 波幅比被用作感觉门控指标。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

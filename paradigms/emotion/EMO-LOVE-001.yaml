@@ -23,6 +23,8 @@ description:
     posterior cingulate, amygdala and prefrontal regions.
   zh: >-
     恋人的照片与三位与恋人同性别、熟悉度相近的朋友的照片按组块交替。恋人条件激活内侧岛叶、前扣带、尾状核与壳核，抑制后扣带、杏仁核与前额叶。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

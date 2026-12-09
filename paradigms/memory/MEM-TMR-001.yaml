@@ -24,6 +24,7 @@ description:
     related to the memory benefit for cued items.
   zh: 学习时每个项目与各自的声音相关联（如物体声音与物体位置配对）；随后睡眠中（通常在慢波睡眠）重放其中一部分声音，醒后比较被提示与未被提示项目的记忆。线索呈现诱发慢振荡与睡眠纺锤波，这些反应与被提示项目的记忆获益相关。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - cued
   - uncued

@@ -21,6 +21,7 @@ description:
     elicit an observer error-related negativity, modulated by the perspective and the sense of embodiment.
   zh: 被试佩戴头戴显示器，从第一或第三人称视角观看虚拟身体（化身）完成伸手抓握动作，化身偶尔出错。被观察到的化身错误诱发观察性错误相关负波，并受视角与具身感调节。
 trial_structure:
+  design: stimulus_response
   conditions:
   - avatar correct action
   - avatar erroneous action

@@ -23,6 +23,8 @@ description:
     Learners who discover the hierarchical rule show rostral lateral prefrontal activity during learning.
   zh: >-
     被试凭反馈学习两组刺激–反应映射：层级组中刺激形状决定由颜色还是方向映射到反应，平面组中每个组合各有反应。发现层级规则的学习者在学习中显示喙侧外侧前额叶活动。
+trial_structure:
+  design: choice_outcome
 protocol:
   n_classes: 2
   classes:

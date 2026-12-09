@@ -22,6 +22,7 @@ description:
     times and elicit error-related potentials without trial segmentation.
   zh: 用户在简单电子游戏中连续控制光标并获得连续视觉反馈。在不可预测的时刻引入执行错误（反馈偏离用户输入）与结果错误（未达成动作目标），二者在没有试次划分的情况下诱发错误相关电位。
 trial_structure:
+  design: continuous_recording
   conditions:
   - correct continuous feedback
   - execution error

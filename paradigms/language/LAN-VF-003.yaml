@@ -24,6 +24,7 @@ description:
     psychiatric fNIRS studies.
   zh: 言语流畅性任务期中被试按依次给出的字母（或类别）线索出声说词，任务期前后各有重复简单序列（如元音或数数）的控制期；主要指标是任务期相对控制期的前额氧合血红蛋白增加。该协议广泛用于精神科临床 fNIRS 研究。
 trial_structure:
+  design: block_alternation
   conditions:
   - pre-task control
   - verbal fluency task

@@ -26,10 +26,19 @@ description:
     non-target distractors elicit an earlier, fronto-central P3a.
   zh: 在 oddball 的标准刺激与靶刺激之外，加入第三类低频非靶刺激（偏差干扰刺激或新异声音/图片）。被试只对靶刺激反应。靶刺激诱发顶区 P3b，低频非靶干扰刺激诱发潜伏期更早、额中央分布的 P3a。
 trial_structure:
+  design: oddball_sequence
+  phases:
+  - name: stimulus
+    duration_ms: 45
+    note: 'white line on black: vertical = standard, tilted 2 deg = target, horizontal = infrequent non-target'
+  - name: inter-stimulus interval
+    duration_ms: 1600
+    note: button press to targets only; responses later than 1000 ms excluded
+  typical_trials: 350
   conditions:
-  - standard (frequent)
-  - target (infrequent, attended)
-  - distractor / novel (infrequent, non-target)
+  - standard (frequent, p ≈ 0.8)
+  - target (infrequent, attended, p ≈ 0.1)
+  - distractor / novel (infrequent, non-target, p ≈ 0.1)
 protocol:
   n_classes: 3
   classes:
@@ -39,7 +48,8 @@ protocol:
   cue: stimulus sequence with frequent standards, infrequent targets and infrequent non-target distractors
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 'Criterion 1 (condition set): one more rare non-target distractor/novel condition than PER-ODD-001, used to separate P3a from P3b.'
+  distinguishing: 'Criterion 1 (condition set): one more rare non-target distractor/novel condition than PER-ODD-001, used
+    to separate P3a from P3b.'
 first_source:
   citation: Squires NK, Squires KC, Hillyard SA. Two varieties of long-latency positive waves evoked by unpredictable auditory
     stimuli in man. Electroencephalogr Clin Neurophysiol. 1975;38(4):387-401.
@@ -63,7 +73,9 @@ notes: 'Leads: R1022 (Wikipedia P3a, fetched in sprint 2, S2A10 [=R1272]: descri
   Squires, Squires & Hillyard 1975 reference), R0389 (Polich 2007 review). The attribution of the three-stimulus design to
   Squires et al. 1975 follows R1022 only and must be checked against the paper (P3a in an ignore condition vs three-stimulus
   design); novelty-oddball origin (Courchesne et al. 1975) is not in the leads. Split from PER-ODD-001 under D-057. [curator_e
-  sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05).'
+  sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05). Executable spec (phases, typical_trials, conditions)
+  from: Rodriguez Holguin S, Porjesz B, Chorlian DB, Polich J, Begleiter H. Visual P3a in male alcoholics and controls. Alcohol
+  Clin Exp Res. 1999;23(4):582-591. [D-092].'
 status: draft
 contributors:
 - curator_a

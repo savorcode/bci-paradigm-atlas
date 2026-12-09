@@ -22,6 +22,8 @@ description:
     distractors that are suppressed elicit a distractor positivity (Pd) contralateral to the distractor, whereas captured
     distractors elicit an N2pc.
   zh: 被试搜索形状靶刺激，有时会出现显著的颜色单例干扰项。被抑制的偏侧干扰项在其对侧诱发干扰正波（Pd），而捕获注意的干扰项则诱发 N2pc。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

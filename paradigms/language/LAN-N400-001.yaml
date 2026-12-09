@@ -23,9 +23,25 @@ description:
     word. Anomalous sentence-final words elicit a larger centro-parietal negativity, the N400, than congruent endings.
   zh: 句子以视觉方式逐词呈现，以一致的词或语义异常的词结尾。语义异常的句末词比一致结尾诱发更大的中央—顶区负波，即 N400。
 trial_structure:
+  design: stimulus_response
+  phases:
+  - name: warning
+    duration_ms: 2000
+    note: forewarning slide (XXXXX) followed by a 2-s interval before the first word
+  - name: sentence frame (words 1-6)
+    duration_ms: 6000
+    note: seven-word sentence shown one word at a time, each word flashed for 100 ms, one word per second; this phase covers
+      the first six words
+  - name: final word
+    duration_ms: 100
+    note: seventh word, congruent or semantically anomalous; ERPs are time-locked to this word
+  - name: post-word interval
+    duration_ms: 900
+    note: remainder of the one-second word slot
+  typical_trials: 160
   conditions:
-  - congruent
-  - anomalous
+  - congruent (p ≈ 0.75)
+  - anomalous (p ≈ 0.25)
 protocol:
   n_classes: 2
   classes:
@@ -34,7 +50,8 @@ protocol:
   cue: sentences presented visually word by word (RSVP)
   paradigm_timing: synchronous
   feedback: none
-  distinguishing: 'Standard configuration (earliest published): sentence-final semantic violation vs congruent ending (Kutas & Hillyard 1980, R0924). Differs from -002 (expectancy graded by cloze probability, criterion 1).'
+  distinguishing: 'Standard configuration (earliest published): sentence-final semantic violation vs congruent ending (Kutas
+    & Hillyard 1980, R0924). Differs from -002 (expectancy graded by cloze probability, criterion 1).'
 first_source:
   citation: Kutas M, Hillyard SA. Event-related brain potentials to semantically inappropriate and surprisingly large words.
     Biological Psychology. 1980;11(2):99-116.
@@ -59,7 +76,9 @@ notes: 'Leads: R0863, R0924, R0939, R1075 (R#### = curation/literature.csv; DN##
   (title and PMID only) chosen as origin (source candidate role). Lead fields lack authors/years. Sprint 2 (D-057, curator_d,
   2026-10-03): protocol block added (-001 = earliest/standard configuration). Narrowed to the binary anomaly contrast in reading;
   graded cloze-probability designs moved to LAN-N400-002. Auditory sentence versions logged as proposed. Sibling concrete
-  paradigms: LAN-N400-002. bibliography corrected (OpenAlex, 2026-10-05)'
+  paradigms: LAN-N400-002. bibliography corrected (OpenAlex, 2026-10-05) Executable spec (phases, typical_trials, conditions)
+  from: Kutas M, Hillyard SA. Reading senseless sentences: brain potentials reflect semantic incongruity. Science. 1980;207(4427):203-205.
+  doi:10.1126/science.7350657 [D-092].'
 status: draft
 contributors:
 - curator_d

@@ -24,6 +24,8 @@ description:
     for longer reproduced durations.
   zh: >-
     呈现目标时距，被试在感觉同样时间过去后按键复现，并设运动计时对照。辅助运动区的 CNV 在时距内上升，复现时距越长幅度越大。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

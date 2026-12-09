@@ -28,6 +28,7 @@ description:
     两种颜色（红、蓝）的点在同一区域内相互交织，并不断随机移到新位置，每组点以各自的频率闪烁。被试注视中央，注意其中一种颜色的点（例如检测该组点中的短暂目标事件）。注意某种颜色使该组点频率上的
     SSVEP 增大，即注意是按特征而不是按位置选择的。
 trial_structure:
+  design: steady_state_stimulation
   phases:
   - name: cue
     note: instruction which colour to attend; durations not read in the source

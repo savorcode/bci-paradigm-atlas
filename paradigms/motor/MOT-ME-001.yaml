@@ -31,6 +31,8 @@ description:
     alternating with rest. Movement produces contralateral sensorimotor mu/beta ERD with post-movement beta rebound and, in
     intracranial recordings, focal high-gamma increases.
   zh: 被试按提示完成一侧手或手指的短暂实际动作（如手指屈曲、手的张合），与休息交替。运动引起对侧感觉运动区 mu/β ERD 及运动后 β 反弹，颅内记录中可见局灶性高 γ 增强。
+trial_structure:
+  design: cue_action
 protocol:
   n_classes: 2
   classes:

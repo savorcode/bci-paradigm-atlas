@@ -24,6 +24,8 @@ description:
     occur, and the reaction time to each event indexes drowsiness. Increasing drowsiness is accompanied by higher theta and
     posterior alpha power.
   zh: 被试在驾驶模拟器中长时间驾驶，在随机出现的车道偏移事件中保持车辆居中；对每次偏移的反应时作为困倦程度的指标。困倦加深伴随 θ 与后部 α 功率升高。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

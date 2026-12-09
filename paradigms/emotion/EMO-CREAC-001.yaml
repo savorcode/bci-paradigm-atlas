@@ -33,6 +33,7 @@ description:
   zh: 物质使用者（如可卡因、尼古丁或酒精使用者）观看与该物质相关的线索（图片、录像或用具）以及匹配的中性线索，并评定渴求程度。比较物质线索与中性线索引起的脑反应，试次中不给反馈。物质线索使边缘系统、纹状体和前额叶活动增强，且与自评渴求相关；在脑电上表现为
     P3 和晚期正电位增大。
 trial_structure:
+  design: block_alternation
   phases:
   - name: rest baseline
     duration_ms: 132000

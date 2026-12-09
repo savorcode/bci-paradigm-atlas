@@ -20,6 +20,8 @@ description:
   en: Blocks of vocal sounds (speech and non-speech vocalisations) are contrasted with blocks of non-vocal environmental sounds.
     Voices evoke stronger BOLD responses along the superior temporal sulcus and gyrus, defining the temporal voice areas.
   zh: 将人声（言语和非言语发声）组块与非人声环境声组块对比。人声沿颞上沟和颞上回引起更强的 BOLD 响应，据此界定颞叶嗓音区。
+trial_structure:
+  design: block_alternation
 protocol:
   n_classes: 2
   classes:

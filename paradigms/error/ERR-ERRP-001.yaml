@@ -24,6 +24,7 @@ description:
     adapt a BCI.
   zh: 用户以离散指令（如按键）移动光标接近目标，界面偶尔执行与用户意图不符的动作。这类界面错误在错误反馈之后诱发额中央的交互式错误电位（ErrP），可在单试次上检测，用于纠正或自适应调整脑机接口。
 trial_structure:
+  design: choice_outcome
   conditions:
   - correct interface action
   - erroneous interface action

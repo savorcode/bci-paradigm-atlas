@@ -24,6 +24,7 @@ description:
     words, for example an N400 reduction when followed by semantically related words.
   zh: 被试接触新的假词，其意义可从句子语境、图片或定义中推断，随后对这些词进行测试。随着意义的习得，新词开始诱发与已知词类似的 N400 效应，例如其后呈现语义相关词时 N400 减弱。
 trial_structure:
+  design: encode_retain_probe
   conditions:
   - 'novel word: meaningful context'
   - 'novel word: meaningless context'

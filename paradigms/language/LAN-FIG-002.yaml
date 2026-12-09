@@ -22,6 +22,8 @@ description:
     additionally engage left inferior frontal and left temporal regions.
   zh: >-
     阅读结构相同的隐喻句和字面句，判断其含义是褒是贬。隐喻另外激活左额下回与左颞叶。
+trial_structure:
+  design: stimulus_response
 protocol:
   n_classes: 2
   classes:

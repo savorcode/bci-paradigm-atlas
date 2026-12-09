@@ -29,6 +29,7 @@ description:
     fields.
   zh: 被试注视中央时短暂看到一个周边目标，在数秒的延迟期内记住其位置，注视点变暗时向记忆中的位置眼跳；随后目标重新出现，供纠正性眼跳。延迟期活动持续存在于具有拓扑组织的后顶叶区和额叶眼区。
 trial_structure:
+  design: encode_retain_probe
   phases:
   - name: target flash
     duration_ms: 100

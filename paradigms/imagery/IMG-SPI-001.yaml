@@ -30,6 +30,8 @@ description:
     vowel is classified offline from scalp EEG. Intracranial studies of the class report item-specific high-gamma activity
     over speech cortex.
   zh: 被试按提示想象发出某个元音，但不动用发音器官、不发声，离线从头皮脑电中分类所想象的元音。该类的颅内研究报告言语皮层上项目特异的高 γ 活动。
+trial_structure:
+  design: cue_action
 protocol:
   classes:
   - imagined vowel /a/

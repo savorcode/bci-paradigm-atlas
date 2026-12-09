@@ -22,6 +22,8 @@ description:
     in the right amygdala during the emotional films correlates with the number of clips later recalled.
   zh: >-
     在不同扫描中观看情绪唤醒和中性影片片段，三周后回忆。观看情绪影片时右侧杏仁核的葡萄糖代谢与后来回忆的片段数相关。
+trial_structure:
+  design: encode_retain_probe
 protocol:
   n_classes: 2
   classes:
