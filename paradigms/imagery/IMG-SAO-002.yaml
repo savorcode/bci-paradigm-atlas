@@ -47,7 +47,10 @@ interop:
 notes: >-
   Lead: S06 from sprint 1 (https://read.qxmd.com/read/27244745/a-bci-system-based-on-somatosensory-attentional-orientation;
   PMID taken from the URL). Body sites and feedback mode to be checked. [maintainer, sprint 2] Lead registered as R1305
-  (literature.csv). bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-08)
-status: draft
+  (literature.csv). bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-08) Status reviewed
+  (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

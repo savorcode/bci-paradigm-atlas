@@ -114,7 +114,9 @@ datasets:
   note: 'Mind in Motion: walking over uneven terrain (older adults)'
 interop:
   bids_task: walking
-notes: 'Lead: R0955 (topical overview of lower-limb BCI tasks). Converted from the MOT-ME-001 variant ''Overground / treadmill walking'' (D-014; MOT-GAIT-001 stays void). Class set and timing follow the variant description; the overview has not been read for specific protocols. [curator_a, sprint 3] Former first_source: "TBD: origin of the EEG walking protocol not identified; only the topical overview R0955 is available". candidate origin found by bibliographic search; content unverified. bibliography corrected (OpenAlex, 2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (PMC, 2026-12-08)'
-status: draft
+notes: 'Lead: R0955 (topical overview of lower-limb BCI tasks). Converted from the MOT-ME-001 variant ''Overground / treadmill walking'' (D-014; MOT-GAIT-001 stays void). Class set and timing follow the variant description; the overview has not been read for specific protocols. [curator_a, sprint 3] Former first_source: "TBD: origin of the EEG walking protocol not identified; only the topical overview R0955 is available". candidate origin found by bibliographic search; content unverified. bibliography corrected (OpenAlex, 2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (PMC, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

@@ -1,6 +1,6 @@
 # 出处书目核实汇总 / Bibliographic verification summary
 
-来源：`curation/verification/sources_check.csv`（872 行）；图谱：608 个具体范式、390 个范式类。
+来源：`curation/verification/sources_check.csv`（876 行）；图谱：608 个具体范式、390 个范式类。
 
 ## 1. 各包按 check_status 计数
 
@@ -10,8 +10,8 @@
 | B | 51 | 89 | 5 | 0 | 6 | 0 | 151 |
 | C | 35 | 107 | 6 | 9 | 15 | 0 | 172 |
 | D | 45 | 96 | 21 | 4 | 3 | 0 | 169 |
-| E | 74 | 80 | 5 | 0 | 6 | 0 | 165 |
-| 合计 | 322 | 404 | 94 | 17 | 35 | 0 | 872 |
+| E | 74 | 84 | 5 | 0 | 6 | 0 | 169 |
+| 合计 | 322 | 408 | 94 | 17 | 35 | 0 | 876 |
 
 ## 2. 各包按实体类型与 check_status 计数
 
@@ -28,10 +28,10 @@
 | D | concrete | 38 | 57 | 15 | 2 | 2 | 0 | 114 |
 | D | variant | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
 | D | class | 7 | 38 | 6 | 2 | 1 | 0 | 54 |
-| E | concrete | 53 | 45 | 4 | 0 | 4 | 0 | 106 |
+| E | concrete | 53 | 49 | 4 | 0 | 4 | 0 | 110 |
 | E | variant | 0 | 5 | 0 | 0 | 0 | 0 | 5 |
 | E | class | 21 | 30 | 1 | 0 | 2 | 0 | 54 |
-| 合计 | concrete | 255 | 238 | 60 | 12 | 21 | 0 | 586 |
+| 合计 | concrete | 255 | 242 | 60 | 12 | 21 | 0 | 590 |
 | 合计 | variant | 1 | 10 | 0 | 0 | 0 | 0 | 11 |
 | 合计 | class | 66 | 156 | 34 | 5 | 14 | 0 | 275 |
 
@@ -85,7 +85,7 @@
 
 ## 5. `verified: true` 的条目（内容核实，方法说明 §3）
 
-58 条（书目核实冲刺后应为 0）。
+61 条（书目核实冲刺后应为 0）。
 
 | 实体类型 | ID |
 |---|---|
@@ -112,6 +112,7 @@
 | concrete | MOT-ATT-003 |
 | concrete | MOT-ATT-004 |
 | concrete | MOT-GRASP-001 |
+| concrete | MOT-GRASP-003 |
 | concrete | MOT-HW-001 |
 | concrete | MOT-HW-002 |
 | concrete | MOT-KMI-002 |
@@ -146,7 +147,9 @@
 | concrete | SSR-CVEP-003 |
 | concrete | SSR-SSMVEP-001 |
 | concrete | SSR-SSVEP-002 |
+| concrete | SSR-SSVEP-008 |
 | concrete | SSR-SSVEP-009 |
+| concrete | STM-ADBS-001 |
 
 ## 6. notes 短语一致性（D-072 / D-073；按每个出处的最新一行）
 
@@ -157,7 +160,7 @@
 
 ## 7. 内容核实一致性（D-084）
 
-来源：`curation/verification/content_check.csv`（251 行，149 个出处的最新结论）。按结论：pass 58、fail_replace 0、fail_disputed 33、blocked 58；YAML 中 `verified: true` 58 条。
+来源：`curation/verification/content_check.csv`（285 行，149 个出处的最新结论）。按结论：pass 61、fail_replace 0、fail_disputed 30、blocked 58；YAML 中 `verified: true` 61 条。
 
 - 不一致：0
 

@@ -85,7 +85,10 @@ notes: >-
   the MOT-ATT class markers: proposed for addition to the class by the maintainer (class markers must include those of each
   concrete paradigm). Replaces the provisional class STM-SCS (D-079). Neurorehabilitation with the interface improved
   walking with the interface switched off (outcome, not part of the protocol). No public dataset verified. [curator_b sprint
-  7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03). content verified (PMC, 2026-12-08)
-status: draft
+  7, 2026-10-17] bibliography confirmed (OpenAlex, 2026-12-03). content verified (PMC, 2026-12-08) Status reviewed
+  (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

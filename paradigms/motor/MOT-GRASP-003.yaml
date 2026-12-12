@@ -39,11 +39,10 @@ protocol:
     Criteria 1, 2 and 3 vs MOT-GRASP-001: palmar vs lateral grasp plus rest, real-object reach without a timing cue, self-paced
     trials, scalp EEG.
 first_source:
-  citation: Schwarz A, Ofner P, Pereira J, Sburlea AI, Müller-Putz GR. Decoding natural reach-and-grasp actions from human
-    EEG. Journal of Neural Engineering. 2018;15(1):016005.
-  doi: 10.1088/1741-2552/aa8911
-  year: 2018
-  verified: false
+  citation: Schwarz A, Escolano C, Montesano L, Müller-Putz GR. Analyzing and decoding natural reach-and-grasp actions using gel, water and dry EEG systems. Frontiers in Neuroscience. 2020;14:849.
+  doi: 10.3389/fnins.2020.00849
+  year: 2020
+  verified: true
 datasets:
 - name: BNCI2020_001 (MOABB)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2020_001.html
@@ -58,7 +57,13 @@ notes: >-
   A, Escolano C, Montesano L, Müller-Putz GR 2020 (doi 10.3389/fnins.2020.00849) -> Schwarz A, Ofner P, Pereira J, Sburlea
   AI, Müller-Putz GR 2018 (doi 10.1088/1741-2552/aa8911); the earlier paper describes the same configuration (D-090 in-place
   source upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04). content disputed (2026-12-08):
-  the first source does not describe the configuration in protocol
-status: draft
+  the first source does not describe the configuration in protocol first_source replaced (2026-12-12): Schwarz A et al. 2018
+  (doi 10.1088/1741-2552/aa8911) -> Schwarz A et al. 2020 (doi 10.3389/fnins.2020.00849); the 2026-12-04 upgrade to Schwarz
+  et al. 2018 is reverted: that paper uses cue-paced trials with three grasps, while this one describes the self-initiated
+  palmar and lateral grasps of the entry (D-090, D-093). content verified (PMC, 2026-12-12). Status reviewed (2026-12-12):
+  content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

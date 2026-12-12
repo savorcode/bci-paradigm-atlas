@@ -47,7 +47,9 @@ first_source:
 datasets:
 - name: SEED-IV
   url: https://bcmi.sjtu.edu.cn/home/seed/
-notes: 'Source: sprint-2 F02 (https://bcmi.sjtu.edu.cn/home/seed/): SEED-IV classes happy, sad, fear, neutral, with EEG and SMI eye-tracking glasses. SEED-V (adds disgust; five classes) and SEED-VII are further class sets on the same page, not filed yet (split_log, proposed). New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): first_source written from bibliographic search (OpenAlex, 2026-10-05); candidate origin found by bibliographic search; content unverified. EmotionMeter is the paper the SEED homepage asks SEED-IV users to cite (four classes happy/sad/fear/neutral, EEG + eye tracking); OpenAlex publication year 2018 (online first), print 49(3) is 2019 - year written 2019 (OpenAlex lists PMID 29994384; not added). [maintainer sprint 3, 2026-10-07] bibliography confirmed (OpenAlex, 2026-10-05; origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (library, 2026-12-08)'
-status: draft
+notes: 'Source: sprint-2 F02 (https://bcmi.sjtu.edu.cn/home/seed/): SEED-IV classes happy, sad, fear, neutral, with EEG and SMI eye-tracking glasses. SEED-V (adds disgust; five classes) and SEED-VII are further class sets on the same page, not filed yet (split_log, proposed). New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): first_source written from bibliographic search (OpenAlex, 2026-10-05); candidate origin found by bibliographic search; content unverified. EmotionMeter is the paper the SEED homepage asks SEED-IV users to cite (four classes happy/sad/fear/neutral, EEG + eye tracking); OpenAlex publication year 2018 (online first), print 49(3) is 2019 - year written 2019 (OpenAlex lists PMID 29994384; not added). [maintainer sprint 3, 2026-10-07] bibliography confirmed (OpenAlex, 2026-10-05; origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (library, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_e
+reviewed_by:
+- lead

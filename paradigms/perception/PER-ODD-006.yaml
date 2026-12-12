@@ -44,7 +44,9 @@ first_source:
   verified: true
 interop:
   bids_task: p300speller
-notes: 'Lead: web search S2A12 [=R1273] and PMC2879474 (S2A13; abstract read: 8 x 9 matrix, white/black 6 x 6 sub-matrices, CBP vs RCP online accuracy 92 % vs 77 %). Further CBP studies seen in S2A12 results (ETSU colour CBP; Frye et al. JNE 2011, not read). New in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05). content verified (PMC, 2026-12-08)'
-status: draft
+notes: 'Lead: web search S2A12 [=R1273] and PMC2879474 (S2A13; abstract read: 8 x 9 matrix, white/black 6 x 6 sub-matrices, CBP vs RCP online accuracy 92 % vs 77 %). Further CBP studies seen in S2A12 results (ETSU colour CBP; Frye et al. JNE 2011, not read). New in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05). content verified (PMC, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_a
+reviewed_by:
+- lead

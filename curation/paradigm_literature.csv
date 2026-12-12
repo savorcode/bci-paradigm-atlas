@@ -1889,3 +1889,7 @@ LAN-NWR-001,R2085,first_source,crossref_s11
 CTL-DSST-001,R2086,first_source,crossref_s11
 CTL-CGT-001,R2087,first_source,crossref_s11
 MOT-MI-008,R2088,first_source,sprint10_candidate
+MOT-GRASP-003,R1296,first_source,content_check_sprint12
+MOT-TRACK-001,R1458,first_source,content_check_sprint12
+STM-ADBS-001,R2089,first_source,content_check_sprint12
+MOT-CURSOR-003,R2090,first_source,content_check_sprint12

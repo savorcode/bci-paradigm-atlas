@@ -42,7 +42,9 @@ first_source:
 datasets:
 - name: SEED-VIG
   url: https://bcmi.sjtu.edu.cn/home/seed/
-notes: 'Source: sprint-2 F02 (https://bcmi.sjtu.edu.cn/home/seed/): SEED-VIG uses a virtual driving system with PERCLOS labels from SMI eye-tracking glasses. New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): first_source written from bibliographic search (OpenAlex, 2026-10-05); candidate origin found by bibliographic search; content unverified. This is the paper the SEED homepage asks SEED-VIG users to cite (simulated driving, PERCLOS labels from eye tracking) (OpenAlex lists PMID 28102833; not added). [maintainer sprint 3, 2026-10-07] bibliography confirmed (OpenAlex, 2026-10-05; origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (preprint, 2026-12-08)'
-status: draft
+notes: 'Source: sprint-2 F02 (https://bcmi.sjtu.edu.cn/home/seed/): SEED-VIG uses a virtual driving system with PERCLOS labels from SMI eye-tracking glasses. New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): first_source written from bibliographic search (OpenAlex, 2026-10-05); candidate origin found by bibliographic search; content unverified. This is the paper the SEED homepage asks SEED-VIG users to cite (simulated driving, PERCLOS labels from eye tracking) (OpenAlex lists PMID 28102833; not added). [maintainer sprint 3, 2026-10-07] bibliography confirmed (OpenAlex, 2026-10-05; origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (preprint, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_e
+reviewed_by:
+- lead

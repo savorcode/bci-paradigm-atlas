@@ -63,7 +63,10 @@ notes: >-
   variant (D-008) is part of this configuration's class set and was removed from variants; navigation imagery used alone
   (fMRI/fNIRS) is proposed in split_log (no checked lead). Bedside EEG (R0858) moved to IMG-CMD-002; yes/no communication
   (Monti et al. 2010) is IMG-CMD-003. Exact block durations of the first source not yet checked. bibliography corrected
-  (OpenAlex, 2026-10-05) content verified (author, 2026-12-08)
-status: draft
+  (OpenAlex, 2026-10-05) content verified (author, 2026-12-08) Status reviewed (2026-12-12): content check passed and
+  approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

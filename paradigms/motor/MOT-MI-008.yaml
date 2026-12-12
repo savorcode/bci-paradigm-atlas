@@ -80,8 +80,10 @@ notes: >-
   found, see content_check.csv. first_source replaced (2026-12-09): Zhou B, Wu X, Lv Z, Zhang L, Guo X 2016 (doi
   10.1371/journal.pone.0162657) -> Scherer R, Müller GR, Neuper C, Graimann B, Pfurtscheller G 2004 (doi
   10.1109/TBME.2004.827062); the earlier paper's training paradigm is the same cue-based three-class configuration (D-090
-  in-place source upgrade, candidate from sprint 10 confirmed in full text). content verified
-  (library, 2026-12-08)
-status: draft
+  in-place source upgrade, candidate from sprint 10 confirmed in full text). content verified (library, 2026-12-08) Status
+  reviewed (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

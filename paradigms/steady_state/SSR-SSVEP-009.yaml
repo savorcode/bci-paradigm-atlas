@@ -42,7 +42,10 @@ first_source:
   year: 2012
   verified: true
 notes: >-
-  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03). content verified (PMC, 2026-12-08)
-status: draft
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03). content verified (PMC, 2026-12-08) Status
+  reviewed (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - maintainer
+reviewed_by:
+- lead

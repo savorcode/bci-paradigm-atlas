@@ -981,8 +981,8 @@
 - **流程**：逐族标注，草稿在 `curation/work/trial_design/annotations.csv`（note 列写判定理由），由 `scripts/apply_trial_design.py` 写入各具体范式文件；负责人在分支上复核。
 - **影响**：只增加字段，不改动现有内容；范式工厂按该字段选择骨架。
 
-### D-093 第十二冲刺：机构全文核实（第二批，第一部分）（草案，待负责人确认）
-> 状态：草案，待负责人确认；已执行（2026-12-08/09）。工作文件 `curation/work/sprint12/fulltext/`。不改纳入标准、核实规则和标识符。
+### D-093 第十二冲刺：机构全文核实（第二批，第一部分）（已确认（负责人，2026-12-12）；已执行）
+> 状态：已确认（负责人，2026-12-12，委托按专业惯例裁定）；已执行（2026-12-08/09/12）。工作文件 `curation/work/sprint12/fulltext/`。不改纳入标准、核实规则和标识符。
 - **范围**：第十一冲刺后仍为 blocked 的 117 个首发文献（含第十冲刺 6 条存疑候选）。按取得途径分：PMC 23、负责人 Zotero 中已有的开放版本 14、开放仓库 2、负责人经 CARSI 登录 IEEE Xplore 后逐篇下载 16（`fulltext_access` 依次记 PMC / author / preprint / publisher / archive / library）。出版社网站不做批量自动访问；Science、Springer、Wiley、APS、IOP 在会话中未取得全文，Elsevier 不自动访问，剩余 63 篇由负责人用 Zotero 保存后读取（第二部分）。
 - **结果（54 篇）**：pass 31，fail_disputed 23；54 行追加到 `curation/verification/content_check.csv`，pass 的出处置 `verified: true`（`verified: true` 27 → 58）。按首发文献 Methods 更正 protocol 21 处（17 个条目，`fixes.csv`，做法同 D-091 裁定 1；其中 3 处为 `n_classes` 随类别更正）。
 - **出处就地升级（D-090）**：MOT-MI-008 的第十冲刺候选 Scherer 等 2004（IEEE TBME 51:979）全文确认训练范式为同一提示式三类配置，首发文献由 Zhou 等 2016 换为该文，`literature.csv` +1（R2088），`sources_check.csv` +1。
@@ -992,3 +992,11 @@
   3. **首发文献与条目配置不符**（4 条，**请负责人裁定**）：MOT-GRASP-003（Schwarz 等 2018 为提示式同步试次、掌握 / 捏 / 侧握三类；该出处是第十冲刺就地升级换上的，原出处 Frontiers 2020 待核是否为自定步调版本）；MOT-TRACK-001（Bradberry 等 2009 为自选目标的中心向外伸手，没有移动目标）；MOT-MI-006（Dornhege 等 2004 没有单独的右手对双脚二分类实验）；MOT-MI-010（BCI2000 系统论文没有双手 / 双脚 / 静息这组类别，该类别出自后来的 EEG Motor Movement/Imagery 数据集）。
 - **兄弟复核**：MOT-ME-003 的类别按原文更正后与 MOT-ME-006 的区分记入 `siblings_reviewed.csv`（动作集合不同）。
 - **校验**：validate 0、lint --strict 0、check_siblings 0 待复核、verification_report 内容核实问题 0（`curation/reports/verification_sprint12.md`）。
+- **裁定（2026-12-12）**：原则是条目含义不变（D-063）、出处必须是全文读过且确实描述该配置的文献（D-072、D-084）、能找到同配置的最早文献就就地换出处（D-090）、找不到之前出处保持未核实而不是放宽规则。工作文件 `apply_rulings.py`。
+  1. **MOT-GRASP-003**：第十冲刺把首发文献换成 Schwarz 等 2018，那次换错了（该文是提示式试次、三种抓握）。**撤回**，恢复为 Schwarz 等 2020（Front Neurosci 14:849，PMC7438923）；全文确认自发起始的掌握与侧握、真实物体、无时间提示、另录静息，pass，`verified: true`。同组 2019 年的单手与双手抓握研究类别集合不同，不算同配置。
+  2. **MOT-TRACK-001**：首发文献换为 Kobler 等 2018（Sci Rep 8:17713，PMC6286357），全文确认为追踪运动目标的任务、开环解码；该文引用的 Schalk 等 2007（ECoG，摇杆追踪沿圆周运动的目标）是更早候选，未读全文，故 `verified: false`、fail_disputed。
+  3. **MOT-MI-006**：Dornhege 等 2004 是左手、右手、脚三类同场实验，右手对双脚两类是事后发布的数据子集，原文没有描述这个两类配置。**保留编号、待换出处**（候选：Blankertz 等 2006，BCI Competition III 数据集 IVa 的说明）。不新设“多类实验的子集可算作两类配置”这类规则。
+  4. **MOT-MI-010**：类别集合（双拳、双脚、静息，屏幕上下目标）只见于 PhysioNet EEG Motor Movement/Imagery 数据集的说明，BCI2000 论文是该数据集指定的引用，但没有描述这个配置；目前未找到同行评议的描述。**保留编号与条目**（数据公开、被大量同行评议文献使用），首发文献保持未核实，不能转 reviewed，找到描述该配置的文献后按 D-090 替换。
+  5. **候选核对（PMC 全文）**：STM-ADBS-001 的候选 Little 等 2013（Ann Neurol 74:449，PMC3886292）确认同为按丘脑底核 β 幅值阈值触发的开关刺激，首发文献就地换为该文，pass；MOT-CURSOR-003 的候选 Bacher 等 2015（Neurorehabil Neural Repair 29:462，PMC4426256）确认同配置（Kalman 速度 + LDA 点击，屏幕键盘拼写），首发文献就地换为该文，但 Kim 等 2011、Simeral 等 2011 尚未读，`verified: false`；SSR-SSVEP-008 的候选 Martinez 等 2007（PMC2266836）读后排除（自由驾驶模式不检测空闲状态），改判 pass；PER-AAD-001 的候选 Mesgarani & Chang 2012（PMC3870007）读后排除（两说话人单声道混合，不是双耳分听），新候选 Ding & Simon 2012（J Neurophysiol，MEG 双耳分听）待读。`content_check.csv` 追加 6 行，`literature.csv` +2（R2089、R2090），`sources_check.csv` +4。
+  6. **转 reviewed**：全部出处已核实且最新内容核实为 pass 的 28 个条目转 `reviewed`（`approval/reviewed.csv`，`content_check.csv` 追加 `approver = lead` 行），reviewed 26 → 54。另有 7 个 pass 条目因变体出处未核实暂不转（ERR-VRPE-001、MOT-MI-001、PER-MUSAT-001、STA-PROBE-002、STA-SD-001、SSR-CVEP-003、SSR-SSVEP-008）。
+  7. 校验：validate 0、lint --strict 0、check_siblings 0 待复核、verification_report 内容核实问题 0；`verified: true` 61。

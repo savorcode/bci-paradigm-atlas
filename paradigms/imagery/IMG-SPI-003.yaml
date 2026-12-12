@@ -81,7 +81,10 @@ notes: >-
   syllables/phonemes (iy, uw, piy, tiy, diy, /m/, /n/) plus four phonologically similar words (pat, pot, knew, gnaw);
   62-channel EEG from 12 subjects'). Secondary citation; cue type and trial structure must be checked in the original.
   Varshney & Khan's own six-word set is a further candidate (not filed: one study). [maintainer, sprint 2] Lead registered
-  as R1304 (literature.csv). bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-08)
-status: draft
+  as R1304 (literature.csv). bibliography corrected (OpenAlex, 2026-10-05) content verified (library, 2026-12-08) Status
+  reviewed (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

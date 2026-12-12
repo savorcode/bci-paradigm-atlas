@@ -38,11 +38,12 @@ protocol:
     1-D movement to two targets.
 first_source:
   citation: >-
-    Pandarinath C, Nuyujukian P, Blabe CH, Sorice BL, Saab J, Willett FR, Hochberg LR, Shenoy KV, Henderson JM. High performance
-    communication by people with paralysis using an intracortical brain-computer interface. eLife. 2017;6:e18554.
-  doi: 10.7554/elife.18554
-  pmid: '28220753'
-  year: 2017
+    Bacher D, Jarosiewicz B, Masse NY, Stavisky SD, Simeral JD, Newell K, Oakley EM, Cash SS, Friehs G, Hochberg LR. Neural
+    point-and-click communication by a person with incomplete locked-in syndrome. Neurorehabilitation and Neural Repair.
+    2015;29(5):462-471.
+  doi: 10.1177/1545968314554624
+  pmid: '25385765'
+  year: 2015
   verified: false
 interop:
   bids_task: cursor
@@ -51,6 +52,10 @@ notes: >-
   Hochberg et al. 2006, unverified), R0949 (home use), R1038 (review). Configuration details from the class description;
   check against R0945. bibliography corrected (OpenAlex, 2026-10-05) content disputed (2026-12-08): Kim SP et al. 2011 IEEE
   TNSRE 19(2):193-203 and Simeral JD et al. 2011 J Neural Eng 8:025027 (point-and-click intracortical cursor control)
+  first_source replaced (2026-12-12): Pandarinath C et al. 2017 (doi 10.7554/elife.18554) -> Bacher D et al. 2015 (doi
+  10.1177/1545968314554624); the earlier paper describes the same configuration (Kalman-filter cursor velocity plus LDA
+  click, copy typing on QWERTY and radial on-screen keyboards); Kim et al. 2011 and Simeral et al. 2011 (point-and-click
+  without a keyboard) are still to be read (D-090, D-093).
 status: draft
 contributors:
 - curator_b

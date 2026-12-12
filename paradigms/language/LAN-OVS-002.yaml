@@ -43,7 +43,9 @@ first_source:
   pmid: '34260835'
   year: 2021
   verified: true
-notes: 'New configuration (sprint 2). Lead R1013 (Neuroprosthesis for decoding speech in a paralyzed person with anarthria; title and PMID only). The vocabulary size is left as a parameter until checked against the original. Leads: R1013, R0850, R0857. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 1;4. bibliography corrected (OpenAlex, 2026-10-05) content verified (PMC, 2026-12-08)'
-status: draft
+notes: 'New configuration (sprint 2). Lead R1013 (Neuroprosthesis for decoding speech in a paralyzed person with anarthria; title and PMID only). The vocabulary size is left as a parameter until checked against the original. Leads: R1013, R0850, R0857. (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv.) Numbering criterion (D-057): 1;4. bibliography corrected (OpenAlex, 2026-10-05) content verified (PMC, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_d
+reviewed_by:
+- lead

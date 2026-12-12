@@ -41,11 +41,12 @@ protocol:
     lead is found.
 first_source:
   citation: >-
-    Little S, Pogosyan A, Neal S, Zrinzo L, Hariz M, Foltynie T, Limousin P, Brown P. Controlling Parkinson's disease with
-    adaptive deep brain stimulation. Journal of Visualized Experiments. 2014;(89):51403.
-  doi: 10.3791/51403
-  year: 2014
-  verified: false
+    Little S, Pogosyan A, Neal S, Zavala B, Zrinzo L, Hariz M, Foltynie T, Limousin P, Ashkan K, FitzGerald J, Green AL,
+    Aziz TZ, Brown P. Adaptive deep brain stimulation in advanced Parkinson disease. Annals of Neurology.
+    2013;74(3):449-457.
+  doi: 10.1002/ana.23951
+  year: 2013
+  verified: true
 interop:
   bids_task: adbs
 notes: >-
@@ -53,7 +54,12 @@ notes: >-
   candidate (pkg B). D-027: DBS lead LFP recorded as 'other'. Lead N10 is title+URL only; memory lead Little et al. 2013 Ann
   Neurol not confirmed. Requests new marker MK.subthalamic_beta. bibliography corrected (OpenAlex, 2026-10-05) content
   disputed (2026-12-08): Little S, Pogosyan A, Neal S, et al. Adaptive deep brain stimulation in advanced Parkinson disease.
-  Ann Neurol. 2013
-status: draft
+  Ann Neurol. 2013 first_source replaced (2026-12-12): Little S et al. 2014 (doi 10.3791/51403) -> Little S et al. 2013 (doi
+  10.1002/ana.23951); the earlier clinical study by the same group describes the same beta-triggered on/off stimulation
+  (threshold on subthalamic beta amplitude, stimulation sustained until beta falls below it) (D-090, D-093). content
+  verified (PMC, 2026-12-12). Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

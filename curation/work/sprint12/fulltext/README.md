@@ -17,3 +17,5 @@ Part 3 (2026-12-08): the 16 IEEE first sources, read from PDFs downloaded one at
 Applied (2026-12-09): `apply_content.py` appended the 54 rows to `curation/verification/content_check.csv`, set `verified: true` for the 31 passes and wrote the protocol corrections (`fixes.csv`, including three `n_classes` that follow corrected class lists). MOT-MI-008's first source was replaced in place by its sprint 10 candidate (Scherer et al. 2004, D-090) before the check row was written. Decision D-093 (draft).
 
 Still to read (part 2): 63 sources, plus the earlier-source candidates of EMO-IAPS-001, MOT-MI-002 and MOT-PASS-001 (D-091 ruling 4) and the original source of MOT-GRASP-003 (Frontiers 2020).
+
+Rulings (2026-12-12, D-093 confirmed): `apply_rulings.py` — MOT-GRASP-003 source upgrade of 2026-12-04 reverted; first sources replaced after full-text reading for MOT-TRACK-001, STM-ADBS-001 and MOT-CURSOR-003; candidates excluded for SSR-SSVEP-008 and PER-AAD-001; notes on MOT-MI-006 and MOT-MI-010. 28 entries with all sources verified became `reviewed` (`../approval/reviewed.csv`).
