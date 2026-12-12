@@ -60,15 +60,12 @@ first_source:
     preliminary real-time fMRI study. Addict Biol. 2013;18(4):739-748.'
   doi: 10.1111/j.1369-1600.2012.00449.x
   year: 2013
-  verified: false
+  verified: true
 interop:
   bids_task: cuereactivitynf
-notes: 'earliest seen; origin not established. Li et al. (Crossref record: online 2012, print 2013) is the earliest craving
-  neurofeedback study found in this round; trial timing taken from the methods of that paper (author copy). The same group
-  extended the design to an individualised ROI and a randomised no-feedback control (Hartwell et al., J Psychiatry Neurosci
-  41(1):48, accepted 2015; journal page read, Crossref record not retrieved, so not cited as a source). bci_category lists
-  active (volitional regulation of the fed-back signal) and passive (craving state readout). MK.BOLD_dACC is the closest
-  registry marker for the ACC/mPFC craving ROI. [curator_e sprint 7, 2026-10-17] bibliography confirmed (Crossref, 2026-10-17).'
-status: draft
+notes: 'earliest seen; origin not established. Li et al. (Crossref record: online 2012, print 2013) is the earliest craving neurofeedback study found in this round; trial timing taken from the methods of that paper (author copy). The same group extended the design to an individualised ROI and a randomised no-feedback control (Hartwell et al., J Psychiatry Neurosci 41(1):48, accepted 2015; journal page read, Crossref record not retrieved, so not cited as a source). bci_category lists active (volitional regulation of the fed-back signal) and passive (craving state readout). MK.BOLD_dACC is the closest registry marker for the ACC/mPFC craving ROI. [curator_e sprint 7, 2026-10-17] bibliography confirmed (Crossref, 2026-10-17). content verified (PMC, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_e
+reviewed_by:
+- lead

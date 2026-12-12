@@ -40,11 +40,11 @@ protocol:
     offline (open loop). Sibling: -002 online closed-loop decoding with decoded-cursor feedback (criterion 4).
 first_source:
   citation: >-
-    Bradberry TJ, Gentili RJ, Contreras-Vidal JL. Decoding three-dimensional hand kinematics from electroencephalographic
-    signals. Annual International Conference of the IEEE Engineering in Medicine and Biology Society. 2009;2009:5010-5013.
-  doi: 10.1109/iembs.2009.5334606
-  pmid: '19965033'
-  year: 2009
+    Kobler RJ, Sburlea AI, Müller-Putz GR. Tuning characteristics of low-frequency EEG to positions and velocities in
+    visuomotor and oculomotor tracking tasks. Scientific Reports. 2018;8:17713.
+  doi: 10.1038/s41598-018-36326-y
+  pmid: '30532058'
+  year: 2018
   verified: false
 datasets:
 - name: BNCI2025_002 (MOABB; snakerun/freerun/eyerun visual targets)
@@ -80,10 +80,15 @@ interop:
   bids_task: tracking
 notes: >-
   Leads: R0852, R0889, R1016, R1082, R1091. Memory lead: R1091 believed Bradberry, Gentili & Contreras-Vidal 2010 J Neurosci
-  (title truncated); R0889 has PMID only. No review lead yet. Sprint 2 (D-057): R0889 (first_source) may describe three-dimensional
-  centre-out reaching rather than pursuit tracking; if so it belongs to MOT-REACH and the origin of this protocol is R1082
-  or earlier (check). Online decoding (R1016) moved to MOT-TRACK-002. BNCI2020_002 contains pursuit (snakerun), free-movement
-  and oculomotor conditions; only the pursuit condition matches this protocol. bibliography corrected (OpenAlex, 2026-10-05)
+  (title truncated); R0889 has PMID only. No review lead yet. Sprint 2 (D-057): R0889 (first_source) may describe
+  three-dimensional centre-out reaching rather than pursuit tracking; if so it belongs to MOT-REACH and the origin of this
+  protocol is R1082 or earlier (check). Online decoding (R1016) moved to MOT-TRACK-002. BNCI2020_002 contains pursuit
+  (snakerun), free-movement and oculomotor conditions; only the pursuit condition matches this protocol. bibliography
+  corrected (OpenAlex, 2026-10-05) content disputed (2026-12-08): the first source does not describe the configuration in
+  protocol first_source replaced (2026-12-12): Bradberry TJ et al. 2009 (doi 10.1109/iembs.2009.5334606) -> Kobler RJ et al.
+  2018 (doi 10.1038/s41598-018-36326-y); Bradberry et al. 2009 describes self-paced centre-out reaching, not pursuit
+  tracking; this paper describes the pursuit tracking task with open-loop decoding; Schalk et al. 2007 (ECoG, joystick
+  tracking of a target moving on a circle) is an earlier candidate, not yet read (D-090, D-093).
 status: draft
 contributors:
 - curator_b

@@ -32,7 +32,7 @@ protocol:
   n_classes: 1
   classes:
   - 'consonant-vowel syllables (set: parameter)'
-  cue: visually or auditorily prompted syllables, read aloud
+  cue: visually prompted consonant-vowel syllables, read aloud
   paradigm_timing: synchronous
   feedback: none
   distinguishing: 'Standard configuration (earliest published): open-loop overt production of cued consonant-vowel syllables with ECoG over ventral sensorimotor cortex (R0941). Differs from -002 (attempted speech of a fixed small vocabulary by a paralysed participant, real-time discrete decoding, criteria 1;4) and -003 (large-vocabulary sentences, real-time continuous decoding, criteria 1;4).'
@@ -42,7 +42,7 @@ first_source:
   doi: 10.1038/nature11911
   pmid: '23426266'
   year: 2013
-  verified: false
+  verified: true
 datasets:
 - name: 'Speech disfluencies: Neurophysiological aspect in normal population (OpenNeuro ds003469)'
   url: https://openneuro.org/datasets/ds003469
@@ -66,13 +66,9 @@ datasets:
   note: speech decoding EEG
 interop:
   bids_task: speechproduction
-notes: 'Leads: R0838, R0839, R0850, R0857, R0941, R1013 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv).
-  R0941 (Functional organization of human sensorimotor cortex for speech articulation; title and PMID only) chosen as the
-  earliest of the two origin candidates; R1013 (Neuroprosthesis for decoding speech in a paralyzed person with anarthria)
-  is the first attempted-speech BCI. Lead fields lack authors and years. Distinct from IMG-SPI-001 (imagined/inner speech,
-  package B). Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). Narrowed
-  to open-loop overt syllable production (ECoG); attempted word decoding with a small vocabulary is LAN-OVS-002 and large-vocabulary
-  sentence decoding LAN-OVS-003. Sibling concrete paradigms: LAN-OVS-002, LAN-OVS-003. bibliography corrected (OpenAlex, 2026-10-05)'
-status: draft
+notes: 'Leads: R0838, R0839, R0850, R0857, R0941, R1013 (R#### = curation/literature.csv; DN## = curation/work/pkg_D/new_leads.csv). R0941 (Functional organization of human sensorimotor cortex for speech articulation; title and PMID only) chosen as the earliest of the two origin candidates; R1013 (Neuroprosthesis for decoding speech in a paralyzed person with anarthria) is the first attempted-speech BCI. Lead fields lack authors and years. Distinct from IMG-SPI-001 (imagined/inner speech, package B). Sprint 2 (D-057, curator_d, 2026-10-03): protocol block added (-001 = earliest/standard configuration). Narrowed to open-loop overt syllable production (ECoG); attempted word decoding with a small vocabulary is LAN-OVS-002 and large-vocabulary sentence decoding LAN-OVS-003. Sibling concrete paradigms: LAN-OVS-002, LAN-OVS-003. bibliography corrected (OpenAlex, 2026-10-05) content verified (PMC, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_d
+reviewed_by:
+- lead

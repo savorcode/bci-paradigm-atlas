@@ -37,7 +37,7 @@ protocol:
   - middle
   - ring
   - little
-  cue: cue to flex an individual finger (cue type to be checked)
+  cue: visual cue naming the finger (2 s), then 2 s rest
   paradigm_timing: synchronous
   feedback: none
   distinguishing: 'Criterion 1 vs MOT-ME-001: five individual-finger classes instead of a single hand/finger movement vs rest.'
@@ -56,9 +56,10 @@ interop:
   bids_task: motor
 notes: >-
   Leads: R0871 (first_source, title + PMID), R0960, R0908, R0837. Converted from the MOT-ME-001 variant 'Individual finger
-  movements' (D-005, merged candidate MOT-FING-001, ID stays void). WF-B2-09 (BCI Competition IV page): dataset 4 has 5 classes
-  of individual finger flexions recorded with a data glove, 48-64 ECoG channels. Cue type to be checked. bibliography corrected
-  (OpenAlex, 2026-10-05)
+  movements' (D-005, merged candidate MOT-FING-001, ID stays void). WF-B2-09 (BCI Competition IV page): dataset 4 has 5
+  classes of individual finger flexions recorded with a data glove, 48-64 ECoG channels. Cue type to be checked.
+  bibliography corrected (OpenAlex, 2026-10-05) content disputed (2026-12-08): Shenoy P, Miller KJ, Ojemann JG, Rao RPN.
+  Finger movement classification for an electrocorticographic BCI. IEEE NER 2007 (cited by the paper)
 status: draft
 contributors:
 - curator_b

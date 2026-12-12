@@ -37,11 +37,11 @@ protocol:
   distinguishing: Criterion 1 vs MOT-MI-001 (feet added) and vs MOT-MI-002 (tongue absent).
 first_source:
   citation: >-
-    Zhou B, Wu X, Lv Z, Zhang L, Guo X. A fully automated trial selection method for optimization of motor imagery based brain-computer
-    interface. PLoS ONE. 2016;11(9):e0162657.
-  doi: 10.1371/journal.pone.0162657
-  year: 2016
-  verified: false
+    Scherer R, Müller GR, Neuper C, Graimann B, Pfurtscheller G. An asynchronously controlled EEG-based virtual keyboard:
+    improvement of the spelling rate. IEEE Transactions on Biomedical Engineering. 2004;51(6):979-984.
+  doi: 10.1109/TBME.2004.827062
+  year: 2004
+  verified: true
 datasets:
 - name: Zhou2016 (MOABB)
   url: https://moabb.neurotechx.com/docs/generated/moabb.datasets.Zhou2016.html
@@ -77,7 +77,13 @@ notes: >-
   Leads: WF-B2-08 [=R1290] (MOABB Zhou2016 page: 1 s beep, 5 s arrow, 4 s blank; 3 sessions; 25 trials per class per run)
   and WF-B2-02 (Beetl2021_B classes left_hand, right_hand, feet). First source is the earliest publication seen, not an
   established origin. bibliography corrected (OpenAlex, 2026-10-05) content disputed (2026-12-03): earlier source candidate
-  found, see content_check.csv.
-status: draft
+  found, see content_check.csv. first_source replaced (2026-12-09): Zhou B, Wu X, Lv Z, Zhang L, Guo X 2016 (doi
+  10.1371/journal.pone.0162657) -> Scherer R, Müller GR, Neuper C, Graimann B, Pfurtscheller G 2004 (doi
+  10.1109/TBME.2004.827062); the earlier paper's training paradigm is the same cue-based three-class configuration (D-090
+  in-place source upgrade, candidate from sprint 10 confirmed in full text). content verified (library, 2026-12-08) Status
+  reviewed (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

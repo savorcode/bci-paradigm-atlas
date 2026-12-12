@@ -30,7 +30,7 @@ protocol:
   - direction 2
   - direction 3
   - direction 4
-  cue: visual target
+  cue: go signal (grey circle disappears after 1-2 s); direction chosen by the subject
   paradigm_timing: synchronous
   feedback: none
   distinguishing: 'Criterion 1 vs MOT-REACH-001: four wrist-movement directions instead of eight arm-reaching targets.'
@@ -39,18 +39,15 @@ first_source:
     MEG and EEG. Journal of Neuroscience. 2008;28(4):1000-1008.
   doi: 10.1523/JNEUROSCI.5171-07.2008
   year: 2008
-  verified: false
+  verified: true
 datasets:
 - name: BCI Competition IV, dataset 3 (MEG, 10 channels)
   url: https://www.bbci.de/competition/iv/
 interop:
   bids_task: reach
-notes: 'Lead: WF-B2-09 (BCI Competition IV page: dataset 3, MEG, 4 classes, ''directionally modulated low-frequency activity
-  during actual wrist movements in four directions''). Cue, manipulandum and direction labels to be checked. R1002 (movement
-  direction in the healthy human brain) is a likely related human lead, not read. [curator_a, sprint 3] Former first_source:
-  "TBD: dataset provider''s publication (University of Freiburg / Tübingen) not displayed; BCI Competition IV dataset 3 seen".
-  candidate origin found by bibliographic search; content unverified. bibliography corrected (Crossref, 2026-10-05) [maintainer
-  sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via Crossref.'
-status: draft
+notes: 'Lead: WF-B2-09 (BCI Competition IV page: dataset 3, MEG, 4 classes, ''directionally modulated low-frequency activity during actual wrist movements in four directions''). Cue, manipulandum and direction labels to be checked. R1002 (movement direction in the healthy human brain) is a likely related human lead, not read. [curator_a, sprint 3] Former first_source: "TBD: dataset provider''s publication (University of Freiburg / Tübingen) not displayed; BCI Competition IV dataset 3 seen". candidate origin found by bibliographic search; content unverified. bibliography corrected (Crossref, 2026-10-05) [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via Crossref. content verified (PMC, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

@@ -62,8 +62,12 @@ datasets:
 interop:
   bids_task: motorimagery
 notes: >-
-  Lead: WF-B2-04 [=R1291] (MOABB PhysionetMI page, verbatim task text; reference BCI2000 paper). The BCI2000 system paper
-  is the dataset reference, not necessarily the protocol origin. bibliography confirmed (Crossref, 2026-10-05)
+  Lead: WF-B2-04 [=R1291] (MOABB PhysionetMI page, verbatim task text; reference BCI2000 paper). The BCI2000 system paper is
+  the dataset reference, not necessarily the protocol origin. bibliography confirmed (Crossref, 2026-10-05) content disputed
+  (2026-12-08): the first source does not describe the configuration in protocol Ruling (2026-12-12, D-093): the class set
+  (both fists, both feet, rest; target at the top or bottom of the screen) is documented by the PhysioNet EEG Motor
+  Movement/Imagery data set, for which the BCI2000 paper is the required reference; no peer-reviewed description of the
+  configuration has been found. ID kept; first source unverified until one is found.
 status: draft
 contributors:
 - curator_b

@@ -45,7 +45,7 @@ first_source:
     on Human Factors in Computing Systems. 2019:1-11.
   doi: 10.1145/3290605.3300657
   year: 2019
-  verified: false
+  verified: true
 variants:
 - name: EMS force-feedback condition (visual + vibrotactile + electrical muscle stimulation)
   source:
@@ -62,7 +62,7 @@ datasets:
   identifier: ds003846
 interop:
   bids_task: vrmismatch
-notes: 'Leads used: S_GEHRKE2019 (search: https://lab.plopes.org/published/2019-CHI-EEG.pdf); S_GEHRKE2024 (search: https://frontiersin.org/articles/10.3389/fnrgo.2024.1411305/full). first_source lead: S_GEHRKE2019. The source calls the component ''prediction error negativity'' (PEN); mapped to MK.ErrP as an interaction-error potential pending maintainer decision (see worklog; a separate MK.PEN may be preferable). Dataset paper: S_GEHRKE2024. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; EMS feedback condition (R1258) recorded as a variant and flagged in split_log (pending meeting). bibliography corrected (Crossref, 2026-10-05)'
+notes: 'Leads used: S_GEHRKE2019 (search: https://lab.plopes.org/published/2019-CHI-EEG.pdf); S_GEHRKE2024 (search: https://frontiersin.org/articles/10.3389/fnrgo.2024.1411305/full). first_source lead: S_GEHRKE2019. The source calls the component ''prediction error negativity'' (PEN); mapped to MK.ErrP as an interaction-error potential pending maintainer decision (see worklog; a separate MK.PEN may be preferable). Dataset paper: S_GEHRKE2024. Pass 1 skeleton (curator_c, 2026-10-03); all sources unverified. Sprint 2 (D-057): protocol added; EMS feedback condition (R1258) recorded as a variant and flagged in split_log (pending meeting). bibliography corrected (Crossref, 2026-10-05) content verified (author, 2026-12-08)'
 status: draft
 contributors:
 - curator_c

@@ -30,7 +30,7 @@ protocol:
   cue: targets flickering with sequential frequency codes
   stimulus_coding: multiple-frequency sequential coding
   paradigm_timing: synchronous
-  feedback: discrete
+  feedback: none
   distinguishing: >-
     Criterion 2 (coding scheme): a temporal sequence of frequencies per target replaces single-frequency coding (SSR-SSVEP-002)
     and joint frequency-phase coding (SSR-SSVEP-005) (Zhang et al. 2012).
@@ -40,9 +40,12 @@ first_source:
     PLoS ONE. 2012;7(3):e29519.
   doi: 10.1371/journal.pone.0029519
   year: 2012
-  verified: false
+  verified: true
 notes: >-
-  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03).
-status: draft
+  [maintainer sprint 8, 2026-12-03] bibliography confirmed (OpenAlex, 2026-12-03). content verified (PMC, 2026-12-08) Status
+  reviewed (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - maintainer
+reviewed_by:
+- lead

@@ -42,7 +42,7 @@ first_source:
     evoked by motor imagination and afference induces cortical plasticity. Journal of Physiology. 2012;590(7):1669-1682.
   doi: 10.1113/jphysiol.2011.222851
   year: 2012
-  verified: false
+  verified: true
 interop:
   bids_task: mrcp
 notes: >-
@@ -53,7 +53,10 @@ notes: >-
   candidate found, see content_check.csv. first_source replaced (2026-12-04): Jochumsen M, Navid MS, Nedergaard RW, Signal
   N, Rashid MU, Hassan A, Haavik H, Taylor D, Niazi IK 2019 (doi 10.3390/brainsci9060127) -> Mrachacz-Kersting N, Kristensen
   SR, Niazi IK, Farina D 2012 (doi 10.1113/jphysiol.2011.222851); the earlier paper describes the same configuration (D-090
-  in-place source upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04).
-status: draft
+  in-place source upgrade, lead approval 2026-12-04); bibliography confirmed (OpenAlex, 2026-12-04). content verified (PMC,
+  2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).
+status: reviewed
 contributors:
 - curator_b
+reviewed_by:
+- lead

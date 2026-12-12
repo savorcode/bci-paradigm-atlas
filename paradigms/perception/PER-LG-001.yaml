@@ -43,7 +43,7 @@ first_source:
     of auditory regularities. Proc Natl Acad Sci U S A. 2009;106(5):1672-1677.
   doi: 10.1073/pnas.0809667106
   year: 2009
-  verified: false
+  verified: true
 datasets:
 - name: Auditory oddball comparison (Optimum-1, Learning-oddball, and the local–global paradigm) (OpenNeuro ds005429)
   url: https://openneuro.org/datasets/ds005429
@@ -57,12 +57,10 @@ datasets:
   note: local-global paradigm in the same dataset
 interop:
   bids_task: localglobal
-notes: 'Leads used: R1006, R1032, R1024. R1006 gives the title of the origin candidate (a talk page); R1032 lists it among
-  the lab''s 2009 publications. Venue and year to be confirmed. [curator_a sprint 2, 2026-10-03] D-057: protocol block added
-  for the canonical configuration; no other concrete paradigm identified for this class in sprint 2. [curator_e sprint 3,
-  2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled,
-  record confirmed via OpenAlex.'
-status: draft
+notes: 'Leads used: R1006, R1032, R1024. R1006 gives the title of the origin candidate (a talk page); R1032 lists it among the lab''s 2009 publications. Venue and year to be confirmed. [curator_a sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete paradigm identified for this class in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content verified (PMC, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_a
 - curator_e
+reviewed_by:
+- lead

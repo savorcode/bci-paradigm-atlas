@@ -27,10 +27,10 @@ trial_structure:
 protocol:
   n_classes: 4
   classes:
-  - gesture 1
-  - gesture 2
-  - gesture 3
-  - gesture 4
+  - ASL letter D
+  - ASL letter F
+  - ASL letter V
+  - ASL letter Y
   cue: visual cue (gesture picture)
   paradigm_timing: synchronous
   feedback: none
@@ -47,7 +47,8 @@ interop:
   bids_task: grasp
 notes: >-
   Lead: R0943 (title + PMID). Gesture identities and cue type to be filled from the original (placeholders 'gesture 1-4').
-  bibliography corrected (OpenAlex, 2026-10-05)
+  bibliography corrected (OpenAlex, 2026-10-05) content disputed (2026-12-08): Chestek CA et al. Hand posture classification
+  using electrocorticography signals in the gamma band over human sensorimotor brain areas. J Neural Eng. 2013
 status: draft
 contributors:
 - curator_b

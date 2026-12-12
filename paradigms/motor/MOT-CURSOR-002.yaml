@@ -27,7 +27,7 @@ trial_structure:
   design: closed_loop_control
 protocol:
   classes:
-  - peripheral targets in two dimensions (number to be checked)
+  - eight peripheral targets
   cue: visual target on the screen periphery
   paradigm_timing: synchronous
   feedback: continuous
@@ -57,8 +57,10 @@ datasets:
 interop:
   bids_task: cursor
 notes: >-
-  Leads: WS-B2-02 [=R1295] and WF-B2-17 (neurotechcenter.org node 3139: citation, DOI, PMID, abstract 'multidimensional point-to-point
-  movement control'). Target layout not stated in the abstract. bibliography corrected (Crossref, 2026-10-05)
+  Leads: WS-B2-02 [=R1295] and WF-B2-17 (neurotechcenter.org node 3139: citation, DOI, PMID, abstract 'multidimensional
+  point-to-point movement control'). Target layout not stated in the abstract. bibliography corrected (Crossref, 2026-10-05)
+  content disputed (2026-12-08): Wolpaw JR, McFarland DJ. Multichannel EEG-based brain-computer communication.
+  Electroencephalogr Clin Neurophysiol. 1994
 status: draft
 contributors:
 - curator_b

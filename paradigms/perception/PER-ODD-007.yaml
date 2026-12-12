@@ -58,9 +58,7 @@ datasets:
   subjects: 9
 interop:
   bids_task: p300
-notes: 'Lead: MOABB dataset page EPFLP300 (S2A07 [=R1269]): six images flashed in random order, 100 ms flash, 300 ms ISI,
-  4 sessions, subject 5 excluded in MOABB. Volume/pages of the reference not shown on the page. New in sprint 2. [curator_e
-  sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05).'
+notes: 'Lead: MOABB dataset page EPFLP300 (S2A07 [=R1269]): six images flashed in random order, 100 ms flash, 300 ms ISI, 4 sessions, subject 5 excluded in MOABB. Volume/pages of the reference not shown on the page. New in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography confirmed (Crossref, 2026-10-05). content disputed (2026-12-08): Bayliss JD. Use of the evoked potential P3 component for control in a virtual apartment. IEEE Trans Neural Syst Rehabil Eng. 2003'
 status: draft
 contributors:
 - curator_a

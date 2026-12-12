@@ -46,7 +46,7 @@ first_source:
     response. IEEE Trans Rehabil Eng. 2000;8(2):211-214.
   doi: 10.1109/86.847819
   year: 2000
-  verified: false
+  verified: true
 datasets:
 - name: GuttmannFlury2025_SSVEP (MOABB)
   url: https://doi.org/10.1038/s41597-025-04861-9
@@ -170,10 +170,9 @@ datasets:
   note: 8-channel SSVEP with artefact trials
 interop:
   bids_task: ssvep
-notes: 'Former variant "SSVEP-based BCI" of SSR-SSVEP-001 (seed), split under D-057. Leads: R0398 (Wang et al. 2008 VEP-BCI
-  review), R0867 (SSVEP speller review), R0483. Earlier VEP-based BCIs (to be assessed) may predate Middendorf et al. 2000.
-  [maintainer, sprint 2] Lead registered as R1286 (literature.csv). [curator_e sprint 3, 2026-10-05] bibliography confirmed
-  (OpenAlex, 2026-10-05).'
-status: draft
+notes: 'Former variant "SSVEP-based BCI" of SSR-SSVEP-001 (seed), split under D-057. Leads: R0398 (Wang et al. 2008 VEP-BCI review), R0867 (SSVEP speller review), R0483. Earlier VEP-based BCIs (to be assessed) may predate Middendorf et al. 2000. [maintainer, sprint 2] Lead registered as R1286 (literature.csv). [curator_e sprint 3, 2026-10-05] bibliography confirmed (OpenAlex, 2026-10-05). content verified (library, 2026-12-08) Status reviewed (2026-12-12): content check passed and approved by the lead (D-085).'
+status: reviewed
 contributors:
 - curator_a
+reviewed_by:
+- lead

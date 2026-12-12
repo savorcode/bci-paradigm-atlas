@@ -85,15 +85,7 @@ variants:
     bibliography confirmed (OpenAlex, 2026-10-05).
 interop:
   bids_task: ssvep
-notes: 'Leads: web search S2A14 [=R1274]; news page S2A17 (kurzweilai) quotes the paper: "joint frequency-phase modulation
-  method to tag 40 characters with 0.5-s-long flickering signals", about 60 characters per minute; authors not shown on the
-  page (Chen et al. per search results, unverified); PMC4640776 refused (reCAPTCHA, S2A15, not retried). Dataset Wang2016:
-  MOABB page S2A04 [=R1266] gives 40 targets, 8-15.8 Hz in 0.2 Hz steps, 0.5 s cue, 5 s flicker, 0.5 s blank, 34 subjects;
-  it does not state the phase values (JFPM assignment of the benchmark to be checked against the paper). BETA and TorchEEG
-  entries moved from SSR-SSVEP-001. Lead R0867 (speller review). D-058 (maintainer, 2026-10-05): SSR-SSVEP-006 (12-target
-  JFPM, R1267) merged here as a parameter-level variant with its dataset; target count is not a numbering criterion for homogeneous
-  target sets. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). [maintainer sprint 3, 2026-10-07,
-  D-073] origin candidate recalled, record confirmed via OpenAlex.'
+notes: 'Leads: web search S2A14 [=R1274]; news page S2A17 (kurzweilai) quotes the paper: "joint frequency-phase modulation method to tag 40 characters with 0.5-s-long flickering signals", about 60 characters per minute; authors not shown on the page (Chen et al. per search results, unverified); PMC4640776 refused (reCAPTCHA, S2A15, not retried). Dataset Wang2016: MOABB page S2A04 [=R1266] gives 40 targets, 8-15.8 Hz in 0.2 Hz steps, 0.5 s cue, 5 s flicker, 0.5 s blank, 34 subjects; it does not state the phase values (JFPM assignment of the benchmark to be checked against the paper). BETA and TorchEEG entries moved from SSR-SSVEP-001. Lead R0867 (speller review). D-058 (maintainer, 2026-10-05): SSR-SSVEP-006 (12-target JFPM, R1267) merged here as a parameter-level variant with its dataset; target count is not a numbering criterion for homogeneous target sets. [curator_e sprint 3, 2026-10-05] bibliography corrected (OpenAlex, 2026-10-05). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content disputed (2026-12-08): Jia C, Gao X, Hong B, Gao S. Frequency and phase mixed coding in SSVEP-based brain-computer interface. IEEE Trans Biomed Eng. 2011'
 status: draft
 contributors:
 - curator_a

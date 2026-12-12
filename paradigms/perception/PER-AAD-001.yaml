@@ -77,11 +77,7 @@ datasets:
   note: Le Petit Prince multi-talker
 interop:
   bids_task: aad
-notes: 'Leads used: R0855, R0542, R0911, R0916. R0855 is the earliest single-trial EEG decoding study among the leads; the
-  attention effect on N1 and the ECoG work summarised in R0542 are earlier precursors to be assessed. Dataset lead ''IEEE
-  DataPort auditory attention decoding datasets'' is a keyword page, not a dataset, so it is not listed under datasets. [curator_a
-  sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete paradigm identified
-  for this class in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography corrected (Crossref, 2026-10-05).'
+notes: 'Leads used: R0855, R0542, R0911, R0916. R0855 is the earliest single-trial EEG decoding study among the leads; the attention effect on N1 and the ECoG work summarised in R0542 are earlier precursors to be assessed. Dataset lead ''IEEE DataPort auditory attention decoding datasets'' is a keyword page, not a dataset, so it is not listed under datasets. [curator_a sprint 2, 2026-10-03] D-057: protocol block added for the canonical configuration; no other concrete paradigm identified for this class in sprint 2. [curator_e sprint 3, 2026-10-05] bibliography corrected (Crossref, 2026-10-05). content disputed (2026-12-08): Mesgarani N, Chang EF. Selective cortical representation of attended speaker in multi-talker speech perception. Nature 2012'
 status: draft
 contributors:
 - curator_a

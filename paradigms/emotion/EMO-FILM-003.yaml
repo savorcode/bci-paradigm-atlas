@@ -46,13 +46,7 @@ first_source:
 datasets:
 - name: SEED (SJTU Emotion EEG Dataset)
   url: https://bcmi.sjtu.edu.cn/home/seed/
-notes: 'Sources: sprint-2 S2-02 [=R1330] (https://astro.paperswithcode.com/paper/investigating-critical-frequency-bands-and:
-  15 subjects, three emotions, two sessions a few days apart); authors inferred from the SJTU BCMI URLs in the same search
-  (Bao-Liang Lu, Wei-Long Zheng), venue not seen; year from the URL path /papers/2015/. Sprint-2 F02 (SEED homepage) lists
-  the classes. The SEED dataset-paper title was a lead in candidates.csv (sprint 1). New concrete paradigm (curator_e, sprint
-  2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex, 2026-10-05):
-  doi, journal, volume, issue, pages added. [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed
-  via OpenAlex.'
+notes: 'Sources: sprint-2 S2-02 [=R1330] (https://astro.paperswithcode.com/paper/investigating-critical-frequency-bands-and: 15 subjects, three emotions, two sessions a few days apart); authors inferred from the SJTU BCMI URLs in the same search (Bao-Liang Lu, Wei-Long Zheng), venue not seen; year from the URL path /papers/2015/. Sprint-2 F02 (SEED homepage) lists the classes. The SEED dataset-paper title was a lead in candidates.csv (sprint 1). New concrete paradigm (curator_e, sprint 2, 2026-10-03, D-057); all sources unverified. Sprint 3 (curator_d, 2026-10-05): bibliography corrected (OpenAlex, 2026-10-05): doi, journal, volume, issue, pages added. [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. content disputed (2026-12-08): Duan RN, Zhu JY, Lu BL. Differential entropy feature for EEG-based emotion classification. NER 2013'
 status: draft
 contributors:
 - curator_e

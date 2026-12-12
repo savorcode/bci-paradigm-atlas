@@ -33,14 +33,14 @@ protocol:
   cue: continuously flickering frequency-coded targets, no trial cue
   stimulus_coding: frequency coding
   paradigm_timing: asynchronous
-  feedback: discrete
+  feedback: continuous
   distinguishing: 'Criterion 3 (trial structure): asynchronous, self-paced, requiring detection of the idle/control state; -002 and -007 are cue-driven synchronous trials.'
 first_source:
   citation: 'Parini S, Maggi L, Turconi AC, Andreoni G. A robust and self-paced BCI system based on a four class SSVEP paradigm:
     algorithms and protocols for a high-transfer-rate direct brain communication. Comput Intell Neurosci. 2009;2009:864564.'
   doi: 10.1155/2009/864564
   year: 2009
-  verified: false
+  verified: true
 variants:
 - name: "Hybrid: P300 + SSVEP control-state detection (PER-ODD-001)"
   source:
@@ -53,13 +53,7 @@ variants:
     the stimuli detects whether the user is in a control state; details beyond the title and bibliographic record were not read.
 interop:
   bids_task: ssvep
-notes: 'Leads: web search S2A28 [=R1280]; Zhang Z, Deng Z. A two-stage state recognition method for asynchronous SSVEP-based
-  BCI system. Robot. 2013;35(1):45-51 (record read in S2A29: idle-state detection and control-state discrimination modules);
-  DTU record "An asynchronous P300 BCI with SSVEP-based control state detection" (S2A28 result, not read; hybrid, D-022).
-  Origin to be located by the maintainer (D-032). New in sprint 2. [curator_e sprint 3, 2026-10-05] candidate origin found
-  by bibliographic search (OpenAlex, 2026-10-05); content unverified. [maintainer sprint 3, 2026-10-07] bibliography confirmed
-  (OpenAlex, 2026-10-05; origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate
-  recalled, record confirmed via OpenAlex. [curator_a sprint 7, 2026-10-17] D-022 hybrid variant added for the DTU lead noted above (Panicker et al. 2011, Crossref record); mirrored on PER-ODD-001.'
+notes: 'Leads: web search S2A28 [=R1280]; Zhang Z, Deng Z. A two-stage state recognition method for asynchronous SSVEP-based BCI system. Robot. 2013;35(1):45-51 (record read in S2A29: idle-state detection and control-state discrimination modules); DTU record "An asynchronous P300 BCI with SSVEP-based control state detection" (S2A28 result, not read; hybrid, D-022). Origin to be located by the maintainer (D-032). New in sprint 2. [curator_e sprint 3, 2026-10-05] candidate origin found by bibliographic search (OpenAlex, 2026-10-05); content unverified. [maintainer sprint 3, 2026-10-07] bibliography confirmed (OpenAlex, 2026-10-05; origin candidate, content unverified). [maintainer sprint 3, 2026-10-07, D-073] origin candidate recalled, record confirmed via OpenAlex. [curator_a sprint 7, 2026-10-17] D-022 hybrid variant added for the DTU lead noted above (Panicker et al. 2011, Crossref record); mirrored on PER-ODD-001. content disputed (2026-12-08): Martinez P, Bakardjian H, Cichocki A. Fully online multicommand brain-computer interface with visual neurofeedback using SSVEP paradigm. Comput Intell Neurosci. content verified (PMC, 2026-12-12): earlier candidate excluded after reading.'
 status: draft
 contributors:
 - curator_a
