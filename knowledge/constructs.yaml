@@ -488,6 +488,15 @@ terms:
   parent: CN.mental_imagery
   cognitive_atlas: trm_4a3fd79d0a8ed (mental arithmetic)
   notes: 中文释义（图谱）：在头脑中计算，或对符号、空间内容进行其他内部操作
+- id: CN.numerical_magnitude
+  en: Numerical magnitude processing
+  zh: 数量加工
+  definition: Representation and comparison of numerical quantity, for symbolic numbers (digits, number words) and for nonsymbolic
+    numerosities (sets of items), as indexed by distance and ratio effects.
+  parent: CN.mental_imagery
+  cognitive_atlas: trm_LDtOOxfCrEImf (numerical cognition)
+  cognitive_atlas_note: Cognitive Atlas also lists 'numerosity' (trm_Vn5ZVrIz7GedN), which covers only the nonsymbolic part.
+  notes: 中文释义（图谱）：表征并比较数量的大小，包括符号数字（阿拉伯数字、数词）和非符号数量（一组物体的个数），以距离效应和比率效应为指标
 - id: CN.social
   en: Social cognition
   zh: 社会认知

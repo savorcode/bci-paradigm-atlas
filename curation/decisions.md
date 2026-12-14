@@ -1000,3 +1000,15 @@
   5. **候选核对（PMC 全文）**：STM-ADBS-001 的候选 Little 等 2013（Ann Neurol 74:449，PMC3886292）确认同为按丘脑底核 β 幅值阈值触发的开关刺激，首发文献就地换为该文，pass；MOT-CURSOR-003 的候选 Bacher 等 2015（Neurorehabil Neural Repair 29:462，PMC4426256）确认同配置（Kalman 速度 + LDA 点击，屏幕键盘拼写），首发文献就地换为该文，但 Kim 等 2011、Simeral 等 2011 尚未读，`verified: false`；SSR-SSVEP-008 的候选 Martinez 等 2007（PMC2266836）读后排除（自由驾驶模式不检测空闲状态），改判 pass；PER-AAD-001 的候选 Mesgarani & Chang 2012（PMC3870007）读后排除（两说话人单声道混合，不是双耳分听），新候选 Ding & Simon 2012（J Neurophysiol，MEG 双耳分听）待读。`content_check.csv` 追加 6 行，`literature.csv` +2（R2089、R2090），`sources_check.csv` +4。
   6. **转 reviewed**：全部出处已核实且最新内容核实为 pass 的 28 个条目转 `reviewed`（`approval/reviewed.csv`，`content_check.csv` 追加 `approver = lead` 行），reviewed 26 → 54。另有 7 个 pass 条目因变体出处未核实暂不转（ERR-VRPE-001、MOT-MI-001、PER-MUSAT-001、STA-PROBE-002、STA-SD-001、SSR-CVEP-003、SSR-SSVEP-008）。
   7. 校验：validate 0、lint --strict 0、check_siblings 0 待复核、verification_report 内容核实问题 0；`verified: true` 61。
+
+### D-094 第十三冲刺：新增构念“数量加工”，为“共情”补脑电关联（已确认（负责人，2026-12-14）；已执行）
+> 状态：已确认（负责人 2026-12-14 同意按此执行）；已执行（2026-12-14）。工作文件 `curation/work/sprint13/knowledge/`。不改纳入标准、核实规则和标识符。
+- **起因**：范式工厂反馈两处缺口。① 构念词表没有数量相关的构念，CTL-NUM 的数量比较范式（含 P2p 数距效应）只能挂在“心算”（CN.mental_arithmetic）上，D-079 建 MK.P2p_numerical_distance 时已在 note 中写明是权宜映射。② CN.empathy 只有 MK.BOLD_anterior_insula 一条关联，工厂按“共情”生成的候选全是功能磁共振方案。
+- **新构念 CN.numerical_magnitude**（Numerical magnitude processing / 数量加工）：表征并比较数量大小，包括符号数字与非符号数量，以距离效应、比率效应为指标。父节点 CN.mental_imagery（与 CN.mental_arithmetic 同属“心理意象与心理任务”一支，不新增根节点）；Cognitive Atlas 对应 numerical cognition（trm_LDtOOxfCrEImf），numerosity（trm_Vn5ZVrIz7GedN）只覆盖非符号部分，记入 `cognitive_atlas_note`。构念 95 → 96。
+- **关联变更**：
+  1. MK.P2p_numerical_distance 的反映构念由 CN.mental_arithmetic 改为 CN.numerical_magnitude，证据等级（B）与出处不变。
+  2. MK.BOLD_frontoparietal → CN.numerical_magnitude，A 级：数字任务的坐标元分析（Arsalidou & Taylor 2011）与距离效应（Pinel 等 2001）、数量适应（Piazza 等 2004）一致；效应落在网络的顶内沟部分。
+  3. MK.LPP → CN.empathy，B 级：Fan & Han 2008、Decety 等 2010 两个独立实验室，加 40 项研究的元分析（Coll 2018，PMC 摘要）——元分析支持中央顶区 P3 与 LPP 对观察他人疼痛敏感，早期 N1、N2 不可靠；但同时指出选择性报告与分析灵活性，按保守原则定 B 而不是 A。不给 MK.P3b 加此关联：这些研究中的晚期正成分已由 MK.LPP 承载，加到 P3b 会让所有 P3b 范式都成为“共情”的候选。
+- **出处**：9 个 DOI 全部对照 Crossref 记录核对（`sources.csv`），书目一致；Coll 2018 的卷期页码 Crossref 未给，取自 PMC 记录。出处 `verified: false`，待全文核实（知识层关联与具体范式出处同一规则）。
+- **影响**：CTL-NUM 的三个具体范式（经 P2p 与额顶 BOLD）现在可经 CN.numerical_magnitude 检索到；SOC-PAIN-001、-002（已列 MK.LPP）可经 CN.empathy 在脑电设备上作为候选。
+- **校验**：validate 0、lint --strict 0。
