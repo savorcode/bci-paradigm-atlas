@@ -61,7 +61,7 @@ generators:
     tasks (Arsalidou & Taylor 2011) converge but are indirect for the ERP. Graded C. Arsalidou & Taylor: OpenAlex gives
     2010 (online); the issue is 2011.'
 indexes:
-- construct: CN.mental_arithmetic
+- construct: CN.numerical_magnitude
   evidence: B
   relation: P2p amplitude varies with numerical distance (symbolic) or ratio (nonsymbolic) between compared quantities
   sources:
@@ -80,8 +80,8 @@ indexes:
     doi: 10.1002/hbm.21352
     year: 2012
     verified: false
-  note: The construct vocabulary has no numerical-magnitude construct; mapped to CN.mental_arithmetic (internal manipulation
-    of symbolic content) as the closest term. Three independent laboratories. The direction of the amplitude change differs
+  note: Mapped to CN.numerical_magnitude (D-094, 2026-12-14); until then mapped to CN.mental_arithmetic
+    as the closest term. Three independent laboratories. The direction of the amplitude change differs
     between tasks and studies and should be checked against the full texts. For Hyde & Spelke, OpenAlex gives 2011 (online);
     the issue is 2012.
 notes: 'Sprint 7 (2026-10-17, curator_m): new marker approved under D-079, requested by CTL-NUM-001. Signature values follow

@@ -139,6 +139,30 @@ indexes:
     verified: false
   note: Added in sprint 5 (D-076); previously mapped to CN.emotional_state as closest id. Same sources as the CN.emotional_state
     link; the regulation effect rests on Hajcak & Nieuwenhuis 2006 and the Hajcak 2010 review.
+- construct: CN.empathy
+  evidence: B
+  relation: centro-parietal P3/LPP amplitude larger when observing others in pain than in non-painful situations
+  sources:
+  - citation: 'Fan Y, Han S. Temporal dynamic of neural mechanisms involved in empathy for pain: an event-related brain potential
+      study. Neuropsychologia. 2008;46(1):160-173.'
+    doi: 10.1016/j.neuropsychologia.2007.07.023
+    year: 2008
+    verified: false
+  - citation: 'Decety J, Yang CY, Cheng Y. Physicians down-regulate their pain empathy response: an event-related brain potential
+      study. NeuroImage. 2010;50(4):1676-1682.'
+    doi: 10.1016/j.neuroimage.2010.01.025
+    year: 2010
+    verified: false
+  - citation: Coll MP. Meta-analysis of ERP investigations of pain empathy underlines methodological issues in ERP research.
+      Soc Cogn Affect Neurosci. 2018;13(10):1003-1017.
+    doi: 10.1093/scan/nsy072
+    year: 2018
+    verified: false
+  note: Added in sprint 13 (D-094). A meta-analysis of 40 ERP studies (Coll 2018, abstract read in PMC6204484) finds the centro-parietal
+    P3 and the LPP sensitive to observed pain while the early N1 and N2 are not reliable; it also reports selective reporting
+    and analytical flexibility, so the link is graded B rather than A. Not added to MK.P3b, which would make every P3b paradigm
+    a candidate for empathy. Every DOI checked against its Crossref record (2026-12-14); Crossref gives no volume or pages
+    for Coll 2018, taken from the PMC record.
 notes: 'Signature values are textbook-level characteristics entered in the first pass and await source checking. Relation to P300 discussed in lead R1040. Sprint 4 (2026-10-12, curator_c): generators and indexes curated; every DOI checked against its Crossref or OpenAlex record (see curation/work/sprint4/markers_C/); verified: false pending full-text check. Scalp read-out window and electrodes (D-088, 2026-12-03): sustained; often extended to stimulus offset.'
 status: draft
 contributors:

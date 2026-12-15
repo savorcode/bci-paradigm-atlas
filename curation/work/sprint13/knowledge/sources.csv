@@ -1,0 +1,10 @@
+doi,crossref_title,crossref_year,container,volume,issue,pages,used_for,check
+10.1006/nimg.2001.0913,Modulation of Parietal Activation by Semantic Distance in a Number Comparison Task,2001,NeuroImage,14,5,1013-1026,MK.BOLD_frontoparietal -> CN.numerical_magnitude,confirmed
+10.1016/j.neuron.2004.10.014,Tuning Curves for Approximate Numerosity in the Human Intraparietal Sulcus,2004,Neuron,44,3,547-555,MK.BOLD_frontoparietal -> CN.numerical_magnitude,confirmed
+10.1016/j.neuroimage.2010.10.009,Is 2+2=4? Meta-analyses of brain areas needed for numbers and calculations,2011,NeuroImage,54,3,2382-2393,MK.BOLD_frontoparietal -> CN.numerical_magnitude,confirmed
+10.1162/jocn.1996.8.1.47,The Organization of Brain Activations in Number Comparison: Event-Related Potentials and the Additive-Factors Method,1996,Journal of Cognitive Neuroscience,8,1,47-68,MK.P2p_numerical_distance -> CN.numerical_magnitude (moved),confirmed
+10.1073/pnas.95.13.7836,Brain mechanisms of quantity are similar in 5-year-old children and adults,1998,PNAS,95,13,7836-7841,MK.P2p_numerical_distance -> CN.numerical_magnitude (moved),confirmed
+10.1002/hbm.21352,Spatiotemporal dynamics of processing nonsymbolic number: An event-related potential source localization study,2011 (online; issue 2012),Human Brain Mapping,33,9,2189-2203,MK.P2p_numerical_distance -> CN.numerical_magnitude (moved),confirmed
+10.1016/j.neuropsychologia.2007.07.023,Temporal dynamic of neural mechanisms involved in empathy for pain: An event-related brain potential study,2008,Neuropsychologia,46,1,160-173,MK.LPP -> CN.empathy,confirmed
+10.1016/j.neuroimage.2010.01.025,Physicians down-regulate their pain empathy response: An event-related brain potential study,2010,NeuroImage,50,4,1676-1682,MK.LPP -> CN.empathy,confirmed
+10.1093/scan/nsy072,Meta-analysis of ERP investigations of pain empathy underlines methodological issues in ERP research,2018,Social Cognitive and Affective Neuroscience,13 (PMC),10 (PMC),1003-1017 (PMC),MK.LPP -> CN.empathy,confirmed (volume and pages from PMC6204484)
