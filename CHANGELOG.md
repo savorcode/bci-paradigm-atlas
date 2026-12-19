@@ -7,6 +7,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-15
+
+Atlas growth and curation since v0.1.0; the schema, inclusion criteria, verification rules and identifiers are unchanged. 607 active concrete paradigms in 390 classes (404 and 267 in v0.1.0), 140 markers, 96 constructs, 50 regions; 536 public datasets on 231 paradigms; every concrete paradigm has a trial design; 54 paradigms reviewed after full-text content checks.
+自 v0.1.0 以来的规模增长与策展；格式、纳入标准、核实规则与标识符不变。有效具体范式 607 个、范式类 390 个（v0.1.0 为 404 个、267 个），标记物 140 个，构念 96 个，脑区 50 个；536 个公开数据集挂在 231 个具体范式上；全部具体范式有试次设计类型；54 个具体范式经原文内容核实后为已审核（reviewed）。
+
 ### Added / 新增
 
 - Sprint 13 (D-094): new construct CN.numerical_magnitude (numerical magnitude processing; 96 constructs); MK.P2p_numerical_distance now indexes it instead of CN.mental_arithmetic, and MK.BOLD_frontoparietal indexes it at grade A; MK.LPP indexes CN.empathy at grade B, so the empathy-for-pain paradigms have an EEG read-out. Sources checked against Crossref.
